@@ -6,7 +6,7 @@ NightVision_Command:
     usage: /nightvision
     aliases:
     - nv
-    permission: pvemc.nightvision
+    permission: redacted.user.nightvision
     script:
     - if <player.has_effect[night_vision]>:
         - cast night_vision remove
