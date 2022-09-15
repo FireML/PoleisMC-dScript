@@ -1,3 +1,6 @@
+# NightVision Command
+# Written by FireML
+
 NightVision_Command:
     type: command
     debug: false
