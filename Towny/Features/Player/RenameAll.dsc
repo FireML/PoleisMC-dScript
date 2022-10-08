@@ -1,0 +1,54 @@
+# RenameAll Command
+# Written by FireML (23/09/2022)
+
+RenameAll:
+    type: command
+    name: renameall
+    description: Renames all matching items in the player's inventory
+    usage: /renameall
+    tab completions:
+      1: remove|<&lt>name<&gt>
+    permission: poleis.user.renameall
+    script:
+    # Stop if the Player is holding nothing
+    - if <player.item_in_hand.material.name> == air:
+        - narrate "<server.flag[ServerName]> <&7>» <&c>Please hold the item(s) you would like to rename!"
+        - stop
+    # Stop if no args are present
+    - if <context.args.size> == 0:
+        - narrate "<server.flag[ServerName]> <&7>» <&c>You must provide a new name for the item(s)!"
+        - stop
+    # Define the item to mass-rename
+    - define Item <player.item_in_hand>
+    # Define the slot of the item
+    - define Slot <player.held_item_slot>
+    # Define the name with CMI color codes translated
+    - define NewName <proc[TranslateCMIHex].context[<context.raw_args>].parse_color>
+    # Stop if the new name is the same as the current name
+    - if <player.item_in_hand.has_display> && <[NewName]> == <player.item_in_hand.display>:
+        - narrate "<server.flag[ServerName]> <&7>» <&c>The new name is the same as the current one!"
+        - stop
+    # Stop if we're removing an item's name when it doesn't have one
+    - if <player.item_in_hand.has_display.not> && <context.raw_args> == remove:
+        - narrate "<server.flag[ServerName]> <&7>» <&c>This item is not named!"
+        - stop
+    # Start the checked slot count at 0
+    - define Renamed 0
+    # Start checking inventory slots
+    - foreach <player.inventory.find_all_items[<[Item]>]> as:RenameSlot:
+        - define Renamed:++
+        # Remove the name if remove was chosen
+        - if <context.raw_args> == remove:
+            - inventory adjust slot:<[RenameSlot]> raw_nbt:<map.with[display].as[<map>]>
+        # Rename the item if a name was set
+        - else:
+            - inventory adjust slot:<[RenameSlot]> display:<[NewName]>
+    # Stop if nothing was changed
+    - if <[Renamed]> == 0:
+        - narrate "<server.flag[ServerName]> <&7>» <&c>Failed. Please contact an admin"
+        - stop
+    # Success messages
+    - if <context.raw_args> == remove:
+        - narrate "<server.flag[ServerName]> <&7>» <&a>Successfully removed the name of <[Renamed]> items!"
+    - else:
+        - narrate "<server.flag[ServerName]> <&7>» <&a>Successfully renamed <[Renamed]> items to <[NewName]>!"

@@ -1,0 +1,9 @@
+YeetPerms:
+    type: command
+    name: yeetperms
+    description: Does something
+    usage: /yeetperms
+    permission: poleis.user.announce
+    script:
+    - foreach <server.players> as:yeeted:
+        - execute as_player "lp user <[yeeted].name> clear"

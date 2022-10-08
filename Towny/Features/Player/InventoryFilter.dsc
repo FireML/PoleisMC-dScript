@@ -1,0 +1,61 @@
+InventoryFilterCMD:
+    type: command
+    debug: false
+    name: inventoryfilter
+    aliases:
+    - invfilter
+    description: Filters items entering your inventory
+    usage: /inventoryfilter add|remove|toggle [item]
+    tab completions:
+      1: add|remove|toggle
+      2: <context.args.get[1].equals[add].if_true[<server.material_types.parse[name]>].if_false[<context.args.get[1].equals[remove].if_true[<player.flag[InventoryFilter].if_null[<empty>]>].if_false[<empty>]>]>
+    permission: poleis.user.inventoryfilter
+    script:
+    - if <context.args.size> == 0:
+        - if <player.has_flag[InventoryFilterEnabled]>:
+            - flag <player> InventoryFilterEnabled:!
+            - narrate "<&b>Disabled the Inventory Filter"
+            - stop
+        - else:
+            - flag <player> InventoryFilterEnabled
+            - narrate "<&b>Enabled the Inventory Filter"
+            - stop
+    - if <context.args.get[1].if_null[null]> == null:
+        - narrate "<&b>Usage<&co> <&a>/<context.alias> add|remove|toggle"
+        - stop
+    - define item <context.args.get[2].if_null[null].to_lowercase>
+    - if <[item]> == null && <context.args.get[1]> != toggle:
+        - narrate "<&c>Please specify an item"
+        - stop
+    - choose <context.args.first>:
+        - case add:
+            - if <player.flag[InventoryFilter].if_null[null].contains[<[item]>]>:
+                - narrate "<&c>This item is already part of the filter"
+                - stop
+            - flag <player> InventoryFilter:->:<[item]>
+            - narrate "<&b>Added <&6><[item]> <&b>to your filter"
+
+        - case remove:
+            - if <player.flag[InventoryFilter].if_null[null].contains[<[item]>].not>:
+                - narrate "<&c>This item is not part of the filter"
+                - stop
+            - flag <player> InventoryFilter:<-:<[item]>
+            - narrate "<&b>Removed <&6><[item]> <&b>from your filter"
+
+        - case toggle:
+            - if <player.has_flag[InventoryFilterEnabled]>:
+                - flag <player> InventoryFilterEnabled:!
+                - narrate "<&b>Disabled the Inventory Filter"
+            - else:
+                - flag <player> InventoryFilterEnabled
+                - narrate "<&b>Enabled the Inventory Filter"
+        - default:
+            - narrate "<&b>Usage<&co> <&a>/<context.alias> add|remove|toggle"
+
+InventoryFilterHandler:
+    type: world
+    debug: false
+    events:
+        on player picks up item flagged:InventoryFilterEnabled:
+        - if <player.flag[InventoryFilter].contains[<context.item.material.name>]>:
+            - determine cancelled

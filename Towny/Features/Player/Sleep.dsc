@@ -1,0 +1,57 @@
+# Sleep and Wake Commands
+# Written by FireML (08/10/2022)
+
+SleepCommand:
+    type: command
+    debug: false
+    name: sleep
+    description: Stops phantoms from spawning
+    usage: /sleep [auto]
+    tab completions:
+      1: auto
+    permission: poleis.user.sleep
+    script:
+    - if <context.args.is_empty> || <context.args.get[1]> != auto:
+        - if <player.statistic[time_since_rest]> < 72000:
+            - narrate "<server.flag[ServerName]> <&7>» <&b>You don't feel tired yet..."
+            - stop
+        - else:
+            - statistic time_since_rest set 0
+            - narrate "<server.flag[ServerName]> <&7>» <&b>You suddenly feel refreshed"
+            - stop
+    - else:
+        - if <player.has_flag[AutoSleep]>:
+            - flag <player> AutoSleep:!
+            - narrate "<server.flag[ServerName]> <&7>» <&b>Disabled Auto Sleep"
+        - else:
+            - flag <player> AutoSleep
+            - narrate "<server.flag[ServerName]> <&7>» <&b>Enabled Auto Sleep"
+
+WakeCommand:
+    type: command
+    debug: false
+    name: wake
+    description: Makes phantoms spawn
+    usage: /wake
+    permission: poleis.user.wake
+    script:
+    - if <player.statistic[time_since_rest]> > 72000:
+        - narrate "<server.flag[ServerName]> <&7>» <&b>You already feel tired..."
+        - stop
+    - else:
+        - statistic time_since_rest set 72000
+        - narrate "<server.flag[ServerName]> <&7>» <&b>You suddenly feel tired"
+        - stop
+
+AutoSleepHandler:
+    type: world
+    debug: false
+    events:
+        on delta time minutely every:10:
+        - foreach <server.online_players_flagged[AutoSleep]> as:__player:
+            - statistic time_since_rest set 0
+        on player joins:
+        - if <player.has_flag[AutoSleep]>:
+            - statistic time_since_rest set 0
+            - wait 5s
+            - narrate "<server.flag[ServerName]> <&7>» <&b>Automatic Sleeping is enabled"

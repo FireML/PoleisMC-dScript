@@ -1,0 +1,22 @@
+ExplosiveHardeningCommand:
+    type: command
+    name: explosivehardening
+    description: Makes you immune to explosions.
+    usage: /explosivehardening
+    permission: poleis.jobperk.explosivehardening
+    permission message: <&c>Sorry, you can't use this command until you are <&e>Miner Level 40.
+    script:
+    - if <player.has_flag[explosivehardening].not>:
+        - flag player explosivehardening
+        - narrate "<&e>Miner <&7>» <&f>Enabled Explosive Hardening"
+    - else:
+        - flag player explosivehardening:!
+        - narrate "<&e>Miner <&7>» <&f>Disabled Explosive Hardening"
+
+ExplosiveHardening:
+    type: world
+    events:
+        on player flagged:explosivehardening damaged by block_explosion:
+        - determine cancelled
+        on player flagged:explosivehardening damaged by entity_explosion:
+        - determine cancelled

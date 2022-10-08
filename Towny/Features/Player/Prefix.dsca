@@ -1,0 +1,225 @@
+Prefix:
+    type: command
+    name: prefix
+    debug: false
+    description: Change the color of your rank prefix
+    usage: /prefix [<&lt>player<&gt>]
+    permission: ApeironTitles.prefix
+    tab completions:
+        1: <server.online_players.filter[<player.is_vanished.not>].parse[name]>
+    script:
+    # Determine the targetted player
+    - if <context.args.is_empty.not> && <player.has_permission[ApeironTitles.prefixOthers]>:
+        - define target_player <server.match_offline_player[<context.args.get[1]>]||null>
+        - if <[target_player]> == null:
+            - narrate "Specified player (<context.args.get[1]>) not found."
+            - stop
+        - flag player target_player:<[target_player]>
+    - else:
+        - define target_player <player>
+        - flag player target_player:<player>
+    # Determine the player's rank
+    - if <[target_player].in_group[sovereign]>:
+        - flag player rank_name:Aether
+    - else if <[target_player].in_group[overlord]>:
+        - flag player rank_name:Overlord
+    - else if <[target_player].in_group[celestial]>:
+        - flag player rank_name:Celestial
+    - else if <[target_player].in_group[immortal]>:
+        - flag player rank_name:Immortal
+    - else if <[target_player].in_group[mystic]>:
+        - flag player rank_name:Mystic
+    - else if <[target_player].in_group[legend]>:
+        - flag player rank_name:Legend
+    - else if <[target_player].in_group[hero]>:
+        - flag player rank_name:Hero
+    - else:
+        - flag player rank_name:Citizen
+    - inventory open destination:Color_Menu
+Color_Menu:
+    type: inventory
+    debug: false
+    inventory: CHEST
+    #title: "Select Prefix Color for <[target_player]>"
+    title: "Prefix: <player.flag[target_player].as_player.name>"
+    size: 45
+    slots:
+    - [Item_Nothing_Prefix] [Item_Nothing_Prefix] [Item_Nothing_Prefix] [Item_Nothing_Prefix] [Item_Color_Nametag] [Item_Nothing_Prefix] [Item_Nothing_Prefix] [Item_Nothing_Prefix] [Item_Nothing_Prefix]
+    - [Item_Nothing_Prefix] [Item_Black_Prefix] [Item_Blue_Prefix] [Item_Green_Prefix] [Item_Cyan_Prefix] [Item_Red_Prefix] [Item_Purple_Prefix] [Item_Orange_Prefix] [Item_Nothing_Prefix]
+    - [Item_Nothing_Prefix] [Item_LightGray_Prefix] [Item_Gray_Prefix] [Item_LightBlue_Prefix] [Item_Lime_Prefix] [Item_Magenta_Prefix] [Item_Yellow_Prefix] [Item_White_Prefix] [Item_Nothing_Prefix]
+    - [Item_Nothing_Prefix] [Item_Nothing_Prefix] [Item_Nothing_Prefix] [Item_Pink_Prefix] [Item_Nothing_Prefix] [Item_Brown_Prefix] [Item_Nothing_Prefix] [Item_Nothing_Prefix] [Item_Nothing_Prefix]
+    - [Item_Nothing_Prefix] [Item_Nothing_Prefix] [Item_Nothing_Prefix] [Item_Nothing_Prefix] [Item_Nothing_Prefix] [Item_Nothing_Prefix] [Item_Nothing_Prefix] [Item_Nothing_Prefix] [Item_Nothing_Prefix]
+
+#Item Definitions
+#Empty Item
+Item_Nothing_Prefix:
+    type: item
+    material: gray_stained_glass_pane
+#Change color nametag
+Item_Color_Nametag:
+    type: item
+    material: name_tag
+    display name: Select a Prefix Color for <player.flag[target_player].as_player.name>
+#Black Prefix
+Item_Black_Prefix:
+    type: item
+    material: black_dye
+    display name: "<&f>Black:"
+    lore:
+    - <&0><player.flag[rank_name]>
+    flags:
+        prefix: <&0>
+#Blue Prefix
+Item_Blue_Prefix:
+    type: item
+    material: blue_dye
+    display name: "<&f>Blue:"
+    lore:
+    - <&1><player.flag[rank_name]>
+    flags:
+        prefix: <&1>
+#Dark Green Prefix
+Item_Green_Prefix:
+    type: item
+    material: green_dye
+    display name: "<&f>Dark Green:"
+    lore:
+    - <&2><player.flag[rank_name]>
+    flags:
+        prefix: <&2>
+#Cyan Prefix
+Item_Cyan_Prefix:
+    type: item
+    material: cyan_dye
+    display name: "<&f>Cyan:"
+    lore:
+    - <&3><player.flag[rank_name]>
+    flags:
+        prefix: <&3>
+#Red Prefix
+Item_Red_Prefix:
+    type: item
+    material: red_dye
+    display name: "<&f>Red:"
+    lore:
+    - <&4><player.flag[rank_name]>
+    flags:
+        prefix: <&4>
+#Purple Prefix
+Item_Purple_Prefix:
+    type: item
+    material: purple_dye
+    display name: "<&f>Purple:"
+    lore:
+    - <&5><player.flag[rank_name]>
+    flags:
+        prefix: <&5>
+#Orange Prefix
+Item_Orange_Prefix:
+    type: item
+    material: orange_dye
+    display name: "<&f>Orange:"
+    lore:
+    - <&6><player.flag[rank_name]>
+    flags:
+        prefix: <&6>
+#Light Gray Prefix
+Item_LightGray_Prefix:
+    type: item
+    material: light_gray_dye
+    display name: "<&f>Light Gray:"
+    lore:
+    - <&7><player.flag[rank_name]>
+    flags:
+        prefix: <&7>
+#Gray Prefix
+Item_Gray_Prefix:
+    type: item
+    material: gray_dye
+    display name: "<&f>Gray:"
+    lore:
+    - <&8><player.flag[rank_name]>
+    flags:
+        prefix: <&8>
+#Light Blue Prefix
+Item_LightBlue_Prefix:
+    type: item
+    material: light_blue_dye
+    display name: "<&f>Light Blue:"
+    lore:
+    - <&9><player.flag[rank_name]>
+    flags:
+        prefix: <&9>
+#Lime Prefix
+Item_Lime_Prefix:
+    type: item
+    material: lime_dye
+    display name: "<&f>Lime:"
+    lore:
+    - <&a><player.flag[rank_name]>
+    flags:
+        prefix: <&a>
+#Magenta Prefix
+Item_Magenta_Prefix:
+    type: item
+    material: magenta_dye
+    display name: "<&f>Magenta:"
+    lore:
+    - <&d><player.flag[rank_name]>
+    flags:
+        prefix: <&d>
+#Yellow Prefix
+Item_Yellow_Prefix:
+    type: item
+    material: yellow_dye
+    display name: "<&f>Yellow:"
+    lore:
+    - <&e><player.flag[rank_name]>
+    flags:
+        prefix: <&e>
+#White Prefix
+Item_White_Prefix:
+    type: item
+    material: white_dye
+    display name: "<&f>White:"
+    lore:
+    - <&f><player.flag[rank_name]>
+    flags:
+        prefix: <&f>
+#Pink Prefix
+Item_Pink_Prefix:
+    type: item
+    material: pink_dye
+    display name: "<&f>Pink:"
+    lore:
+    - <&color[#ED8DAC]><player.flag[rank_name]>
+    flags:
+        prefix: <&color[#ED8DAC]>
+#Brown Prefix
+Item_Brown_Prefix:
+    type: item
+    material: brown_dye
+    display name: "<&f>Brown:"
+    lore:
+    - <&color[#724728]><player.flag[rank_name]>
+    flags:
+        prefix: <&color[#724728]>
+
+# Event Handling
+Color_Menu_Handler:
+    type: world
+    debug: false
+    events:
+        on player drags in Color_Menu:
+        - determine passively cancelled
+        on player clicks item in Color_Menu:
+        - if <context.item.has_flag[prefix]>:
+            - execute as_server "lp user <player.flag[target_player].as_player.name> meta setprefix <context.item.flag[prefix]><player.flag[rank_name]> server=global world=global" silent
+            - narrate "Set <player.flag[target_player].as_player.name>'s prefix to <context.item.flag[prefix]><player.flag[rank_name]>"
+            - inventory close destination:Color_Menu
+            - flag player target_player:!
+            - flag player rank_name:!
+        - determine passively cancelled
+        on player closes Color_Menu:
+        - flag player target_player:!
+        - flag player rank_name:!
