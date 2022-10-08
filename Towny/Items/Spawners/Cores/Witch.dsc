@@ -1,0 +1,31 @@
+AR_SpawnerCore_Witch:
+  type: item
+  debug: false
+  material: POTION
+  display name: <&e>Witch Essence
+  mechanisms:
+    custom_model_data: 1
+    hides:
+    - ENCHANTS
+    - ITEM_DATA
+  flags:
+    PreventEat: true
+  enchantments:
+  - unbreaking:10
+  lore:
+  - <&f>Mob Type: <&6>Witch
+  - <&f>Shard Tier: <&6>3
+  - <empty>
+  - Used to craft a Witch spawner
+  - <&f>[<&d>Epic<&f>]
+AR_SpawnerCore_Witch_Register:
+  type: world
+  debug: false
+  events:
+    on custom event id:ar_register_spawner_modules:
+      - run AR_Spawners_registerCore def:WITCH|AR_SpawnerCore_Witch
+    on player kills witch:
+      - stop if:<context.entity.has_flag[from_spawner]>
+      - if <util.random.int[1].to[256]> <= <proc[AR_Spawners_BoostThreshold].context[1|Cores|<player>]>:
+        - flag server SpawnerDrops.Cores.Witch:++
+        - drop AR_SpawnerCore_Witch <context.entity.location>
