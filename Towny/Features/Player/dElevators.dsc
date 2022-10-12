@@ -5,6 +5,8 @@
 ## Copyright 2022 MiniMuleNZ            ##
 ##########################################
 
+## Contains Additions and Fixes by FireML
+
 dElevators_world:
     type: world
     debug: false
@@ -134,6 +136,8 @@ dElevators_world:
         - flag <context.location> dElevator
         # Add this block to the elevator index
         - flag <context.location.chunk> dElevators.<context.location.x>-<context.location.z>:->:<context.location.y>
+        # Make it face upwards
+        - adjustblock <context.location> direction:Y
         ## Player destroys an elevator
         on player breaks block location_flagged:dElevator:
         # Unmark this block as an elevator
