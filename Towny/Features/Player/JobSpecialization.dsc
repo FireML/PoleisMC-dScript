@@ -51,12 +51,12 @@ JobSpecializationHandler:
         # Run the money event at top priority
         on jobs player earns money for job priority:-1:
         # Check if player is specialized in this job
-        - if <player.flag[specialization].contains[<context.job.name>]>:
+        - if <player.flag[specializations].if_null[null].contains[<context.job.name>]>:
             # Add a 50% Multiplier if they are
             - determine MONEY:<context.money.mul[1.5]>
         # Run the exp event at top priority
         on jobs player earns exp for job priority:-1:
         # Check if player is specialized in this job
-        - if <player.flag[specialization].contains[<context.job.name>]>:
+        - if <player.flag[specializations].if_null[null].contains[<context.job.name>]>:
             # Add a 50% Multiplier if they are
             - determine EXP:<context.experience.mul[1.5]>
