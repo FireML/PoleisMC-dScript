@@ -4,12 +4,11 @@
 SpecializationCommand:
     type: command
     name: specialization
-    aliases:
-    - specialisation
     description: Allows you to choose a Job Specialization.
     usage: /specialization
     tab completions:
-      1: <context.args.get[1].equals[add].if_true[<jobs.parse[name]>].if_false[<context.args.get[1].equals[remove].if_true[<player.flag[Specializations].if_null[<empty>]>].if_false[<empty>]>]>
+      1: add|remove
+      2: <context.args.get[1].equals[add].if_true[<jobs.parse[name]>].if_false[<context.args.get[1].equals[remove].if_true[<player.flag[Specializations].if_null[<empty>]>].if_false[<empty>]>]>
     permission: poleis.user.specialization
     script:
     - if <context.args.size> == 0:
