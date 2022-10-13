@@ -31,13 +31,13 @@ Boost_Handler:
         on jobs player earns money for job:
         - if <player.has_flag[incomeboost]>:
             - if <player.flag[incomeboost]> >= 100:
-                - determine MONEY:<context.experience.mul[2]>
+                - determine MONEY:<context.money.mul[2]>
             - else:
-                - determine MONEY:<context.experience.mul[1.<player.flag[incomeboost]>]>
+                - determine MONEY:<context.money.mul[1.<player.flag[incomeboost]>]>
 
         on jobs player earns exp for job:
         - if <player.has_flag[xpboost]>:
             - if <player.flag[xpboost]> >= 100:
-                - determine EXP:<context.money.mul[2]>
+                - determine EXP:<context.experience.mul[2]>
             - else:
-                - determine EXP:<context.money.mul[1.<player.flag[xpboost]>]>
+                - determine EXP:<context.experience.mul[1.<player.flag[xpboost]>]>
