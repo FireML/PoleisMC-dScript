@@ -30,6 +30,7 @@ RepairTokenHandler:
         - determine passively cancelled
         - if <context.item.durability> > 0:
             - inventory adjust slot:<context.slot> durability:0
+            - inventory flag slot:<context.slot> Repairs:+:1
             - take cursoritem quantity:1
             - narrate "<server.flag[ServerName]> <&7>» <&b>Successfully repaired your item!"
         - else:
