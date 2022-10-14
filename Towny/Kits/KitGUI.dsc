@@ -53,7 +53,7 @@ Drag_Handler:
         on player drags in KitGUI:
         - determine passively cancelled
 
-TestKit_Handler:
+GUI_TestKit_Handler:
     type: world
     debug: false
     events:
