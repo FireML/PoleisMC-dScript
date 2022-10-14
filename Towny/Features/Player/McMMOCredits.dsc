@@ -1,3 +1,7 @@
+MMORedeem_Data:
+    type: data
+    prefix: <&b><&l>Redeem <&7><&chr[2799]>
+
 MMOCredits_Command:
     type: command
     debug: true
@@ -35,15 +39,15 @@ MMOCredits_Command:
         # If arg 1 = give, run this
         - case give:
             - flag <[target]> MMOCreditsTotal:+:<[amount]>
-            - narrate "<&6><[target].name> <&b>new credits: <&6><[target].flag[MMOCreditsTotal]>"
+            - narrate "<&6><[target].name> <&b>new credits: <&6><[target].flag[MMOCreditsTotal].if_null[0]>"
         # If arg 1 = take, run this
         - case take:
             - flag <[target]> MMOCreditsTotal:-:<[amount]>
-            - narrate "<&6><[target].name> <&b>new credits: <&6><[target].flag[MMOCreditsTotal]>"
+            - narrate "<&6><[target].name> <&b>new credits: <&6><[target].flag[MMOCreditsTotal].if_null[0]>"
         # If arg 1 = set, run this
         - case set:
             - flag <[target]> MMOCreditsTotal:<[amount]>
-            - narrate "<&6><[target].name> <&b>new credits: <&6><[target].flag[MMOCreditsTotal]>"
+            - narrate "<&6><[target].name> <&b>new credits: <&6><[target].flag[MMOCreditsTotal].if_null[0]>"
 
 MMORedeem_Command:
     type: command
@@ -63,8 +67,31 @@ MMORedeem_GUI:
     - [MMORedeem_GUI_Blue] [MMORedeem_GUI_Black] [MMORedeem_GUI_Black] [MMORedeem_GUI_Black] [MMORedeem_GUI_Black] [MMORedeem_GUI_Black] [MMORedeem_GUI_Blue] [MMORedeem_GUI_Black] [MMORedeem_GUI_Blue]
     - [MMORedeem_GUI_Blue] [MMORedeem_GUI_Acrobatics] [MMORedeem_GUI_Alchemy] [MMORedeem_GUI_Archery] [MMORedeem_GUI_Axes] [MMORedeem_GUI_Excavation] [MMORedeem_GUI_Blue] [MMORedeem_GUI_Total] [MMORedeem_GUI_Blue]
     - [MMORedeem_GUI_Blue] [MMORedeem_GUI_Black] [MMORedeem_GUI_Fishing] [MMORedeem_GUI_Herbalism] [MMORedeem_GUI_Mining] [MMORedeem_GUI_Black] [MMORedeem_GUI_Blue] [MMORedeem_GUI_Spent] [MMORedeem_GUI_Blue]
-    - [MMORedeem_GUI_Blue] [MMORedeem_GUI_Repair] [MMORedeem_GUI_Swords] [MMORedeem_GUI_Taming] [MMORedeem_GUI_Unarmed] [MMORedeem_GUI_Woodcutting] [MMORedeem_GUI_Blue] [MMORedeem_GUI_Author] [MMORedeem_GUI_Blue]
+    - [MMORedeem_GUI_Blue] [MMORedeem_GUI_Repair] [MMORedeem_GUI_Swords] [MMORedeem_GUI_Taming] [MMORedeem_GUI_Unarmed] [MMORedeem_GUI_Woodcutting] [MMORedeem_GUI_Blue] [MMORedeem_GUI_Information] [MMORedeem_GUI_Blue]
     - [MMORedeem_GUI_Blue] [MMORedeem_GUI_Black] [MMORedeem_GUI_Black] [MMORedeem_GUI_Black] [MMORedeem_GUI_Black] [MMORedeem_GUI_Black] [MMORedeem_GUI_Blue] [MMORedeem_GUI_Black] [MMORedeem_GUI_Blue]
+
+MMORedeem_GUI_Handler:
+    type: world
+    events:
+        on player chats flagged:RedeemSkill bukkit_priority:highest:
+        - determine passively cancelled
+        - if <context.message.is_integer.not>:
+            - narrate "<script[MMORedeem_Data].data_key[Prefix]> <&c>Value was not an integer. Cancelling Assignment"
+            - flag <player> RedeemSkill:!
+            - stop
+        - if <player.flag[MMOCreditsTotal]> < <context.message>:
+            - narrate "<script[MMORedeem_Data].data_key[Prefix]> <&c>You don't have enough credits! Cancelling Assignment"
+            - flag <player> RedeemSkill:!
+            - stop
+        - if <player.mcmmo.xp.to_next_level>
+        on player clicks MMORedeem_GUI_Acrobatics in MMORedeem_GUI:
+        - determine passively cancelled
+        - if <player.flag[MMOCreditsTotal]> == 0:
+            - inventory close
+            - narrate "<script[MMORedeem_Data].data_key[Prefix]> <&c>You don't have any credits"
+            - stop
+        - else:
+            - flag <player> RedeemSkill:Acrobatics
 
 MMORedeem_GUI_Black:
     type: item
@@ -109,6 +136,17 @@ MMORedeem_GUI_Author:
     display name: <&e><&l>Author Credits
     lore:
     - <&b>Created by<&co> <&gradient[from=#ff0000;to=#ff681f]>FireML
+
+MMORedeem_GUI_Information:
+    type: item
+    material: paper
+    mechanisms:
+        hides:
+        - all
+    display name: <&e><&l>Information
+    lore:
+    - <&b>Each credit adds a certain
+    - <&b>amount of exp to your total
 
 MMORedeem_GUI_Acrobatics:
     type: item
