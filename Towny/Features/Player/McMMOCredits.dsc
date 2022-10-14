@@ -10,6 +10,7 @@ MMORedeem_Command:
 MMORedeem_GUI:
     type: inventory
     inventory: chest
+    title: <&b><&l>MMORedeem
     gui: true
     slots:
     - [MMORedeem_GUI_Blue] [MMORedeem_GUI_Black] [MMORedeem_GUI_Black] [MMORedeem_GUI_Black] [MMORedeem_GUI_Black] [MMORedeem_GUI_Black] [MMORedeem_GUI_Blue] [MMORedeem_GUI_Black] [MMORedeem_GUI_Blue]
@@ -29,21 +30,21 @@ MMORedeem_GUI_Blue:
 MMORedeem_GUI_Total:
     type: item
     material: nether_star
-    display name: <&e><&l>McMMO Credits<&co>
+    display name: <&e><&l>McMMO Credits
     lore:
     - <&b><&chr[2799]> <&a><player.flag[MMOCreditsTotal].if_null[0]>
 
 MMORedeem_GUI_Spent:
     type: item
     material: emerald
-    display name: <&e><&l>Credits Spent<&co>
+    display name: <&e><&l>Credits Spent
     lore:
     - <&b><&chr[2799]> <&a><player.flag[MMOCreditsSpent].if_null[0]>
 
 MMORedeem_GUI_Author:
     type: item
     material: paper
-    display name: <&e><&l>Author Credits<&co>
+    display name: <&e><&l>Author Credits
     lore:
     - <&b>Created by<&co> <&gradient[from=#ff0000;to=#ff681f]>FireML
 
