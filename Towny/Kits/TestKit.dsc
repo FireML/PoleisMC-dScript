@@ -1,4 +1,4 @@
-test:
+TestKit:
     type: item
     material: shulker_box
     display name: <&6><&l>Test Kit
@@ -8,7 +8,7 @@ test:
     - <empty>
     - <&a>Right Click to Claim
 
-testkitgui:
+GUI_TestKit:
     type: item
     material: shulker_box
     display name: <&6><&l>Test Kit
@@ -19,7 +19,7 @@ testkitgui:
         kittype: test
         permission: poleis.kit.test
 
-testkitclick:
+TestKit_Handler:
     type: world
     events:
         on player right clicks block with:test:
