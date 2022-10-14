@@ -11,6 +11,7 @@ RepairToken:
         custom_model_data: 1
         hides:
         - ENCHANTS
+        skull_skin: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTY5ZDY4MTAxZGY2MjkzM2IyM2QxYzgyMzQwYTc2MGVhNzdmMjBhZGExNGFmZjdiODBiNDdhNTdlYzI5MGMzOCJ9fX0=
     enchantments:
     - Unbreaking:10
     recipes:
@@ -22,7 +23,7 @@ RepairToken:
             - Diamond|Emerald|Diamond
             - Diamond|Diamond|Diamond
 
-RepairTokenUsage:
+RepairTokenHandler:
     type: world
     events:
         on player clicks item in inventory with:RepairToken:
