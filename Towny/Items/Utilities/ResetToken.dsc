@@ -5,7 +5,7 @@
 ResetToken:
     type: item
     material: player_head
-    display name: <&d>Repair Token
+    display name: <&6>Reset Token
     lore:
     - <&b>Click an item with this to reset its Repairs!
     mechanisms:
