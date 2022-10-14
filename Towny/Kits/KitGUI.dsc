@@ -57,7 +57,7 @@ TestKit_Handler:
     type: world
     debug: false
     events:
-        on player clicks testkitgui in KitGUI:
+        on player clicks GUI_TestKit in KitGUI:
         - determine passively cancelled
         - if <script.cooled_down[<player>]>:
             - give <context.item.flag[KitName]>
