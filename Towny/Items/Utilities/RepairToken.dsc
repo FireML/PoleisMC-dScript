@@ -29,7 +29,7 @@ RepairTokenHandler:
         on player clicks item in inventory with:RepairToken:
         - determine passively cancelled
         - if <context.item.flag[Repairs]> == <context.item.flag[MaxRepairs]>:
-            - narrate "<&c>This item has reached its repair limit."
+            - narrate "<&c>This item has reached its repair limit. (<context.item.flag[MaxRepairs]>)"
             - narrate "<&b>Use a <&6>Reset Token <&b>on it to Reset the limit."
             - stop
         - if <context.item.durability> > 0:
