@@ -60,7 +60,7 @@ TestKit_Handler:
         on player clicks testkitgui in KitGUI:
         - determine passively cancelled
         - if <script.cooled_down[<player>]>:
-            - give <context.item.flag[kittype]>
+            - give <context.item.flag[KitName]>
             - inventory close destination:KitGUI
             - cooldown 24h script:TestKit_Handler
         - else:

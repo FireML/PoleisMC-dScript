@@ -16,12 +16,12 @@ GUI_TestKit:
     - <&e>Contains<&co>
     - <&e>1x <&b>Diamond
     flags:
-        kittype: test
+        KitName: TestKit
         permission: poleis.kit.test
 
 TestKit_Handler:
     type: world
     events:
-        on player right clicks block with:test:
+        on player right clicks block with:TestKit:
         - take iteminhand
         - give diamond
