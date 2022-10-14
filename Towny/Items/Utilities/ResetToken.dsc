@@ -20,8 +20,8 @@ ResetTokenHandler:
     type: world
     events:
         on player clicks item in inventory with:ResetToken:
-        - determine passively cancelled
         - stop if:<context.item.material.name.equals[air]>
+        - determine passively cancelled
         - if <context.item.flag[Repairs]> > 0:
             - inventory flag slot:<context.slot> Repairs:0
             - take cursoritem quantity:1
