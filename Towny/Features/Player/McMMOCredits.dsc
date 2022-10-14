@@ -1,3 +1,50 @@
+MMOCredits_Command:
+    type: command
+    debug: true
+    name: mmocredits
+    description: A command to handle a player's McMMO Credits
+    usage: /mmocredits
+    tab completions:
+      1: give|take|set
+      2: <server.online_players.filter[has_flag[vanished].not].parse[name]>
+      3: <&lb>amount<&rb>
+    permission: poleis.admin.mmocredits
+    script:
+    # Show player their balance if no args are present
+    - if <context.args.size> == 0:
+        - narrate "<&c>Please specify an arg. (give/take/set)"
+        - stop
+    # Match the player. Error if player doesn't exist
+    - define target <server.match_offline_player[<context.args.get[2]>].if_null[null]>
+    - if <[target]> == null:
+        - narrate "<&c>The player you have specified doesn't exist"
+        - stop
+    # Check if the amount is valid
+    - define amount <context.args.get[3].if_null[null]>
+    - if <[amount]> == null:
+        - narrate "<&c>Please specify an amount"
+        - stop
+    - if <[amount].is_integer.not>:
+        - narrate "<&c>Amount must be an integer"
+        - stop
+    - if <[amount]> < 1:
+        - narrate "<&c>Amount must be over 1"
+        - stop
+    # Check the args
+    - choose <context.args.first>:
+        # If arg 1 = give, run this
+        - case give:
+            - flag <[target]> MMOCreditsTotal:+:<[amount]>
+            - narrate "<&6><[target].name> <&b>new credits: <&6><[target].flag[MMOCreditsTotal]>"
+        # If arg 1 = take, run this
+        - case take:
+            - flag <[target]> MMOCreditsTotal:-:<[amount]>
+            - narrate "<&6><[target].name> <&b>new credits: <&6><[target].flag[MMOCreditsTotal]>"
+        # If arg 1 = set, run this
+        - case set:
+            - flag <[target]> MMOCreditsTotal:<[amount]>
+            - narrate "<&6><[target].name> <&b>new credits: <&6><[target].flag[MMOCreditsTotal]>"
+
 MMORedeem_Command:
     type: command
     name: MMORedeem
