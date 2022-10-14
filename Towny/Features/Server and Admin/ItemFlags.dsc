@@ -16,11 +16,3 @@ ItemFlag_Handler:
         on player fills item:
         - if <context.item.has_flag[NoFill]>:
             - determine cancelled
-        on player right clicks gold_block priority:-1:
-        - if <context.item.has_flag[NoMMOSalvage]>:
-            - determine passively cancelled
-            - narrate "<&c>You can't salvage this item"
-        on player right clicks iron_block priority:-1:
-        - if <context.item.has_flag[NoMMORepair]>:
-            - determine passively cancelled
-            - narrate "<&c>You can't repair this item"
