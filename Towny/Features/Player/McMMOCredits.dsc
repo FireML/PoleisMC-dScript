@@ -205,7 +205,7 @@ MMORedeem_GUI_Swords:
 
 MMORedeem_GUI_Taming:
     type: item
-    material: leather_boots
+    material: bone
     mechanisms:
         hides:
         - all
@@ -219,7 +219,7 @@ MMORedeem_GUI_Taming:
 
 MMORedeem_GUI_Unarmed:
     type: item
-    material: leather_boots
+    material: stick
     mechanisms:
         hides:
         - all
