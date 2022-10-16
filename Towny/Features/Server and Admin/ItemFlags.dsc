@@ -1,5 +1,6 @@
 ItemFlag_Handler:
     type: world
+    debug: false
     events:
         on player places block using:off_hand:
         - if <player.item_in_offhand.has_flag[NoPlace]>:
