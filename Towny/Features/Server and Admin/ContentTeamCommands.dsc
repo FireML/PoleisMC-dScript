@@ -3,14 +3,18 @@ ContentCommand:
     debug: false
     name: content
     description: Handles the content team
-    usage: /content add|remove
+    usage: /content add|remove|list
     tab completions:
-      1: add|remove
+      1: add|remove|list
       2: <context.args.get[1].equals[add].if_true[<server.online_players.parse[name]>].if_false[<context.args.get[1].equals[remove].if_true[<server.players.filter[in_group[content]].parse[name]>].if_false[<empty>]>]>
     permission: poleis.admin.content
     script:
     - if <context.args.size> == 0:
         - narrate "<&b>Usage<&co> <&e>/content add/remove"
+        - stop
+    - if <context.args.get[1].if_null[null]> == list:
+        - narrate "<&b>Content Team<&co>"
+        - narrate <&e><server.players.filter[in_group[content]].parse[name].separated_by[<&nl>]>
         - stop
     - define target <server.match_player[<context.args.get[2]>].if_null[null]>
     - if <[target]> == null:
@@ -28,7 +32,7 @@ ContentCommand:
                 - stop
             - execute as_player "lp user <[target].name> group remove content"
         - default:
-            - narrate "<&b>Usage<&co> <&e>/content add/remove"
+            - narrate "<&b>Usage<&co> <&e>/content add/remove|list"
 
 ContentModeCommand:
     type: command
