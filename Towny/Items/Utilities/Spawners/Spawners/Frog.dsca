@@ -97,25 +97,6 @@ PT_Spawner_Frog:
           - PT_SpawnerShard_2[quantity=8]
           4:
           - PT_SpawnerShard_2[quantity=8]
-      LootMultiplier:
-        MaxLevel: 4
-        Cost:
-          1:
-          - PT_SpawnerShard_4[quantity=2]
-          - PT_SpawnerCore_Frog
-          - leather[quantity=64]
-          2:
-          - PT_SpawnerShard_4[quantity=2]
-          - PT_SpawnerCore_Frog
-          - leather[quantity=128]
-          3:
-          - PT_SpawnerShard_4[quantity=4]
-          - PT_SpawnerCore_Frog
-          - leather[quantity=256]
-          4:
-          - PT_SpawnerShard_4[quantity=4]
-          - PT_SpawnerCore_Frog
-          - leather[quantity=512]
   display name: <&e>Frog <&a>Spawner
   lore:
   - <&f>Mob Type: <&6>Frog
