@@ -1,19 +1,19 @@
 ItemFlag_Handler:
-    type: world
-    debug: false
-    events:
-        on player places block using:off_hand:
-        - if <player.item_in_offhand.has_flag[NoPlace]>:
-            - determine cancelled
-        on player places block using:hand:
-        - if <player.item_in_hand.has_flag[NoPlace]>:
-            - determine cancelled
-        on player consumes item:
-        - if <context.item.has_flag[NoConsume]>:
-            - determine cancelled
-        on player empties item:
-        - if <context.item.has_flag[NoEmpty]>:
-            - determine cancelled
-        on player fills item:
-        - if <context.item.has_flag[NoFill]>:
-            - determine cancelled
+  type: world
+  debug: false
+  events:
+    ## Stop the player eating things that can't be eaten
+    on player consumes item_flagged:PreventEat priority:-1:
+      - determine cancelled
+    ## Stop the player placing things that can't be placed
+    on player places item_flagged:PreventPlace priority:-1:
+      - determine cancelled
+    ## Prevent dispensers placing things that can't be placed
+    on dispenser dispenses item_flagged:PreventPlace priority:-1:
+      - determine cancelled
+    ## Prevent players using items that shouldn't be usable
+    on player right clicks block with:item_flagged:PreventUse priority:-1:
+      - determine cancelled
+    ## Prevent players using items on entities that shouldn't be usable
+    on player right clicks entity with:item_flagged:PreventEntityUse priority:-1:
+      - determine cancelled
