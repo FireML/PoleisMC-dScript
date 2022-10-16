@@ -3,6 +3,7 @@
 
 SpecializationCommand:
     type: command
+    debug: false
     name: specialization
     description: Allows you to choose a Job Specialization.
     usage: /specialization
@@ -13,11 +14,11 @@ SpecializationCommand:
     script:
     # Check if nothing was specified
     - if <context.args.size> == 0:
-        - narrate "<&b>Usage<&co> <&a>/<context.alias> add/remove"
+        - inventory open d:SpecializationGUI
         - stop
     # Check if arg 1 is empty
     - if <context.args.get[1].if_null[null]> == null:
-        - narrate "<&b>Usage<&co> <&a>/<context.alias> add/remove"
+        - inventory open d:SpecializationGUI
         - stop
     # Define the job so we don't need to repeat the tag
     - define job <context.args.get[2].if_null[null]>
@@ -54,9 +55,148 @@ SpecializationCommand:
             - flag <player> Specializations:<-:<[job]>
             - narrate "<&b>You are no longer specialized in <&6><[job]>"
 
+SpecializationGUI:
+    type: inventory
+    debug: false
+    inventory: chest
+    title: <&e>Choose your Specialization!
+    gui: true
+    procedural items:
+    - determine SpecializationGUI_Empty
+    slots:
+    - [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty]
+    - [SpecializationGUI_Empty] [SpecializationGUI_Adventurer] [SpecializationGUI_Aquanaut] [SpecializationGUI_Blacksmith] [SpecializationGUI_Builder] [SpecializationGUI_Chef] [SpecializationGUI_Digger] [SpecializationGUI_Farmer] [SpecializationGUI_Empty]
+    - [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Hellwalker] [SpecializationGUI_Miner] [SpecializationGUI_Voidborn] [SpecializationGUI_Wizard] [SpecializationGUI_Woodcutter] [SpecializationGUI_Empty] [SpecializationGUI_Empty]
+    - [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Info] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty]
+    - [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty]
+
+SpecializationAdd_Task:
+    type: task
+    debug: false
+    script:
+    - if <player.flag[Specializations].size> == 3:
+        - narrate "<&c>You have reached the maximum Specializations (3)"
+        - stop
+    # Check if the player is already specialized in this job
+    - if <player.flag[Specializations].if_null[null].contains[<[job]>]>:
+        - narrate "<&c>You are already specialized in this job"
+        - stop
+    # Add the job to the player's specializations
+    - flag <player> Specializations:->:<[job]>
+    - narrate "<&b>You are now specialized in <&6><[job]>"
+
+SpecializationRemove_Task:
+    type: task
+    debug: false
+    script:
+    # Check if the player has the specialization, if they don't, tell them
+    - if <player.flag[Specializations].if_null[null].contains[<[job]>].not>:
+        - narrate "<&c>You are not specialized in this job"
+        - stop
+    # Remove the job from the player's specializations
+    - flag <player> Specializations:<-:<[job]>
+    - narrate "<&b>You are no longer specialized in <&6><[job]>"
+
 JobSpecializationHandler:
     type: world
+    debug: false
     events:
+        # Add Specialization for Adventurer
+        on player left clicks SpecializationGUI_Adventurer in SpecializationGUI:
+        - define job Adventurer
+        - inject SpecializationAdd_Task
+        # Remove Specialization for Adventurer
+        on player right clicks SpecializationGUI_Adventurer in SpecializationGUI:
+        - define job Adventurer
+        - inject SpecializationRemove_Task
+        # Add Specialization for Aquanaut
+        on player left clicks SpecializationGUI_Aquanaut in SpecializationGUI:
+        - define job Aquanaut
+        - inject SpecializationAdd_Task
+        # Remove Specialization for Aquanaut
+        on player right clicks SpecializationGUI_Aquanaut in SpecializationGUI:
+        - define job Aquanaut
+        - inject SpecializationRemove_Task
+        # Add Specialization for Blacksmith
+        on player left clicks SpecializationGUI_Blacksmith in SpecializationGUI:
+        - define job Blacksmith
+        - inject SpecializationAdd_Task
+        # Remove Specialization for Blacksmith
+        on player right clicks SpecializationGUI_Blacksmith in SpecializationGUI:
+        - define job Blacksmith
+        - inject SpecializationRemove_Task
+        # Add Specialization for Builder
+        on player left clicks SpecializationGUI_Builder in SpecializationGUI:
+        - define job Builder
+        - inject SpecializationAdd_Task
+        # Remove Specialization for Builder
+        on player right clicks SpecializationGUI_Builder in SpecializationGUI:
+        - define job Builder
+        - inject SpecializationRemove_Task
+        # Add Specialization for Chef
+        on player left clicks SpecializationGUI_Chef in SpecializationGUI:
+        - define job Chef
+        - inject SpecializationAdd_Task
+        # Remove Specialization for Chef
+        on player right clicks SpecializationGUI_Chef in SpecializationGUI:
+        - define job Chef
+        - inject SpecializationRemove_Task
+        # Add Specialization for Digger
+        on player left clicks SpecializationGUI_Digger in SpecializationGUI:
+        - define job Digger
+        - inject SpecializationAdd_Task
+        # Remove Specialization for Digger
+        on player right clicks SpecializationGUI_Digger in SpecializationGUI:
+        - define job Digger
+        - inject SpecializationRemove_Task
+        # Add Specialization for Farmer
+        on player left clicks SpecializationGUI_Farmer in SpecializationGUI:
+        - define job Farmer
+        - inject SpecializationAdd_Task
+        # Remove Specialization for Farmer
+        on player right clicks SpecializationGUI_Farmer in SpecializationGUI:
+        - define job Farmer
+        - inject SpecializationRemove_Task
+        # Add Specialization for Hellwalker
+        on player left clicks SpecializationGUI_Hellwalker in SpecializationGUI:
+        - define job Hellwalker
+        - inject SpecializationAdd_Task
+        # Remove Specialization for Hellwalker
+        on player right clicks SpecializationGUI_Hellwalker in SpecializationGUI:
+        - define job Hellwalker
+        - inject SpecializationRemove_Task
+        # Add Specialization for Miner
+        on player left clicks SpecializationGUI_Miner in SpecializationGUI:
+        - define job Miner
+        - inject SpecializationAdd_Task
+        # Remove Specialization for Miner
+        on player right clicks SpecializationGUI_Miner in SpecializationGUI:
+        - define job Miner
+        - inject SpecializationRemove_Task
+        # Add Specialization for Voidborn
+        on player left clicks SpecializationGUI_Voidborn in SpecializationGUI:
+        - define job Voidborn
+        - inject SpecializationAdd_Task
+        # Remove Specialization for Voidborn
+        on player right clicks SpecializationGUI_Voidborn in SpecializationGUI:
+        - define job Voidborn
+        - inject SpecializationRemove_Task
+        # Add Specialization for Wizard
+        on player left clicks SpecializationGUI_Wizard in SpecializationGUI:
+        - define job Wizard
+        - inject SpecializationAdd_Task
+        # Remove Specialization for Wizard
+        on player right clicks SpecializationGUI_Wizard in SpecializationGUI:
+        - define job Wizard
+        - inject SpecializationRemove_Task
+        # Add Specialization for Woodcutter
+        on player left clicks SpecializationGUI_Woodcutter in SpecializationGUI:
+        - define job Woodcutter
+        - inject SpecializationAdd_Task
+        # Remove Specialization for Woodcutter
+        on player right clicks SpecializationGUI_Woodcutter in SpecializationGUI:
+        - define job Woodcutter
+        - inject SpecializationRemove_Task
         # Run the money event at top priority
         on jobs player earns money for job priority:-1:
         # Check if player is specialized in this job
@@ -69,3 +209,140 @@ JobSpecializationHandler:
         - if <player.flag[specializations].if_null[null].contains[<context.job.name>]>:
             # Add a 50% Multiplier if they are
             - determine EXP:<context.experience.mul[1.5]>
+
+SpecializationGUI_Adventurer:
+    type: item
+    debug: false
+    material: leather_boots
+    display name: <&a>Adventurer
+    lore:
+    - <empty>
+    - <&e>Left Click to Specialize
+    - <&e>Right Click to UnSpecialize
+
+SpecializationGUI_Aquanaut:
+    type: item
+    debug: false
+    material: fishing_rod
+    display name: <&color[#FFC0CB]>Aquanaut
+    lore:
+    - <empty>
+    - <&e>Left Click to Specialize
+    - <&e>Right Click to UnSpecialize
+
+SpecializationGUI_Blacksmith:
+    type: item
+    debug: false
+    material: anvil
+    display name: <&3>Blacksmith
+    lore:
+    - <empty>
+    - <&e>Left Click to Specialize
+    - <&e>Right Click to UnSpecialize
+
+SpecializationGUI_Builder:
+    type: item
+    debug: false
+    material: brick_stairs
+    display name: <&a>Builder
+    lore:
+    - <empty>
+    - <&e>Left Click to Specialize
+    - <&e>Right Click to UnSpecialize
+
+SpecializationGUI_Chef:
+    type: item
+    debug: false
+    material: cooked_beef
+    display name: <&3>Chef
+    lore:
+    - <empty>
+    - <&e>Left Click to Specialize
+    - <&e>Right Click to UnSpecialize
+
+SpecializationGUI_Digger:
+    type: item
+    debug: false
+    material: diamond_shovel
+    display name: <&6>Digger
+    lore:
+    - <empty>
+    - <&e>Left Click to Specialize
+    - <&e>Right Click to UnSpecialize
+
+SpecializationGUI_Farmer:
+    type: item
+    debug: false
+    material: fishing_rod
+    display name: <&a>Farmer
+    lore:
+    - <empty>
+    - <&e>Left Click to Specialize
+    - <&e>Right Click to UnSpecialize
+
+SpecializationGUI_Hellwalker:
+    type: item
+    debug: false
+    material: lava_bucket
+    display name: <&color[#FFC0CB]>Hellwalker
+    lore:
+    - <empty>
+    - <&e>Left Click to Specialize
+    - <&e>Right Click to UnSpecialize
+
+SpecializationGUI_Miner:
+    type: item
+    debug: false
+    material: diamond_pickaxe
+    display name: <&6>Miner
+    lore:
+    - <empty>
+    - <&e>Left Click to Specialize
+    - <&e>Right Click to UnSpecialize
+
+SpecializationGUI_Voidborn:
+    type: item
+    debug: false
+    material: ender_pearl
+    display name: <&color[#FFC0CB]>Voidborn
+    lore:
+    - <empty>
+    - <&e>Left Click to Specialize
+    - <&e>Right Click to UnSpecialize
+
+SpecializationGUI_Wizard:
+    type: item
+    debug: false
+    material: enchanting_table
+    display name: <&3>Wizard
+    lore:
+    - <empty>
+    - <&e>Left Click to Specialize
+    - <&e>Right Click to UnSpecialize
+
+SpecializationGUI_Woodcutter:
+    type: item
+    debug: false
+    material: birch_log
+    display name: <&6>Woodcutter
+    lore:
+    - <empty>
+    - <&e>Left Click to Specialize
+    - <&e>Right Click to UnSpecialize
+
+SpecializationGUI_Info:
+    type: item
+    debug: false
+    material: paper
+    display name: <&e>Specialization Information
+    lore:
+    - <empty>
+    - <&b>Levels 1-25<&co> <&e>2<&pc> Boost
+    - <&b>Levels 25-50<&co> <&e>3<&pc> Boost
+    - <&b>Levels 50-75<&co> <&e>4<&pc> Boost
+    - <&b>Levels 75+<&co> <&e>5<&pc> Boost
+
+SpecializationGUI_Empty:
+    type: item
+    debug: false
+    material: black_stained_glass_pane
