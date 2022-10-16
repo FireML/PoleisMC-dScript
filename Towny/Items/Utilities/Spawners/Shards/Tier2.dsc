@@ -1,4 +1,4 @@
-AR_SpawnerShard_2:
+PT_SpawnerShard_2:
   debug: false
   type: item
   material: prismarine_shard
@@ -20,14 +20,14 @@ AR_SpawnerShard_2:
   recipes:
     1:
       type: shapeless
-      input: AR_SpawnerShard_3
+      input: PT_SpawnerShard_3
       output_quantity: 2
     2:
       type: shapeless
-      input: AR_SpawnerShard_1|AR_SpawnerShard_1
-AR_SpawnerShard_2_Register:
+      input: PT_SpawnerShard_1|PT_SpawnerShard_1
+PT_SpawnerShard_2_Register:
   type: world
   debug: false
   events:
-    on custom event id:ar_register_spawner_modules:
-      - run AR_Spawners_registerShard def:2|AR_SpawnerShard_2
+    on custom event id:PT_register_spawner_modules:
+      - run PT_Spawners_registerShard def:2|PT_SpawnerShard_2
