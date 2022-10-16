@@ -1,4 +1,4 @@
-AR_SpawnerCore_Chicken:
+PT_SpawnerCore_Chicken:
   debug: false
   type: item
   material: feather
@@ -15,16 +15,16 @@ AR_SpawnerCore_Chicken:
   - <empty>
   - Used to craft a Chicken spawner
   - <&f>[<&9>Rare<&f>]
-AR_SpawnerCore_Chicken_Register:
+PT_SpawnerCore_Chicken_Register:
   type: world
   debug: false
   events:
-    on custom event id:ar_register_spawner_modules:
-      - run AR_Spawners_registerCore def:CHICKEN|AR_SpawnerCore_Chicken
+    on custom event id:PT_register_spawner_modules:
+      - run PT_Spawners_registerCore def:CHICKEN|PT_SpawnerCore_Chicken
     on CHICKEN dies by:player:
       - stop if:<context.entity.has_flag[from_spawner]>
-      - if <util.random.int[1].to[512]> <= <proc[AR_Spawners_BoostThreshold].context[1|Cores|<context.damager>]>:
+      - if <util.random.int[1].to[512]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<context.damager>]>:
         - flag server SpawnerDrops.Cores.Chicken:++
-        - determine <context.drops.include_single[AR_SpawnerCore_Chicken]>
+        - determine <context.drops.include_single[PT_SpawnerCore_Chicken]>
     on CHICKEN spawns because EGG|BREEDING:
       - flag <context.entity> from_spawner

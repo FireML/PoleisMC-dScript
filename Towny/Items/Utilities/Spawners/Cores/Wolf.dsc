@@ -1,4 +1,4 @@
-AR_SpawnerCore_Wolf:
+PT_SpawnerCore_Wolf:
   debug: false
   type: item
   material: wolf_spawn_egg
@@ -17,16 +17,16 @@ AR_SpawnerCore_Wolf:
   - <empty>
   - Used to craft an Wolf spawner
   - <&f>[<&9>Rare<&f>]
-AR_SpawnerCore_Wolf_Register:
+PT_SpawnerCore_Wolf_Register:
   type: world
   debug: false
   events:
-    on custom event id:ar_register_spawner_modules:
-      - run AR_Spawners_registerCore def:WOLF|AR_SpawnerCore_Wolf
+    on custom event id:PT_register_spawner_modules:
+      - run PT_Spawners_registerCore def:WOLF|PT_SpawnerCore_Wolf
     on player kills wolf:
       - stop if:<context.entity.has_flag[from_spawner]>
-      - if <util.random.int[1].to[512]> <= <proc[AR_Spawners_BoostThreshold].context[1|Cores|<player>]>:
+      - if <util.random.int[1].to[512]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
         - flag server SpawnerDrops.Cores.Wolf:++
-        - drop AR_SpawnerCore_Wolf <context.entity.location>
+        - drop PT_SpawnerCore_Wolf <context.entity.location>
     on wolf spawns because BREEDING:
       - flag <context.entity> from_spawner

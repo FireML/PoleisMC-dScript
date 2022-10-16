@@ -1,4 +1,4 @@
-AR_SpawnerCore_Pufferfish:
+PT_SpawnerCore_Pufferfish:
   type: item
   debug: false
   material: pufferfish
@@ -17,18 +17,18 @@ AR_SpawnerCore_Pufferfish:
   - <empty>
   - Used to craft a Pufferfish spawner
   - <&f>[<&9>Rare<&f>]
-AR_SpawnerCore_Pufferfish_Register:
+PT_SpawnerCore_Pufferfish_Register:
   type: world
   debug: false
   events:
-    on custom event id:ar_register_spawner_modules:
-      - run AR_Spawners_registerCore def:PUFFERFISH|AR_SpawnerCore_Pufferfish
+    on custom event id:PT_register_spawner_modules:
+      - run PT_Spawners_registerCore def:PUFFERFISH|PT_SpawnerCore_Pufferfish
     on player fishes PUFFERFISH while CAUGHT_FISH:
-      - if <util.random.int[1].to[2560]> <= <proc[AR_Spawners_BoostThreshold].context[1|Cores|<player>]>:
+      - if <util.random.int[1].to[2560]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
         - flag server SpawnerDrops.Cores.Pufferfish:++
-        - determine CAUGHT:AR_SpawnerCore_Pufferfish
+        - determine CAUGHT:PT_SpawnerCore_Pufferfish
     on player kills pufferfish:
       - stop if:<context.entity.has_flag[from_spawner]>
-      - if <util.random.int[1].to[192]> <= <proc[AR_Spawners_BoostThreshold].context[1|Cores|<player>]>:
+      - if <util.random.int[1].to[192]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
         - flag server SpawnerDrops.Cores.Pufferfish:++
-        - drop AR_SpawnerCore_Pufferfish <context.entity.location>
+        - drop PT_SpawnerCore_Pufferfish <context.entity.location>
