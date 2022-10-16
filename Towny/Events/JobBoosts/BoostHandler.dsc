@@ -28,14 +28,14 @@ Boost_Handler:
             - flag <player> incomeboost:+:<[incomeboost]> expire:<[incometime]>
             - flag <player> incomeredeemed expire:<[incometime]>
 
-        on jobs player earns money for job:
+        on jobs player earns money for job priority:1:
         - if <player.has_flag[incomeboost]>:
             - if <player.flag[incomeboost]> >= 100:
                 - determine MONEY:<context.money.mul[2]>
             - else:
                 - determine MONEY:<context.money.mul[1.<player.flag[incomeboost]>]>
 
-        on jobs player earns exp for job:
+        on jobs player earns exp for job priority:1:
         - if <player.has_flag[xpboost]>:
             - if <player.flag[xpboost]> >= 100:
                 - determine EXP:<context.experience.mul[2]>
