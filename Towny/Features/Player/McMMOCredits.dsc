@@ -76,22 +76,30 @@ MMORedeem_GUI_Handler:
         on player chats flagged:RedeemSkill bukkit_priority:highest:
         - determine passively cancelled
         - if <context.message.is_integer.not>:
-            - narrate "<script[MMORedeem_Data].data_key[Prefix]> <&c>Value was not an integer. Cancelling Assignment"
+            - narrate "<script[MMORedeem_Data].parsed_key[Prefix]> <&c>Value was not an integer. Cancelling Assignment"
             - flag <player> RedeemSkill:!
             - stop
         - if <player.flag[MMOCreditsTotal]> < <context.message>:
-            - narrate "<script[MMORedeem_Data].data_key[Prefix]> <&c>You don't have enough credits! Cancelling Assignment"
+            - narrate "<script[MMORedeem_Data].parsed_key[Prefix]> <&c>You don't have enough credits! Cancelling Assignment"
             - flag <player> RedeemSkill:!
             - stop
-        - if <player.mcmmo.xp.to_next_level>
-        on player clicks MMORedeem_GUI_Acrobatics in MMORedeem_GUI:
+        - repeat <context.message>:
+            - flag <player> XPAdd:+:1500
+        - flag <player> MMOCreditsSpent:+:<context.message>
+        - mcmmo add xp skill:<player.flag[RedeemSkill]> quantity:<player.flag[XPAdd]>
+        - narrate "<script[MMORedeem_Data].parsed_key[Prefix]> <&a>You successfully applied <&b><context.message> <&a>credits to the <&b><player.flag[RedeemSkill]> <&a>Skill!"
+        - flag <player> RedeemSkill:!
+        on player clicks item in MMORedeem_GUI:
         - determine passively cancelled
+        - stop if:<context.item.has_flag[skill].not>
         - if <player.flag[MMOCreditsTotal]> == 0:
             - inventory close
-            - narrate "<script[MMORedeem_Data].data_key[Prefix]> <&c>You don't have any credits"
+            - narrate "<script[MMORedeem_Data].parsed_key[Prefix]> <&c>You don't have any credits"
             - stop
         - else:
-            - flag <player> RedeemSkill:Acrobatics
+            - flag <player> RedeemSkill:<context.item.flag[skill]>
+            - inventory close
+            - narrate "<script[MMORedeem_Data].parsed_key[Prefix]> <&a>Please specify the amount of credits you would like to add. Write 0 in chat to cancel! <&7>(<&b>Credits<&co> <&a><player.flag[MMOCreditsTotal]><&7>)"
 
 MMORedeem_GUI_Black:
     type: item
@@ -127,16 +135,6 @@ MMORedeem_GUI_Spent:
     lore:
     - <&b><&chr[2799]> <&a><player.flag[MMOCreditsSpent].if_null[0]>
 
-MMORedeem_GUI_Author:
-    type: item
-    material: paper
-    mechanisms:
-        hides:
-        - all
-    display name: <&e><&l>Author Credits
-    lore:
-    - <&b>Created by<&co> <&gradient[from=#ff0000;to=#ff681f]>FireML
-
 MMORedeem_GUI_Information:
     type: item
     material: paper
@@ -161,6 +159,8 @@ MMORedeem_GUI_Acrobatics:
     - <empty>
     - <&b><&chr[2799]> <&a>Level Cap<&co> <&b>2000
     - <&b><&chr[2799]> <&a>Skill Level<&co> <&b><player.mcmmo.level[Acrobatics]>
+    flags:
+      skill: Acrobatics
 
 MMORedeem_GUI_Alchemy:
     type: item
@@ -175,6 +175,8 @@ MMORedeem_GUI_Alchemy:
     - <empty>
     - <&b><&chr[2799]> <&a>Level Cap<&co> <&b>2000
     - <&b><&chr[2799]> <&a>Skill Level<&co> <&b><player.mcmmo.level[Alchemy]>
+    flags:
+      skill: Alchemy
 
 MMORedeem_GUI_Archery:
     type: item
@@ -189,6 +191,8 @@ MMORedeem_GUI_Archery:
     - <empty>
     - <&b><&chr[2799]> <&a>Level Cap<&co> <&b>2000
     - <&b><&chr[2799]> <&a>Skill Level<&co> <&b><player.mcmmo.level[Archery]>
+    flags:
+      skill: Archery
 
 MMORedeem_GUI_Axes:
     type: item
@@ -203,6 +207,8 @@ MMORedeem_GUI_Axes:
     - <empty>
     - <&b><&chr[2799]> <&a>Level Cap<&co> <&b>2000
     - <&b><&chr[2799]> <&a>Skill Level<&co> <&b><player.mcmmo.level[Axes]>
+    flags:
+      skill: Axes
 
 MMORedeem_GUI_Excavation:
     type: item
@@ -217,6 +223,8 @@ MMORedeem_GUI_Excavation:
     - <empty>
     - <&b><&chr[2799]> <&a>Level Cap<&co> <&b>2000
     - <&b><&chr[2799]> <&a>Skill Level<&co> <&b><player.mcmmo.level[Excavation]>
+    flags:
+      skill: Excavation
 
 MMORedeem_GUI_Fishing:
     type: item
@@ -231,6 +239,8 @@ MMORedeem_GUI_Fishing:
     - <empty>
     - <&b><&chr[2799]> <&a>Level Cap<&co> <&b>2000
     - <&b><&chr[2799]> <&a>Skill Level<&co> <&b><player.mcmmo.level[Fishing]>
+    flags:
+      skill: Fishing
 
 MMORedeem_GUI_Herbalism:
     type: item
@@ -245,6 +255,8 @@ MMORedeem_GUI_Herbalism:
     - <empty>
     - <&b><&chr[2799]> <&a>Level Cap<&co> <&b>2000
     - <&b><&chr[2799]> <&a>Skill Level<&co> <&b><player.mcmmo.level[Herbalism]>
+    flags:
+      skill: Herbalism
 
 MMORedeem_GUI_Mining:
     type: item
@@ -258,7 +270,9 @@ MMORedeem_GUI_Mining:
     - <&a>Click to assign credits!
     - <empty>
     - <&b><&chr[2799]> <&a>Level Cap<&co> <&b>2000
-    - <&b><&chr[2799]> <&a>Skill Level<&co> <&b><player.mcmmo.level[Acrobatics]>
+    - <&b><&chr[2799]> <&a>Skill Level<&co> <&b><player.mcmmo.level[Mining]>
+    flags:
+      skill: Mining
 
 MMORedeem_GUI_Repair:
     type: item
@@ -273,6 +287,8 @@ MMORedeem_GUI_Repair:
     - <empty>
     - <&b><&chr[2799]> <&a>Level Cap<&co> <&b>2000
     - <&b><&chr[2799]> <&a>Skill Level<&co> <&b><player.mcmmo.level[Repair]>
+    flags:
+      skill: Repair
 
 MMORedeem_GUI_Swords:
     type: item
@@ -287,6 +303,8 @@ MMORedeem_GUI_Swords:
     - <empty>
     - <&b><&chr[2799]> <&a>Level Cap<&co> <&b>2000
     - <&b><&chr[2799]> <&a>Skill Level<&co> <&b><player.mcmmo.level[Swords]>
+    flags:
+      skill: Swords
 
 MMORedeem_GUI_Taming:
     type: item
@@ -301,6 +319,8 @@ MMORedeem_GUI_Taming:
     - <empty>
     - <&b><&chr[2799]> <&a>Level Cap<&co> <&b>2000
     - <&b><&chr[2799]> <&a>Skill Level<&co> <&b><player.mcmmo.level[Taming]>
+    flags:
+      skill: Taming
 
 MMORedeem_GUI_Unarmed:
     type: item
@@ -315,6 +335,8 @@ MMORedeem_GUI_Unarmed:
     - <empty>
     - <&b><&chr[2799]> <&a>Level Cap<&co> <&b>2000
     - <&b><&chr[2799]> <&a>Skill Level<&co> <&b><player.mcmmo.level[Unarmed]>
+    flags:
+      skill: Unarmed
 
 MMORedeem_GUI_Woodcutting:
     type: item
@@ -329,3 +351,5 @@ MMORedeem_GUI_Woodcutting:
     - <empty>
     - <&b><&chr[2799]> <&a>Level Cap<&co> <&b>2000
     - <&b><&chr[2799]> <&a>Skill Level<&co> <&b><player.mcmmo.level[Woodcutting]>
+    flags:
+      skill: Woodcutting
