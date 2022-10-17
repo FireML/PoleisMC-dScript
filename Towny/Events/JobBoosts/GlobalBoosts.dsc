@@ -28,7 +28,7 @@ Global_Handler:
             - narrate "<&c>There is already a Global XP Boost Active!"
             - stop
         - take iteminhand
-        - announce "<&b><player.name> has started a <&6><context.item.flag[boost]><&pc> Global XP Boost <&b>for <&6><context.item.flag[expiry]>!"
+        - announce "<&6><player.name> <&b>has started a <&6><context.item.flag[boost]><&pc> Global XP Boost <&b>for <&6><context.item.flag[expiry]>!"
         - flag server xpboost:<context.item.flag[boost]> expire:<context.item.flag[expiry]>
         - flag <server.online_players> xpboost:+:<context.item.flag[boost]>
         - wait <context.item.flag[expiry]>
@@ -41,7 +41,7 @@ Global_Handler:
             - narrate "<&c>There is already a Global Income Boost Active!"
             - stop
         - take iteminhand
-        - announce "<&b><player.name> has started a <&6><context.item.flag[boost]><&pc> Global Income Boost <&b>for <&6><context.item.flag[expiry]>!"
+        - announce "<&6><player.name> <&b>has started a <&6><context.item.flag[boost]><&pc> Global Income Boost <&b>for <&6><context.item.flag[expiry]>!"
         - flag server incomeboost:<context.item.flag[boost]> expire:<context.item.flag[expiry]>
         - flag <server.online_players> incomeboost:+:<context.item.flag[boost]> expire:<context.item.flag[expiry]>
         - wait <context.item.flag[expiry]>
