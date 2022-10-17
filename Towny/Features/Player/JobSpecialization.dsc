@@ -102,125 +102,17 @@ JobSpecializationHandler:
     debug: false
     events:
         # Add Specialization for Adventurer
-        on player left clicks SpecializationGUI_Adventurer in SpecializationGUI:
-        - define job Adventurer
+        on player left clicks item in SpecializationGUI:
+        - stop if:<context.item.has_flag[Job].not>
+        - define job <context.item.flag[Job]>
         - inject SpecializationAdd_Task
-        - inventory set slot:<context.slot> destination:<player.open_inventory> origin:SpecializationGUI_Adventurer
+        - inventory set slot:<context.slot> destination:<player.open_inventory> origin:SpecializationGUI_<[Job]>
         # Remove Specialization for Adventurer
-        on player right clicks SpecializationGUI_Adventurer in SpecializationGUI:
-        - define job Adventurer
+        on player right clicks item in SpecializationGUI:
+        - stop if:<context.item.has_flag[Job].not>
+        - define job <context.item.flag[Job]>
         - inject SpecializationRemove_Task
-        - inventory set slot:<context.slot> destination:<player.open_inventory> origin:SpecializationGUI_Adventurer
-        # Add Specialization for Aquanaut
-        on player left clicks SpecializationGUI_Aquanaut in SpecializationGUI:
-        - define job Aquanaut
-        - inject SpecializationAdd_Task
-        - inventory set slot:<context.slot> destination:<player.open_inventory> origin:SpecializationGUI_Aquanaut
-        # Remove Specialization for Aquanaut
-        on player right clicks SpecializationGUI_Aquanaut in SpecializationGUI:
-        - define job Aquanaut
-        - inject SpecializationRemove_Task
-        - inventory set slot:<context.slot> destination:<player.open_inventory> origin:SpecializationGUI_Aquanaut
-        # Add Specialization for Blacksmith
-        on player left clicks SpecializationGUI_Blacksmith in SpecializationGUI:
-        - define job Blacksmith
-        - inject SpecializationAdd_Task
-        - inventory set slot:<context.slot> destination:<player.open_inventory> origin:SpecializationGUI_Blacksmith
-        # Remove Specialization for Blacksmith
-        on player right clicks SpecializationGUI_Blacksmith in SpecializationGUI:
-        - define job Blacksmith
-        - inject SpecializationRemove_Task
-        - inventory set slot:<context.slot> destination:<player.open_inventory> origin:SpecializationGUI_Blacksmith
-        # Add Specialization for Builder
-        on player left clicks SpecializationGUI_Builder in SpecializationGUI:
-        - define job Builder
-        - inject SpecializationAdd_Task
-        - inventory set slot:<context.slot> destination:<player.open_inventory> origin:SpecializationGUI_Builder
-        # Remove Specialization for Builder
-        on player right clicks SpecializationGUI_Builder in SpecializationGUI:
-        - define job Builder
-        - inject SpecializationRemove_Task
-        - inventory set slot:<context.slot> destination:<player.open_inventory> origin:SpecializationGUI_Builder
-        # Add Specialization for Chef
-        on player left clicks SpecializationGUI_Chef in SpecializationGUI:
-        - define job Chef
-        - inject SpecializationAdd_Task
-        - inventory set slot:<context.slot> destination:<player.open_inventory> origin:SpecializationGUI_Chef
-        # Remove Specialization for Chef
-        on player right clicks SpecializationGUI_Chef in SpecializationGUI:
-        - define job Chef
-        - inject SpecializationRemove_Task
-        - inventory set slot:<context.slot> destination:<player.open_inventory> origin:SpecializationGUI_Chef
-        # Add Specialization for Digger
-        on player left clicks SpecializationGUI_Digger in SpecializationGUI:
-        - define job Digger
-        - inject SpecializationAdd_Task
-        - inventory set slot:<context.slot> destination:<player.open_inventory> origin:SpecializationGUI_Digger
-        # Remove Specialization for Digger
-        on player right clicks SpecializationGUI_Digger in SpecializationGUI:
-        - define job Digger
-        - inject SpecializationRemove_Task
-        - inventory set slot:<context.slot> destination:<player.open_inventory> origin:SpecializationGUI_Digger
-        # Add Specialization for Farmer
-        on player left clicks SpecializationGUI_Farmer in SpecializationGUI:
-        - define job Farmer
-        - inject SpecializationAdd_Task
-        - inventory set slot:<context.slot> destination:<player.open_inventory> origin:SpecializationGUI_Farmer
-        # Remove Specialization for Farmer
-        on player right clicks SpecializationGUI_Farmer in SpecializationGUI:
-        - define job Farmer
-        - inject SpecializationRemove_Task
-        - inventory set slot:<context.slot> destination:<player.open_inventory> origin:SpecializationGUI_Farmer
-        # Add Specialization for Hellwalker
-        on player left clicks SpecializationGUI_Hellwalker in SpecializationGUI:
-        - define job Hellwalker
-        - inject SpecializationAdd_Task
-        - inventory set slot:<context.slot> destination:<player.open_inventory> origin:SpecializationGUI_Hellwalker
-        # Remove Specialization for Hellwalker
-        on player right clicks SpecializationGUI_Hellwalker in SpecializationGUI:
-        - define job Hellwalker
-        - inject SpecializationRemove_Task
-        - inventory set slot:<context.slot> destination:<player.open_inventory> origin:SpecializationGUI_Hellwalker
-        # Add Specialization for Miner
-        on player left clicks SpecializationGUI_Miner in SpecializationGUI:
-        - define job Miner
-        - inject SpecializationAdd_Task
-        - inventory set slot:<context.slot> destination:<player.open_inventory> origin:SpecializationGUI_Miner
-        # Remove Specialization for Miner
-        on player right clicks SpecializationGUI_Miner in SpecializationGUI:
-        - define job Miner
-        - inject SpecializationRemove_Task
-        - inventory set slot:<context.slot> destination:<player.open_inventory> origin:SpecializationGUI_Miner
-        # Add Specialization for Voidborn
-        on player left clicks SpecializationGUI_Voidborn in SpecializationGUI:
-        - define job Voidborn
-        - inject SpecializationAdd_Task
-        - inventory set slot:<context.slot> destination:<player.open_inventory> origin:SpecializationGUI_Voidborn
-        # Remove Specialization for Voidborn
-        on player right clicks SpecializationGUI_Voidborn in SpecializationGUI:
-        - define job Voidborn
-        - inject SpecializationRemove_Task
-        - inventory set slot:<context.slot> destination:<player.open_inventory> origin:SpecializationGUI_Voidborn
-        # Add Specialization for Wizard
-        on player left clicks SpecializationGUI_Wizard in SpecializationGUI:
-        - define job Wizard
-        - inject SpecializationAdd_Task
-        - inventory set slot:<context.slot> destination:<player.open_inventory> origin:SpecializationGUI_Wizard
-        # Remove Specialization for Wizard
-        on player right clicks SpecializationGUI_Wizard in SpecializationGUI:
-        - define job Wizard
-        - inject SpecializationRemove_Task
-        - inventory set slot:<context.slot> destination:<player.open_inventory> origin:SpecializationGUI_Wizard
-        # Add Specialization for Woodcutter
-        on player left clicks SpecializationGUI_Woodcutter in SpecializationGUI:
-        - define job Woodcutter
-        - inject SpecializationAdd_Task
-        - inventory set slot:<context.slot> destination:<player.open_inventory> origin:SpecializationGUI_Woodcutter
-        # Remove Specialization for Woodcutter
-        on player right clicks SpecializationGUI_Woodcutter in SpecializationGUI:
-        - define job Woodcutter
-        - inject SpecializationRemove_Task
-        - inventory set slot:<context.slot> destination:<player.open_inventory> origin:SpecializationGUI_Woodcutter
+        - inventory set slot:<context.slot> destination:<player.open_inventory> origin:SpecializationGUI_<[Job]>
         # Run the money event at top priority
         on jobs player earns money for job priority:-1:
         # Check if player is specialized in this job
@@ -275,6 +167,8 @@ SpecializationGUI_Adventurer:
     - <empty>
     - <&e>Left Click to Specialize
     - <&e>Right Click to UnSpecialize
+    flags:
+      Job: Adventurer
 
 SpecializationGUI_Aquanaut:
     type: item
@@ -287,6 +181,8 @@ SpecializationGUI_Aquanaut:
     - <empty>
     - <&e>Left Click to Specialize
     - <&e>Right Click to UnSpecialize
+    flags:
+      Job: Aquanaut
 
 SpecializationGUI_Blacksmith:
     type: item
@@ -299,6 +195,8 @@ SpecializationGUI_Blacksmith:
     - <empty>
     - <&e>Left Click to Specialize
     - <&e>Right Click to UnSpecialize
+    flags:
+      Job: Blacksmith
 
 SpecializationGUI_Builder:
     type: item
@@ -311,6 +209,8 @@ SpecializationGUI_Builder:
     - <empty>
     - <&e>Left Click to Specialize
     - <&e>Right Click to UnSpecialize
+    flags:
+      Job: Builder
 
 SpecializationGUI_Chef:
     type: item
@@ -323,6 +223,8 @@ SpecializationGUI_Chef:
     - <empty>
     - <&e>Left Click to Specialize
     - <&e>Right Click to UnSpecialize
+    flags:
+      Job: Chef
 
 SpecializationGUI_Digger:
     type: item
@@ -335,11 +237,13 @@ SpecializationGUI_Digger:
     - <empty>
     - <&e>Left Click to Specialize
     - <&e>Right Click to UnSpecialize
+    flags:
+      Job: Digger
 
 SpecializationGUI_Farmer:
     type: item
     debug: false
-    material: fishing_rod
+    material: wooden_hoe
     display name: <&a>Farmer
     lore:
     - <empty>
@@ -347,6 +251,8 @@ SpecializationGUI_Farmer:
     - <empty>
     - <&e>Left Click to Specialize
     - <&e>Right Click to UnSpecialize
+    flags:
+      Job: Farmer
 
 SpecializationGUI_Hellwalker:
     type: item
@@ -359,6 +265,8 @@ SpecializationGUI_Hellwalker:
     - <empty>
     - <&e>Left Click to Specialize
     - <&e>Right Click to UnSpecialize
+    flags:
+      Job: Hellwalker
 
 SpecializationGUI_Miner:
     type: item
@@ -371,6 +279,8 @@ SpecializationGUI_Miner:
     - <empty>
     - <&e>Left Click to Specialize
     - <&e>Right Click to UnSpecialize
+    flags:
+      Job: Miner
 
 SpecializationGUI_Voidborn:
     type: item
@@ -383,6 +293,8 @@ SpecializationGUI_Voidborn:
     - <empty>
     - <&e>Left Click to Specialize
     - <&e>Right Click to UnSpecialize
+    flags:
+      Job: Voidborn
 
 SpecializationGUI_Wizard:
     type: item
@@ -395,6 +307,8 @@ SpecializationGUI_Wizard:
     - <empty>
     - <&e>Left Click to Specialize
     - <&e>Right Click to UnSpecialize
+    flags:
+      Job: Wizard
 
 SpecializationGUI_Woodcutter:
     type: item
@@ -407,6 +321,8 @@ SpecializationGUI_Woodcutter:
     - <empty>
     - <&e>Left Click to Specialize
     - <&e>Right Click to UnSpecialize
+    flags:
+      Job: Woodcutter
 
 SpecializationGUI_Info:
     type: item
