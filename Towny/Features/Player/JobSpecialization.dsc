@@ -103,12 +103,14 @@ JobSpecializationHandler:
     events:
         # Add Specialization for Adventurer
         on player left clicks item in SpecializationGUI:
+        - ratelimit <player> 5t
         - stop if:<context.item.has_flag[Job].not>
         - define job <context.item.flag[Job]>
         - inject SpecializationAdd_Task
         - inventory set slot:<context.slot> destination:<player.open_inventory> origin:SpecializationGUI_<[Job]>
         # Remove Specialization for Adventurer
         on player right clicks item in SpecializationGUI:
+        - ratelimit <player> 5t
         - stop if:<context.item.has_flag[Job].not>
         - define job <context.item.flag[Job]>
         - inject SpecializationRemove_Task
