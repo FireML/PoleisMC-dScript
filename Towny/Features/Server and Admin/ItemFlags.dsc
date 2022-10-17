@@ -4,16 +4,19 @@ ItemFlag_Handler:
   events:
     ## Stop the player eating things that can't be eaten
     on player consumes item_flagged:PreventEat priority:-1:
-      - determine cancelled
+    - determine cancelled
     ## Stop the player placing things that can't be placed
     on player places item_flagged:PreventPlace priority:-1:
-      - determine cancelled
+    - determine cancelled
     ## Prevent dispensers placing things that can't be placed
     on dispenser dispenses item_flagged:PreventPlace priority:-1:
-      - determine cancelled
+    - determine cancelled
     ## Prevent players using items that shouldn't be usable
     on player right clicks block with:item_flagged:PreventUse priority:-1:
-      - determine cancelled
+    - determine cancelled
     ## Prevent players using items on entities that shouldn't be usable
     on player right clicks entity with:item_flagged:PreventEntityUse priority:-1:
-      - determine cancelled
+    - determine cancelled
+    ## Prevent players attacking with items that shouldn't be usable
+    on player damages entity with:item_flagged:PreventAttack priority:-1:
+    - determine cancelled
