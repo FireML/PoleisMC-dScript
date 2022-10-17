@@ -1,5 +1,6 @@
 HnS_Seeker_Wand:
     type: item
+    debug: false
     material: wooden_sword
     display name: <&6><&l>Seeker's Stick
     lore:
@@ -22,6 +23,7 @@ HnS_Seeker_Wand:
 
 HnS_Seeker_World:
     type: world
+    debug: false
     events:
         on player damages player with:HnS_Seeker_Wand bukkit_priority:LOWEST:
         - determine passively cancelled
@@ -35,6 +37,7 @@ HnS_Seeker_World:
 
 HnS_Setup_Command:
     type: command
+    debug: false
     name: hideandseek
     description: Manage the status of the hide and seek items
     usage: /hideandseek <&lt>arg<&gt>
