@@ -28,12 +28,6 @@ AntiFlyHandler:
         - if <script[AntiFlyData].data_key[Disabled_Worlds].contains[<player.world.name>]> && <player.has_permission[poleis.antifly.bypass.<player.world.name>].not>:
             - adjust <player> can_fly:false
             - narrate "<server.flag[ServerName]> <&7>» <&c>Flight is disabled in this world!"
-        on fly command:
-        - if <context.source_type> !=  PLAYER:
-            - stop
-        - if <script[AntiFlyData].data_key[Disabled_Worlds].contains[<player.world.name>]> && <player.has_permission[poleis.antifly.bypass.<player.world.name>].not>:
-            - narrate "<server.flag[ServerName]> <&7>» <&c>Flight is disabled in this world!"
-            - determine fulfilled
         on cmi command:
         - if <context.source_type> !=  PLAYER:
             - stop
