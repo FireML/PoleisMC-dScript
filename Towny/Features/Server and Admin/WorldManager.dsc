@@ -3,9 +3,9 @@ ResourceAdmin_Command:
     debug: false
     name: resourceadmin
     description: A command to easily set up the Resource Worlds
-    usage: /resourceadmin delete|setup|announce
+    usage: /resourceadmin delete|setup|announce|setevacuation
     tab completions:
-        1: delete|setup|announce
+        1: delete|setup|announce|setevacuation
     permission: poleis.admin.resource
     script:
     - if <context.args.get[1].if_null[null]> == null:
@@ -13,6 +13,7 @@ ResourceAdmin_Command:
         - narrate "<&b>/resourceadmin delete"
         - narrate "<&b>/resourceadmin setup"
         - narrate "<&b>/resourceadmin announce"
+        - narrate "<&b>/resourceadmin setevacuation"
         - stop
     - choose <context.args.first>:
         - case delete:
@@ -61,6 +62,9 @@ ResourceAdmin_Command:
             # Reload CMI
             - execute as_player "cmi reload"
             - narrate "<&a>Resource Setup Complete!"
+        - case setevacuation:
+            - flag server ResourceEvacuation:<player.location>
+            - narrate "<&b>Set the Resource Evacuation Location to <&e><player.location.simple>"
 
 ResourceDeletion:
     type: task
