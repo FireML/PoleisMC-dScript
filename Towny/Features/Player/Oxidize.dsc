@@ -47,20 +47,20 @@ UnOxidizeCommand:
     - ratelimit <player> 3s
     # Start the checked slot count at 0
     - define UnOxidized 0
-    # Get all slots with Oxidized Copper Blocks
-    - foreach <player.inventory.find_all_items[Oxidized_Copper]> as:OxidizedCopper:
-        # UnOxidize it
-        - inventory adjust slot:<[OxidizedCopper]> material:Weathered_Copper
-        - define UnOxidized:++
     # Get all slots with Exposed Copper Blocks
+    - foreach <player.inventory.find_all_items[Exposed_Copper]> as:ExposedCopper:
+        # UnOxidize it
+        - inventory adjust slot:<[ExposedCopper]> material:Copper_Block
+        - define UnOxidized:++
+    # Get all slots with Weathered Copper Blocks
     - foreach <player.inventory.find_all_items[Weathered_Copper]> as:WeatheredCopper:
         # UnOxidize it
         - inventory adjust slot:<[WeatheredCopper]> material:Exposed_Copper
         - define UnOxidized:++
-    # Get all slots with Copper Blocks
-    - foreach <player.inventory.find_all_items[Exposed_Copper]> as:ExposedCopper:
+    # Get all slots with Oxidized Copper Blocks
+    - foreach <player.inventory.find_all_items[Oxidized_Copper]> as:OxidizedCopper:
         # UnOxidize it
-        - inventory adjust slot:<[ExposedCopper]> material:Copper_Block
+        - inventory adjust slot:<[OxidizedCopper]> material:Weathered_Copper
         - define UnOxidized:++
     # Success messages
     - if <[UnOxidized]> == 0:
