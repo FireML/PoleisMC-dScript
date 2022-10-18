@@ -39,6 +39,8 @@ XPBottleItem:
     - <&d>Value<&co> <&5><player.flag[XPBottle]> XP
     flags:
       XP: <player.flag[XPBottle]>
+    mechanisms:
+      custom_model_data: 1
 
 XPBottleEvents:
     type: world

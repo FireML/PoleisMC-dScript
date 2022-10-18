@@ -4,7 +4,7 @@ PT_SpawnerCore_ZombifiedPiglin:
   material: golden_sword
   display name: <&e>Zombified Piglin Essence
   mechanisms:
-    custom_model_data: 1
+    custom_model_data: 3
     hides:
     - ENCHANTS
   enchantments:

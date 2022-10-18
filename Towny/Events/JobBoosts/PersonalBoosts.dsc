@@ -7,6 +7,8 @@ PersonalXPBoost:
     flags:
       boost: 25
       expiry: 15m
+    mechanisms:
+      custom_model_data: 3
 
 PersonalIncomeBoost:
     type: item
@@ -17,6 +19,8 @@ PersonalIncomeBoost:
     flags:
       boost: 25
       expiry: 15m
+    mechanisms:
+      custom_model_data: 4
 
 Personal_Handler:
     type: world

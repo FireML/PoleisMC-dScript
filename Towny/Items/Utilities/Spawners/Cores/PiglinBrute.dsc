@@ -4,7 +4,7 @@ PT_SpawnerCore_PiglinBrute:
   material: golden_sword
   display name: <&e>Piglin Brute Essence
   mechanisms:
-    custom_model_data: 1
+    custom_model_data: 2
     hides:
     - ENCHANTS
   enchantments:

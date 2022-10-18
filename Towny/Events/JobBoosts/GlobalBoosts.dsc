@@ -7,6 +7,8 @@ GlobalXPBoost:
     flags:
       boost: 25
       expiry: 30m
+    mechanisms:
+      custom_model_data: 1
 
 GlobalIncomeBoost:
     type: item
@@ -17,6 +19,8 @@ GlobalIncomeBoost:
     flags:
       boost: 25
       expiry: 30m
+    mechanisms:
+      custom_model_data: 2
 
 Global_Handler:
     type: world

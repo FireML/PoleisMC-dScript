@@ -1,6 +1,6 @@
 PT_SpawnerCore_Shulker:
   type: item
-  material: shulker_spawn_egg
+  material: shulker_shell
   display name: <&e>Shulker Essence
   mechanisms:
     custom_model_data: 1

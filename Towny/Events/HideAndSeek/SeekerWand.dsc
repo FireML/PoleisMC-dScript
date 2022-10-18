@@ -9,6 +9,7 @@ HnS_Seeker_Wand:
     - <&8><&o>[Hide and Seek]
     mechanisms:
         unbreakable: true
+        custom_model_data: 1
         attribute_modifiers:
             GENERIC_ATTACK_DAMAGE:
                 1:

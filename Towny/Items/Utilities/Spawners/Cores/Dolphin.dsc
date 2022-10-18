@@ -5,7 +5,7 @@ PT_SpawnerCore_Dolphin:
   material: cod
   display name: <&e>Dolphin Essence
   mechanisms:
-    custom_model_data: 1
+    custom_model_data: 2
     hides:
     - ENCHANTS
   enchantments:

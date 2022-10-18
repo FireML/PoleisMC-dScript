@@ -183,6 +183,8 @@ dElevators_item:
             - air|bone_block|air
             - bone_block|ender_pearl|bone_block
             - air|bone_block|air
+    mechanisms:
+      custom_model_data: 1
 
 dElevator_Adjust:
     type: command
