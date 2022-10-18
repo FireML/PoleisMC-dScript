@@ -7,7 +7,7 @@ PT_Spawners_Command:
   data:
     Messages:
       Help:
-      - <&6><&l>Spawners Help:
+      - <&6><&l>Spawners Help<&co>
       - <&3><&l>/spawner [help] <&b>- <&f>Show this help menu
       - <&3><&l>/spawner upgrade <&b>- <&f>Upgrade the targeted spawner
       - <&3><&l>/spawner info <&b>- <&f>Show the upgrades of the
@@ -15,19 +15,19 @@ PT_Spawners_Command:
       - <&3><&l>/spawner boost <&b>- <&f>Show the spawner related boosts
       -   <&f>currently applied to you
       HelpAdmin:
-      - <&3><&l>/spawner give <&b><&rt>player<&lt> <&rt>type<&lt> [quantity] - <&f>Give a
+      - <&3><&l>/spawner give <&b><&gt>player<&lt> <&gt>type<&lt> [quantity] - <&f>Give a
       -   <&f>spawner to the player
-      - <&3><&l>/spawner giveshards <&b><&rt>player<&lt> [tier] [amount] - <&f>Give
+      - <&3><&l>/spawner giveshards <&b><&gt>player<&lt> [tier] [amount] - <&f>Give
       -   <&f>spawner shards to a player
-      - <&3><&l>/spawner boost <&b><&rt>player<&lt> <&rt>type<&lt> <&rt>amount<&lt> <&rt>duration<&lt>
+      - <&3><&l>/spawner boost <&b><&gt>player<&lt> <&gt>type<&lt> <&gt>amount<&lt> <&gt>duration<&lt>
       -   <&f>Give the specified player a greater drop chance to
-      -   <&f>get the spawner drops specified by <&b><&rt>type<&lt><&f>. Using
+      -   <&f>get the spawner drops specified by <&b><&gt>type<&lt><&f>. Using
       -   <&f>a boost of the same type overrides the existing one
-      - <&3><&l>/spawner boost &b-global <&rt>type<&lt> <&rt>amount<&lt> <&rt>duration<&lt>
+      - <&3><&l>/spawner boost &b-global <&gt>type<&lt> <&gt>amount<&lt> <&gt>duration<&lt>
       -   <&f>Give all players a greater drop chance to get the
-      -   <&f>spawner drops specified by <&b><&rt>type<&lt><&f>. Activating
+      -   <&f>spawner drops specified by <&b><&gt>type<&lt><&f>. Activating
       -   <&f>multiple boosts will increase the duration.
-      - <&b><&rt>type<&lt><&f> Can be <&b>cores<&f>, <&b>shards<&f>, or <&b>all<&f>.
+      - <&b><&gt>type<&lt><&f> Can be <&b>cores<&f>, <&b>shards<&f>, or <&b>all<&f>.
     Injects:
       Help:
       - choose <context.source_type>:
@@ -127,12 +127,12 @@ PT_Spawners_Command:
       # Set the quantity
       - define quantity <context.args.get[4].null_if_tag[<[null_if_value].is_integer.not>].if_null[1]>
       - give <[spawnerType]> to:<[targetPlayer].inventory> quantity:<[quantity]>
-      - narrate "<script[PT_SpawnerConfig].data_key[data.Prefix].parse_color><&a>Received <[quantity]>x <[spawnerType].as_item.display.if_null[<[spawnerType]>]><&a>!" targets:<[targetPlayer]>
+      - narrate "<script[PT_SpawnerConfig].data_key[data.Prefix].parse_color><&a>Received <[quantity]>x <[spawnerType].as[item].display.if_null[<[spawnerType]>]><&a>!" targets:<[targetPlayer]>
       - if <context.source_type> == PLAYER:
         - if <player.equals[<[targetPlayer]>].not>:
-          - narrate "<script[PT_SpawnerConfig].data_key[data.Prefix].parse_color>Gave <[targetPlayer].name> <[quantity]>x <[spawnerType].as_item.display.if_null[<[spawnerType]>]>"
+          - narrate "<script[PT_SpawnerConfig].data_key[data.Prefix].parse_color>Gave <[targetPlayer].name> <[quantity]>x <[spawnerType].as[item].display.if_null[<[spawnerType]>]>"
       - else:
-        - announce to_console "<script[PT_SpawnerConfig].data_key[data.Prefix].parse_color>Gave <[targetPlayer].name> <[quantity]>x <[spawnerType].as_item.display.if_null[<[spawnerType]>]>"
+        - announce to_console "<script[PT_SpawnerConfig].data_key[data.Prefix].parse_color>Gave <[targetPlayer].name> <[quantity]>x <[spawnerType].as[item].display.if_null[<[spawnerType]>]>"
     ## /spawner giveshards <player> [tier] [quantity]
     - case giveshards:
       - if <context.source_type> == PLAYER && <player.has_permission[ApeironSpawners.Admin].not>:
@@ -157,12 +157,12 @@ PT_Spawners_Command:
       # Set the quantity
       - define quantity <context.args.get[4].null_if_tag[<[null_if_value].is_integer.not>].if_null[1]>
       - give <[shardScript]> to:<[targetPlayer].inventory> quantity:<[quantity]>
-      - narrate "<script[PT_SpawnerConfig].data_key[data.Prefix].parse_color><&a>Received <[quantity]>x <[shardScript].as_item.display.if_null[<[shardScript]>]><&a>!" targets:<[targetPlayer]>
+      - narrate "<script[PT_SpawnerConfig].data_key[data.Prefix].parse_color><&a>Received <[quantity]>x <[shardScript].as[item].display.if_null[<[shardScript]>]><&a>!" targets:<[targetPlayer]>
       - if <context.source_type> == PLAYER:
         - if <player.equals[<[targetPlayer]>].not>:
-          - narrate "<script[PT_SpawnerConfig].data_key[data.Prefix].parse_color>Gave <[targetPlayer].name> <[quantity]>x <[shardScript].as_item.display.if_null[<[shardScript]>]>"
+          - narrate "<script[PT_SpawnerConfig].data_key[data.Prefix].parse_color>Gave <[targetPlayer].name> <[quantity]>x <[shardScript].as[item].display.if_null[<[shardScript]>]>"
       - else:
-        - announce to_console "<script[PT_SpawnerConfig].data_key[data.Prefix].parse_color>Gave <[targetPlayer].name> <[quantity]>x <[shardScript].as_item.display.if_null[<[shardScript]>]>"
+        - announce to_console "<script[PT_SpawnerConfig].data_key[data.Prefix].parse_color>Gave <[targetPlayer].name> <[quantity]>x <[shardScript].as[item].display.if_null[<[shardScript]>]>"
     ## /spawner boost [<player|-global> <all|cores|shards> <multiplier> <duration>]
     - case boost:
       # The second argument is always either a player or -global
@@ -213,7 +213,7 @@ PT_Spawners_Command:
         - inject <script> path:data.Injects.Help
         - stop
       # Validate the duration
-      - define duration <context.args.get[5].as_duration.if_null[null]>
+      - define duration <context.args.get[5].as[duration].if_null[null]>
       - if <[duration]> == null:
         - if <context.source_type> == PLAYER:
           - narrate "<&c>Duration is not valid"
@@ -240,7 +240,7 @@ PT_Spawners_Command:
           - announce to_console "<&c>This command must be run by a player"
           - stop
       # Validate the spawner type
-      - define spawnerType <server.flag[Spawners.SubModules.Spawner.<context.args.get[2].to_uppercase>].as_item.recipe_ids||<list>>
+      - define spawnerType <server.flag[Spawners.SubModules.Spawner.<context.args.get[2].to_uppercase>].as[item].recipe_ids||<list>>
       - if <[spawnerType].size> == 0:
         - narrate "<&c>The specified spawner type is not valid, has no recipe, or has not been configured correctly"
         - stop
