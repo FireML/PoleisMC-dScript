@@ -8,7 +8,7 @@ DiscordVerifyHandler:
         - stop if:<context.new_message.author.id.equals[942418085179166721]>
         # Define the player for easy reference
         - define player <server.match_player[<context.new_message.text_stripped>].if_null[null]>
-        # Run if the player exists
+        # If the player exists
         - if <[player]> != null:
             # Check if the player is already verified
             - if <[player].has_flag[DiscordAccount]>:
@@ -20,9 +20,13 @@ DiscordVerifyHandler:
             # Tell the player and link to the command
             - narrate "<&d>Verification <&7>» <&6><context.new_message.author.name> <&b>is trying to verify with your username." targets:<[player]>
             - narrate "<&a>Confirm this is you by clicking <&a><element[<&n>here].on_click[/discordverify confirm]>" targets:<[player]>
+        # If the player doesn't exist
         - else:
+            # Message the discord user
             - ~discordmessage id:VerificationBot user:<context.new_message.author.id> "The player you specified isn't online"
+        # Delete the original discord message
         - adjust <context.new_message> delete
+        # Connect bot on server start
         on server start:
         - ~discordconnect id:VerificationBot token:<secret[VerificationBot_Token]>
 
