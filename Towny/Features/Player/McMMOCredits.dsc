@@ -88,6 +88,7 @@ MMORedeem_GUI_Handler:
         - flag <player> MMOCreditsSpent:+:<context.message>
         - mcmmo add xp skill:<player.flag[RedeemSkill]> quantity:<player.flag[XPAdd]>
         - narrate "<script[MMORedeem_Data].parsed_key[Prefix]> <&a>You successfully applied <&b><context.message> <&a>credits to the <&b><player.flag[RedeemSkill]> <&a>Skill!"
+        - flag <player> XPAdd:!
         - flag <player> RedeemSkill:!
         on player clicks item in MMORedeem_GUI:
         - determine passively cancelled
