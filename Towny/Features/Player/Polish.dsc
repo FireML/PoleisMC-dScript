@@ -1,7 +1,7 @@
 # Polish Command
 # Written by FireML (23/09/2022)
 
-Polish:
+PolishCommand:
     type: command
     name: polish
     description: Turns all Andesite/Granite/Diorite into their polished versions
@@ -34,7 +34,7 @@ Polish:
 # UnPolish Command
 # Written by FireML (23/09/2022)
 
-UnPolish:
+UnPolishCommand:
     type: command
     name: unpolish
     description: Turns all Polished Andesite/Granite/Diorite into their unpolished versions

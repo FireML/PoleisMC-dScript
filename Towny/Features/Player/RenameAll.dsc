@@ -1,7 +1,7 @@
 # RenameAll Command
 # Written by FireML (23/09/2022)
 
-RenameAll:
+RenameAllCommand:
     type: command
     name: renameall
     description: Renames all matching items in the player's inventory
