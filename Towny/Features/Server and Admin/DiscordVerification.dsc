@@ -60,7 +60,7 @@ DiscordVerifyCommand:
             - flag <player> DiscordAccount:<player.flag[Verification]>
             - flag <player> DiscordAccountName:<player.flag[VerificationUsername]>
             # Give the discord user the member role
-            - ~discord id:VerificationBot add_role user:<player.flag[Verification]> role:roleid group:995362137339858944
+            - ~discord id:VerificationBot add_role user:<player.flag[Verification]> role:995477090675724298 group:995362137339858944
             # Message the discord user to let them know
             - ~discordmessage id:VerificationBot user:<player.flag[Verification]> "You are now linked to Minecraft User <player.name>. You have been given the member role."
             # Tell the player that the verification was successful
@@ -77,7 +77,7 @@ DiscordVerifyCommand:
                 - narrate "<&d>Verification <&7>» <&c>Cannot Unverify. You need to be verified first."
                 - stop
             # Remove the discord user's member role
-            - ~discord id:VerificationBot remove_role user:<player.flag[DiscordAccount]> role:914443945537310761 group:914436365435957258
+            - ~discord id:VerificationBot remove_role user:<player.flag[DiscordAccount]> role:995477090675724298 group:995362137339858944
             # Message the discord user to let them know
             - ~discordmessage id:VerificationBot user:<player.flag[DiscordAccount]> "You are no longer linked to Minecraft User <player.name>. Your member role has been removed."
             # Tell the player that the unverification was successful
