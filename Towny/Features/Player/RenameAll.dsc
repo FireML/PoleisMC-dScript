@@ -32,10 +32,14 @@ RenameAllCommand:
     - if <player.item_in_hand.has_display.not> && <context.raw_args> == remove:
         - narrate "<server.flag[ServerName]> <&7>» <&c>This item is not named!"
         - stop
+    # Stop if the player's held item is a custom item
+    - if <player.item_in_hand.script.exists>:
+        - narrate "<server.flag[ServerName]> <&7>» <&c>You cannot mass-rename custom items!"
+        - stop
     # Start the checked slot count at 0
     - define Renamed 0
     # Start checking inventory slots
-    - foreach <player.inventory.find_all_items[<[Item]>]> as:RenameSlot:
+    - foreach <player.inventory.find_all_items[<[Item].material.name>]> as:RenameSlot:
         - define Renamed:++
         # Remove the name if remove was chosen
         - if <context.raw_args> == remove:
