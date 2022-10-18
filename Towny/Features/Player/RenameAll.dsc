@@ -46,7 +46,7 @@ RenameAllCommand:
             - inventory adjust slot:<[RenameSlot]> raw_nbt:<map.with[display].as[<map>]>
         # Rename the item if a name was set
         - else:
-            - inventory adjust slot:<[RenameSlot]> display:<[NewName]>
+            - inventory adjust slot:<[RenameSlot]> display:<&r><[NewName]>
     # Stop if nothing was changed
     - if <[Renamed]> == 0:
         - narrate "<server.flag[ServerName]> <&7>» <&c>Failed. Please contact an admin"
@@ -55,4 +55,4 @@ RenameAllCommand:
     - if <context.raw_args> == remove:
         - narrate "<server.flag[ServerName]> <&7>» <&a>Successfully removed the name of <[Renamed]> items!"
     - else:
-        - narrate "<server.flag[ServerName]> <&7>» <&a>Successfully renamed <[Renamed]> items to <[NewName]>!"
+        - narrate "<server.flag[ServerName]> <&7>» <&a>Successfully renamed <&b><[Renamed]> <&a>items to <&r><[NewName]><&a>!"
