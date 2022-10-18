@@ -26,7 +26,7 @@ Title_Menu:
     title: Title: <player.flag[target_player].as[player].name>
     size: 45
     procedural items:
-        - define masteritems <list[Item_Builder_Title|Item_Content_Title]>
+        - define masteritems <list[Item_Builder_Title|Item_Content_Title|Item_Tester_Title]>
         - define allowedItems <list>
         - foreach <[masteritems]>:
             - if <player.flag[target_player].as[player].has_permission[<[value].as[item].flag[permission]>]>:
@@ -108,6 +108,18 @@ Item_Content_Title:
     flags:
         title: <&3>Content
         permission: poleis.title.content
+
+Item_Tester_Title:
+    type: item
+    material: poppy
+    display name: Tester
+    lore:
+    - <empty>
+    - <&f>Received by people who helped
+    - <&f>test PoleisMC before launch
+    flags:
+        title: Tester
+        permission: poleis.title.tester
 
 # Event Handling
 Prefix_Menu_Handler:
