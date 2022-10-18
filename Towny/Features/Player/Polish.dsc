@@ -26,7 +26,7 @@ PolishCommand:
         # Polish it
         - inventory adjust slot:<[AndesitePolish]> material:Polished_Andesite
     # Success messages
-    - if <[Polished].equals[0]>:
+    - if <[Polished]> == 0:
         - narrate "<server.flag[ServerName]> <&7>» <&c>You have no items to polish! (Granite/Diorite/Andesite)"
     - else:
         - narrate "<server.flag[ServerName]> <&7>» <&a>Successfully polished <[Polished]> items!"
@@ -59,7 +59,7 @@ UnPolishCommand:
         # Polish it
         - inventory adjust slot:<[AndesiteUnPolish]> material:Andesite
     # Success messages
-    - if <[UnPolished].equals[0]>:
+    - if <[UnPolished]> == 0:
         - narrate "<server.flag[ServerName]> <&7>» <&c>You have no items to unpolish! (Polished Granite/Diorite/Andesite)"
     - else:
         - narrate "<server.flag[ServerName]> <&7>» <&a>Successfully unpolished <[UnPolished]> items!"
