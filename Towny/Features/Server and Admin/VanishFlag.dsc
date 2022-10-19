@@ -18,3 +18,6 @@ VanishFlag:
                 - flag <[target]> Vanished:!
             - else:
                 - flag <[target]> Vanished
+        on tab complete:
+        - if <context.completions.contains[<server.players_flagged[Vanished].parse[name].random.if_null[null]>]>:
+            - determine <server.online_players.filter[has_flag[Vanished].not]>
