@@ -1003,3 +1003,39 @@ Smeltable_GoldOreBlock:
       input: raw_gold_block
       cook_time: 45s
       experience: 6.3
+QuartzBlockToSmoothQuartz:
+  type: item
+  material: smooth_quartz
+  no_id: true
+  allow in material recipes: true
+  recipes:
+    1:
+      type: blast
+      output_quantity: 1
+      input: material:quartz_block
+      cook_time: 5s
+      experience: 0.1
+SandToGlass:
+  type: item
+  material: glass
+  no_id: true
+  allow in material recipes: true
+  recipes:
+    1:
+      type: blast
+      output_quantity: 1
+      input: material:sand/red_sand
+      cook_time: 5s
+      experience: 0.1
+ClayBallToBrick:
+  type: item
+  material: brick
+  no_id: true
+  allow in material recipes: true
+  recipes:
+    1:
+      type: blast
+      output_quantity: 1
+      input: material:clay_ball
+      cook_time: 5s
+      experience: 0.3
