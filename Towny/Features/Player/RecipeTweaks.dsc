@@ -806,7 +806,7 @@ Stonecutter_WarpedDoor:
 Stonecutter_MangrovePlanks:
   type: item
   no_id: true
-  material: Mangrove_planks
+  material: mangrove_planks
   recipes:
     1:
       type: stonecutting
