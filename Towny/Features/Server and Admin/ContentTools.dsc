@@ -72,4 +72,4 @@ EventWorldCommand:
     permission: poleis.staff.eventworld
     script:
     - teleport <player> <location[-105,14,-116,Events]>
-    - narrate <&b>Teleported to the Event World
+    - narrate "<&b>Teleported to the Event World"
