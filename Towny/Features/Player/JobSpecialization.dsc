@@ -134,29 +134,29 @@ SpecializationChecker:
     script:
     - choose <[input]>:
         - case Adventurer:
-            - determine <player.flag[Specializations].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
+            - determine <player.flag[Specializations].if_null[null].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
         - case Aquanaut:
-            - determine <player.flag[Specializations].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
+            - determine <player.flag[Specializations].if_null[null].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
         - case Blacksmith:
-            - determine <player.flag[Specializations].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
+            - determine <player.flag[Specializations].if_null[null].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
         - case Builder:
-            - determine <player.flag[Specializations].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
+            - determine <player.flag[Specializations].if_null[null].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
         - case Chef:
-            - determine <player.flag[Specializations].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
+            - determine <player.flag[Specializations].if_null[null].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
         - case Digger:
-            - determine <player.flag[Specializations].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
+            - determine <player.flag[Specializations].if_null[null].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
         - case Farmer:
-            - determine <player.flag[Specializations].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
+            - determine <player.flag[Specializations].if_null[null].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
         - case Hellwalker:
-            - determine <player.flag[Specializations].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
+            - determine <player.flag[Specializations].if_null[null].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
         - case Miner:
-            - determine <player.flag[Specializations].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
+            - determine <player.flag[Specializations].if_null[null].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
         - case Voidborn:
-            - determine <player.flag[Specializations].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
+            - determine <player.flag[Specializations].if_null[null].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
         - case Wizard:
-            - determine <player.flag[Specializations].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
+            - determine <player.flag[Specializations].if_null[null].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
         - case Woodcutter:
-            - determine <player.flag[Specializations].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
+            - determine <player.flag[Specializations].if_null[null].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
 
 SpecializationGUI_Adventurer:
     type: item
