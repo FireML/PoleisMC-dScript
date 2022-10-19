@@ -43,4 +43,4 @@ Anti_Essence_Pickup:
   debug: false
   events:
     on panda picks up PT_SpawnerCore_Panda:
-      - determine cancelled
+    - determine cancelled
