@@ -45,12 +45,12 @@ ContentModeCommand:
     - if <player.world.name> !=  Events:
         - narrate "<&c>This can only be used in the Event World"
         - stop
-    - if <player.has_flag[contentmode]>:
-        - flag <player> contentmode:!
+    - if <player.has_flag[ContentMode]>:
+        - flag <player> ContentMode:!
         - adjust <player> gamemode:survival
         - narrate "<&b>Left Content Mode"
     - else:
-        - flag <player> contentmode
+        - flag <player> ContentMode
         - adjust <player> gamemode:creative
         - narrate "<&b>Entered Content Mode"
 
@@ -58,11 +58,10 @@ ContentModeHandler:
     type: world
     debug: false
     events:
-        on player changes world from Events:
-        - if <player.has_flag[contentmode]>:
-            - group remove content
-            - adjust <player> gamemode:survival
-            - narrate "<&b>Left content mode"
+        on player changes world from Events flagged:ContentMode:
+        - flag <player> ContentMode:!
+        - adjust <player> gamemode:survival
+        - narrate "<&b>Left content mode"
 
 EventWorldCommand:
     type: command
