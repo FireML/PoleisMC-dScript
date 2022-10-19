@@ -26,31 +26,31 @@ AR_BrewBook_Treasure:
     - while <[continue]>:
       - define roll <util.random_decimal>
       - if <[roll].is_less_than[<script.data_key[data.Chances.Legendary.Initial]>]> && <script.data_key[data.Books.Legendary].size> > 0:
-        - define inclusions:->:<util.scripts.parse[name].filter[contains[legendary]].random>
+        - define inclusions:->:<util.scripts.parse[name].filter[contains[legendary_brewbook]].random>
         - if <util.random_decimal.is_more_than_or_equal_to[<script.data_key[data.Chances.Legendary.Continue]>]>:
           - define continue false
         - while next
       - define roll <util.random_decimal>
       - if <[roll].is_less_than[<script.data_key[data.Chances.Epic.Initial]>]> && <script.data_key[data.Books.Epic].size> > 0:
-        - define inclusions:->:<util.scripts.parse[name].filter[contains[epic]].random>
+        - define inclusions:->:<util.scripts.parse[name].filter[contains[epic_brewbook]].random>
         - if <util.random_decimal.is_more_than_or_equal_to[<script.data_key[data.Chances.Epic.Continue]>]>:
           - define continue false
         - while next
       - define roll <util.random_decimal>
       - if <[roll].is_less_than[<script.data_key[data.Chances.Rare.Initial]>]> && <script.data_key[data.Books.Rare].size> > 0:
-        - define inclusions:->:<util.scripts.parse[name].filter[contains[rare]].random>
+        - define inclusions:->:<util.scripts.parse[name].filter[contains[rare_brewbook]].random>
         - if <util.random_decimal.is_more_than_or_equal_to[<script.data_key[data.Chances.Rare.Continue]>]>:
           - define continue false
         - while next
       - define roll <util.random_decimal>
       - if <[roll].is_less_than[<script.data_key[data.Chances.Uncommon.Initial]>]> && <script.data_key[data.Books.Uncommon].size> > 0:
-        - define inclusions:->:<util.scripts.parse[name].filter[contains[uncommon]].random>
+        - define inclusions:->:<util.scripts.parse[name].filter[contains[uncommon_brewbook]].random>
         - if <util.random_decimal.is_more_than_or_equal_to[<script.data_key[data.Chances.Uncommon.Continue]>]>:
           - define continue false
         - while next
       - define roll <util.random_decimal>
       - if <[roll].is_less_than[<script.data_key[data.Chances.Common.Initial]>]> && <script.data_key[data.Books.Common].size> > 0:
-        - define inclusions:->:<util.scripts.parse[name].filter[contains[common]].random>
+        - define inclusions:->:<util.scripts.parse[name].filter[contains[common_brewbook]].random>
         - if <util.random_decimal.is_more_than_or_equal_to[<script.data_key[data.Chances.Common.Continue]>]>:
           - define continue false
         - while next
