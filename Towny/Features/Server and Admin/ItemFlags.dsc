@@ -20,3 +20,6 @@ ItemFlag_Handler:
     ## Prevent players attacking with items that shouldn't be usable
     on player damages entity with:item_flagged:PreventAttack priority:-1:
     - determine cancelled
+    ## Prevent players breaking blocks with items that shouldn't be usable
+    on player breaks block with:item_flagged:PreventUse:
+    - determine cancelled
