@@ -1,5 +1,6 @@
 StopCommand:
     type: command
+    debug: false
     name: stop
     description: Stops the server
     usage: /stop
@@ -13,6 +14,7 @@ StopCommand:
 
 RestartCommand:
     type: command
+    debug: false
     name: restart
     description: Restarts the server
     usage: /restart
