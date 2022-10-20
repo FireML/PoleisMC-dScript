@@ -34,10 +34,10 @@ PolishCommand:
     - else:
         - narrate "<server.flag[ServerName]> <&7>» <&a>Successfully polished <[Polished]> items!"
 
-# UnPolish Command
+# Unpolish Command
 # Written by FireML (23/09/2022)
 
-UnPolishCommand:
+UnpolishCommand:
     type: command
     name: unpolish
     description: Turns all Polished Andesite/Granite/Diorite Items into their unpolished versions
@@ -47,25 +47,25 @@ UnPolishCommand:
     # Add a ratelimit to prevent spam
     - ratelimit <player> 3s
     # Start the checked slot count at 0
-    - define UnPolished 0
+    - define Unpolished 0
     # Get all slots with granite
-    - foreach <player.inventory.find_all_items[Polished_Granite*]> as:GraniteUnPolish:
-        - if <player.inventory.slot[<[GraniteUnPolish]>].material.name.contains[wall].not>:
-            - define UnPolished:++
+    - foreach <player.inventory.find_all_items[Polished_Granite*]> as:GraniteUnpolish:
+        - if <player.inventory.slot[<[GraniteUnpolish]>].material.name.contains[wall].not>:
+            - define Unpolished:++
             # Polish it
-            - inventory adjust slot:<[GraniteUnPolish]> material:<player.inventory.slot[<[GraniteUnPolish]>].material.name.after[polished_]>
-    - foreach <player.inventory.find_all_items[Polished_Diorite*]> as:DioriteUnPolish:
-        - if <player.inventory.slot[<[DioriteUnPolish]>].material.name.contains[wall].not>:
-            - define UnPolished:++
+            - inventory adjust slot:<[GraniteUnpolish]> material:<player.inventory.slot[<[GraniteUnpolish]>].material.name.after[polished_]>
+    - foreach <player.inventory.find_all_items[Polished_Diorite*]> as:DioriteUnpolish:
+        - if <player.inventory.slot[<[DioriteUnpolish]>].material.name.contains[wall].not>:
+            - define Unpolished:++
             # Polish it
-            - inventory adjust slot:<[DioriteUnPolish]> material:<player.inventory.slot[<[DioriteUnPolish]>].material.name.after[polished_]>
-    - foreach <player.inventory.find_all_items[Polished_Andesite*]> as:AndesiteUnPolish:
-        - if <player.inventory.slot[<[AndesiteUnPolish]>].material.name.contains[wall].not>:
-            - define UnPolished:++
+            - inventory adjust slot:<[DioriteUnpolish]> material:<player.inventory.slot[<[DioriteUnpolish]>].material.name.after[polished_]>
+    - foreach <player.inventory.find_all_items[Polished_Andesite*]> as:AndesiteUnpolish:
+        - if <player.inventory.slot[<[AndesiteUnpolish]>].material.name.contains[wall].not>:
+            - define Unpolished:++
             # Polish it
-            - inventory adjust slot:<[AndesiteUnPolish]> material:<player.inventory.slot[<[AndesiteUnPolish]>].material.name.after[polished_]>
+            - inventory adjust slot:<[AndesiteUnpolish]> material:<player.inventory.slot[<[AndesiteUnpolish]>].material.name.after[polished_]>
     # Success messages
-    - if <[UnPolished]> == 0:
-        - narrate "<server.flag[ServerName]> <&7>» <&c>You have no items to unpolish!"
+    - if <[Unpolished]> == 0:
+        - narrate "<server.flag[ServerName]> <&7>» <&c>You have no items to Unpolish!"
     - else:
-        - narrate "<server.flag[ServerName]> <&7>» <&a>Successfully unpolished <[UnPolished]> items!"
+        - narrate "<server.flag[ServerName]> <&7>» <&a>Successfully Unpolished <[Unpolished]> items!"
