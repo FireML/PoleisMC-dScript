@@ -3,6 +3,7 @@
 
 OxidizeCommand:
     type: command
+    debug: false
     name: oxidize
     description: Makes all copper inside your inventory oxidize one level
     usage: /oxidize
@@ -53,6 +54,7 @@ OxidizeCommand:
 
 UnoxidizeCommand:
     type: command
+    debug: false
     name: unoxidize
     description: Makes all copper inside your inventory unoxidize one level
     usage: /unoxidize

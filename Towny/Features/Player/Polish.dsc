@@ -3,6 +3,7 @@
 
 PolishCommand:
     type: command
+    debug: false
     name: polish
     description: Turns all Andesite/Granite/Diorite Items into their polished versions
     usage: /polish
@@ -30,15 +31,16 @@ PolishCommand:
             - inventory adjust slot:<[AndesitePolish]> material:Polished_<player.inventory.slot[<[AndesitePolish]>].material.name>
     # Success messages
     - if <[Polished]> == 0:
-        - narrate "<server.flag[ServerName]> <&7>» <&c>You have no items to polish!"
+        - narrate "<server.flag[ServerName]> <&7>» <&c>You have no items to Polish!"
     - else:
-        - narrate "<server.flag[ServerName]> <&7>» <&a>Successfully polished <[Polished]> items!"
+        - narrate "<server.flag[ServerName]> <&7>» <&a>Successfully Polished <[Polished]> items!"
 
 # Unpolish Command
 # Written by FireML (23/09/2022)
 
 UnpolishCommand:
     type: command
+    debug: false
     name: unpolish
     description: Turns all Polished Andesite/Granite/Diorite Items into their unpolished versions
     usage: /unpolish
