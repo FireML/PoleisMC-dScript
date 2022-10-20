@@ -76,10 +76,12 @@ SpecializationAdd_Task:
     script:
     - if <player.flag[Specializations].size> == 3:
         - narrate "<&c>You have reached the maximum Specializations (3)"
+        - inventory close
         - stop
     # Check if the player is already specialized in this job
     - if <player.flag[Specializations].if_null[null].contains[<[job]>]>:
         - narrate "<&c>You are already specialized in this job"
+        - inventory close
         - stop
     # Add the job to the player's specializations
     - flag <player> Specializations:->:<[job]>
@@ -92,6 +94,7 @@ SpecializationRemove_Task:
     # Check if the player has the specialization, if they don't, tell them
     - if <player.flag[Specializations].if_null[null].contains[<[job]>].not>:
         - narrate "<&c>You are not specialized in this job"
+        - inventory close
         - stop
     # Remove the job from the player's specializations
     - flag <player> Specializations:<-:<[job]>
