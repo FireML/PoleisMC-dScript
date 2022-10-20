@@ -48,10 +48,10 @@ OxidizeCommand:
     - else:
         - narrate "<server.flag[ServerName]> <&7>» <&a>Successfully Oxidized <[Oxidized]> items!"
 
-# UnOxidize Command
+# Unoxidize Command
 # Written by FireML (18/10/2022)
 
-UnOxidizeCommand:
+UnoxidizeCommand:
     type: command
     name: unoxidize
     description: Makes all copper inside your inventory unoxidize one level
@@ -61,39 +61,39 @@ UnOxidizeCommand:
     # Add a ratelimit to prevent spam
     - ratelimit <player> 3s
     # Start the checked slot count at 0
-    - define UnOxidized 0
+    - define Unoxidized 0
     # Get all slots with Exposed Copper Blocks
     - foreach <player.inventory.find_all_items[Exposed_Copper]> as:ExposedCopper:
-        # UnOxidize it
+        # Unoxidize it
         - inventory adjust slot:<[ExposedCopper]> material:Copper_Block
-        - define UnOxidized:++
+        - define Unoxidized:++
     # Get all slots with Cut Exposed Copper Blocks
     - foreach <player.inventory.find_all_items[Exposed_Cut_Copper*]> as:ExposedCutCopper:
-        # UnOxidize it
+        # Unoxidize it
         - inventory adjust slot:<[ExposedCutCopper]> material:<player.inventory.slot[<[ExposedCutCopper]>].material.name.after[Exposed_]>
-        - define UnOxidized:++
+        - define Unoxidized:++
     # Get all slots with Weathered Copper Blocks
     - foreach <player.inventory.find_all_items[Weathered_Copper]> as:WeatheredCopper:
-        # UnOxidize it
+        # Unoxidize it
         - inventory adjust slot:<[WeatheredCopper]> material:Exposed_Copper
-        - define UnOxidized:++
+        - define Unoxidized:++
     # Get all slots with Cut Weathered Copper Blocks
     - foreach <player.inventory.find_all_items[Weathered_Cut_Copper*]> as:WeatheredCutCopper:
-        # UnOxidize it
+        # Unoxidize it
         - inventory adjust slot:<[WeatheredCutCopper]> material:Exposed_<player.inventory.slot[<[WeatheredCutCopper]>].material.name.after[Weathered_]>
-        - define UnOxidized:++
+        - define Unoxidized:++
     # Get all slots with Oxidized Copper Blocks
     - foreach <player.inventory.find_all_items[Oxidized_Copper]> as:OxidizedCopper:
-        # UnOxidize it
+        # Unoxidize it
         - inventory adjust slot:<[OxidizedCopper]> material:Weathered_Copper
-        - define UnOxidized:++
+        - define Unoxidized:++
     # Get all slots with Cut Oxidized Copper Blocks
     - foreach <player.inventory.find_all_items[Oxidized_Cut_Copper*]> as:OxidizedCutCopper:
-        # UnOxidize it
+        # Unoxidize it
         - inventory adjust slot:<[OxidizedCutCopper]> material:Weathered_<player.inventory.slot[<[OxidizedCutCopper]>].material.name.after[Oxidized_]>
-        - define UnOxidized:++
+        - define Unoxidized:++
     # Success messages
-    - if <[UnOxidized]> == 0:
-        - narrate "<server.flag[ServerName]> <&7>» <&c>You have no items to UnOxidize!"
+    - if <[Unoxidized]> == 0:
+        - narrate "<server.flag[ServerName]> <&7>» <&c>You have no items to Unoxidize!"
     - else:
-        - narrate "<server.flag[ServerName]> <&7>» <&a>Successfully UnOxidized <[UnOxidized]> items!"
+        - narrate "<server.flag[ServerName]> <&7>» <&a>Successfully Unoxidized <[Unoxidized]> items!"
