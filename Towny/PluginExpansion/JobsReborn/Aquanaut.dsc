@@ -79,4 +79,15 @@ AquanautJobAddon:
                     - define exp <script.data_key[data.bucket.tropical_fish.income]>
                     # Add values
                     - adjust <player.job[Aquanaut]> xp:<player.job[aquanaut].xp.if_null[0].add[<[exp]>]>
-                    - money give quantity:<[income]>
+                    - money give quantity:<[income]>                    - money give quantity:<[income]>
+AquanautAddonIncome:
+  type: procedure
+  definitions: income
+  script:
+  - determine true
+
+AquanautAddonExperience:
+  type: procedure
+  definitions: experience
+  script:
+  - determine true
