@@ -4,13 +4,13 @@ FarmerJobAddon:
       ## Config Start ##
       # Shear Config
       shear:
-        block:
-          beehive:
-            income: 1
-            experience: 1
-          bee_nest:
-            income: 1
-            experience: 1
+        #block:
+          #beehive:
+            #income: 1
+            #experience: 1
+          #bee_nest:
+            #income: 1
+            #experience: 1
         entity:
           snowman:
             income: 1
@@ -32,35 +32,34 @@ FarmerJobAddon:
         ## Config End ##
 
     events:
-
         ## Block Shear
-        on player right clicks block with:shears:
-        - ratelimit <player> 5t
-        - stop if:<player.current_jobs.parse[name].contains[Farmer].not>
-        # Check if the new item is a bucket of aquatic mob
-        - if <script.data_key[data.shear.block].contains[<context.location.material.name>]>:
+        #on player right clicks block with:shears:
+        #- ratelimit <player> 5t
+        #- stop if:<player.current_jobs.parse[name].contains[Farmer].not>
+        # Check if the block can pay
+        #- if <script.data_key[data.shear.block].contains[<context.location.material.name>]>:
             # Get the material name
-            - choose <context.location.material.name>:
+            #- choose <context.location.material.name>:
                 # If Beehive
-                - case beehive:
+                #- case beehive:
                     # Stop if you can't harvest the hive yet
-                    - stop if:<context.location.material.level.is[!=].than[<context.location.material.maximum_level>]>
+                    #- stop if:<context.location.material.level.is[!=].than[<context.location.material.maximum_level>]>
                     # Define Income and EXP for easy reference
-                    - define income <script.data_key[data.shear.block.beehive.income]>
-                    - define exp <script.data_key[data.shear.block.beehive.experience]>
+                    #- define income <script.data_key[data.shear.block.beehive.income]>
+                    #- define exp <script.data_key[data.shear.block.beehive.experience]>
                     # Add values
-                    - adjust <player.job[Farmer]> xp:<player.job[Farmer].xp.if_null[0].add[<[exp]>]>
-                    - money give quantity:<[income]>
+                    #- adjust <player.job[Farmer]> xp:<player.job[Farmer].xp.if_null[0].add[<[exp]>]>
+                    #- money give quantity:<[income]>
                 # If Bee Nest
-                - case bee_nest:
+                #- case bee_nest:
                     # Stop if you can't harvest the nest yet
-                    - stop if:<context.location.material.level.is[!=].than[<context.location.material.maximum_level>]>
+                    #- stop if:<context.location.material.level.is[!=].than[<context.location.material.maximum_level>]>
                     # Define Income and EXP for easy reference
-                    - define income <script.data_key[data.shear.block.bee_nest.income]>
-                    - define exp <script.data_key[data.shear.block.bee_nest.experience]>
+                    #- define income <script.data_key[data.shear.block.bee_nest.income]>
+                    #- define exp <script.data_key[data.shear.block.bee_nest.experience]>
                     # Add values
-                    - adjust <player.job[Farmer]> xp:<player.job[Farmer].xp.if_null[0].add[<[exp]>]>
-                    - money give quantity:<[income]>
+                    #- adjust <player.job[Farmer]> xp:<player.job[Farmer].xp.if_null[0].add[<[exp]>]>
+                    #- money give quantity:<[income]>
 
         ## Entity Shear
         on player shears entity:
