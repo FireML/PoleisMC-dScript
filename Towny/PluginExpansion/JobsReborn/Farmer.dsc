@@ -71,16 +71,16 @@ FarmerJobAddon:
                 # If Snowman
                 - case snowman:
                     # Define Income and EXP for easy reference
-                    - define income <script.data_key[data.shear.entity.snowman.income]>
-                    - define exp <script.data_key[data.shear.entity.snowman.experience]>
+                    - define income <proc[AquanautAddonIncome].context[<script.data_key[data.shear.entity.snowman.income]>|<player>]>
+                    - define exp <proc[AquanautAddonExperience].context[<script.data_key[data.shear.entity.snowman.experience]>|<player>]>
                     # Add values
                     - adjust <player.job[Farmer]> xp:<player.job[Farmer].xp.if_null[0].add[<[exp]>]>
                     - money give quantity:<[income]>
                 # If Mushroom Cow (Mooshroom)
                 - case mushroom_cow:
                     # Define Income and EXP for easy reference
-                    - define income <script.data_key[data.shear.entity.mushroom_cow.income]>
-                    - define exp <script.data_key[data.shear.entity.mushroom_cow.experience]>
+                    - define income <proc[AquanautAddonIncome].context[<script.data_key[data.shear.entity.mushroom_cow.income]>|<player>]>
+                    - define exp <proc[AquanautAddonExperience].context[<script.data_key[data.shear.entity.mushroom_cow.experience]>|<player>]>
                     # Add values
                     - adjust <player.job[Farmer]> xp:<player.job[Farmer].xp.if_null[0].add[<[exp]>]>
                     - money give quantity:<[income]>
@@ -122,7 +122,7 @@ FarmerAddonIncome:
   definitions: income|player
   script:
   - define afterformula <[income].add[<[income].mul[<player.job[Farmer].level.sub[1]>].mul[0.007]>]>
-  - define afterspecialization <[afterformula].mul[<[player].flag[Specializations].contains[Farmer].if_true[1.50].if_false[<[afterformula]>]>]>
+  - define afterspecialization <[afterformula].mul[<[player].flag[Specializations].if_null[null].contains[Farmer].if_true[1.50].if_false[<[afterformula]>]>]>
   - define afterjobboost <[afterspecialization].mul[<player.flag[IncomeBoost].if_null[1]>]>
   - determine <[afterjobboost]>
 
@@ -131,6 +131,6 @@ FarmerAddonExperience:
   definitions: experience|player
   script:
   - define afterformula <[experience]>
-  - define afterspecialization <[afterformula].mul[<[player].flag[Specializations].contains[Farmer].if_true[1.50].if_false[<[afterformula]>]>]>
+  - define afterspecialization <[afterformula].mul[<[player].flag[Specializations].if_null[null].contains[Farmer].if_true[1.50].if_false[<[afterformula]>]>]>
   - define afterjobboost <[afterspecialization].mul[<[player].flag[XPBoost].is[more].than[0].if_true[<player.flag[XPBoost]>].if_false[<[afterspecialization]>].if_null[<[afterspecialization]>]>]>
   - determine <[afterjobboost]>
