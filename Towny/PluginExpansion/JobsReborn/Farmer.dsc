@@ -64,7 +64,7 @@ FarmerJobAddon:
         ## Entity Shear
         on player shears entity:
         - stop if:<player.current_jobs.parse[name].contains[Farmer].not>
-        # Check if the new item is a bucket of aquatic mob
+        # Check if the entity can pay
         - if <script.data_key[data.shear.entity].contains[<context.entity.name>]>:
             # Get the material name
             - choose <context.entity.name>:
