@@ -12,9 +12,9 @@ FarmerJobAddon:
             #income: 1
             #experience: 1
         entity:
-          snowman:
-            income: 1
-            experience: 1
+          #snowman:
+            #income: 1
+            #experience: 1
           mushroom_cow:
             income: 1
             experience: 1
