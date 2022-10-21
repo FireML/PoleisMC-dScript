@@ -86,7 +86,7 @@ AquanautAddonIncome:
   definitions: income|player
   script:
   - define afterformula <[income].add[<[income].mul[<player.job[Aquanaut].level.sub[1]>].mul[0.007]>]>
-  - define afterspecialization <[afterformula].mul[<[player].flag[Specializations].contains[Aquanaut].if_true[1.50].if_false[<[afterformula]>]>]>
+  - define afterspecialization <[afterformula].mul[<[player].flag[Specializations].if_null[null].contains[Aquanaut].if_true[1.50].if_false[<[afterformula]>]>]>
   - define afterjobboost <[afterspecialization].mul[<player.flag[IncomeBoost].if_null[1]>]>
   - determine <[afterjobboost]>
 
@@ -95,6 +95,6 @@ AquanautAddonExperience:
   definitions: experience|player
   script:
   - define afterformula <[experience]>
-  - define afterspecialization <[afterformula].mul[<[player].flag[Specializations].contains[Aquanaut].if_true[1.50].if_false[<[afterformula]>]>]>
+  - define afterspecialization <[afterformula].mul[<[player].flag[Specializations].if_null[null].contains[Aquanaut].if_true[1.50].if_false[<[afterformula]>]>]>
   - define afterjobboost <[afterspecialization].mul[<[player].flag[XPBoost].is[more].than[0].if_true[<player.flag[XPBoost]>].if_false[<[afterspecialization]>].if_null[<[afterspecialization]>]>]>
   - determine <[afterjobboost]>
