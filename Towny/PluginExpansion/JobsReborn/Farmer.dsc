@@ -38,84 +38,46 @@ FarmerJobAddon:
         #- stop if:<player.current_jobs.parse[name].contains[Farmer].not>
         # Check if the block can pay
         #- if <script.data_key[data.shear.block].contains[<context.location.material.name>]>:
-            # Get the material name
-            #- choose <context.location.material.name>:
-                # If Beehive
-                #- case beehive:
-                    # Stop if you can't harvest the hive yet
-                    #- stop if:<context.location.material.level.is[!=].than[<context.location.material.maximum_level>]>
-                    # Define Income and EXP for easy reference
-                    #- define income <script.data_key[data.shear.block.beehive.income]>
-                    #- define exp <script.data_key[data.shear.block.beehive.experience]>
-                    # Add values
-                    #- adjust <player.job[Farmer]> xp:<player.job[Farmer].xp.if_null[0].add[<[exp]>]>
-                    #- money give quantity:<[income]>
-                # If Bee Nest
-                #- case bee_nest:
-                    # Stop if you can't harvest the nest yet
-                    #- stop if:<context.location.material.level.is[!=].than[<context.location.material.maximum_level>]>
-                    # Define Income and EXP for easy reference
-                    #- define income <script.data_key[data.shear.block.bee_nest.income]>
-                    #- define exp <script.data_key[data.shear.block.bee_nest.experience]>
-                    # Add values
-                    #- adjust <player.job[Farmer]> xp:<player.job[Farmer].xp.if_null[0].add[<[exp]>]>
-                    #- money give quantity:<[income]>
+            # Stop if you can't harvest the hive yet
+            #- if <context.location.material.level.exists>:
+                #- stop if:<context.location.material.level.is[!=].than[<context.location.material.maximum_level>]>
+                # Define Income and EXP for easy reference
+                #- define income <script.data_key[data.shear.block.<context.location.material.name>.income]>
+                #- define exp <script.data_key[data.shear.block.<context.location.material.name>.experience]>
+                # Add values
+                #- adjust <player.job[Farmer]> xp:<player.job[Farmer].xp.if_null[0].add[<[exp]>]>
+                #- money give quantity:<[income]>
+            #- else:
+                # Define Income and EXP for easy reference
+                #- define income <script.data_key[data.shear.block.<context.location.material.name>.income]>
+                #- define exp <script.data_key[data.shear.block.<context.location.material.name>.experience]>
+                # Add values
+                #- adjust <player.job[Farmer]> xp:<player.job[Farmer].xp.if_null[0].add[<[exp]>]>
+                #- money give quantity:<[income]>
 
         ## Entity Shear
         on player shears entity:
         - stop if:<player.current_jobs.parse[name].contains[Farmer].not>
         # Check if the entity can pay
         - if <script.data_key[data.shear.entity].contains[<context.entity.name>]>:
-            # Get the material name
-            - choose <context.entity.name>:
-                # If Snowman
-                - case snowman:
-                    # Define Income and EXP for easy reference
-                    - define income <proc[AquanautAddonIncome].context[<script.data_key[data.shear.entity.snowman.income]>|<player>]>
-                    - define exp <proc[AquanautAddonExperience].context[<script.data_key[data.shear.entity.snowman.experience]>|<player>]>
-                    # Add values
-                    - adjust <player.job[Farmer]> xp:<player.job[Farmer].xp.if_null[0].add[<[exp]>]>
-                    - money give quantity:<[income]>
-                # If Mushroom Cow (Mooshroom)
-                - case mushroom_cow:
-                    # Define Income and EXP for easy reference
-                    - define income <proc[AquanautAddonIncome].context[<script.data_key[data.shear.entity.mushroom_cow.income]>|<player>]>
-                    - define exp <proc[AquanautAddonExperience].context[<script.data_key[data.shear.entity.mushroom_cow.experience]>|<player>]>
-                    # Add values
-                    - adjust <player.job[Farmer]> xp:<player.job[Farmer].xp.if_null[0].add[<[exp]>]>
-                    - money give quantity:<[income]>
+            # Define Income and EXP for easy reference
+            - define income <proc[FarmerAddonIncome].context[<script.data_key[data.shear.entity.<context.entity.name.to_lowercase>.income]>|<player>]>
+            - define exp <proc[FarmerAddonExperience].context[<script.data_key[data.shear.entity.<context.entity.name.to_lowercase>.experience]>|<player>]>
+            # Add values
+            - adjust <player.job[Farmer]> xp:<player.job[Farmer].xp.if_null[0].add[<[exp]>]>
+            - money give quantity:<[income]>
 
         ## Till Land
         on player right clicks block with:*_hoe:
         - stop if:<player.current_jobs.parse[name].contains[Farmer].not>
         # Check if the new item is a bucket of aquatic mob
         - if <script.data_key[data.till].contains[<context.location.material.name>]>:
-            # Get the material name
-            - choose <context.location.material.name>:
-                # If Grass Block
-                - case grass_block:
-                    # Define Income and EXP for easy reference
-                    - define income <proc[FarmerAddonIncome].context[<script.data_key[data.till.grass_block.income]>|<player>]>
-                    - define exp <proc[AquanautAddonExperience].context[<script.data_key[data.till.grass_block.experience]>|<player>]>
-                    # Add values
-                    - adjust <player.job[Farmer]> xp:<player.job[Farmer].xp.if_null[0].add[<[exp]>]>
-                    - money give quantity:<[income]>
-                # If Dirt
-                - case dirt:
-                    # Define Income and EXP for easy reference
-                    - define income <proc[FarmerAddonIncome].context[<script.data_key[data.till.dirt.income]>|<player>]>
-                    - define exp <proc[AquanautAddonExperience].context[<script.data_key[data.till.dirt.experience]>|<player>]>
-                    # Add values
-                    - adjust <player.job[Farmer]> xp:<player.job[Farmer].xp.if_null[0].add[<[exp]>]>
-                    - money give quantity:<[income]>
-                # If Dirt Path
-                - case dirt_path:
-                    # Define Income and EXP for easy reference
-                    - define income <proc[FarmerAddonIncome].context[<script.data_key[data.till.dirt_path.income]>|<player>]>
-                    - define exp <proc[AquanautAddonExperience].context[<script.data_key[data.till.dirt_path.experience]>|<player>]>
-                    # Add values
-                    - adjust <player.job[Farmer]> xp:<player.job[Farmer].xp.if_null[0].add[<[exp]>]>
-                    - money give quantity:<[income]>
+            # Define Income and EXP for easy reference
+            - define income <proc[FarmerAddonIncome].context[<script.data_key[data.till.<context.location.material.name>.income]>|<player>]>
+            - define exp <proc[FarmerAddonExperience].context[<script.data_key[data.till.<context.location.material.name>.experience]>|<player>]>
+            # Add values
+            - adjust <player.job[Farmer]> xp:<player.job[Farmer].xp.if_null[0].add[<[exp]>]>
+            - money give quantity:<[income]>
 
 FarmerAddonIncome:
   type: procedure

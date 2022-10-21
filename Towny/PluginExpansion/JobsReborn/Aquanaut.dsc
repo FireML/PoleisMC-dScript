@@ -29,57 +29,18 @@ AquanautJobAddon:
         - stop if:<player.current_jobs.parse[name].contains[Aquanaut].not>
         # Check if the new item is a bucket of aquatic mob
         - if <script.data_key[data.bucket].contains[<context.entity.name>]>:
+            # Define the entity name for later use
+            - define entity <context.entity.name>
             # Get the material name
             - wait 5t
-            - choose <player.item_in_hand.material.name>:
-                # If Axolotl Bucket
-                - case axolotl_bucket:
-                    # Define Income and EXP for easy reference
-                    - define income <proc[AquanautAddonIncome].context[<script.data_key[data.bucket.axolotl.income]>|<player>]>
-                    - define exp <proc[AquanautAddonExperience].context[<script.data_key[data.bucket.axolotl.experience]>|<player>]>
-                    # Add values
-                    - adjust <player.job[Aquanaut]> xp:<player.job[aquanaut].xp.if_null[0].add[<[exp]>]>
-                    - money give quantity:<[income]>
-                # If Tadpole Bucket
-                - case tadpole_bucket:
-                    # Define Income and EXP for easy reference
-                    - define income <proc[AquanautAddonIncome].context[<script.data_key[data.bucket.tadpole.income]>|<player>]>
-                    - define exp <proc[AquanautAddonExperience].context[<script.data_key[data.bucket.tadpole.experience]>|<player>]>
-                    # Add values
-                    - adjust <player.job[Aquanaut]> xp:<player.job[aquanaut].xp.if_null[0].add[<[exp]>]>
-                    - money give quantity:<[income]>
-                # If Cod Bucket
-                - case cod_bucket:
-                    # Define Income and EXP for easy reference
-                    - define income <proc[AquanautAddonIncome].context[<script.data_key[data.bucket.cod.income]>|<player>]>
-                    - define exp <proc[AquanautAddonExperience].context[<script.data_key[data.bucket.cod.experience]>|<player>]>
-                    # Add values
-                    - adjust <player.job[Aquanaut]> xp:<player.job[aquanaut].xp.if_null[0].add[<[exp]>]>
-                    - money give quantity:<[income]>
-                # If Salmon Bucket
-                - case salmon_bucket:
-                    # Define Income and EXP for easy reference
-                    - define income <proc[AquanautAddonIncome].context[<script.data_key[data.bucket.salmon.income]>|<player>]>
-                    - define exp <proc[AquanautAddonExperience].context[<script.data_key[data.bucket.salmon.experience]>|<player>]>
-                    # Add values
-                    - adjust <player.job[Aquanaut]> xp:<player.job[aquanaut].xp.if_null[0].add[<[exp]>]>
-                    - money give quantity:<[income]>
-                # If Pufferfish Bucket
-                - case pufferfish_bucket:
-                    # Define Income and EXP for easy reference
-                    - define income <proc[AquanautAddonIncome].context[<script.data_key[data.bucket.pufferfish.income]>|<player>]>
-                    - define exp <proc[AquanautAddonExperience].context[<script.data_key[data.bucket.pufferfish.experience]>|<player>]>
-                    # Add values
-                    - adjust <player.job[Aquanaut]> xp:<player.job[aquanaut].xp.if_null[0].add[<[exp]>]>
-                    - money give quantity:<[income]>
-                # If Tropical Fish Bucket
-                - case tropical_fish_bucket:
-                    # Define Income and EXP for easy reference
-                    - define income <proc[AquanautAddonIncome].context[<script.data_key[data.bucket.tropical_fish.income]>|<player>]>
-                    - define exp <proc[AquanautAddonExperience].context[<script.data_key[data.bucket.tropical_fish.experience]>|<player>]>
-                    # Add values
-                    - adjust <player.job[Aquanaut]> xp:<player.job[aquanaut].xp.if_null[0].add[<[exp]>]>
-                    - money give quantity:<[income]>
+            # Stop if the item isn't a mob bucket
+            - stop if:<player.item_in_hand.material.name.contains[<script.data_key[data.bucket]>].not>
+            # Define Income and EXP for easy reference
+            - define income <proc[AquanautAddonIncome].context[<script.data_key[data.bucket.<[entity]>.income]>|<player>]>
+            - define exp <proc[AquanautAddonExperience].context[<script.data_key[data.bucket.<[entity]>.experience]>|<player>]>
+            # Add values
+            - adjust <player.job[Aquanaut]> xp:<player.job[aquanaut].xp.if_null[0].add[<[exp]>]>
+            - money give quantity:<[income]>
 
 AquanautAddonIncome:
   type: procedure
