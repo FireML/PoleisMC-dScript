@@ -96,24 +96,42 @@ FarmerJobAddon:
                 # If Grass Block
                 - case grass_block:
                     # Define Income and EXP for easy reference
-                    - define income <script.data_key[data.till.grass_block.income]>
-                    - define exp <script.data_key[data.till.grass_block.experience]>
+                    - define income <proc[FarmerAddonIncome].context[<script.data_key[data.till.grass_block.income]>|<player>]>
+                    - define exp <proc[AquanautAddonExperience].context[<script.data_key[data.till.grass_block.experience]>|<player>]>
                     # Add values
                     - adjust <player.job[Farmer]> xp:<player.job[Farmer].xp.if_null[0].add[<[exp]>]>
                     - money give quantity:<[income]>
                 # If Dirt
                 - case dirt:
                     # Define Income and EXP for easy reference
-                    - define income <script.data_key[data.till.dirt.income]>
-                    - define exp <script.data_key[data.till.dirt.experience]>
+                    - define income <proc[FarmerAddonIncome].context[<script.data_key[data.till.dirt.income]>|<player>]>
+                    - define exp <proc[AquanautAddonExperience].context[<script.data_key[data.till.dirt.experience]>|<player>]>
                     # Add values
                     - adjust <player.job[Farmer]> xp:<player.job[Farmer].xp.if_null[0].add[<[exp]>]>
                     - money give quantity:<[income]>
                 # If Dirt Path
                 - case dirt_path:
                     # Define Income and EXP for easy reference
-                    - define income <script.data_key[data.till.dirt_path.income]>
-                    - define exp <script.data_key[data.till.dirt_path.experience]>
+                    - define income <proc[FarmerAddonIncome].context[<script.data_key[data.till.dirt_path.income]>|<player>]>
+                    - define exp <proc[AquanautAddonExperience].context[<script.data_key[data.till.dirt_path.experience]>|<player>]>
                     # Add values
                     - adjust <player.job[Farmer]> xp:<player.job[Farmer].xp.if_null[0].add[<[exp]>]>
                     - money give quantity:<[income]>
+
+FarmerAddonIncome:
+  type: procedure
+  definitions: income|player
+  script:
+  - define afterformula <[income].add[<[income].mul[<player.job[Farmer].level.sub[1]>].mul[0.007]>]>
+  - define afterspecialization <[afterformula].mul[<[player].flag[Specializations].contains[Farmer].if_true[1.50].if_false[<[afterformula]>]>]>
+  - define afterjobboost <[afterspecialization].mul[<player.flag[IncomeBoost].if_null[1]>]>
+  - determine <[afterjobboost]>
+
+FarmerAddonExperience:
+  type: procedure
+  definitions: experience|player
+  script:
+  - define afterformula <[experience]>
+  - define afterspecialization <[afterformula].mul[<[player].flag[Specializations].contains[Farmer].if_true[1.50].if_false[<[afterformula]>]>]>
+  - define afterjobboost <[afterspecialization].mul[<[player].flag[XPBoost].is[more].than[0].if_true[<player.flag[XPBoost]>].if_false[<[afterspecialization]>].if_null[<[afterspecialization]>]>]>
+  - determine <[afterjobboost]>
