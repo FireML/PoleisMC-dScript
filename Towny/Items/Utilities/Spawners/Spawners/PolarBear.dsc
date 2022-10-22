@@ -130,7 +130,7 @@ PT_Spawner_PolarBear:
       - PT_SpawnerShard_1|PT_SpawnerShard_1|PT_SpawnerShard_1
       - PT_SpawnerShard_1|PT_SpawnerCore_PolarBear|PT_SpawnerShard_1
       - PT_SpawnerShard_1|PT_SpawnerShard_1|PT_SpawnerShard_1
-PT_Spawner_PolarBePT_Register:
+PT_Spawner_PolarBear_Register:
   type: world
   debug: false
   events:
