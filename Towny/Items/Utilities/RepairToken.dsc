@@ -14,6 +14,11 @@ RepairToken:
         skull_skin: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTY5ZDY4MTAxZGY2MjkzM2IyM2QxYzgyMzQwYTc2MGVhNzdmMjBhZGExNGFmZjdiODBiNDdhNTdlYzI5MGMzOCJ9fX0=
     enchantments:
     - Unbreaking:10
+    flags:
+      JobType: Blacksmith
+      LevelUnlocked: 30
+      PreventPlace: true
+      PreventEquip: true
     recipes:
         1:
             type: shaped
