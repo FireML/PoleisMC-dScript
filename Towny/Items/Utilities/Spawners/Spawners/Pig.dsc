@@ -104,19 +104,19 @@ PT_Spawner_Pig:
         Cost:
           1:
           - PT_SpawnerShard_4[quantity=1]
-          - PT_SpawnerCore_Pig2
+          - PT_SpawnerCore_Pig
           - porkchop[quantity=64]
           2:
           - PT_SpawnerShard_4[quantity=1]
-          - PT_SpawnerCore_Pig2
+          - PT_SpawnerCore_Pig
           - porkchop[quantity=128]
           3:
           - PT_SpawnerShard_4[quantity=2]
-          - PT_SpawnerCore_Pig2
+          - PT_SpawnerCore_Pig
           - porkchop[quantity=256]
           4:
           - PT_SpawnerShard_4[quantity=2]
-          - PT_SpawnerCore_Pig2
+          - PT_SpawnerCore_Pig
           - porkchop[quantity=512]
   display name: <&e>Pig <&a>Spawner
   lore:
