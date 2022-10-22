@@ -23,3 +23,6 @@ ItemFlag_Handler:
     ## Prevent players breaking blocks with items that shouldn't be usable
     on player breaks block with:item_flagged:PreventUse:
     - determine cancelled
+    ## Prevent players equipping items that shouldn't be equipped
+    on player equips item_flagged:PreventEquip:
+    - determine cancelled
