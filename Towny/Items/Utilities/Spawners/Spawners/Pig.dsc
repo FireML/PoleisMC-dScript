@@ -128,7 +128,7 @@ PT_Spawner_Pig:
       type: shaped
       input:
       - PT_SpawnerShard_1|PT_SpawnerShard_1|PT_SpawnerShard_1
-      - PT_SpawnerShard_1|PT_SpawnerCore_Pig2|PT_SpawnerShard_1
+      - PT_SpawnerShard_1|PT_SpawnerCore_Pig|PT_SpawnerShard_1
       - PT_SpawnerShard_1|PT_SpawnerShard_1|PT_SpawnerShard_1
 PT_Spawner_Pig_Register:
   type: world
