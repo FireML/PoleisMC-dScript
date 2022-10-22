@@ -122,7 +122,7 @@ PT_Spawner_PolarBear:
   lore:
   - <&f>Mob Type: <&6>Polar Bear
   mechanisms:
-    spawner_type: POLPT_BEAR
+    spawner_type: POLAR_BEAR
   recipes:
     1:
       type: shaped
@@ -135,5 +135,4 @@ PT_Spawner_PolarBePT_Register:
   debug: false
   events:
     on custom event id:PT_register_spawner_modules:
-      - run PT_Spawners_registerSpawner def:POLPT_BEAR|PT_Spawner_PolarBear
-      - run PT_Spawners_registerSpawner def:POLARBEAR|PT_Spawner_PolarBear
+      - run PT_Spawners_registerSpawner def:POLAR_BEAR|PT_Spawner_PolarBear
