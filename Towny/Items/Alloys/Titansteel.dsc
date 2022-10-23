@@ -1,7 +1,7 @@
 Titansteel_Ingot:
     type: item
     material: iron_ingot
-    display name: Stick
+    display name: Titansteel Ingot
     mechanisms:
       custom_model_data: 1
     recipes:
