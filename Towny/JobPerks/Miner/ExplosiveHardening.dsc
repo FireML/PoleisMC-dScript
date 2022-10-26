@@ -13,7 +13,7 @@ ExplosiveHardeningCommand:
         - flag player explosivehardening:!
         - narrate "<&e>Miner <&7>» <&f>Disabled Explosive Hardening"
 
-ExplosiveHardening:
+ExplosiveHardeningHandler:
     type: world
     events:
         on player flagged:explosivehardening damaged by block_explosion:

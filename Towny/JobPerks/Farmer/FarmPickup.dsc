@@ -1,4 +1,4 @@
-farmpickup_command:
+FarmPickupCommand:
     type: command
     name: farmpickup
     description: Picks up crops for you.
@@ -13,7 +13,7 @@ farmpickup_command:
         - flag player farmpickup:!
         - narrate "<&a>Farmer <&7>» <&f>Disabled Farm Pickup"
 
-seeds_command:
+SeedsCommand:
     type: command
     name: seeds
     description: Toggles seeds for Farm Pickup.
@@ -28,7 +28,7 @@ seeds_command:
         - flag player giveseeds:!
         - narrate "<&a>Farmer <&7>» <&f>Disabled Seeds in Farm Pickup"
 
-farmpickup_function:
+FarmPickupHandler:
     type: world
     events:
         on potatoes drops item from breaking flagged:farmpickup:

@@ -1,4 +1,4 @@
-hellwalker_command:
+HellwalkerCommand:
     type: command
     name: hellwalker
     description: Makes you immune to Fire and Magma damage.
@@ -13,7 +13,7 @@ hellwalker_command:
         - flag player hellwalker:!
         - narrate "<&c>Hellwalker <&7>» <&f>Disabled Hellwalker"
 
-hellwalker_function:
+HellwalkerHandler:
     type: world
     events:
         on player flagged:hellwalker damaged by fire:
