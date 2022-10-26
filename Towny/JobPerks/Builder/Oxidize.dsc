@@ -45,9 +45,9 @@ OxidizeCommand:
         - define Oxidized:++
     # Success messages
     - if <[Oxidized]> == 0:
-        - narrate "<server.flag[ServerName]> <&7>» <&c>You have no items to Oxidize!"
+        - narrate "<&a>Builder <&7>» <&c>You have no items to Oxidize!"
     - else:
-        - narrate "<server.flag[ServerName]> <&7>» <&a>Successfully Oxidized <[Oxidized]> items!"
+        - narrate "<&a>Builder <&7>» <&a>Successfully Oxidized <[Oxidized]> items!"
 
 # Unoxidize Command
 # Written by FireML (18/10/2022)
@@ -96,6 +96,6 @@ UnoxidizeCommand:
         - define Unoxidized:++
     # Success messages
     - if <[Unoxidized]> == 0:
-        - narrate "<server.flag[ServerName]> <&7>» <&c>You have no items to Unoxidize!"
+        - narrate "<&a>Builder <&7>» <&c>You have no items to Unoxidize!"
     - else:
-        - narrate "<server.flag[ServerName]> <&7>» <&a>Successfully Unoxidized <[Unoxidized]> items!"
+        - narrate "<&a>Builder <&7>» <&a>Successfully Unoxidized <[Unoxidized]> items!"

@@ -31,9 +31,9 @@ PolishCommand:
             - inventory adjust slot:<[AndesitePolish]> material:Polished_<player.inventory.slot[<[AndesitePolish]>].material.name>
     # Success messages
     - if <[Polished]> == 0:
-        - narrate "<server.flag[ServerName]> <&7>» <&c>You have no items to Polish!"
+        - narrate "<&a>Builder <&7>» <&c>You have no items to Polish!"
     - else:
-        - narrate "<server.flag[ServerName]> <&7>» <&a>Successfully Polished <[Polished]> items!"
+        - narrate "<&a>Builder <&7>» <&a>Successfully Polished <[Polished]> items!"
 
 # Unpolish Command
 # Written by FireML (23/09/2022)
@@ -68,6 +68,6 @@ UnpolishCommand:
             - inventory adjust slot:<[AndesiteUnpolish]> material:<player.inventory.slot[<[AndesiteUnpolish]>].material.name.after[polished_]>
     # Success messages
     - if <[Unpolished]> == 0:
-        - narrate "<server.flag[ServerName]> <&7>» <&c>You have no items to Unpolish!"
+        - narrate "<&a>Builder <&7>» <&c>You have no items to Unpolish!"
     - else:
-        - narrate "<server.flag[ServerName]> <&7>» <&a>Successfully Unpolished <[Unpolished]> items!"
+        - narrate "<&a>Builder <&7>» <&a>Successfully Unpolished <[Unpolished]> items!"
