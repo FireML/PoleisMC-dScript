@@ -1,4 +1,4 @@
-InventoryFilterCMD:
+InventoryFilterCommand:
     type: command
     debug: false
     name: inventoryfilter
@@ -9,7 +9,7 @@ InventoryFilterCMD:
     tab completions:
       1: add|remove|toggle
       2: <context.args.get[1].equals[add].if_true[<server.material_types.parse[name]>].if_false[<context.args.get[1].equals[remove].if_true[<player.flag[InventoryFilter].if_null[<empty>]>].if_false[<empty>]>]>
-    permission: poleis.user.inventoryfilter
+    permission: poleis.jobperk.inventoryfilter
     script:
     - if <context.args.size> == 0:
         - if <player.has_flag[InventoryFilterEnabled]>:
