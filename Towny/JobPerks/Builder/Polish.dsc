@@ -7,7 +7,7 @@ PolishCommand:
     name: polish
     description: Turns all Andesite/Granite/Diorite Items into their polished versions
     usage: /polish
-    permission: poleis.user.polish
+    permission: poleis.jobperk.polish
     script:
     # Add a ratelimit to prevent spam
     - ratelimit <player> 3s
@@ -44,7 +44,7 @@ UnpolishCommand:
     name: unpolish
     description: Turns all Polished Andesite/Granite/Diorite Items into their unpolished versions
     usage: /unpolish
-    permission: poleis.user.unpolish
+    permission: poleis.jobperk.unpolish
     script:
     # Add a ratelimit to prevent spam
     - ratelimit <player> 3s

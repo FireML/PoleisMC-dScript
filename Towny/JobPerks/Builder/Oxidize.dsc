@@ -7,7 +7,7 @@ OxidizeCommand:
     name: oxidize
     description: Makes all copper inside your inventory oxidize one level
     usage: /oxidize
-    permission: poleis.user.oxidize
+    permission: poleis.jobperk.oxidize
     script:
     # Add a ratelimit to prevent spam
     - ratelimit <player> 3s
@@ -58,7 +58,7 @@ UnoxidizeCommand:
     name: unoxidize
     description: Makes all copper inside your inventory unoxidize one level
     usage: /unoxidize
-    permission: poleis.user.unoxidize
+    permission: poleis.jobperk.unoxidize
     script:
     # Add a ratelimit to prevent spam
     - ratelimit <player> 3s
