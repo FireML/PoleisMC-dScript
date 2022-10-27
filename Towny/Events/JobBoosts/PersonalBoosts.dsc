@@ -1,9 +1,9 @@
-PersonalXPBoost:
+PersonalEXPBoost:
     type: item
     material: paper
-    display name: <&b>Personal XP Boost
+    display name: <&b>Personal EXP Boost
     lore:
-    - <&e>A <&b>25<&pc> <&e>Personal XP Boost for <&b>15 Minutes
+    - <&e>A <&b>25<&pc> <&e>Personal EXP Boost for <&b>15 Minutes
     flags:
       boost: 25
       expiry: 15m

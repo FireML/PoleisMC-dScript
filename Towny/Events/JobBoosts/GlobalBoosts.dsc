@@ -1,9 +1,9 @@
-GlobalXPBoost:
+GlobalEXPBoost:
     type: item
     material: paper
-    display name: <&b>Global XP Boost
+    display name: <&b>Global EXP Boost
     lore:
-    - <&e>A <&b>25<&pc> <&e>Global XP Boost for <&b>30 Minutes
+    - <&e>A <&b>25<&pc> <&e>Global EXP Boost for <&b>30 Minutes
     flags:
       boost: 25
       expiry: 30m
