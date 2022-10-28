@@ -42,10 +42,10 @@ MoneyNoteItem:
     enchantments:
     - unbreaking:10
     lore:
-    - <&d>Value<&co> <&5>$<player.flag[MoneyNote]>
+    - <&d>Value<&co> <&5>$<player.flag[MoneyNote].if_null[0]>
     flags:
-      MoneyContained: <player.flag[MoneyNote]>
-      dUUID: <player.flag[MoneyNote_dUUID]>
+      MoneyContained: <player.flag[MoneyNote].if_null[0]>
+      dUUID: <player.flag[MoneyNote_dUUID].if_null[<empty>]>
 
 MoneyNoteEvents:
     type: world

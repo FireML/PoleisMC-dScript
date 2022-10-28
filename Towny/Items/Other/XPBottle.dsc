@@ -36,9 +36,9 @@ XPBottleItem:
     material: experience_bottle
     display name: <&a><&l>Experience Bottle <&7>(Throw)
     lore:
-    - <&d>Value<&co> <&5><player.flag[XPBottle]> XP
+    - <&d>Value<&co> <&5><player.flag[XPBottle].if_null[0]> XP
     flags:
-      XP: <player.flag[XPBottle]>
+      XP: <player.flag[XPBottle].if_null[0]>
     mechanisms:
       custom_model_data: 1
 

@@ -30,6 +30,7 @@ CopperBackpack:
     flags:
       backpacktype: copper
       id: <util.random.duuid>
+      contents: <player.flag[backpackcontents].if_null[<list[<empty>]>]>
 
 IronBackpack:
     type: item
@@ -43,6 +44,7 @@ IronBackpack:
     flags:
       backpacktype: iron
       id: <util.random.duuid>
+      contents: <player.flag[backpackcontents].if_null[<list[<empty>]>]>
 
 GoldBackpack:
     type: item
@@ -56,6 +58,7 @@ GoldBackpack:
     flags:
       backpacktype: iron
       id: <util.random.duuid>
+      contents: <player.flag[backpackcontents].if_null[<list[<empty>]>]>
 
 DiamondBackpack:
     type: item
@@ -69,6 +72,7 @@ DiamondBackpack:
     flags:
       backpacktype: diamond
       id: <util.random.duuid>
+      contents: <player.flag[backpackcontents].if_null[<list[<empty>]>]>
 
 NetheriteBackpack:
     type: item
@@ -82,6 +86,7 @@ NetheriteBackpack:
     flags:
       backpacktype: netherite
       id: <util.random.duuid>
+      contents: <player.flag[backpackcontents].if_null[<list[<empty>]>]>
 
 BackpackHandler:
   type: world
@@ -146,15 +151,6 @@ BackpackHandler:
     ## Upgrade Events
     # Wooden -> Copper
     on player clicks WoodenBackpack in inventory with:Copper_Block:
-    - determine passively cancelled
-    - flag <player> backpackcontents:<context.item.flag[contents].if_null[0]>
-    - take slot:<context.slot>
-    - take cursoritem
-    - give copperbackpack
-    - playsound sound:BLOCK_ANVIL_PLACE <player>
-    - flag <player> backpackcontents:!
-    # LootBag -> Copper
-    on player clicks LootBag in inventory with:Copper_Block:
     - determine passively cancelled
     - flag <player> backpackcontents:<context.item.flag[contents].if_null[0]>
     - take slot:<context.slot>
