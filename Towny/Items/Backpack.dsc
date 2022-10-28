@@ -12,11 +12,10 @@ WoodenBackpack:
     recipes:
        1:
             type: shaped
-            recipe_id: woodenbackpack
             input:
-            - string|*_log|string
-            - *_log|chest|*_log
-            - leather|*_log|leather
+            - string|*log|string
+            - *log|chest|*log
+            - leather|*log|leather
 
 CopperBackpack:
     type: item
