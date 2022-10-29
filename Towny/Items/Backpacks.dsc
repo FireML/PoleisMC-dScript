@@ -29,7 +29,7 @@ CopperBackpack:
     flags:
       backpacktype: copper
       id: <util.random.duuid>
-      contents: <player.flag[backpackcontents].if_null[<list[<empty>]>]>
+      contents: <player.flag[backpackcontents].if_null[<list[]>]>
 
 IronBackpack:
     type: item
@@ -43,7 +43,7 @@ IronBackpack:
     flags:
       backpacktype: iron
       id: <util.random.duuid>
-      contents: <player.flag[backpackcontents].if_null[<list[<empty>]>]>
+      contents: <player.flag[backpackcontents].if_null[<list[]>]>
 
 GoldBackpack:
     type: item
@@ -57,7 +57,7 @@ GoldBackpack:
     flags:
       backpacktype: iron
       id: <util.random.duuid>
-      contents: <player.flag[backpackcontents].if_null[<list[<empty>]>]>
+      contents: <player.flag[backpackcontents].if_null[<list[]>]>
 
 DiamondBackpack:
     type: item
@@ -71,7 +71,7 @@ DiamondBackpack:
     flags:
       backpacktype: diamond
       id: <util.random.duuid>
-      contents: <player.flag[backpackcontents].if_null[<list[<empty>]>]>
+      contents: <player.flag[backpackcontents].if_null[<list[]>]>
 
 NetheriteBackpack:
     type: item
@@ -85,7 +85,7 @@ NetheriteBackpack:
     flags:
       backpacktype: netherite
       id: <util.random.duuid>
-      contents: <player.flag[backpackcontents].if_null[<list[<empty>]>]>
+      contents: <player.flag[backpackcontents].if_null[<list[]>]>
 
 BackpackHandler:
   type: world
@@ -155,7 +155,7 @@ BackpackHandler:
     # Wooden -> Copper
     on player clicks WoodenBackpack in inventory with:Copper_Block:
     - determine passively cancelled
-    - flag <player> backpackcontents:<context.item.flag[contents].if_null[0]>
+    - flag <player> backpackcontents:<context.item.flag[contents].if_null[<list[]>]>
     - take slot:<context.slot>
     - take cursoritem
     - give copperbackpack
@@ -164,7 +164,7 @@ BackpackHandler:
     # Copper -> Iron
     on player clicks CopperBackpack in inventory with:Iron_Block:
     - determine passively cancelled
-    - flag <player> backpackcontents:<context.item.flag[contents].if_null[0]>
+    - flag <player> backpackcontents:<context.item.flag[contents].if_null[<list[]>]>
     - take slot:<context.slot>
     - take cursoritem
     - give ironbackpack
@@ -173,7 +173,7 @@ BackpackHandler:
     # Iron -> Gold
     on player clicks IronBackpack in inventory with:Gold_Block:
     - determine passively cancelled
-    - flag <player> backpackcontents:<context.item.flag[contents].if_null[0]>
+    - flag <player> backpackcontents:<context.item.flag[contents].if_null[<list[]>]>
     - take slot:<context.slot>
     - take cursoritem
     - give goldbackpack
@@ -182,7 +182,7 @@ BackpackHandler:
     # Gold -> Diamond
     on player clicks GoldBackpack in inventory with:Diamond_Block:
     - determine passively cancelled
-    - flag <player> backpackcontents:<context.item.flag[contents].if_null[0]>
+    - flag <player> backpackcontents:<context.item.flag[contents].if_null[<list[]>]>
     - take slot:<context.slot>
     - take cursoritem
     - give diamondbackpack
@@ -191,7 +191,7 @@ BackpackHandler:
     # Diamond -> Netherite
     on player clicks DiamondBackpack in inventory with:Netherite_Block:
     - determine passively cancelled
-    - flag <player> backpackcontents:<context.item.flag[contents].if_null[0]>
+    - flag <player> backpackcontents:<context.item.flag[contents].if_null[<list[]>]>
     - take slot:<context.slot>
     - take cursoritem
     - give netheritebackpack
@@ -265,7 +265,7 @@ GetContents:
   type: procedure
   debug: false
   script:
-  - determine <player.flag[backpackcontents].if_null[0]>
+  - determine <player.flag[backpackcontents].if_null[<list[]>]>
 
 # Wood Tier: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODM1MWU1MDU5ODk4MzhlMjcyODdlN2FmYmM3Zjk3ZTc5NmNhYjVmMzU5OGE3NjE2MGMxMzFjOTQwZDBjNSJ9fX0=
 # Copper Tier: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTM3YTM1NTIyZjY3YjJhZjkyMzQ1NTkyODQ2YjcwMmI5YWZiOWQ3YzhkYmFkNWVhMTUwNjczYzllNDRkZTMifX19
