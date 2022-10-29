@@ -1,3 +1,53 @@
+BackpackCommand:
+  type: command
+  name: backpack
+  description: Gives you a backpack
+  usage: /backpack [type] <&lt>player<&gt>
+  tab completions:
+    1: wooden|copper|iron|gold|diamond|netherite
+    2: <server.online_players.filter[has_flag[Vanished].not].parse[name]>
+  permission: poleis.admin.backpack
+  script:
+  - if <context.args.size> == 0:
+      - narrate "<&c>Usage<&co> <&e>/backpack [type] <&lt>player<&gt>"
+      - stop
+  - define type <context.args.get[1].if_null[null]>
+  - if <[type]> == null || <list[wooden|copper|iron|gold|diamond|netherite].contains[<[type]>].not>:
+      - narrate "<&c>Please specify a type"
+      - stop
+  - define target <server.match_player[<context.args.get[2].if_null[<player.name>]>]>
+  - choose <[type]>:
+      - case wooden:
+          - give to:<[target].inventory> WoodenBackpack
+          - announce to_console "<&a>Successfully given <[target].name> <&b>1x Wooden Backpack" if:<context.source_type.equals[server]>
+          - narrate "<&a>Successfully given <[target].name> <&b>1x Wooden Backpack" if:<context.source_type.equals[player]>
+          - narrate "<&a>You have been given <&b>1x Wooden Backpack" targets:<[target]>
+      - case copper:
+          - give to:<[target].inventory> CopperBackpack
+          - announce to_console "<&a>Successfully given <[target].name> <&b>1x Copper Backpack" if:<context.source_type.equals[server]>
+          - narrate "<&a>Successfully given <[target].name> <&b>1x Copper Backpack" if:<context.source_type.equals[player]>
+          - narrate "<&a>You have been given <&b>1x Copper Backpack" targets:<[target]>
+      - case iron:
+          - give to:<[target].inventory> IronBackpack
+          - announce to_console "<&a>Successfully given <[target].name> <&b>1x Iron Backpack" if:<context.source_type.equals[server]>
+          - narrate "<&a>Successfully given <[target].name> <&b>1x Iron Backpack" if:<context.source_type.equals[player]>
+          - narrate "<&a>You have been given <&b>1x Iron Backpack" targets:<[target]>
+      - case gold:
+          - give to:<[target].inventory> GoldBackpack
+          - announce to_console "<&a>Successfully given <[target].name> <&b>1x Gold Backpack" if:<context.source_type.equals[server]>
+          - narrate "<&a>Successfully given <[target].name> <&b>1x Gold Backpack" if:<context.source_type.equals[player]>
+          - narrate "<&a>You have been given <&b>1x Gold Backpack" targets:<[target]>
+      - case diamond:
+          - give to:<[target].inventory> DiamondBackpack
+          - announce to_console "<&a>Successfully given <[target].name> <&b>1x Diamond Backpack" if:<context.source_type.equals[server]>
+          - narrate "<&a>Successfully given <[target].name> <&b>1x Diamond Backpack" if:<context.source_type.equals[player]>
+          - narrate "<&a>You have been given <&b>1x Diamond Backpack" targets:<[target]>
+      - case netherite:
+          - give to:<[target].inventory> NetheriteBackpack
+          - announce to_console "<&a>Successfully given <[target].name> <&b>1x Netherite Backpack" if:<context.source_type.equals[server]>
+          - narrate "<&a>Successfully given <[target].name> <&b>1x Netherite Backpack" if:<context.source_type.equals[player]>
+          - narrate "<&a>You have been given <&b>1x Netherite Backpack" targets:<[target]>
+
 WoodenBackpack:
     type: item
     debug: false
