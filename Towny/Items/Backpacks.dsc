@@ -147,6 +147,10 @@ BackpackHandler:
     on player drags *Backpack in *BackpackInventory:
     - determine cancelled
 
+    ## Oopsie Preventer
+    on player places *Backpack using:off_hand:
+    - determine cancelled
+
     ## Upgrade Events
     # Wooden -> Copper
     on player clicks WoodenBackpack in inventory with:Copper_Block:
