@@ -2,7 +2,7 @@ PT_SpawnerConfig:
   debug: false
   type: world
   data:
-    Prefix: <&e>PoleisSpawners <&b>► <&a>
+    Prefix: <&e>PoleisSpawner <&b>► <&a>
     Upgrades:
       # Speed upgrade makes spawning faster by 0.5 seconds per level
       Speed:
