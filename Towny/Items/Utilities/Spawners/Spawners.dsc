@@ -100,15 +100,15 @@ PT_SpawnerConfig:
     after reload scripts:
       - flag server Spawners.SubModules:!
       - customevent id:PT_register_spawner_modules
-      - announce to_console "<script[PT_SpawnerConfig].data_key[data.Prefix].parse_color>Registered <server.flag[Spawners.SubModules.Shards].size.if_null[0]> spawner shards"
-      - announce to_console "<script[PT_SpawnerConfig].data_key[data.Prefix].parse_color>Registered <server.flag[Spawners.SubModules.Core].size.if_null[0]> spawner cores"
-      - announce to_console "<script[PT_SpawnerConfig].data_key[data.Prefix].parse_color>Registered <server.flag[Spawners.SubModules.Spawner].size.if_null[0]> spawners"
+      - announce to_console "<script[PT_SpawnerConfig].parsed_key[data.Prefix]>Registered <server.flag[Spawners.SubModules.Shards].size.if_null[0]> spawner shards"
+      - announce to_console "<script[PT_SpawnerConfig].parsed_key[data.Prefix]>Registered <server.flag[Spawners.SubModules.Core].size.if_null[0]> spawner cores"
+      - announce to_console "<script[PT_SpawnerConfig].parsed_key[data.Prefix]>Registered <server.flag[Spawners.SubModules.Spawner].size.if_null[0]> spawners"
     after server start:
       - flag server Spawners.SubModules:!
       - customevent id:PT_register_spawner_modules
-      - announce to_console "<script[PT_SpawnerConfig].data_key[data.Prefix].parse_color>Registered <server.flag[Spawners.SubModules.Shards].size.if_null[0]> spawner shards"
-      - announce to_console "<script[PT_SpawnerConfig].data_key[data.Prefix].parse_color>Registered <server.flag[Spawners.SubModules.Core].size.if_null[0]> spawner cores"
-      - announce to_console "<script[PT_SpawnerConfig].data_key[data.Prefix].parse_color>Registered <server.flag[Spawners.SubModules.Spawner].size.if_null[0]> spawners"
+      - announce to_console "<script[PT_SpawnerConfig].parsed_key[data.Prefix]>Registered <server.flag[Spawners.SubModules.Shards].size.if_null[0]> spawner shards"
+      - announce to_console "<script[PT_SpawnerConfig].parsed_key[data.Prefix]>Registered <server.flag[Spawners.SubModules.Core].size.if_null[0]> spawner cores"
+      - announce to_console "<script[PT_SpawnerConfig].parsed_key[data.Prefix]>Registered <server.flag[Spawners.SubModules.Spawner].size.if_null[0]> spawners"
     ## Listen for players placing a spawner
     on player places spawner:
       - if <context.item_in_hand.script.data_key[data.Placeable].if_null[false]>:
@@ -126,10 +126,10 @@ PT_SpawnerConfig:
         # If the player hasn't placed a spawner in a while, remind them to charge it up
         - if <player.has_flag[SpawnerChargeReminder].not>:
           - flag <player> SpawnerChargeReminder expire:1d
-          - narrate "<script.data_key[data.Prefix].parse_color>Don't forget to charge your spawners so they can spawn mobs! <&c>Any remaining charge will be lost if you break a spawner."
+          - narrate "<script.parsed_key[data.Prefix]>Don't forget to charge your spawners so they can spawn mobs! <&c>Any remaining charge will be lost if you break a spawner."
       - else:
         - determine passively cancelled
-        - narrate "<script.data_key[data.Prefix].parse_color><&c>This spawner item is not valid"
+        - narrate "<script.parsed_key[data.Prefix]><&c>This spawner item is not valid"
     ## Listen for players breaking a spawner
     on player breaks spawner:
       # Check whether this was a natural spawner or not
@@ -224,7 +224,7 @@ PT_SpawnerConfig:
         - run PT_Spawners_reapplyUpgrades def:<[location]>|<player>
         - inventory open d:<proc[PT_Spawners_getUpgradeGui].context[<[location]>|<player>]>
       - else:
-        - narrate "<script.data_key[data.Prefix].parse_color><&c>Missing resources for upgrade"
+        - narrate "<script.parsed_key[data.Prefix]><&c>Missing resources for upgrade"
     on player left clicks item_flagged:recharge in PT_SpawnerGUI:
       - ratelimit <player> 5t
       # Get the recharge information
@@ -234,10 +234,10 @@ PT_SpawnerConfig:
       - define hasItems <proc[PT_Spawners_hasAllItems].context[<player>|<[rechargeData].get[Cost]>]>
       - define canRecharge <[location].flag_expiration[rechargeduration].from_now.if_null[<duration[0]>].add[<[rechargeData].get[CostDuration]>].is_less_than[<[rechargeData].get[MaxDuration]>]>
       - if <[canRecharge].not>:
-        - narrate "<script.data_key[data.Prefix].parse_color><&c>This spawner is already nearly fully charged"
+        - narrate "<script.parsed_key[data.Prefix]><&c>This spawner is already nearly fully charged"
         - stop
       - if <[hasItems].not>:
-        - narrate "<script.data_key[data.Prefix].parse_color><&c>You are missing items to recharge this spawner"
+        - narrate "<script.parsed_key[data.Prefix]><&c>You are missing items to recharge this spawner"
         - stop
       # Take the items
       - foreach <[rechargeData].get[Cost]> as:item:
@@ -252,7 +252,7 @@ PT_SpawnerConfig:
       # Increase the duration
       - flag <[location]> rechargeduration expire:<[location].flag_expiration[rechargeduration].from_now.if_null[<duration[0]>].add[<[rechargeData].get[CostDuration]>]>
       - inventory open d:<proc[PT_Spawners_getUpgradeGui].context[<[location]>|<player>]>
-      - narrate "<script.data_key[data.Prefix].parse_color>Recharged spawner - <&7><[location].flag_expiration[rechargeduration].from_now.formatted><&f> remaining"
+      - narrate "<script.parsed_key[data.Prefix]>Recharged spawner - <&7><[location].flag_expiration[rechargeduration].from_now.formatted><&f> remaining"
     ## Prevent players from using spawn eggs on spawners
     on player right clicks spawner with:*_spawn_egg:
       - narrate "<&4>Spawners can not be changed using spawn eggs"
@@ -418,9 +418,9 @@ PT_Spawners_registerShard:
   script:
   # Check whether this shard type is already registered and emit a warning if it is
   - if <server.has_flag[Spawners.SubModules.Shards.<[tier]>]>:
-    - announce to_console "<script[PT_SpawnerConfig].data_key[data.Prefix].parse_color><&e>Spawner shard with tier <[tier]> (<server.flag[Spawners.SubModules.Shards.<[tier]>]>) is being overwritten by item <[scriptname]>"
+    - announce to_console "<script[PT_SpawnerConfig].parsed_key[data.Prefix]><&e>Spawner shard with tier <[tier]> (<server.flag[Spawners.SubModules.Shards.<[tier]>]>) is being overwritten by item <[scriptname]>"
   #- else:
-    #- announce to_console "<script[PT_SpawnerConfig].data_key[data.Prefix].parse_color>Registered spawner shard tier <[tier]> with item <[scriptname]>"
+    #- announce to_console "<script[PT_SpawnerConfig].parsed_key[data.Prefix]>Registered spawner shard tier <[tier]> with item <[scriptname]>"
   - flag server Spawners.SubModules.Shards.<[tier]>:<[scriptname]>
 PT_Spawners_registerSpawner:
   type: task
@@ -429,9 +429,9 @@ PT_Spawners_registerSpawner:
   script:
   # Check whether this entity type is already registered and emit a warning if it is
   - if <server.has_flag[Spawners.SubModules.Spawner.<[entitytype]>]>:
-    - announce to_console "<script[PT_SpawnerConfig].data_key[data.Prefix].parse_color><&e>Spawner for entity <[entitytype]> (<server.flag[Spawners.SubModules.Spawner.<[entitytype]>]>) is being overwritten by item <[scriptname]>"
+    - announce to_console "<script[PT_SpawnerConfig].parsed_key[data.Prefix]><&e>Spawner for entity <[entitytype]> (<server.flag[Spawners.SubModules.Spawner.<[entitytype]>]>) is being overwritten by item <[scriptname]>"
   #- else:
-    #- announce to_console "<script[PT_SpawnerConfig].data_key[data.Prefix].parse_color>Registered spawner for entity <[entitytype]> with item <[scriptname]>"
+    #- announce to_console "<script[PT_SpawnerConfig].parsed_key[data.Prefix]>Registered spawner for entity <[entitytype]> with item <[scriptname]>"
   - flag server Spawners.SubModules.Spawner.<[entitytype]>:<[scriptname]>
 PT_Spawners_registerCore:
   type: task
@@ -440,7 +440,7 @@ PT_Spawners_registerCore:
   script:
   # Check whether this entity's spawner core is already registered and emit a warning if it is
   - if <server.has_flag[Spawners.SubModules.Core.<[entitytype]>]>:
-    - announce to_console "<script[PT_SpawnerConfig].data_key[data.Prefix].parse_color><&e>Spawner core for entity <[entitytype].to_uppercase> (<server.flag[Spawners.SubModules.Core.<[entitytype].to_uppercase>]>) is being overwritten by item <[scriptname]>"
+    - announce to_console "<script[PT_SpawnerConfig].parsed_key[data.Prefix]><&e>Spawner core for entity <[entitytype].to_uppercase> (<server.flag[Spawners.SubModules.Core.<[entitytype].to_uppercase>]>) is being overwritten by item <[scriptname]>"
   #- else:
-    #- announce to_console "<script[PT_SpawnerConfig].data_key[data.Prefix].parse_color>Registered spawner core for entity <[entitytype].to_uppercase> with item <[scriptname]>"
+    #- announce to_console "<script[PT_SpawnerConfig].parsed_key[data.Prefix]>Registered spawner core for entity <[entitytype].to_uppercase> with item <[scriptname]>"
   - flag server Spawners.SubModules.Core.<[entitytype].to_uppercase>:<[scriptname]>
