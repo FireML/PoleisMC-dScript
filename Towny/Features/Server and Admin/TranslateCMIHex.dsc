@@ -1,4 +1,4 @@
-TranslateCmiHex:
+TranslateCMIHex:
     debug: false
     type: procedure
     definitions: input
