@@ -15,32 +15,32 @@ PT_Spawners_Command:
       - <&3><&l>/spawner boost <&b>- <&f>Show the spawner related boosts
       -   <&f>currently applied to you
       HelpAdmin:
-      - <&3><&l>/spawner give <&b><&gt>player<&lt> <&gt>type<&lt> [quantity] - <&f>Give a
+      - <&3><&l>/spawner give <&b><&lt>player<&gt> <&lt>type<&gt> [quantity] - <&f>Give a
       -   <&f>spawner to the player
-      - <&3><&l>/spawner giveshards <&b><&gt>player<&lt> [tier] [amount] - <&f>Give
+      - <&3><&l>/spawner giveshards <&b><&lt>player<&gt> [tier] [amount] - <&f>Give
       -   <&f>spawner shards to a player
-      - <&3><&l>/spawner boost <&b><&gt>player<&lt> <&gt>type<&lt> <&gt>amount<&lt> <&gt>duration<&lt>
+      - <&3><&l>/spawner boost <&b><&lt>player<&gt> <&lt>type<&gt> <&lt>amount<&gt> <&lt>duration<&gt>
       -   <&f>Give the specified player a greater drop chance to
-      -   <&f>get the spawner drops specified by <&b><&gt>type<&lt><&f>. Using
+      -   <&f>get the spawner drops specified by <&b><&lt>type<&gt><&f>. Using
       -   <&f>a boost of the same type overrides the existing one
-      - <&3><&l>/spawner boost &b-global <&gt>type<&lt> <&gt>amount<&lt> <&gt>duration<&lt>
+      - <&3><&l>/spawner boost <&b>-global <&lt>type<&gt> <&lt>amount<&gt> <&lt>duration<&gt>
       -   <&f>Give all players a greater drop chance to get the
-      -   <&f>spawner drops specified by <&b><&gt>type<&lt><&f>. Activating
+      -   <&f>spawner drops specified by <&b><&lt>type<&gt><&f>. Activating
       -   <&f>multiple boosts will increase the duration.
-      - <&b><&gt>type<&lt><&f> Can be <&b>cores<&f>, <&b>shards<&f>, or <&b>all<&f>.
+      - <&b><&lt>type<&gt><&f> Can be <&b>cores<&f>, <&b>shards<&f>, or <&b>all<&f>.
     Injects:
       Help:
       - choose <context.source_type>:
         - case PLAYER:
-          - foreach <script.data_key[data.Messages.Help]> as:msg:
+          - foreach <script.parsed_key[data.Messages.Help]> as:msg:
             - narrate <[msg]>
           - if <player.has_permission[ApeironSpawners.Admin]>:
-            - foreach <script.data_key[data.Messages.HelpAdmin]> as:msg:
+            - foreach <script.parsed_key[data.Messages.HelpAdmin]> as:msg:
               - narrate <[msg]>
         - default:
-          - foreach <script.data_key[data.Messages.Help]> as:msg:
+          - foreach <script.parsed_key[data.Messages.Help]> as:msg:
             - announce to_console <[msg]>
-          - foreach <script.data_key[data.Messages.HelpAdmin]> as:msg:
+          - foreach <script.parse_key[data.Messages.HelpAdmin]> as:msg:
             - announce to_console <[msg]>
       InvalidPlayer:
       - choose <context.source_type>:
@@ -239,12 +239,8 @@ PT_Spawners_Command:
       - if <context.source_type> != PLAYER:
           - announce to_console "<&c>This command must be run by a player"
           - stop
-      # Validate the spawner type
-      - define spawnerType <server.flag[Spawners.SubModules.Spawner.<context.args.get[2].to_uppercase>].as[item].recipe_ids||<list>>
-      - if <[spawnerType].size> == 0:
-        - narrate "<&c>The specified spawner type is not valid, has no recipe, or has not been configured correctly"
-        - stop
-      # Find the recipe for the spawner item
+      # Open the recipe gui
+      - execute as_player "cmi recipe spawner"
     ## Default path
     - default:
       - inject <script> path:data.Injects.Help
