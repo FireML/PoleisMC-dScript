@@ -2,7 +2,7 @@ PT_SpawnerConfig:
   debug: false
   type: world
   data:
-    Prefix: <server.flag[ServerName]> ► <&a>
+    Prefix: <&e>PoleisSpawners <&b>► <&a>
     Upgrades:
       # Speed upgrade makes spawning faster by 0.5 seconds per level
       Speed:
