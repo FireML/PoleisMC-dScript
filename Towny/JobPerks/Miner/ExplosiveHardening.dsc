@@ -1,4 +1,4 @@
-ExplosiveHardeningCommand:
+Miner_ExplosiveHardeningCommand:
     type: command
     name: explosivehardening
     description: Makes you immune to explosions.
@@ -13,7 +13,7 @@ ExplosiveHardeningCommand:
         - flag player explosivehardening:!
         - narrate "<&e>Miner <&7>» <&f>Disabled Explosive Hardening"
 
-ExplosiveHardeningHandler:
+Miner_ExplosiveHardeningHandler:
     type: world
     events:
         on player flagged:explosivehardening damaged by block_explosion:

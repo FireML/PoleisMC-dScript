@@ -1,13 +1,14 @@
 # Polish Command
 # Written by FireML (23/09/2022)
 
-PolishCommand:
+Builder_PolishCommand:
     type: command
     debug: false
     name: polish
     description: Turns all Andesite/Granite/Diorite Items into their polished versions
     usage: /polish
     permission: poleis.jobperk.polish
+    permission message: <&c>Sorry, you can't use this command until you are <&e>Builder Level x.
     script:
     # Add a ratelimit to prevent spam
     - ratelimit <player> 3s
@@ -38,13 +39,14 @@ PolishCommand:
 # Unpolish Command
 # Written by FireML (23/09/2022)
 
-UnpolishCommand:
+Builder_UnpolishCommand:
     type: command
     debug: false
     name: unpolish
     description: Turns all Polished Andesite/Granite/Diorite Items into their unpolished versions
     usage: /unpolish
     permission: poleis.jobperk.unpolish
+    permission message: <&c>Sorry, you can't use this command until you are <&e>Builder Level x.
     script:
     # Add a ratelimit to prevent spam
     - ratelimit <player> 3s

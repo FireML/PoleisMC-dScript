@@ -1,13 +1,14 @@
 # Oxidize Command
 # Written by FireML (18/10/2022)
 
-OxidizeCommand:
+Builder_OxidizeCommand:
     type: command
     debug: false
     name: oxidize
     description: Makes all copper inside your inventory oxidize one level
     usage: /oxidize
     permission: poleis.jobperk.oxidize
+    permission message: <&c>Sorry, you can't use this command until you are <&e>Builder Level x.
     script:
     # Add a ratelimit to prevent spam
     - ratelimit <player> 3s
@@ -52,13 +53,14 @@ OxidizeCommand:
 # Unoxidize Command
 # Written by FireML (18/10/2022)
 
-UnoxidizeCommand:
+Builder_UnoxidizeCommand:
     type: command
     debug: false
     name: unoxidize
     description: Makes all copper inside your inventory unoxidize one level
     usage: /unoxidize
     permission: poleis.jobperk.unoxidize
+    permission message: <&c>Sorry, you can't use this command until you are <&e>Builder Level x.
     script:
     # Add a ratelimit to prevent spam
     - ratelimit <player> 3s

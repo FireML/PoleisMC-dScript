@@ -1,13 +1,14 @@
 # Concrete Command
 # Written by FireML (26/10/2022)
 
-ConcreteCommand:
+Builder_ConcreteCommand:
     type: command
     debug: false
     name: concrete
     description: Turns all Concrete Powder in your inventory into Concrete
     usage: /concrete
     permission: poleis.jobperk.concrete
+    permission message: <&c>Sorry, you can't use this command until you are <&e>Builder Level x.
     script:
     # Add a ratelimit to prevent spam
     - ratelimit <player> 3s
@@ -27,13 +28,14 @@ ConcreteCommand:
 # Unconcrete Command
 # Written by FireML (26/10/2022)
 
-UnconcreteCommand:
+Builder_UnconcreteCommand:
     type: command
     debug: false
     name: unconcrete
     description: Turns all Concrete in your inventory into Concrete Powder
     usage: /unconcrete
     permission: poleis.jobperk.unconcrete
+    permission message: <&c>Sorry, you can't use this command until you are <&e>Builder Level x.
     script:
     # Add a ratelimit to prevent spam
     - ratelimit <player> 3s

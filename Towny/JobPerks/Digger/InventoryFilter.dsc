@@ -1,4 +1,4 @@
-InventoryFilterCommand:
+Digger_InventoryFilterCommand:
     type: command
     debug: false
     name: inventoryfilter
@@ -10,6 +10,7 @@ InventoryFilterCommand:
       1: add|remove|toggle
       2: <context.args.get[1].equals[add].if_true[<server.material_types.parse[name]>].if_false[<context.args.get[1].equals[remove].if_true[<player.flag[InventoryFilter].if_null[<empty>]>].if_false[<empty>]>]>
     permission: poleis.jobperk.inventoryfilter
+    permission message: <&c>Sorry, you can't use this command until you are <&e>Digger Level x.
     script:
     - if <context.args.size> == 0:
         - if <player.has_flag[InventoryFilterEnabled]>:
@@ -52,7 +53,7 @@ InventoryFilterCommand:
         - default:
             - narrate "<&b>Usage<&co> <&a>/<context.alias> add|remove|toggle"
 
-InventoryFilterHandler:
+Digger_InventoryFilterHandler:
     type: world
     debug: false
     events:

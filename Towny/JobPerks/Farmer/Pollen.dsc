@@ -1,4 +1,4 @@
-PollenItem:
+Farmer_PollenItem:
     type: item
     debug: false
     material: bone_meal
@@ -6,7 +6,7 @@ PollenItem:
     lore:
     - <&d>Can instantly grow a 3x3 area of crops
 
-EntHandler:
+Farmer_PollenHandler:
     type: world
     debug: false
     events:
