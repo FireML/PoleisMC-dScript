@@ -33,6 +33,7 @@ CrossChat:
         on bungee player leaves network:
         - ~discordmessage id:ChatBot channel:1036364849195790357 "<player.name> left the network"
         - bungee <bungee.list_servers>:
+            - wait 10t
             - announce "<&7><&lb><&c>-<&7><&rb> <player.name>"
 
 BotHandler:
