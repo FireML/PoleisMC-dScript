@@ -4,6 +4,7 @@ Digger_InventoryFilterCommand:
     name: inventoryfilter
     aliases:
     - invfilter
+    - filter
     description: Filters items entering your inventory
     usage: /inventoryfilter add|remove|toggle [item]
     tab completions:
