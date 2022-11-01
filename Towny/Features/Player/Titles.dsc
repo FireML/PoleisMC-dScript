@@ -63,10 +63,6 @@ Item_Title_Clear:
     type: item
     material: barrier
     display name: <&f>Remove Title
-    lore:
-    - <&f><&o>Not all is lost, you can
-    - <&f><&o>still display your rank
-    - <&f><&o>with pride!
     flags:
         clear: true
 
@@ -82,7 +78,7 @@ Item_Title_Clear:
 #    - <&f>Lore Line 4
 #    flags:
 #        title: <&b>Example
-#        permission: servername.title.example
+#        permission: poleis.title.example
 
 ## Title definitions
 Item_Builder_Title:
