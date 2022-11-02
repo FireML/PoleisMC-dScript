@@ -61,8 +61,6 @@ DiscordVerifyCommand:
             - flag <player> DiscordAccountName:<player.flag[VerificationUsername]>
             # Give the discord user the member role
             - ~discord id:VerificationBot add_role user:<player.flag[Verification]> role:995477090675724298 group:995362137339858944
-            # Message the discord user to let them know
-            - ~discordmessage id:VerificationBot user:<player.flag[Verification]> "You are now linked to Minecraft User <player.name>. You have been given the member role."
             # Tell the player that the verification was successful
             - narrate "<&d>Verification <&7>» <&a>Successfully linked your account with <&b><player.flag[VerificationUsername]>"
             # Make a log in the correct discord channel
