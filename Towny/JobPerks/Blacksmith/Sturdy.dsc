@@ -1,0 +1,21 @@
+Blacksmith_SturdyCommand:
+    type: command
+    name: sturdy
+    description: Reduces durability damage
+    usage: /sturdy
+    permission: poleis.jobperk.sturdy
+    permission message: <&c>Sorry, you can't use this command until you are <&e>Blacksmith Level x.
+    script:
+    - if <player.has_flag[sturdy].not>:
+        - flag player sturdy
+        - narrate "<&3>Blacksmith <&7>» <&a>Enabled Sturdy"
+    - else:
+        - flag player sturdy:!
+        - narrate "<&3>Blacksmith <&7>» <&c>Disabled Sturdy"
+
+Blacksmith_SturdyHandler:
+    type: world
+    events:
+        on player item takes damage flagged:sturdy:
+        - if <util.random.int[1].to[3]> == 1:
+            - determine cancelled
