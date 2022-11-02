@@ -18,18 +18,18 @@ CrossChat:
         - determine none
         on player quits:
         - determine none
-        after bungee player joins network:
-        - if <player.has_flag[FirstJoinMSG].not>:
-            - ~discordmessage id:ChatBot channel:1036364849195790357 "<player.name> joined the network for the first time"
-            - bungee <bungee.list_servers>:
-                - wait 10t
-                - announce "<&color[#8FCEEB]>Welcome <&6><player.name> <&color[#8FCEEB]>to <server.flag[ServerName]>"
-            - flag <player> FirstJoinMSG
-        - else:
-            - ~discordmessage id:ChatBot channel:1036364849195790357 "<player.name> joined the network"
-            - bungee <bungee.list_servers>:
-                - wait 10t
-                - announce "<&7><&lb><&a>+<&7><&rb> <player.name>"
+        after bungee player joins network flagged:!FirstJoinMSG:
+        - wait 2s
+        - ~discordmessage id:ChatBot channel:1036364849195790357 "<player.name> joined the network for the first time"
+        - bungee <bungee.list_servers>:
+            - wait 10t
+            - announce "<&color[#8FCEEB]>Welcome <&6><player.name> <&color[#8FCEEB]>to <server.flag[ServerName]>"
+        - flag <player> FirstJoinMSG
+        after bungee player joins network flagged:FirstJoinMSG:
+        - ~discordmessage id:ChatBot channel:1036364849195790357 "<player.name> joined the network"
+        - bungee <bungee.list_servers>:
+            - wait 10t
+            - announce "<&7><&lb><&a>+<&7><&rb> <player.name>"
         on bungee player leaves network:
         - ~discordmessage id:ChatBot channel:1036364849195790357 "<player.name> left the network"
         - bungee <bungee.list_servers>:
@@ -53,24 +53,72 @@ BotHandler:
             - announce "<[sender]> » <[message]>" to_console
 
         on discord slash command for:ChatBot channel:1036364849195790357 name:ban:
-        - define player <server.match_player[<context.options.get[player]>].if_null[null]>
+        - define player <server.match_offline_player[<context.options.get[player]>].if_null[null]>
         - if <[player]> == null:
-            - ~discordmessage id:ChatBot channel:<context.channel> "No player was specified"
+            - ~discordinteraction reply interaction:<context.interaction> "No player was specified"
             - stop
         - define reason <context.options.get[reason].if_null[null]>
         - if <[reason]> == null:
-            - execute as_server "litebans:ban <[player].name>"
+            - bungeeexecute "litebans:ban <[player].name>"
         - else:
-            - execute as_server "litebans:ban <[player].name> <[reason]>"
-        - ~discordmessage id:ChatBot channel:<context.channel> "<[player].name> was banned"
+            - bungeeexecute "litebans:ban <[player].name> <[reason]>"
+        - ~discordinteraction reply interaction:<context.interaction> "<[player].name> was banned"
+
+        on discord slash command for:ChatBot channel:1036364849195790357 name:unban:
+        - define player <server.match_offline_player[<context.options.get[player]>].if_null[null]>
+        - if <[player]> == null:
+            - ~discordinteraction reply interaction:<context.interaction> "No player was specified"
+            - stop
+        - define reason <context.options.get[reason].if_null[null]>
+        - if <[reason]> == null:
+            - bungeeexecute "litebans:unban <[player].name>"
+        - else:
+            - bungeeexecute "litebans:unban <[player].name> <[reason]>"
+        - ~discordinteraction reply interaction:<context.interaction> "<[player].name> was unbanned for <[reason].equals[null].if_true[<&dq>No Reason Specified<&dq>].if_false[<&dq><[reason]><&dq>]>"
+
+        on discord slash command for:ChatBot channel:1036364849195790357 name:warn:
+        - define player <server.match_offline_player[<context.options.get[player]>].if_null[null]>
+        - if <[player]> == null:
+            - ~discordinteraction reply interaction:<context.interaction> "No player was specified"
+            - stop
+        - define reason <context.options.get[reason]>
+        - bungeeexecute "litebans:warn <[player].name> <[reason]>"
+        - ~discordinteraction reply interaction:<context.interaction> "<[player].name> was warned for <[reason].equals[null].if_true[<&dq>No Reason Specified<&dq>].if_false[<&dq><[reason]><&dq>]>"
+
+        on discord slash command for:ChatBot channel:1036364849195790357 name:mute:
+        - define player <server.match_offline_player[<context.options.get[player]>].if_null[null]>
+        - if <[player]> == null:
+            - ~discordinteraction reply interaction:<context.interaction> "No player was specified"
+            - stop
+        - define reason <context.options.get[reason]>
+        - bungeeexecute "litebans:mute <[player].name> <[reason]>"
+        - ~discordinteraction reply interaction:<context.interaction> "<[player].name> was muted for <[reason].equals[null].if_true[<&dq>No Reason Specified<&dq>].if_false[<&dq><[reason]><&dq>]>"
+
+        on discord slash command for:ChatBot channel:1036364849195790357 name:unmute:
+        - define player <server.match_offline_player[<context.options.get[player]>].if_null[null]>
+        - if <[player]> == null:
+            - ~discordinteraction reply interaction:<context.interaction> "No player was specified"
+            - stop
+        - define reason <context.options.get[reason]>
+        - bungeeexecute "litebans:unmute <[player].name> <[reason]>"
+        - ~discordinteraction reply interaction:<context.interaction> "<[player].name> was unmuted for <[reason].equals[null].if_true[<&dq>No Reason Specified<&dq>].if_false[<&dq><[reason]><&dq>]>"
+
+        on discord slash command for:ChatBot channel:1036364849195790357 name:kick:
+        - define player <server.match_offline_player[<context.options.get[player]>].if_null[null]>
+        - if <[player]> == null:
+            - ~discordinteraction reply interaction:<context.interaction> "No player was specified"
+            - stop
+        - define reason <context.options.get[reason]>
+        - bungeeexecute "litebans:kick <[player].name> <[reason]>"
+        - ~discordinteraction reply interaction:<context.interaction> "<[player].name> was kicked for <[reason].equals[null].if_true[<&dq>No Reason Specified<&dq>].if_false[<&dq><[reason]><&dq>]>"
 
         on discord slash command for:ChatBot channel:1036364849195790357 name:mutechat:
         - bungeeexecute mutechat
         - if <server.has_flag[ChatMuted]>:
-            - ~discordmessage id:ChatBot channel:<context.channel> "Chat has been unmuted"
+            - ~discordinteraction reply interaction:<context.interaction> "Chat has been unmuted"
             - flag server ChatMuted:!
         - else:
-            - ~discordmessage id:ChatBot channel:<context.channel> "Chat has been muted"
+            - ~discordinteraction reply interaction:<context.interaction> "Chat has been muted"
             - flag server ChatMuted
 
         ## Chat Mute Flag
@@ -91,11 +139,11 @@ BanAddCommand:
         1:
           type: string
           name: player
-          description: The player you wish to ban
+          description: The player you wish to kick
           required: true
         2:
           type: string
           name: reason
-          description: The reason you are banning this player
+          description: The reason you are kicking this player
           required: false
-    - ~discordcommand id:ChatBot create group:993151635327025182 name:ban "description:Unbans players" options:<[options]>
+    - ~discordcommand id:ChatBot create group:993151635327025182 name:kick "description:Kicks players" options:<[options]>
