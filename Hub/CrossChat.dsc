@@ -62,7 +62,7 @@ BotHandler:
             - bungeeexecute "litebans:ban <[player].name>"
         - else:
             - bungeeexecute "litebans:ban <[player].name> <[reason]>"
-        - ~discordinteraction reply interaction:<context.interaction> "<[player].name> was banned"
+        - ~discordinteraction reply interaction:<context.interaction> "<[player].name> was banned for <[reason].equals[null].if_true[<&dq>No Reason Specified<&dq>].if_false[<&dq><[reason]><&dq>]>"
 
         on discord slash command for:ChatBot channel:1036364849195790357 name:unban:
         - define player <server.match_offline_player[<context.options.get[player]>].if_null[null]>
