@@ -13,11 +13,11 @@ SleepCommand:
     script:
     - if <context.args.is_empty> || <context.args.get[1]> != auto:
         - if <player.statistic[time_since_rest]> < 72000:
-            - narrate "<server.flag[ServerName]> <&7>» <&b>You don't feel tired yet..."
+            - narrate "<server.flag[ServerName]> <&7>» <&b>You already feel tired..."
             - stop
         - else:
             - statistic time_since_rest set 0
-            - narrate "<server.flag[ServerName]> <&7>» <&b>You suddenly feel refreshed"
+            - narrate "<server.flag[ServerName]> <&7>» <&b>You suddenly feel tired"
             - stop
     - else:
         - if <player.has_flag[AutoSleep]>:
@@ -36,11 +36,11 @@ WakeCommand:
     permission: poleis.user.wake
     script:
     - if <player.statistic[time_since_rest]> > 72000:
-        - narrate "<server.flag[ServerName]> <&7>» <&b>You already feel tired..."
+        - narrate "<server.flag[ServerName]> <&7>» <&b>You don't feel tired yet...."
         - stop
     - else:
         - statistic time_since_rest set 72000
-        - narrate "<server.flag[ServerName]> <&7>» <&b>You suddenly feel tired"
+        - narrate "<server.flag[ServerName]> <&7>» <&b>You suddenly feel refreshed"
         - stop
 
 AutoSleepHandler:
