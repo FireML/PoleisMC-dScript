@@ -4,7 +4,7 @@ Hellwalker_HellwalkerCommand:
     description: Makes you immune to Fire and Magma damage.
     usage: /hellwalker
     permission: poleis.jobperk.hellwalker
-    permission message: <&c>Sorry, you can't use this command until you are <&e>Hellwalker Level 40.
+    permission message: <&c>Sorry, you can't use this command until you are <&e>Hellwalker Level x.
     script:
     - if <player.has_flag[hellwalker].not>:
         - flag player hellwalker
