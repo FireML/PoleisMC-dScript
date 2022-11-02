@@ -112,6 +112,32 @@ BotHandler:
         - bungeeexecute "litebans:kick <[player].name> <[reason]>"
         - ~discordinteraction reply interaction:<context.interaction> "<[player].name> was kicked for <[reason].equals[null].if_true[<&dq>No Reason Specified<&dq>].if_false[<&dq><[reason]><&dq>]>"
 
+        on discord slash command for:ChatBot channel:1036364849195790357 name:tempban:
+        - define player <server.match_offline_player[<context.options.get[player]>].if_null[null]>
+        - if <[player]> == null:
+            - ~discordinteraction reply interaction:<context.interaction> ephemeral "No player was specified"
+            - stop
+        - define duration <context.options.get[duration].if_null[null]>
+        - if <[duration]> == null || <[duration].contains[s|m|h|d|w|mo|y].not>:
+            - ~discordinteraction reply interaction:<context.interaction> ephemeral "No duration was specified"
+            - stop
+        - define reason <context.options.get[reason]>
+        - bungeeexecute "litebans:tempban <[player].name> <[duration]> <[reason]>"
+        - ~discordinteraction reply interaction:<context.interaction> "<[player].name> was tempbanned for <[duration]> for <[reason].equals[null].if_true[<&dq>No Reason Specified<&dq>].if_false[<&dq><[reason]><&dq>]>"
+
+        on discord slash command for:ChatBot channel:1036364849195790357 name:tempmute:
+        - define player <server.match_offline_player[<context.options.get[player]>].if_null[null]>
+        - if <[player]> == null:
+            - ~discordinteraction reply interaction:<context.interaction> ephemeral "No player was specified"
+            - stop
+        - define duration <context.options.get[duration].if_null[null]>
+        - if <[duration]> == null || <[duration].contains[s|m|h|d|w|mo|y].not>:
+            - ~discordinteraction reply interaction:<context.interaction> ephemeral "No duration was specified"
+            - stop
+        - define reason <context.options.get[reason]>
+        - bungeeexecute "litebans:tempmute <[player].name> <[duration]> <[reason]>"
+        - ~discordinteraction reply interaction:<context.interaction> "<[player].name> was tempmuted for <[duration]> for <[reason].equals[null].if_true[<&dq>No Reason Specified<&dq>].if_false[<&dq><[reason]><&dq>]>"
+
         on discord slash command for:ChatBot channel:1036364849195790357 name:mutechat:
         - bungeeexecute mutechat
         - if <server.has_flag[ChatMuted]>:
@@ -139,11 +165,33 @@ BanAddCommand:
         1:
           type: string
           name: player
-          description: The player you wish to kick
+          description: The player you wish to tempban
           required: true
         2:
           type: string
+          name: duration
+          description: How long to ban this player for
+          required: true
+        3:
+          type: string
           name: reason
-          description: The reason you are kicking this player
+          description: The reason you are banning this player
           required: false
-    - ~discordcommand id:ChatBot create group:993151635327025182 name:kick "description:Kicks players" options:<[options]>
+    - ~discordcommand id:ChatBot create group:993151635327025182 name:tempban "description:Tempbans players" options:<[options]>
+    - definemap options2:
+        1:
+          type: string
+          name: player
+          description: The player you wish to tempmute
+          required: true
+        2:
+          type: string
+          name: duration
+          description: How long to mute this player for
+          required: true
+        3:
+          type: string
+          name: reason
+          description: The reason you are muting this player
+          required: false
+    - ~discordcommand id:ChatBot create group:993151635327025182 name:tempmute "description:Tempmutes players" options:<[options2]>
