@@ -55,7 +55,7 @@ BotHandler:
         on discord slash command for:ChatBot channel:1036364849195790357 name:ban:
         - define player <server.match_offline_player[<context.options.get[player]>].if_null[null]>
         - if <[player]> == null:
-            - ~discordinteraction reply interaction:<context.interaction> "No player was specified"
+            - ~discordinteraction reply interaction:<context.interaction> ephemeral "No player was specified"
             - stop
         - define reason <context.options.get[reason].if_null[null]>
         - if <[reason]> == null:
@@ -67,7 +67,7 @@ BotHandler:
         on discord slash command for:ChatBot channel:1036364849195790357 name:unban:
         - define player <server.match_offline_player[<context.options.get[player]>].if_null[null]>
         - if <[player]> == null:
-            - ~discordinteraction reply interaction:<context.interaction> "No player was specified"
+            - ~discordinteraction reply interaction:<context.interaction> ephemeral "No player was specified"
             - stop
         - define reason <context.options.get[reason].if_null[null]>
         - if <[reason]> == null:
@@ -79,7 +79,7 @@ BotHandler:
         on discord slash command for:ChatBot channel:1036364849195790357 name:warn:
         - define player <server.match_offline_player[<context.options.get[player]>].if_null[null]>
         - if <[player]> == null:
-            - ~discordinteraction reply interaction:<context.interaction> "No player was specified"
+            - ~discordinteraction reply interaction:<context.interaction> ephemeral "No player was specified"
             - stop
         - define reason <context.options.get[reason]>
         - bungeeexecute "litebans:warn <[player].name> <[reason]>"
@@ -88,7 +88,7 @@ BotHandler:
         on discord slash command for:ChatBot channel:1036364849195790357 name:mute:
         - define player <server.match_offline_player[<context.options.get[player]>].if_null[null]>
         - if <[player]> == null:
-            - ~discordinteraction reply interaction:<context.interaction> "No player was specified"
+            - ~discordinteraction reply interaction:<context.interaction> ephemeral "No player was specified"
             - stop
         - define reason <context.options.get[reason]>
         - bungeeexecute "litebans:mute <[player].name> <[reason]>"
@@ -97,7 +97,7 @@ BotHandler:
         on discord slash command for:ChatBot channel:1036364849195790357 name:unmute:
         - define player <server.match_offline_player[<context.options.get[player]>].if_null[null]>
         - if <[player]> == null:
-            - ~discordinteraction reply interaction:<context.interaction> "No player was specified"
+            - ~discordinteraction reply interaction:<context.interaction> ephemeral "No player was specified"
             - stop
         - define reason <context.options.get[reason]>
         - bungeeexecute "litebans:unmute <[player].name> <[reason]>"
@@ -106,7 +106,7 @@ BotHandler:
         on discord slash command for:ChatBot channel:1036364849195790357 name:kick:
         - define player <server.match_offline_player[<context.options.get[player]>].if_null[null]>
         - if <[player]> == null:
-            - ~discordinteraction reply interaction:<context.interaction> "No player was specified"
+            - ~discordinteraction reply interaction:<context.interaction> ephemeral "No player was specified"
             - stop
         - define reason <context.options.get[reason]>
         - bungeeexecute "litebans:kick <[player].name> <[reason]>"
