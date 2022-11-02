@@ -1,6 +1,6 @@
 BoostHandler:
     type: world
-    debug: true
+    debug: false
     events:
         ## Boost Percentage Handler
         # Global EXP Flag Add
