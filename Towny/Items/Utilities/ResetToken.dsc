@@ -25,12 +25,13 @@ ResetTokenHandler:
     type: world
     events:
         on player clicks item in inventory with:ResetToken:
+        - ratelimit <player> 10t
         - stop if:<context.item.material.name.equals[air]>
         - determine passively cancelled
-        - if <context.item.has_flag[LevelUnlocked].not> || <context.item.has_flag[JobType].not>:
+        - if <context.cursor_item.has_flag[LevelUnlocked].not> || <context.cursor_item.has_flag[JobType].not>:
             - narrate "<server.flag[ServerName]> <&7>» <&c>This item doesn't seem to have an Unlock Level.<&nl>Please contact an admin immediately."
             - stop
-        - if <player.job[<context.item.flag[JobType]>].level.if_null[0]> < <context.item.flag[LevelUnlocked]>:
+        - if <player.job[<context.cursor_item.flag[JobType]>].level.if_null[0]> >= <context.cursor_item.flag[LevelUnlocked]>:
             - if <context.item.flag[Repairs]> > 0:
                 - inventory flag slot:<context.slot> Repairs:0
                 - take cursoritem quantity:1
