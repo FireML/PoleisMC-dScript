@@ -1,4 +1,4 @@
-Blacksmith_VoidHandler:
+Voidborn_VoidHandler:
     type: world
     events:
         on player damaged by void permission:poleis.jobperk.voidprotect:
