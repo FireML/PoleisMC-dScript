@@ -1,9 +1,12 @@
 YeetPerms:
     type: command
     name: yeetperms
-    description: Does something
+    description: Resets all player perms
     usage: /yeetperms
-    permission: poleis.user.announce
+    permission: poleis.admin.yeetperms
     script:
     - foreach <server.players> as:yeeted:
         - execute as_player "lp user <[yeeted].name> clear"
+        - foreach <jobs.parse[name]> as:job:
+            - execute as_player "jobs level <[yeeted].name> <[job]> set 0"
+            - execute as_player "jobs exp <[yeeted].name> <[job]> 0"
