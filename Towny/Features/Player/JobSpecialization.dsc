@@ -104,32 +104,67 @@ JobSpecializationHandler:
     type: world
     debug: false
     events:
-        # Add Specialization for Adventurer
+        ## Remove Specialization on Job Quit
+        after jobs player leaves job:
+        - if <player.flag[Specializations].contains[<context.job.name>]>:
+            - flag <player> Specializations:<-:<context.job.name>
+            - narrate "<&b>You are no longer specialized in <&6><context.job.name>"
+        ## Add Specialization for Job
         on player left clicks item in SpecializationGUI:
         - ratelimit <player> 5t
         - stop if:<context.item.has_flag[Job].not>
+        - if <player.current_jobs.parse[name].contains[<context.item.flag[Job]>].not>:
+            - narrate "<&c>You must be in this job to specialize"
+            - stop
         - define job <context.item.flag[Job]>
         - inject SpecializationAdd_Task
         - inventory set slot:<context.slot> destination:<player.open_inventory> origin:SpecializationGUI_<[Job]>
-        # Remove Specialization for Adventurer
+        ## Remove Specialization for Job
         on player right clicks item in SpecializationGUI:
         - ratelimit <player> 5t
         - stop if:<context.item.has_flag[Job].not>
+        - if <player.current_jobs.parse[name].contains[<context.item.flag[Job]>].not>:
+            - narrate "<&c>You must be in this job to specialize"
+            - stop
         - define job <context.item.flag[Job]>
         - inject SpecializationRemove_Task
         - inventory set slot:<context.slot> destination:<player.open_inventory> origin:SpecializationGUI_<[Job]>
-        # Run the money event at top priority
+        ## Run the money event at top priority
         on jobs player earns money for job priority:-1:
+        - define job <context.job.name>
         # Check if player is specialized in this job
-        - if <player.flag[specializations].if_null[null].contains[<context.job.name>]>:
-            # Add a 50% Multiplier if they are
-            - determine MONEY:<context.money.mul[1.5]>
-        # Run the exp event at top priority
+        - if <player.flag[specializations].if_null[null].contains[<[job]>]>:
+            # Add a Multiplier if they are
+            - if <player.job[<[job]>].level> < 25:
+                - determine MONEY:<context.money.mul[1.02]>
+                - stop
+            - if <player.job[<[job]>].level> < 50:
+                - determine MONEY:<context.money.mul[1.03]>
+                - stop
+            - if <player.job[<[job]>].level> < 75:
+                - determine MONEY:<context.money.mul[1.04]>
+                - stop
+            - if <player.job[<[job]>].level> <= 75:
+                - determine MONEY:<context.money.mul[1.05]>
+                - stop
+        ## Run the exp event at top priority
         on jobs player earns exp for job priority:-1:
+        - define job <context.job.name>
         # Check if player is specialized in this job
-        - if <player.flag[specializations].if_null[null].contains[<context.job.name>]>:
-            # Add a 50% Multiplier if they are
-            - determine EXP:<context.experience.mul[1.5]>
+        - if <player.flag[specializations].if_null[null].contains[<[job]>]>:
+            # Add a Multiplier if they are
+            - if <player.job[<[job]>].level> < 25:
+                - determine EXP:<context.experience.mul[1.02]>
+                - stop
+            - if <player.job[<[job]>].level> < 50:
+                - determine EXP:<context.experience.mul[1.03]>
+                - stop
+            - if <player.job[<[job]>].level> < 75:
+                - determine EXP:<context.experience.mul[1.04]>
+                - stop
+            - if <player.job[<[job]>].level> <= 75:
+                - determine EXP:<context.experience.mul[1.05]>
+                - stop
 
 SpecializationChecker:
     type: procedure
