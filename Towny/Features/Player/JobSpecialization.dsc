@@ -171,7 +171,7 @@ SpecializationGUI_Adventurer:
     - <proc[SpecializationChecker].context[Adventurer]>
     - <empty>
     - <&e>Left Click to Specialize
-    - <&e>Right Click to UnSpecialize
+    - <&e>Right Click to Unspecialize
     flags:
       Job: Adventurer
 
@@ -185,7 +185,7 @@ SpecializationGUI_Aquanaut:
     - <proc[SpecializationChecker].context[Aquanaut]>
     - <empty>
     - <&e>Left Click to Specialize
-    - <&e>Right Click to UnSpecialize
+    - <&e>Right Click to Unspecialize
     flags:
       Job: Aquanaut
 
@@ -199,7 +199,7 @@ SpecializationGUI_Blacksmith:
     - <proc[SpecializationChecker].context[Blacksmith]>
     - <empty>
     - <&e>Left Click to Specialize
-    - <&e>Right Click to UnSpecialize
+    - <&e>Right Click to Unspecialize
     flags:
       Job: Blacksmith
 
@@ -213,7 +213,7 @@ SpecializationGUI_Builder:
     - <proc[SpecializationChecker].context[Builder]>
     - <empty>
     - <&e>Left Click to Specialize
-    - <&e>Right Click to UnSpecialize
+    - <&e>Right Click to Unspecialize
     flags:
       Job: Builder
 
@@ -227,7 +227,7 @@ SpecializationGUI_Chef:
     - <proc[SpecializationChecker].context[Chef]>
     - <empty>
     - <&e>Left Click to Specialize
-    - <&e>Right Click to UnSpecialize
+    - <&e>Right Click to Unspecialize
     flags:
       Job: Chef
 
@@ -241,7 +241,7 @@ SpecializationGUI_Digger:
     - <proc[SpecializationChecker].context[Digger]>
     - <empty>
     - <&e>Left Click to Specialize
-    - <&e>Right Click to UnSpecialize
+    - <&e>Right Click to Unspecialize
     flags:
       Job: Digger
 
@@ -255,7 +255,7 @@ SpecializationGUI_Farmer:
     - <proc[SpecializationChecker].context[Farmer]>
     - <empty>
     - <&e>Left Click to Specialize
-    - <&e>Right Click to UnSpecialize
+    - <&e>Right Click to Unspecialize
     flags:
       Job: Farmer
 
@@ -269,7 +269,7 @@ SpecializationGUI_Hellwalker:
     - <proc[SpecializationChecker].context[Hellwalker]>
     - <empty>
     - <&e>Left Click to Specialize
-    - <&e>Right Click to UnSpecialize
+    - <&e>Right Click to Unspecialize
     flags:
       Job: Hellwalker
 
@@ -283,7 +283,7 @@ SpecializationGUI_Miner:
     - <proc[SpecializationChecker].context[Miner]>
     - <empty>
     - <&e>Left Click to Specialize
-    - <&e>Right Click to UnSpecialize
+    - <&e>Right Click to Unspecialize
     flags:
       Job: Miner
 
@@ -297,7 +297,7 @@ SpecializationGUI_Voidborn:
     - <proc[SpecializationChecker].context[Voidborn]>
     - <empty>
     - <&e>Left Click to Specialize
-    - <&e>Right Click to UnSpecialize
+    - <&e>Right Click to Unspecialize
     flags:
       Job: Voidborn
 
@@ -311,7 +311,7 @@ SpecializationGUI_Wizard:
     - <proc[SpecializationChecker].context[Wizard]>
     - <empty>
     - <&e>Left Click to Specialize
-    - <&e>Right Click to UnSpecialize
+    - <&e>Right Click to Unspecialize
     flags:
       Job: Wizard
 
@@ -325,7 +325,7 @@ SpecializationGUI_Woodcutter:
     - <proc[SpecializationChecker].context[Woodcutter]>
     - <empty>
     - <&e>Left Click to Specialize
-    - <&e>Right Click to UnSpecialize
+    - <&e>Right Click to Unspecialize
     flags:
       Job: Woodcutter
 
@@ -336,10 +336,15 @@ SpecializationGUI_Info:
     display name: <&e>Specialization Information
     lore:
     - <empty>
-    - <&b>Levels 1-25<&co> <&e>2<&pc> Boost
-    - <&b>Levels 25-50<&co> <&e>3<&pc> Boost
-    - <&b>Levels 50-75<&co> <&e>4<&pc> Boost
-    - <&b>Levels 75+<&co> <&e>5<&pc> Boost
+    - <&b>Job Specializations are used as
+    - <&b>an extra boost to some jobs.
+    - <&b>You choose the jobs you specialize in.
+    - <&b>Below are the boosts you gain while specializing<&co>
+    - <empty>
+    - <&b>Levels 1-25<&co> <&e>2<&pc> EXP and Income Boost
+    - <&b>Levels 25-50<&co> <&e>3<&pc> EXP and Income Boost
+    - <&b>Levels 50-75<&co> <&e>4<&pc> EXP and Income Boost
+    - <&b>Levels 75+<&co> <&e>5<&pc> EXP and Income Boost
 
 SpecializationGUI_Empty:
     type: item
