@@ -1,5 +1,6 @@
 CrossChat:
     type: world
+    debug: false
     events:
         on player chats:
         - determine passively cancelled
@@ -16,16 +17,15 @@ CrossChat:
             - ~discordmessage id:ChatBot channel:1036364849195790357 <discord[ChatBot].group[Poleis Staff Team].role[Admin].mention>
         on player joins:
         - determine none
+        - if <player.has_flag[FirstJoined].not>:
+            - ~discordmessage id:ChatBot channel:1036364849195790357 "<player.name> joined the network for the first time"
+            - bungee <bungee.list_servers>:
+                - wait 10t
+                - announce "<&color[#8FCEEB]>Welcome <&6><player.name> <&color[#8FCEEB]>to <server.flag[ServerName]>"
+            - flag <player> FirstJoined
         on player quits:
         - determine none
-        after bungee player joins network flagged:!FirstJoinMSG:
-        - wait 2s
-        - ~discordmessage id:ChatBot channel:1036364849195790357 "<player.name> joined the network for the first time"
-        - bungee <bungee.list_servers>:
-            - wait 10t
-            - announce "<&color[#8FCEEB]>Welcome <&6><player.name> <&color[#8FCEEB]>to <server.flag[ServerName]>"
-        - flag <player> FirstJoinMSG
-        after bungee player joins network flagged:FirstJoinMSG:
+        after bungee player joins network flagged:FirstJoined:
         - ~discordmessage id:ChatBot channel:1036364849195790357 "<player.name> joined the network"
         - bungee <bungee.list_servers>:
             - wait 10t
@@ -38,6 +38,7 @@ CrossChat:
 
 BotHandler:
     type: world
+    debug: false
     events:
         ## Load the bot on server start
         on server start:
@@ -118,7 +119,7 @@ BotHandler:
             - ~discordinteraction reply interaction:<context.interaction> ephemeral "No player was specified"
             - stop
         - define duration <context.options.get[duration].if_null[null]>
-        - if <[duration]> == null || <[duration].contains[s|m|h|d|w|mo|y].not>:
+        - if <[duration]> == null:
             - ~discordinteraction reply interaction:<context.interaction> ephemeral "No duration was specified"
             - stop
         - define reason <context.options.get[reason]>
@@ -131,7 +132,7 @@ BotHandler:
             - ~discordinteraction reply interaction:<context.interaction> ephemeral "No player was specified"
             - stop
         - define duration <context.options.get[duration].if_null[null]>
-        - if <[duration]> == null || <[duration].contains[s|m|h|d|w|mo|y].not>:
+        - if <[duration]> == null:
             - ~discordinteraction reply interaction:<context.interaction> ephemeral "No duration was specified"
             - stop
         - define reason <context.options.get[reason]>
@@ -153,45 +154,3 @@ BotHandler:
             - flag server ChatMuted:!
         - else:
             - flag server ChatMuted
-
-BanAddCommand:
-    type: command
-    name: mycmd
-    description: Does something
-    usage: /mycmd <&lt>arg<&gt>
-    permission: dscript.mycmd
-    script:
-    - definemap options:
-        1:
-          type: string
-          name: player
-          description: The player you wish to tempban
-          required: true
-        2:
-          type: string
-          name: duration
-          description: How long to ban this player for
-          required: true
-        3:
-          type: string
-          name: reason
-          description: The reason you are banning this player
-          required: false
-    - ~discordcommand id:ChatBot create group:993151635327025182 name:tempban "description:Tempbans players" options:<[options]>
-    - definemap options2:
-        1:
-          type: string
-          name: player
-          description: The player you wish to tempmute
-          required: true
-        2:
-          type: string
-          name: duration
-          description: How long to mute this player for
-          required: true
-        3:
-          type: string
-          name: reason
-          description: The reason you are muting this player
-          required: false
-    - ~discordcommand id:ChatBot create group:993151635327025182 name:tempmute "description:Tempmutes players" options:<[options2]>
