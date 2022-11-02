@@ -40,7 +40,7 @@ Builder_UndryCommand:
     # Add a ratelimit to prevent spam
     - ratelimit <player> 3s
     # Start the checked slot count at 0
-    - define Undry 0
+    - define Undried 0
     # Get all slots with granite
     - foreach <player.inventory.find_all_items[Sponge]> as:Undry:
         - define Undried:++
