@@ -1,5 +1,6 @@
 CrossChat:
     type: world
+    debug: false
     events:
         on player chats:
         - determine passively cancelled
