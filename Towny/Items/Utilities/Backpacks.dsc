@@ -15,7 +15,7 @@ BackpackCommand:
   - if <[type]> == null || <list[wooden|copper|iron|gold|diamond|netherite].contains[<[type]>].not>:
       - narrate "<&c>Please specify a type"
       - stop
-  - define target <server.match_player[<context.args.get[2].if_null[<player.name>]>]>
+  - define target <server.match_offline_player[<context.args.get[2].if_null[<player.name>]>]>
   - choose <[type]>:
       - case wooden:
           - give to:<[target].inventory> WoodenBackpack
