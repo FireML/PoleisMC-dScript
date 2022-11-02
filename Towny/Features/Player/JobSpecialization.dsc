@@ -336,10 +336,9 @@ SpecializationGUI_Info:
     display name: <&e>Specialization Information
     lore:
     - <empty>
-    - <&b>Job Specializations are used as
-    - <&b>an extra boost to some jobs.
-    - <&b>You choose the jobs you specialize in.
-    - <&b>Below are the boosts you gain while specializing<&co>
+    - <&b>When chosen, Job Specializations can
+    - <&b>boost Job Income and EXP.
+    - <&b>Here are the boosts you will gain<&co>
     - <empty>
     - <&b>Levels 1-25<&co> <&e>2<&pc> EXP and Income Boost
     - <&b>Levels 25-50<&co> <&e>3<&pc> EXP and Income Boost
