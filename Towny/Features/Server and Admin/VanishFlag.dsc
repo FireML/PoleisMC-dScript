@@ -14,10 +14,14 @@ VanishFlag:
             - define target <server.match_offline_player[<context.args.get[2]>].if_null[null]>
             - stop if:<[target].equals[null]>
             - stop if:<[target].name.equals[<context.args.get[2]>].not>
-            - if <[target].has_flag[Vanished]>:
-                - flag <[target]> Vanished:!
-            - else:
-                - flag <[target]> Vanished
+            - bungee <bungee.list_servers>:
+                - if <[target].has_flag[Vanished]>:
+                    - flag <[target]> Vanished:!
+                - else:
+                    - flag <[target]> Vanished
+            - bungee <bungee.list_servers.exclude[towny]>:
+                - execute as_server "cmi vanish <[target].name>"
+
         on tab complete:
         - stop if:<player.has_permission[cmi.seevanished]>
         - if <context.completions.contains[<server.players_flagged[Vanished].parse[name].random.if_null[null]>]>:
