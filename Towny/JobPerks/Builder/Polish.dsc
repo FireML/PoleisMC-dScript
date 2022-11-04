@@ -45,7 +45,7 @@ Builder_UnpolishCommand:
     name: unpolish
     description: Turns all Polished Andesite/Granite/Diorite Items into their unpolished versions
     usage: /unpolish
-    permission: poleis.jobperk.unpolish
+    permission: poleis.jobperk.polish
     permission message: <&c>Sorry, you can't use this command until you are <&e>Builder Level x.
     script:
     # Add a ratelimit to prevent spam

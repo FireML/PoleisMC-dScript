@@ -34,7 +34,7 @@ Builder_UnconcreteCommand:
     name: unconcrete
     description: Turns all Concrete in your inventory into Concrete Powder
     usage: /unconcrete
-    permission: poleis.jobperk.unconcrete
+    permission: poleis.jobperk.concrete
     permission message: <&c>Sorry, you can't use this command until you are <&e>Builder Level x.
     script:
     # Add a ratelimit to prevent spam
