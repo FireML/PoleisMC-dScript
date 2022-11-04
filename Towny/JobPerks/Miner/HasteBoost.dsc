@@ -17,5 +17,5 @@ Miner_HasteHandler:
     type: world
     events:
         on player breaks block flagged:hasteboost:
-        - if <util.random_int[1].to[25]> == 1:
+        - if <util.random.int[1].to[15]> == 1:
             - cast FAST_DIGGING amplifier:2 duration:10 hide_particles
