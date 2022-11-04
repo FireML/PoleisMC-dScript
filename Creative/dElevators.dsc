@@ -5,7 +5,7 @@
 ## Copyright 2022 MiniMuleNZ            ##
 ##########################################
 
-## Contains Additions and Fixes by FireML
+## Made functional and improved by FireML
 
 dElevators_world:
     type: world
@@ -168,6 +168,15 @@ dElevators_world:
         - wait 1t
         - if <context.location.below.has_flag[dElevator]> && <context.location.material.level> > 1:
             - adjustblock <context.location> level:1
+        ## Prevent blocks from falling when changed into a block affected by gravity
+        on block falls location_flagged:dElevator:
+        - determine cancelled
+        ## Prevent interactable blocks from being interacted with
+        on player right clicks block location_flagged:dElevator:
+        - stop if:<player.item_in_hand.material.advanced_matches[vanilla_tagged:wool_carpets]>
+        - stop if:<player.item_in_hand.material.name.equals[moss_carpet]>
+        - stop if:<player.item_in_hand.material.name.equals[snow]>
+        - determine cancelled
 
 dElevators_item:
     type: item
@@ -193,17 +202,17 @@ dElevator_Adjust:
     description: Does something
     usage: /adjustelevator [material]
     tab completions:
-      1: <server.material_types.filter[is_solid].parse[name]>
+      1: <server.material_types.filter[is_solid].parse[name].exclude[dragon_egg]>
     permission: poleis.admin.dElevators
     script:
     - define possibleblocks <server.material_types.filter[is_solid].parse[name]>
     - if <context.args.size> == 0:
         - narrate "<&c>You must specify a block to change to!"
         - stop
-    - if <server.material_types.filter[is_solid].parse[name].contains[<context.args.get[1]>].not>:
+    - if <server.material_types.filter[is_solid].parse[name].exclude[dragon_egg].contains[<context.args.get[1]>].not>:
         - narrate "<&c><context.args.get[1]> is not valid!"
         - stop
-    - else if:<server.material_types.filter[is_solid].parse[name].contains[<context.args.get[1]>]>:
+    - else if:<server.material_types.filter[is_solid].parse[name].exclude[dragon_egg].contains[<context.args.get[1]>]>:
         - if <player.cursor_on_solid.has_flag[dElevator]>:
             - modifyblock <player.cursor_on_solid> <context.args.get[1]>
             - narrate "<&a>Successfully modified the Elevator Block"
