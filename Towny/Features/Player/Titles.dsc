@@ -108,13 +108,13 @@ Item_Content_Title:
 Item_Tester_Title:
     type: item
     material: poppy
-    display name: Tester
+    display name: <&color[#e67e22]>Tester
     lore:
     - <empty>
     - <&f>Received by people who helped
     - <&f>test PoleisMC before launch
     flags:
-        title: Tester
+        title: &x&e&6&7&e&2&2Tester
         permission: poleis.title.tester
 
 # Event Handling
