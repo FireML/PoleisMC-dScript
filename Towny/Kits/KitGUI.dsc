@@ -13,6 +13,7 @@ KitsCommand:
 KitGUI:
     type: inventory
     debug: false
+    gui: true
     inventory: CHEST
     title: <&8>Kits
     size: 45
