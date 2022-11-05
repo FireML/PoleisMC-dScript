@@ -26,3 +26,6 @@ ItemFlag_Handler:
     ## Prevent players equipping items that shouldn't be equipped
     on player equips item_flagged:PreventEquip:
     - determine cancelled
+    ## Prevent the item from being used as fuel
+    on furnace burns item_flagged:PreventFuel:
+    - determine cancelled
