@@ -6,6 +6,7 @@ KitsCommand:
     usage: /kits
     aliases:
     - kit
+    - kitopen
     permission: poleis.user.kits
     script:
     - inventory open destination:KitGUI
