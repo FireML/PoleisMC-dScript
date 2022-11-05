@@ -4,6 +4,7 @@ MoltenIron:
     display name: <&c>Molten Iron
     flags:
       PreventUse: true
+      PreventFuel: true
     mechanisms:
       custom_model_data: 1
     recipes:
