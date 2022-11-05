@@ -38,12 +38,18 @@ CustomBoostCommand:
     - if <[percentage]> > 50:
         - narrate "<server.flag[ServerName]> <&7>» <&c>Percentage must be 50 or less"
         - stop
+    - if <[percentage]> >= 0:
+        - narrate "<server.flag[ServerName]> <&7>» <&c>Percentage must be more than 1"
+        - stop
     - define duration <context.args.get[3].if_null[null]>
     - if <[duration].is_integer.not>:
         - narrate "<server.flag[ServerName]> <&7>» <&c>Invalid Duration Specified (Must be in minutes)"
         - stop
     - if <[duration]> > 60:
         - narrate "<server.flag[ServerName]> <&7>» <&c>Duration must be 60 or less"
+        - stop
+    - if <[duration]> >= 0:
+        - narrate "<server.flag[ServerName]> <&7>» <&c>Duration must be more than 1"
         - stop
     - flag <player> BoostPC:<[percentage]>
     - flag <player> BoostMinutes:<[duration]>
