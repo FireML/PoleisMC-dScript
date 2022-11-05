@@ -7,20 +7,25 @@ VanishFlag:
         - define arg <context.args.get[2].if_null[null]>
         - if <[arg]> == null:
             - if <player.has_flag[Vanished]>:
-                - flag <player> Vanished:!
+                - bungee <bungee.list_servers>:
+                    - execute as_server "cmi vanish <player.name> off"
+                    - flag <player> Vanished:!
             - else:
-                - flag <player> Vanished
+                - bungee <bungee.list_servers>:
+                    - execute as_server "cmi vanish <player.name> on"
+                    - flag <player> Vanished
         - else:
             - define target <server.match_offline_player[<context.args.get[2]>].if_null[null]>
             - stop if:<[target].equals[null]>
             - stop if:<[target].name.equals[<context.args.get[2]>].not>
-            - bungee <bungee.list_servers>:
-                - if <[target].has_flag[Vanished]>:
+            - if <[target].has_flag[Vanished]>:
+                - bungee <bungee.list_servers>:
+                    - execute as_server "cmi vanish <[target].name> off"
                     - flag <[target]> Vanished:!
-                - else:
+            - else:
+                - bungee <bungee.list_servers>:
+                    - execute as_server "cmi vanish <[target].name> on"
                     - flag <[target]> Vanished
-            - bungee <bungee.list_servers.exclude[towny]>:
-                - execute as_server "cmi vanish <[target].name>"
 
         on tab complete:
         - stop if:<player.has_permission[cmi.seevanished]>
