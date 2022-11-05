@@ -206,17 +206,16 @@ BackpackHandler:
     on player drags *Shulker_Box in *BackpackInventory:
     - determine cancelled
     on player opens inventory:
+    - stop if:<context.inventory.location.exists.not>
     - if <context.inventory.location.material.name.contains[Shulker_Box]>:
         - flag <player> ShulkerOpen
-        - narrate ShulkerOpened
     on player closes inventory flagged:ShulkerOpen:
     - flag <player> ShulkerOpen:!
     on player quits flagged:ShulkerOpen:
     - flag <player> ShulkerOpen:!
-    - narrate ShulkerClosed
-    on player clicks *Shulker_Box in inventory flagged:ShulkerOpen:
+    on player clicks *Backpack in inventory flagged:ShulkerOpen:
     - determine cancelled
-    on player drags *Shulker_Box in inventory flagged:ShulkerOpen:
+    on player drags *Backpack in inventory flagged:ShulkerOpen:
     - determine cancelled
 
     ## Oopsie Preventer
