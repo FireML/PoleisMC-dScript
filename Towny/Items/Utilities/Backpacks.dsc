@@ -80,6 +80,7 @@ CopperBackpack:
       backpacktype: copper
       id: <util.random.duuid>
       contents: <player.flag[backpackcontents].if_null[<list[]>]>
+      PreventEquip: true
 
 IronBackpack:
     type: item
@@ -94,6 +95,7 @@ IronBackpack:
       backpacktype: iron
       id: <util.random.duuid>
       contents: <player.flag[backpackcontents].if_null[<list[]>]>
+      PreventEquip: true
 
 GoldBackpack:
     type: item
@@ -108,6 +110,7 @@ GoldBackpack:
       backpacktype: iron
       id: <util.random.duuid>
       contents: <player.flag[backpackcontents].if_null[<list[]>]>
+      PreventEquip: true
 
 DiamondBackpack:
     type: item
@@ -122,6 +125,7 @@ DiamondBackpack:
       backpacktype: diamond
       id: <util.random.duuid>
       contents: <player.flag[backpackcontents].if_null[<list[]>]>
+      PreventEquip: true
 
 NetheriteBackpack:
     type: item
@@ -136,6 +140,7 @@ NetheriteBackpack:
       backpacktype: netherite
       id: <util.random.duuid>
       contents: <player.flag[backpackcontents].if_null[<list[]>]>
+      PreventEquip: true
 
 BackpackHandler:
   type: world
@@ -195,6 +200,23 @@ BackpackHandler:
     on player clicks *Backpack in *BackpackInventory:
     - determine cancelled
     on player drags *Backpack in *BackpackInventory:
+    - determine cancelled
+    on player clicks *Shulker_Box in *BackpackInventory:
+    - determine cancelled
+    on player drags *Shulker_Box in *BackpackInventory:
+    - determine cancelled
+    on player opens inventory:
+    - if <context.inventory.location.material.name.contains[Shulker_Box]>:
+        - flag <player> ShulkerOpen
+        - narrate ShulkerOpened
+    on player closes inventory flagged:ShulkerOpen:
+    - flag <player> ShulkerOpen:!
+    on player quits flagged:ShulkerOpen:
+    - flag <player> ShulkerOpen:!
+    - narrate ShulkerClosed
+    on player clicks *Shulker_Box in inventory flagged:ShulkerOpen:
+    - determine cancelled
+    on player drags *Shulker_Box in inventory flagged:ShulkerOpen:
     - determine cancelled
 
     ## Oopsie Preventer
