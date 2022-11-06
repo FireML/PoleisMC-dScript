@@ -7,7 +7,7 @@ Aquanaut_DryCommand:
     name: dry
     description: Dries all sponge in your inventory
     usage: /dry
-    permission: poleis.jobperk.dry
+    permission: poleis.jobperk.aquanaut.dry
     permission message: <&c>Sorry, you can't use this command until you are <&e>Aquanaut Level x.
     script:
     # Add a ratelimit to prevent spam
@@ -34,7 +34,7 @@ Builder_UndryCommand:
     name: undry
     description: Wets all sponge in your inventory
     usage: /undry
-    permission: poleis.jobperk.dry
+    permission: poleis.jobperk.aquanaut.dry
     permission message: <&c>Sorry, you can't use this command until you are <&e>Aquanaut Level x.
     script:
     # Add a ratelimit to prevent spam

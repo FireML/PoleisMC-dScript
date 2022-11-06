@@ -9,7 +9,7 @@ SleepCommand:
     usage: /sleep [auto]
     tab completions:
       1: auto
-    permission: poleis.jobperk.sleep
+    permission: poleis.jobperk.wizard.sleep
     permission message: <&c>Sorry, you can't use this command until you are <&e>Wizard Level x.
     script:
     - if <context.args.is_empty> || <context.args.get[1]> != auto:
@@ -34,7 +34,7 @@ WakeCommand:
     name: wake
     description: Makes phantoms spawn
     usage: /wake
-    permission: poleis.jobperk.wake
+    permission: poleis.jobperk.wizard.wake
     permission message: <&c>Sorry, you can't use this command until you are <&e>Wizard Level x.
     script:
     - if <player.statistic[time_since_rest]> > 72000:

@@ -3,7 +3,7 @@ Farmer_FarmPickupCommand:
     name: farmpickup
     description: Picks up crops for you.
     usage: /farmpickup
-    permission: poleis.jobperk.farmpickup
+    permission: poleis.jobperk.farmer.farmpickup
     permission message: <&c>Sorry, you can't use this command until you are <&e>Farmer Level x.
     script:
     - if <player.has_flag[farmpickup].not>:
@@ -18,7 +18,7 @@ Farmer_SeedsCommand:
     name: seeds
     description: Toggles seeds for Farm Pickup.
     usage: /seeds
-    permission: poleis.jobperk.farmpickup
+    permission: poleis.jobperk.farmer.farmpickup
     permission message: <&c>Sorry, you can't use this command until you are <&e>Farmer Level x.
     script:
     - if <player.has_flag[giveseeds].not>:

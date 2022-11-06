@@ -3,7 +3,7 @@ Miner_HasteCommand:
     name: haste
     description: Gives you a random burst of haste 3
     usage: /haste
-    permission: poleis.jobperk.haste
+    permission: poleis.jobperk.miner.haste
     permission message: <&c>Sorry, you can't use this command until you are <&e>Miner Level x.
     script:
     - if <player.has_flag[hasteboost].not>:

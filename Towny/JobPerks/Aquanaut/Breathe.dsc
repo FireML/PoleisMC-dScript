@@ -3,7 +3,7 @@ Aquanaut_BreatheCommand:
     name: breathe
     description: Grants Permanent Water Breathing
     usage: /breathe
-    permission: poleis.jobperk.breathe
+    permission: poleis.jobperk.aquanaut.breathe
     permission message: <&c>Sorry, you can't use this command until you are <&e>Digger Level x.
     script:
     - if <player.has_flag[breathe]>:

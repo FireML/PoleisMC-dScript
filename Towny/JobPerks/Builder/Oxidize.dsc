@@ -7,7 +7,7 @@ Builder_OxidizeCommand:
     name: oxidize
     description: Makes all copper inside your inventory oxidize one level
     usage: /oxidize
-    permission: poleis.jobperk.oxidize
+    permission: poleis.jobperk.builder.oxidize
     permission message: <&c>Sorry, you can't use this command until you are <&e>Builder Level x.
     script:
     # Add a ratelimit to prevent spam
@@ -59,7 +59,7 @@ Builder_UnoxidizeCommand:
     name: unoxidize
     description: Makes all copper inside your inventory unoxidize one level
     usage: /unoxidize
-    permission: poleis.jobperk.oxidize
+    permission: poleis.jobperk.builder.oxidize
     permission message: <&c>Sorry, you can't use this command until you are <&e>Builder Level x.
     script:
     # Add a ratelimit to prevent spam

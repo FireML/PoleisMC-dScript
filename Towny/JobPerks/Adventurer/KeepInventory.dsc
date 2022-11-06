@@ -1,7 +1,7 @@
 Adventurer_KeepInventory:
     type: world
     events:
-        on player dies permission:poleis.jobperk.keepinventory:
+        on player dies permission:poleis.jobperk.adventurer.adventurer.keepinventory:
         - determine passively KEEP_INV
         - determine passively KEEP_LEVEL
         - determine passively NO_DROPS

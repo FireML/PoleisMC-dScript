@@ -3,7 +3,7 @@ Aquanaut_DolphinCommand:
     name: dolphin
     description: Grants Permanent Water Breathing
     usage: /dolphin
-    permission: poleis.jobperk.dolphin
+    permission: poleis.jobperk.aquanaut.dolphin
     permission message: <&c>Sorry, you can't use this command until you are <&e>Digger Level x.
     script:
     - if <player.has_flag[dolphin]>:
