@@ -14,6 +14,8 @@ CrossChat:
         - ~discordmessage id:ChatBot channel:1036364849195790357 "<[cleanprefix]> <[cleanplayername]> ➦ <[cleanmessage]>"
         - if <[cleanmessage].contains[@Admin]> && <player.has_permission[poleis.staff]>:
             - ~discordmessage id:ChatBot channel:1036364849195790357 <discord[ChatBot].group[Poleis Staff Team].role[Admin].mention>
+        - if <[cleanmessage].contains[@Staff]> && <player.has_permission[poleis.staff]>:
+            - ~discordmessage id:ChatBot channel:1036364849195790357 <discord[ChatBot].group[Poleis Staff Team].role[Staff].mention>
         on player joins:
         - determine none
         on player quits:
