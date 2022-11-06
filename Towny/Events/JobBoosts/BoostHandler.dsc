@@ -72,7 +72,7 @@ BoostHandler:
         - announce "<server.flag[ServerName]> <&7>» <&b><player.name> <&a>has started a <&b><context.item.flag[boost]><&pc> <&a>Global EXP Boost for <&b><context.item.flag[duration]>"
         - wait <context.item.flag[duration]>
         - announce "<server.flag[ServerName]> <&7>» <&a>The <&b><context.item.flag[boost]><&pc> <&a>Global EXP Boost has ended"
-        - flag <server.players_flagged[EXPBoost]> EXPBoost:-:<context.item.flag[boost]>
+        - flag <server.players_flagged[GlobalEXPBoost]> EXPBoost:-:<context.item.flag[boost]>
         - flag <server.players_flagged[GlobalEXPBoost]> GlobalEXPBoost:!
 
         # Income Boost
@@ -87,5 +87,5 @@ BoostHandler:
         - announce "<server.flag[ServerName]> <&7>» <&b><player.name> <&a>has started a <&b><context.item.flag[boost]><&pc> <&a>Global Income Boost for <&b><context.item.flag[duration]>"
         - wait <context.item.flag[duration]>
         - announce "<server.flag[ServerName]> <&7>» <&a>The <&b><context.item.flag[boost]><&pc> <&a>Global Income Boost has ended"
-        - flag <server.players_flagged[IncomeBoost]> IncomeBoost:-:<context.item.flag[boost]>
+        - flag <server.players_flagged[GlobalIncomeBoost]> IncomeBoost:-:<context.item.flag[boost]>
         - flag <server.players_flagged[GlobalIncomeBoost]> GlobalIncomeBoost:!
