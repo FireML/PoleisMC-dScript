@@ -18,7 +18,8 @@ CrossChat:
         - if <[cleanmessage].contains[@Staff]> && <player.has_permission[poleis.staff]>:
             - ~discordmessage id:ChatBot channel:1036364849195790357 <discord[ChatBot].group[Poleis Staff Team].role[Staff].mention>
         on player joins:
-        - determine none
+        - determine passively none
+        - wait 10t
         - if <player.has_flag[FirstJoined].not>:
             - ~discordmessage id:ChatBot channel:1036364849195790357 "<player.name> joined the network for the first time"
             - bungee <bungee.list_servers>:
@@ -27,7 +28,7 @@ CrossChat:
             - flag <player> FirstJoined
         on player quits:
         - determine none
-        after bungee player joins network flagged:FirstJoined:
+        on bungee player joins network flagged:FirstJoined:
         - ~discordmessage id:ChatBot channel:1036364849195790357 "<player.name> joined the network"
         - bungee <bungee.list_servers>:
             - wait 10t
