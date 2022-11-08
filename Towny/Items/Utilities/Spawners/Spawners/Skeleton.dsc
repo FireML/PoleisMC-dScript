@@ -128,12 +128,6 @@ PT_Spawner_Skeleton:
       - PT_SpawnerShard_2|air|PT_SpawnerShard_2
       - PT_SpawnerShard_2|PT_SpawnerCore_Skeleton|PT_SpawnerShard_2
       - PT_SpawnerShard_2|air|PT_SpawnerShard_2
-    2:
-      type: shaped
-      input:
-      - PT_SpawnerShard_2|PT_SpawnerShard_2|PT_SpawnerShard_2
-      - air|PT_SpawnerCore_Skeleton|air
-      - PT_SpawnerShard_2|PT_SpawnerShard_2|PT_SpawnerShard_2
 PT_Spawner_Skeleton_Register:
   type: world
   debug: false

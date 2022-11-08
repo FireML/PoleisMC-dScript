@@ -109,12 +109,6 @@ PT_Spawner_Wolf:
       - PT_SpawnerShard_2|air|PT_SpawnerShard_2
       - PT_SpawnerShard_2|PT_SpawnerCore_Wolf|PT_SpawnerShard_2
       - PT_SpawnerShard_2|air|PT_SpawnerShard_2
-    2:
-      type: shaped
-      input:
-      - PT_SpawnerShard_2|PT_SpawnerShard_2|PT_SpawnerShard_2
-      - air|PT_SpawnerCore_Wolf|air
-      - PT_SpawnerShard_2|PT_SpawnerShard_2|PT_SpawnerShard_2
 PT_Spawner_Wolf_Register:
   type: world
   debug: false

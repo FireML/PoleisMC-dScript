@@ -128,12 +128,6 @@ PT_Spawner_Spider:
       - PT_SpawnerShard_2|air|PT_SpawnerShard_2
       - PT_SpawnerShard_2|PT_SpawnerCore_Spider|PT_SpawnerShard_2
       - PT_SpawnerShard_2|air|PT_SpawnerShard_2
-    2:
-      type: shaped
-      input:
-      - PT_SpawnerShard_2|PT_SpawnerShard_2|PT_SpawnerShard_2
-      - air|PT_SpawnerCore_Spider|air
-      - PT_SpawnerShard_2|PT_SpawnerShard_2|PT_SpawnerShard_2
 PT_Spawner_Spider_Register:
   type: world
   debug: false

@@ -128,12 +128,6 @@ PT_Spawner_MagmaCube:
       - PT_SpawnerShard_2|air|PT_SpawnerShard_2
       - PT_SpawnerShard_2|PT_SpawnerCore_MagmaCube|PT_SpawnerShard_2
       - PT_SpawnerShard_2|air|PT_SpawnerShard_2
-    2:
-      type: shaped
-      input:
-      - PT_SpawnerShard_2|PT_SpawnerShard_2|PT_SpawnerShard_2
-      - air|PT_SpawnerCore_MagmaCube|air
-      - PT_SpawnerShard_2|PT_SpawnerShard_2|PT_SpawnerShard_2
 PT_Spawner_MagmaCube_Register:
   type: world
   debug: false

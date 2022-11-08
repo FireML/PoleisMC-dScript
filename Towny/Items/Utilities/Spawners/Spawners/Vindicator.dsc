@@ -127,9 +127,9 @@ PT_Spawner_Vindicator:
     1:
       type: shaped
       input:
-      - PT_SpawnerShard_1|PT_SpawnerShard_1|PT_SpawnerShard_1
-      - PT_SpawnerShard_1|PT_SpawnerCore_Vindicator|PT_SpawnerShard_1
-      - PT_SpawnerShard_1|PT_SpawnerShard_1|PT_SpawnerShard_1
+      - PT_SpawnerShard_2|air|PT_SpawnerShard_2
+      - PT_SpawnerShard_2|PT_SpawnerCore_Vindicator|PT_SpawnerShard_2
+      - PT_SpawnerShard_2|air|PT_SpawnerShard_2
 PT_Spawner_Vindicator_Register:
   type: world
   debug: false

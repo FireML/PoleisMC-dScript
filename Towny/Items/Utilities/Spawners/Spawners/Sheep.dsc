@@ -126,14 +126,8 @@ PT_Spawner_Sheep:
       type: shaped
       input:
       - PT_SpawnerShard_2|air|PT_SpawnerShard_2
-      - PT_SpawnerShard_2|PT_SpawnerCore_Sheep2|PT_SpawnerShard_2
+      - PT_SpawnerShard_2|PT_SpawnerCore_Sheep|PT_SpawnerShard_2
       - PT_SpawnerShard_2|air|PT_SpawnerShard_2
-    2:
-      type: shaped
-      input:
-      - PT_SpawnerShard_2|PT_SpawnerShard_2|PT_SpawnerShard_2
-      - air|PT_SpawnerCore_Sheep2|air
-      - PT_SpawnerShard_2|PT_SpawnerShard_2|PT_SpawnerShard_2
 PT_Spawner_Sheep_Register:
   type: world
   debug: false

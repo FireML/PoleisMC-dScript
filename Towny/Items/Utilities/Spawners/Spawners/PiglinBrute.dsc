@@ -139,12 +139,6 @@ PT_Spawner_PiglinBrute:
       - air|air|air
       - PT_SpawnerShard_4|PT_SpawnerCore_PiglinBrute|PT_SpawnerShard_4
       - air|air|air
-    2:
-      type: shaped
-      input:
-      - air|PT_SpawnerShard_4|air
-      - air|PT_SpawnerCore_PiglinBrute|air
-      - air|PT_SpawnerShard_4|air
 PT_Spawner_PiglinBrute_Register:
   type: world
   debug: false

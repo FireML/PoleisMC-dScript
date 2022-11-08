@@ -118,12 +118,6 @@ PT_Spawner_Salmon:
       - PT_SpawnerShard_2|air|PT_SpawnerShard_2
       - PT_SpawnerShard_2|PT_SpawnerCore_Salmon|PT_SpawnerShard_2
       - PT_SpawnerShard_2|air|PT_SpawnerShard_2
-    2:
-      type: shaped
-      input:
-      - PT_SpawnerShard_2|PT_SpawnerShard_2|PT_SpawnerShard_2
-      - air|PT_SpawnerCore_Salmon|air
-      - PT_SpawnerShard_2|PT_SpawnerShard_2|PT_SpawnerShard_2
 PT_Spawner_Salmon_Register:
   type: world
   debug: false

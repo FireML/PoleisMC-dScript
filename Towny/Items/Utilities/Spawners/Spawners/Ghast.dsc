@@ -139,12 +139,6 @@ PT_Spawner_Ghast:
       - air|air|air
       - PT_SpawnerShard_4|PT_SpawnerCore_Ghast|PT_SpawnerShard_4
       - air|air|air
-    2:
-      type: shaped
-      input:
-      - air|PT_SpawnerShard_4|air
-      - air|PT_SpawnerCore_Ghast|air
-      - air|PT_SpawnerShard_4|air
 PT_Spawner_Ghast_Register:
   type: world
   debug: false

@@ -118,12 +118,6 @@ PT_Spawner_Allay:
       - air|air|air
       - PT_SpawnerShard_4|PT_SpawnerCore_Allay|PT_SpawnerShard_4
       - air|air|air
-    2:
-      type: shaped
-      input:
-      - air|PT_SpawnerShard_4|air
-      - air|PT_SpawnerCore_Allay|air
-      - air|PT_SpawnerShard_4|air
 PT_Spawner_Allay_Register:
   type: world
   debug: false
