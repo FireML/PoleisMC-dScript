@@ -2,7 +2,7 @@ PT_SpawnerCore_Cod:
   type: item
   debug: false
   material: cod
-  display name: <&e>Cod Essence
+  display name: <&e>Cod Core
   mechanisms:
     custom_model_data: 1
     hides:

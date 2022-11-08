@@ -2,7 +2,7 @@ PT_SpawnerCore_Witch:
   type: item
   debug: false
   material: POTION
-  display name: <&e>Witch Essence
+  display name: <&e>Witch Core
   mechanisms:
     custom_model_data: 1
     hides:

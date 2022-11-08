@@ -2,7 +2,7 @@ PT_SpawnerCore_Wolf:
   debug: false
   type: item
   material: wolf_spawn_egg
-  display name: <&e>Wolf Essence
+  display name: <&e>Wolf Core
   mechanisms:
     custom_model_data: 1
     hides:

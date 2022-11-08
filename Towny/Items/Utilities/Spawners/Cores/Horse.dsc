@@ -3,7 +3,7 @@ PT_SpawnerCore_Horse:
   debug: false
   type: item
   material: hay_block
-  display name: <&e>Horse Essence
+  display name: <&e>Horse Core
   mechanisms:
     custom_model_data: 1
     hides:

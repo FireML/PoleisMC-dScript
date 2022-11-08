@@ -2,7 +2,7 @@
 PT_SpawnerCore_Rabbit:
   type: item
   material: rabbit_foot
-  display name: <&e>Rabbit Essence
+  display name: <&e>Rabbit Core
   mechanisms:
     custom_model_data: 1
     hides:

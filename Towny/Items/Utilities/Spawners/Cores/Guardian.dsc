@@ -3,7 +3,7 @@ PT_SpawnerCore_Guardian:
   debug: false
   type: item
   material: prismarine_crystals
-  display name: <&e>Guardian Essence
+  display name: <&e>Guardian Core
   mechanisms:
     custom_model_data: 1
     hides:

@@ -3,7 +3,7 @@ PT_SpawnerCore_Pig:
   debug: false
   type: item
   material: porkchop
-  display name: <&e>Pig Essence
+  display name: <&e>Pig Core
   mechanisms:
     custom_model_data: 1
     hides:

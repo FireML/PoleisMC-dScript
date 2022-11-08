@@ -1,7 +1,7 @@
 PT_SpawnerCore_Shulker:
   type: item
   material: shulker_shell
-  display name: <&e>Shulker Essence
+  display name: <&e>Shulker Core
   mechanisms:
     custom_model_data: 1
     hides:

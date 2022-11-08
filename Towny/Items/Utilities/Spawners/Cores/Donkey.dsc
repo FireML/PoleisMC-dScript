@@ -3,7 +3,7 @@ PT_SpawnerCore_Donkey:
   debug: false
   type: item
   material: donkey_spawn_egg
-  display name: <&e>Donkey Essence
+  display name: <&e>Donkey Core
   mechanisms:
     custom_model_data: 1
     hides:

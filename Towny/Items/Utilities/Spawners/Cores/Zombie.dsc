@@ -2,7 +2,7 @@ PT_SpawnerCore_Zombie:
   debug: false
   type: item
   material: rotten_flesh
-  display name: <&e>Zombie Essence
+  display name: <&e>Zombie Core
   mechanisms:
     custom_model_data: 1
     hides:

@@ -2,7 +2,7 @@ PT_SpawnerCore_TropicalFish:
   type: item
   debug: false
   material: tropical_fish
-  display name: <&e>Tropical Fish Essence
+  display name: <&e>Tropical Fish Core
   mechanisms:
     custom_model_data: 1
     hides:

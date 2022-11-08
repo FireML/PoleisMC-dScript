@@ -2,7 +2,7 @@ PT_SpawnerCore_PiglinBrute:
   debug: false
   type: item
   material: golden_sword
-  display name: <&e>Piglin Brute Essence
+  display name: <&e>Piglin Brute Core
   mechanisms:
     custom_model_data: 2
     hides:

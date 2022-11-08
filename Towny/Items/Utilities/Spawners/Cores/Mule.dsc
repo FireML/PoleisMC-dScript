@@ -3,7 +3,7 @@ PT_SpawnerCore_Mule:
   debug: false
   type: item
   material: mule_spawn_egg
-  display name: <&e>Mule Essence
+  display name: <&e>Mule Core
   mechanisms:
     custom_model_data: 1
     hides:

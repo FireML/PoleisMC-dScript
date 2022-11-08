@@ -2,7 +2,7 @@ PT_SpawnerCore_Vindicator:
   type: item
   debug: false
   material: iron_axe
-  display name: <&e>Vindicator Essence
+  display name: <&e>Vindicator Core
   mechanisms:
     custom_model_data: 1
     hides:

@@ -2,7 +2,7 @@ PT_SpawnerCore_Spider:
   type: item
   debug: false
   material: spider_eye
-  display name: <&e>Spider Essence
+  display name: <&e>Spider Core
   mechanisms:
     custom_model_data: 1
     hides:

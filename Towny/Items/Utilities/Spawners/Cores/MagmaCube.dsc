@@ -3,7 +3,7 @@ PT_SpawnerCore_MagmaCube:
   debug: false
   type: item
   material: magma_cream
-  display name: <&e>Magma Cube Essence
+  display name: <&e>Magma Cube Core
   mechanisms:
     custom_model_data: 1
     hides:

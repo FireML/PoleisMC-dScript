@@ -2,25 +2,7 @@
 PT_SpawnerCore_Sheep:
   type: item
   material: white_wool
-  display name: <&e>Sheep Essence
-  mechanisms:
-    custom_model_data: 1
-    hides:
-    - ENCHANTS
-  enchantments:
-  - unbreaking:10
-  flags:
-    PreventPlace: true
-  lore:
-  - <&f>Mob Type: <&6>Sheep
-  - <&f>Shard Tier: <&6>1
-  - <empty>
-  - Used to craft a Sheep spawner
-  - <&f>[<&a>Uncommon<&f>]
-PT_SpawnerCore_Sheep2:
-  type: item
-  material: white_wool
-  display name: <&e>Sheep Essence
+  display name: <&e>Sheep Core
   mechanisms:
     custom_model_data: 1
     hides:
@@ -49,6 +31,6 @@ PT_SpawnerCore_Sheep_Register:
       - stop if:<context.entity.has_flag[from_spawner]>
       - if <util.random.int[1].to[512]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
         - flag server SpawnerDrops.Cores.Sheep:++
-        - drop PT_SpawnerCore_Sheep2 <context.entity.location>
+        - drop PT_SpawnerCore_Sheep <context.entity.location>
     on sheep spawns because BREEDING:
       - flag <context.entity> from_spawner

@@ -3,7 +3,7 @@ PT_SpawnerCore_Enderman:
   debug: false
   type: item
   material: ender_eye
-  display name: <&e>Enderman Essence
+  display name: <&e>Enderman Core
   mechanisms:
     custom_model_data: 1
     hides:

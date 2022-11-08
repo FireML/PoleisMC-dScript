@@ -2,7 +2,7 @@ PT_SpawnerCore_Evoker:
   debug: false
   type: item
   material: emerald
-  display name: <&e>Evoker Essence
+  display name: <&e>Evoker Core
   mechanisms:
     custom_model_data: 1
     hides:

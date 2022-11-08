@@ -4,7 +4,7 @@
 PT_SpawnerCore_CaveSpider:
   type: item
   material: cobweb
-  display name: <&e>Cave Spider Essence
+  display name: <&e>Cave Spider Core
   mechanisms:
     custom_model_data: 1
     hides:

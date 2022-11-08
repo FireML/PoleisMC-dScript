@@ -2,7 +2,7 @@ PT_SpawnerCore_Turtle:
   type: item
   debug: false
   material: turtle_egg
-  display name: <&e>Turtle Essence
+  display name: <&e>Turtle Core
   mechanisms:
     custom_model_data: 1
     hides:

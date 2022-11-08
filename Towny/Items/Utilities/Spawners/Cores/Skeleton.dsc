@@ -2,7 +2,7 @@ PT_SpawnerCore_Skeleton:
   debug: false
   type: item
   material: bone
-  display name: <&e>Skeleton Essence
+  display name: <&e>Skeleton Core
   mechanisms:
     custom_model_data: 1
     hides:

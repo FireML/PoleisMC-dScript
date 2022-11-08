@@ -3,7 +3,7 @@ PT_SpawnerCore_Slime:
   debug: false
   type: item
   material: slime_ball
-  display name: <&e>Slime Essence
+  display name: <&e>Slime Core
   mechanisms:
     custom_model_data: 1
     hides:

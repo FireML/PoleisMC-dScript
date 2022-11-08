@@ -2,7 +2,7 @@ PT_SpawnerCore_Salmon:
   type: item
   debug: false
   material: salmon
-  display name: <&e>Salmon Essence
+  display name: <&e>Salmon Core
   mechanisms:
     custom_model_data: 1
     hides:

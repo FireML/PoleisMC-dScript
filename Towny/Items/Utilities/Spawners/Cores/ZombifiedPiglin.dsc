@@ -2,7 +2,7 @@ PT_SpawnerCore_ZombifiedPiglin:
   debug: false
   type: item
   material: golden_sword
-  display name: <&e>Zombified Piglin Essence
+  display name: <&e>Zombified Piglin Core
   mechanisms:
     custom_model_data: 3
     hides:

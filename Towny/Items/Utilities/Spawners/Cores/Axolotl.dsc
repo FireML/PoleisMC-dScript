@@ -2,7 +2,7 @@ PT_SpawnerCore_Axolotl:
   debug: false
   type: item
   material: axolotl_bucket
-  display name: <&e>Axolotl Essence
+  display name: <&e>Axolotl Core
   mechanisms:
     custom_model_data: 1
     hides:

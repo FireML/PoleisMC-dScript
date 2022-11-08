@@ -2,7 +2,7 @@ PT_SpawnerCore_Allay:
   debug: false
   type: item
   material: allay_spawn_egg
-  display name: <&e>Allay Essence
+  display name: <&e>Allay Core
   mechanisms:
     custom_model_data: 1
     hides:

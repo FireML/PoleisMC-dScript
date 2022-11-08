@@ -2,7 +2,7 @@ PT_SpawnerCore_Cow:
   debug: false
   type: item
   material: beef
-  display name: <&e>Cow Essence
+  display name: <&e>Cow Core
   mechanisms:
     custom_model_data: 1
     hides:

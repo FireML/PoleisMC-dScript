@@ -3,7 +3,7 @@ PT_SpawnerCore_Ocelot:
   debug: false
   type: item
   material: ocelot_spawn_egg
-  display name: <&e>Ocelot Essence
+  display name: <&e>Ocelot Core
   mechanisms:
     custom_model_data: 1
     hides:

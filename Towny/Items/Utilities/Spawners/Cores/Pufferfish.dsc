@@ -2,7 +2,7 @@ PT_SpawnerCore_Pufferfish:
   type: item
   debug: false
   material: pufferfish
-  display name: <&e>Pufferfish Essence
+  display name: <&e>Pufferfish Core
   mechanisms:
     custom_model_data: 1
     hides:

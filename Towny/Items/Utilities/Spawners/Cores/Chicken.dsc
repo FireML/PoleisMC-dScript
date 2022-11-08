@@ -2,7 +2,7 @@ PT_SpawnerCore_Chicken:
   debug: false
   type: item
   material: feather
-  display name: <&e>Chicken Essence
+  display name: <&e>Chicken Core
   mechanisms:
     custom_model_data: 1
     hides:

@@ -3,7 +3,7 @@ PT_SpawnerCore_Parrot:
   debug: false
   type: item
   material: cookie
-  display name: <&e>Parrot Essence
+  display name: <&e>Parrot Core
   mechanisms:
     custom_model_data: 1
     hides:

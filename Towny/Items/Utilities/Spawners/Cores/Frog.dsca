@@ -2,7 +2,7 @@ PT_SpawnerCore_Frog:
   debug: false
   type: item
   material: frogspawn
-  display name: <&e>Frog Essence
+  display name: <&e>Frog Core
   mechanisms:
     custom_model_data: 1
     hides:

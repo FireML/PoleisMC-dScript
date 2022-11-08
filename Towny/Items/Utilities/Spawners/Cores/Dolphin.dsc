@@ -3,7 +3,7 @@ PT_SpawnerCore_Dolphin:
   debug: false
   type: item
   material: cod
-  display name: <&e>Dolphin Essence
+  display name: <&e>Dolphin Core
   mechanisms:
     custom_model_data: 2
     hides:

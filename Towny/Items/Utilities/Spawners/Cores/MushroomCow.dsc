@@ -4,7 +4,7 @@ PT_SpawnerCore_MushroomCow:
   debug: false
   type: item
   material: mooshroom_spawn_egg
-  display name: <&e>Mooshroom Essence
+  display name: <&e>Mooshroom Core
   mechanisms:
     custom_model_data: 1
     hides:

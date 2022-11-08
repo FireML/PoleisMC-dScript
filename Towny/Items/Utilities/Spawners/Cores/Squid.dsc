@@ -2,7 +2,7 @@ PT_SpawnerCore_Squid:
   type: item
   debug: false
   material: ink_sac
-  display name: <&e>Squid Essence
+  display name: <&e>Squid Core
   mechanisms:
     custom_model_data: 1
     hides:

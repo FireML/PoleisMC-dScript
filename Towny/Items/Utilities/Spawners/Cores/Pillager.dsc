@@ -2,7 +2,7 @@ PT_SpawnerCore_Pillager:
   type: item
   debug: false
   material: crossbow
-  display name: <&e>Pillager Essence
+  display name: <&e>Pillager Core
   mechanisms:
     custom_model_data: 1
     hides:

@@ -3,7 +3,7 @@ PT_SpawnerCore_PolarBear:
   debug: false
   type: item
   material: snowball
-  display name: <&e>Polar Bear Essence
+  display name: <&e>Polar Bear Core
   mechanisms:
     custom_model_data: 1
     hides:

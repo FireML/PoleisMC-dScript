@@ -4,7 +4,7 @@ PT_SpawnerCore_Blaze:
   debug: false
   type: item
   material: blaze_powder
-  display name: <&e>Blaze Essence
+  display name: <&e>Blaze Core
   mechanisms:
     custom_model_data: 1
     hides:

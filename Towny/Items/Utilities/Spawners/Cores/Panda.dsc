@@ -3,7 +3,7 @@ PT_SpawnerCore_Panda:
   debug: false
   type: item
   material: bamboo
-  display name: <&e>Panda Essence
+  display name: <&e>Panda Core
   mechanisms:
     custom_model_data: 1
     hides:
@@ -38,7 +38,7 @@ PT_SpawnerCore_Panda_Register:
       - if <util.random.int[1].to[86]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<entity[panda]>]>:
         - flag server SpawnerDrops.Cores.Panda:++
         - drop PT_SpawnerCore_Panda <context.child.location>
-Anti_Essence_Pickup:
+Anti_Core_Pickup:
   type: world
   debug: false
   events:

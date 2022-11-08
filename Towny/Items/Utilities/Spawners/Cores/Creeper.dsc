@@ -2,7 +2,7 @@ PT_SpawnerCore_Creeper:
   debug: false
   type: item
   material: gunpowder
-  display name: <&e>Creeper Essence
+  display name: <&e>Creeper Core
   mechanisms:
     custom_model_data: 1
     hides:

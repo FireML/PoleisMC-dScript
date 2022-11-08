@@ -3,7 +3,7 @@ PT_SpawnerCore_Ghast:
   debug: false
   type: item
   material: ghast_tear
-  display name: <&e>Ghast Essence
+  display name: <&e>Ghast Core
   mechanisms:
     custom_model_data: 1
     hides:
