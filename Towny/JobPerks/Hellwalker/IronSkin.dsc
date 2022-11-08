@@ -1,5 +1,6 @@
 Hellwalker_IronSkinCommand:
     type: command
+    debug: false
     name: ironskin
     description: Makes you immune to Fire and Magma damage.
     usage: /ironskin
@@ -15,10 +16,8 @@ Hellwalker_IronSkinCommand:
 
 Hellwalker_IronSkinHandler:
     type: world
+    debug: false
     events:
-        on player flagged:ironskin damaged by fire:
-        - determine cancelled
-        on player flagged:ironskin damaged by fire_tick:
-        - determine cancelled
-        on player flagged:ironskin damaged by hot_floor:
-        - determine cancelled
+        on player flagged:ironskin damaged:
+        - if <context.cause> == fire || <context.cause> == fire_tick || <context.cause> == hot_floor:
+            - determine cancelled
