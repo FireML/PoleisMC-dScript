@@ -24,3 +24,7 @@ CustomItemHandler:
             - narrate "<server.flag[ServerName]> <&7>» <&c>You must be <&6><context.item.flag[JobType]> Level <context.item.flag[LevelUnlocked]> <&c>to smith this item."
             - inventory close
             - stop
+
+        on player prepares anvil craft item:
+        - if <context.inventory.slot[2].enchantments.contains[mending]> && <context.item.script.exists>:
+            - determine air
