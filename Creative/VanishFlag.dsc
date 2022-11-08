@@ -2,16 +2,28 @@ VanishFlag:
     type: world
     debug: false
     events:
+        # Runs when a CMI Command is Executed
         on cmi command:
+        # Stops if the command isn't /cmi vanish
         - stop if:<context.args.get[1].equals[vanish].not>
+        # Check for target name
         - define arg <context.args.get[2].if_null[null]>
+        # If none specified, use player's name
         - if <[arg]> == null:
             - if <player.has_flag[Vanished]>:
-                - bungee <bungee.list_servers>:
+                - flag <player> Vanished:!
+                - bungee <bungee.list_servers.exclude[<bungee.server>]>:
+                    - if <player.has_flag[VanishLoopPrevention]>:
+                        - flag <player> VanishLoopPrevention:!
+                        - determine fulfilled
                     - execute as_server "cmi vanish <player.name> off"
                     - flag <player> Vanished:!
             - else:
-                - bungee <bungee.list_servers>:
+                - flag <player> Vanished
+                - bungee <bungee.list_servers.exclude[<bungee.server>]>:
+                    - if <player.has_flag[VanishLoopPrevention]>:
+                        - flag <player> VanishLoopPrevention:!
+                        - determine fulfilled
                     - execute as_server "cmi vanish <player.name> on"
                     - flag <player> Vanished
         - else:
@@ -19,12 +31,22 @@ VanishFlag:
             - stop if:<[target].equals[null]>
             - stop if:<[target].name.equals[<context.args.get[2]>].not>
             - if <[target].has_flag[Vanished]>:
-                - bungee <bungee.list_servers>:
+                - flag <[target]> Vanished:!
+                - bungee <bungee.list_servers.exclude[<bungee.server>]>:
+                    - if <[target].has_flag[VanishLoopPrevention]>:
+                        - flag <[target]> VanishLoopPrevention:!
+                        - determine fulfilled
                     - execute as_server "cmi vanish <[target].name> off"
+                    - flag <[target]> VanishLoopPrevention
                     - flag <[target]> Vanished:!
             - else:
-                - bungee <bungee.list_servers>:
+                - flag <[target]> Vanished
+                - bungee <bungee.list_servers.exclude[<bungee.server>]>:
+                    - if <[target].has_flag[VanishLoopPrevention]>:
+                        - flag <[target]> VanishLoopPrevention:!
+                        - determine fulfilled
                     - execute as_server "cmi vanish <[target].name> on"
+                    - flag <[target]> VanishLoopPrevention
                     - flag <[target]> Vanished
 
         on tab complete:
