@@ -1,5 +1,6 @@
 Voidborn_VoidHandler:
     type: world
+    debug: false
     events:
         on player damaged permission:poleis.jobperk.voidborn.voidprotect:
         - if <context.cause> == void:
