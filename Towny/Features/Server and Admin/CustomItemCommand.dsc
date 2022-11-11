@@ -1,32 +1,31 @@
 CustomItemCommand:
     type: command
-    debug: false
     name: customitem
-    description: Gives the player a custom item
-    usage: /customitem
+    description: Gives you or a target player custom items
+    usage: /customitem [item] [quantity] [target]
     tab completions:
       1: <util.scripts.filter[container_type.equals[item]].parse[name]>
+      3: <server.online_players.filter[has_flag[Vanished].not].parse[name]>
     permission: poleis.admin.customitem
     script:
     - if <context.args.size> == 0:
-        - narrate "<&c>Please specify an item"
+        - narrate "<&e>Usage<&co> <&b>/customitem [item] [quantity] [target]"
         - stop
-    - define item <context.args.get[1]>
-    - define quantity <context.args.get[2].if_null[null]>
-    - if <util.scripts.filter[container_type.equals[item]].parse[name].contains[<[item]>].if_null[false]>:
-        - if <[quantity]> == null:
-            - give <[item]>
-            - narrate "<&a>You have been given <&b>1x <[item]>"
-            - stop
-        - if <[quantity]> > 64:
-            - narrate "<&c>You must specify 64 or below!"
-            - stop
-        - if <[quantity].is_integer>:
-            - give <[item]> quantity:<[quantity]>
-            - narrate "<&a>You have been given <&b><[quantity]>x <[item]>"
-            - stop
-        - else:
-            - narrate "<&c><context.args.get[2]> is not valid!"
-            - stop
-    - else:
-        - narrate "<&c>This is not a custom item!"
+    - define possibleitems <util.scripts.filter[container_type.equals[item]].parse[name]>
+    - define item <context.args.get[1].if_null[null]>
+    - if <[possibleitems].contains[<[item]>].not>:
+        - narrate "<server.flag[ServerName]> <&7>» <&c>You must specify an item"
+        - stop
+    - define quantity <context.args.get[2].if_null[1]>
+    - if <[quantity]> < 1:
+        - narrate "<server.flag[ServerName]> <&7>» <&c>Quantity must be 1 or more"
+        - stop
+    - if <[quantity]> > 64:
+        - narrate "<server.flag[ServerName]> <&7>» <&c>Quantity must be 64 or less"
+        - stop
+    - define target <server.match_offline_player[<context.args.get[3].if_null[<player>]>].if_null[<player>]>
+    - define target <server.match_offline_player[<context.args.get[3].if_null[null]>].if_null[null]> if:<player.if_null[null].equals[null]>
+    - stop if:<[target].equals[null]>
+    - give <[item]> quantity:<[quantity]> to:<[target].inventory>
+    - narrate "<server.flag[ServerName]> <&7>» <&a>Given <&6><[target].name> <&b><[quantity]>x <[item]>"
+    - narrate "<server.flag[ServerName]> <&7>» <&a>You have been given <&b><[quantity]>x <[item]>" if:<[target].equals[<player>].not>
