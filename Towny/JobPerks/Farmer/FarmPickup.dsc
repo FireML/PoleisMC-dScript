@@ -1,5 +1,6 @@
 Farmer_FarmPickupCommand:
     type: command
+    debug: false
     name: farmpickup
     description: Picks up crops for you.
     usage: /farmpickup
@@ -15,6 +16,7 @@ Farmer_FarmPickupCommand:
 
 Farmer_SeedsCommand:
     type: command
+    debug: false
     name: seeds
     description: Toggles seeds for Farm Pickup.
     usage: /seeds
@@ -30,6 +32,7 @@ Farmer_SeedsCommand:
 
 Farmer_FarmPickupHandler:
     type: world
+    debug: false
     events:
         on potatoes drops item from breaking flagged:farmpickup:
         - determine passively cancelled
