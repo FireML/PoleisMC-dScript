@@ -34,6 +34,8 @@ WakeCommand:
     name: wake
     description: Makes phantoms spawn
     usage: /wake
+    aliases:
+    - awake
     permission: poleis.jobperk.wizard.wake
     permission message: <&c>Sorry, you can't use this command until you are <&e>Wizard Level x.
     script:
