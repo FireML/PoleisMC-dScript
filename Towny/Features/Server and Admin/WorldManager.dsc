@@ -60,6 +60,11 @@ ResourceAdmin_Command:
         - case setevac:
             - flag server ResourceEvacuation:<player.location>
             - narrate "<&b>Set the Resource Evacuation Location to <&e><player.location.simple>"
+        - case secretconfirmationcommandthatwontbeguessed:
+            - inject ResourceDeletion
+        - case secretconfirmationcommandthatwontbeguessed2:
+            - run ResourceAnnounce
+
 
 ResourceDeletion:
     type: task
