@@ -1,5 +1,6 @@
 CustomItemCommand:
     type: command
+    debug: false
     name: customitem
     description: Gives you or a target player custom items
     usage: /customitem [item] [quantity] [target]
