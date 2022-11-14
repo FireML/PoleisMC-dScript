@@ -21,15 +21,10 @@ ResourceAdmin_Command:
                 - narrate "<&c>Resource doesn't exist! Did you mean <&b>/resourceadmin setup<&c>?"
                 - stop
             - else:
-                - clickable save:yes until:30s usages:1:
-                    - run ResourceDeletion
                 - narrate "<&e>Are you sure you'd like to delete the Resource Worlds?"
-                - narrate "<&a><element[Click here to confirm].on_click[<entry[yes].command>]>"
+                - narrate "<&a><element[Click here to confirm].on_click[/resourceadmin secretconfirmationcommandthatwontbeguessed]>"
         - case announce:
-            - clickable save:yes until:30s usages:1:
-                - run ResourceAnnounce
             - narrate "<&e>Are you sure you'd like to announce a reset?"
-            - narrate "<&a><element[Click here to confirm].on_click[<entry[yes].command>]>"
         - case setup:
             - if <world[Resource].exists.not>:
                 - narrate "<&a>Resource Setup Starting..."
