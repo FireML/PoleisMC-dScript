@@ -24,7 +24,7 @@ CrossChat:
             - ~discordmessage id:ChatBot channel:1036364849195790357 "<player.name> joined the network for the first time"
             - bungee <bungee.list_servers>:
                 - wait 10t
-                - announce "<&color[#8FCEEB]>Welcome <&6><player.name> <&color[#8FCEEB]>to <server.flag[ServerName]>"
+                - announce "<&color[#8FCEEB]>Welcome <&6><player.name> <&color[#8FCEEB]>to <server.flag[ServerName]>" to_flagged:!NoJoinMSG
             - flag <player> FirstJoined
         on player quits:
         - determine none
@@ -32,7 +32,7 @@ CrossChat:
         - ~discordmessage id:ChatBot channel:1036364849195790357 "<player.name> joined the network"
         - bungee <bungee.list_servers>:
             - wait 10t
-            - announce "<&7><&lb><&a>+<&7><&rb> <player.name>"
+            - announce "<&7><&lb><&a>+<&7><&rb> <player.name>" to_flagged:!NoJoinMSG
         on bungee player leaves network:
         - ~discordmessage id:ChatBot channel:1036364849195790357 "<player.name> left the network"
         - bungee <bungee.list_servers>:
