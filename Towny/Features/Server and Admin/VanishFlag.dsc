@@ -13,8 +13,8 @@ VanishFlag:
             - if <player.has_flag[Vanished]>:
                 - flag <player> Vanished:!
                 - bungee <bungee.list_servers.exclude[<bungee.server>]>:
+                    - wait 2t
                     - if <player.has_flag[VanishLoopPrevention]>:
-                        - wait 2t
                         - flag <player> VanishLoopPrevention:!
                         - determine fulfilled
                     - execute as_server "cmi vanish <player.name> off"
@@ -23,8 +23,8 @@ VanishFlag:
             - else:
                 - flag <player> Vanished
                 - bungee <bungee.list_servers.exclude[<bungee.server>]>:
+                    - wait 2t
                     - if <player.has_flag[VanishLoopPrevention]>:
-                        - wait 2t
                         - flag <player> VanishLoopPrevention:!
                         - determine fulfilled
                     - execute as_server "cmi vanish <player.name> on"
@@ -37,8 +37,8 @@ VanishFlag:
             - if <[target].has_flag[Vanished]>:
                 - flag <[target]> Vanished:!
                 - bungee <bungee.list_servers.exclude[<bungee.server>]>:
+                    - wait 2t
                     - if <[target].has_flag[VanishLoopPrevention]>:
-                        - wait 2t
                         - flag <[target]> VanishLoopPrevention:!
                         - determine fulfilled
                     - execute as_server "cmi vanish <[target].name> off"
@@ -47,8 +47,8 @@ VanishFlag:
             - else:
                 - flag <[target]> Vanished
                 - bungee <bungee.list_servers.exclude[<bungee.server>]>:
+                    - wait 2t
                     - if <[target].has_flag[VanishLoopPrevention]>:
-                        - wait 2t
                         - flag <[target]> VanishLoopPrevention:!
                         - determine fulfilled
                     - execute as_server "cmi vanish <[target].name> on"
