@@ -57,7 +57,7 @@ Item_Title_PrevPage:
 Item_Title_Nametag:
     type: item
     material: name_tag
-    display name: Select a Title for <player.flag[target_player].as[player].name>
+    display name: Select a Title for <player.flag[target_player].as[player].name.if_null[<empty>]>
 
 Item_Title_Clear:
     type: item
