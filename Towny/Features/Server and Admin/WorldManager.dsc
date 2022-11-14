@@ -25,6 +25,7 @@ ResourceAdmin_Command:
                 - narrate "<&a><element[Click here to confirm].on_click[/resourceadmin secretconfirmationcommandthatwontbeguessed]>"
         - case announce:
             - narrate "<&e>Are you sure you'd like to announce a reset?"
+            - narrate "<&a><element[Click here to confirm].on_click[/resourceadmin secretconfirmationcommandthatwontbeguessed2]>"
         - case setup:
             - if <world[Resource].exists.not>:
                 - narrate "<&a>Resource Setup Starting..."
