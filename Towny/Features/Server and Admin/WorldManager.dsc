@@ -30,8 +30,9 @@ ResourceAdmin_Command:
             - if <world[Resource].exists.not>:
                 - narrate "<&a>Resource Setup Starting..."
                 # Set up Resource
-                - execute as_player "mvimport Resource normal"
+                - createworld Resource
                 - waituntil <world[Resource].exists>
+                - execute as_player "mvimport Resource normal"
                 - worldborder Resource size:16000
                 - adjust <world[Resource]> difficulty:HARD
                 - narrate "<&b>Resource has been set up!"
@@ -39,8 +40,9 @@ ResourceAdmin_Command:
                 - narrate "<&c>Resource already exists!"
             - if <world[Resource_nether].exists.not>:
                 # Set up Resource_nether
-                - execute as_player "mvimport Resource_nether nether"
+                - createworld Resource_nether environment:nether
                 - waituntil <world[Resource_nether].exists>
+                - execute as_player "mvimport Resource_nether nether"
                 - adjust <world[Resource_nether]> difficulty:HARD
                 - worldborder Resource_nether size:16000
                 - narrate "<&b>Resource_nether has been set up!"
@@ -48,8 +50,9 @@ ResourceAdmin_Command:
                 - narrate "<&c>Resource Nether already exists!"
             - if <world[Resource_the_end].exists.not>:
                 # Set up Resource_the_end
-                - execute as_player "mvimport Resource_the_end end"
+                - createworld Resource_the_end environment:the_end
                 - waituntil <world[Resource_the_end].exists>
+                - execute as_player "mvimport Resource_the_end end"
                 - worldborder Resource_the_end size:16000
                 - adjust <world[Resource_the_end]> difficulty:HARD
                 - narrate "<&b>Resource_the_end has been set up!"
