@@ -59,12 +59,20 @@ GUI_TestKit_Handler:
     type: world
     debug: false
     events:
-        on player clicks GUI_TestKit in KitGUI:
+        on player clicks GUI_*Kit in KitGUI:
         - determine passively cancelled
-        - if <script.cooled_down[<player>]>:
+        - if <player.has_flag[kitsclaimed.<context.item.script>].not>:
             - give <context.item.flag[KitName]>
             - inventory close destination:KitGUI
-            - cooldown 24h script:TestKit_Handler
+            - flag <player> kitsclaimed.<context.item.script> expire:24h
         - else:
             - inventory close destination:KitGUI
-            - narrate "<&c>You must wait <script.cooldown[<player>].formatted> until you can claim this again!"
+            - narrate "<&c>You must wait <player.flag_expiration[kitsclaimed.<context.item.script>].from_now.formatted> until you can claim this again!"
+        on player right clicks block with:*Kit using:hand:
+        - determine passively cancelled
+        - ratelimit <player> 1t
+        - take item:<context.item>
+        - stop if:<context.item.flag[Contains].exists.not>
+        - give <context.item.flag[Contains]>
+        on player right clicks block with:*Kit using:off_hand:
+        - determine passively cancelled
