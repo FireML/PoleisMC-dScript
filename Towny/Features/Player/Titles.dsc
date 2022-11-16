@@ -10,7 +10,7 @@ Titles_Command:
     script:
     # Determine the targetted player
     - if <context.args.is_empty.not> && <player.has_permission[poleis.admin.titleothers]>:
-        - define target_player <server.match_offline_player[<context.args.get[1]>]||null>
+        - define target_player <server.match_offline_player[<context.args.get[1]>].if_null[null]>
         - if <[target_player]> == null:
             - narrate "Specified player (<context.args.get[1]>) not found."
             - stop
@@ -114,15 +114,16 @@ Item_Tester_Title:
     - <&f>Received by people who helped
     - <&f>test PoleisMC before launch
     flags:
-        title: &x&e&6&7&e&2&2Tester
+        title: <&color[#e67e22]>Tester
         permission: poleis.title.tester
 
 # Event Handling
-Prefix_Menu_Handler:
+Title_Menu_Handler:
     type: world
     debug: false
     events:
         on player clicks in Title_Menu:
+        - determine passively cancelled
         - if <context.item.has_flag[title]>:
             - execute as_server "lp user <player.flag[target_player].as[player].name> meta setprefix <context.item.flag[title]>" silent
             - narrate "Set <player.flag[target_player].as[player].name>'s title to <context.item.flag[title]>"
@@ -133,8 +134,7 @@ Prefix_Menu_Handler:
             - narrate "Cleared <player.flag[target_player].as[player].name>'s title"
             - inventory close destination:Title_Menu
             - flag player target_player:!
-        - determine passively cancelled
-        on player drags in Color_Menu:
+        on player drags in Title_Menu:
         - determine passively cancelled
         on player closes Title_Menu:
         - flag player target_player:!
