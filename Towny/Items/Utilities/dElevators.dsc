@@ -55,6 +55,7 @@ dElevators_world:
             - bossbar create dElevator-<player.uuid> "title:<&e>Floor <[index]> of <[elevators].size>" color:RED progress:<[index].div[<[elevators].size>]>
         # Track the player to get their bossbar removed if they step off the elevator
         - flag <player> dElevator
+
         ## Bossbar removal - player moves off the elevator
         on player steps on block flagged:dElevator:
         # If the player isn't standing on an elevator, remove the bossbar
@@ -67,11 +68,13 @@ dElevators_world:
         - if <context.location.has_flag[dElevator].not>:
             - bossbar remove dElevator-<player.uuid>
             - flag <player> dElevator:!
+
         ## Bossbar removal - player disconnects while standing on an elevator
         after player quits:
         # When a player quits, if they still have a bossbar, remove it
         - if <server.current_bossbars.contains[dElevator-<player.uuid>]>:
             - bossbar remove dElevator-<player.uuid>
+
         ## Player attempts to ascend elevator
         on player jumps:
         # Don't do anything unless the player is standing on an elevator, or an elevator covered by carpet
@@ -98,6 +101,7 @@ dElevators_world:
                 - teleport <player> <[targetLocation]>
             - else:
                 - narrate "<&c>The next elevator destination is unsafe!"
+
         ## Player attempts to descend elevator
         on player starts sneaking:
         # Don't do anything unless the player is standing on an elevator, or an elevator covered by carpet
@@ -124,6 +128,7 @@ dElevators_world:
                 - teleport <[targetLocation]>
             - else:
                 - narrate "<&c>The previous elevator destination is unsafe!"
+
         ## Player creates an elevator
         on player places dElevators_item:
         # Test whether the elevator chunk cap has been reached/exceeded
@@ -138,6 +143,7 @@ dElevators_world:
         - flag <context.location.chunk> dElevators.<context.location.x>-<context.location.z>:->:<context.location.y>
         # Make it face upwards
         - adjustblock <context.location> direction:Y
+
         ## Player destroys an elevator
         on player breaks block location_flagged:dElevator:
         # Unmark this block as an elevator
@@ -155,27 +161,64 @@ dElevators_world:
             - determine NOTHING
         - else:
             - determine dElevators_item
+
         ## Prevent pushing elevators
         on piston extends:
         - if <context.blocks.filter[has_flag[dElevator]].size> != 0:
             - determine cancelled
+
         ## Prevent retracting elevators
         on piston retracts:
         - if <context.blocks.filter[has_flag[dElevator]].size> != 0:
             - determine cancelled
+
         ## Protect against layered snow
         on player places snow:
         - wait 1t
         - if <context.location.below.has_flag[dElevator]> && <context.location.material.level> > 1:
             - adjustblock <context.location> level:1
+
         ## Prevent blocks from falling when changed into a block affected by gravity
         on block falls location_flagged:dElevator:
         - determine cancelled
+
         ## Prevent interactable blocks from being interacted with
         on player right clicks block location_flagged:dElevator:
         - stop if:<player.item_in_hand.material.advanced_matches[vanilla_tagged:wool_carpets]>
         - stop if:<player.item_in_hand.material.name.equals[moss_carpet]>
         - stop if:<player.item_in_hand.material.name.equals[snow]>
+        - determine cancelled
+
+        ## Prevent Burnable Elevators from Burning
+        on block burns location_flagged:dElevator:
+        - determine cancelled
+
+        ## Prevent Explodable Elevators from Exploding
+        on block explodes location_flagged:dElevator:
+        - determine cancelled
+
+        ## Prevent Fadeable Elevators from Fading
+        on block fades location_flagged:dElevator:
+        - determine cancelled
+
+        ## Prevent Growable Elevators from Growing
+        on block grows location_flagged:dElevator:
+        - determine cancelled
+
+        ## Prevent Flammable Elevators from Igniting
+        on block ignites location_flagged:dElevator:
+        - determine cancelled
+
+        ## Prevent Leaf Elevators from Decaying
+        on leaves decay location_flagged:dElevator:
+        - determine cancelled
+
+        ## Prevent Elevators from being destroyed by explosion
+        on block destroyed by explosion location_flagged:dElevator:
+        - determine cancelled
+
+        ## Prevent Elevators from priming
+        on tnt primes location_flagged:dElevator:
         - determine cancelled
 
 dElevators_item:
@@ -200,10 +243,10 @@ Elevator_Command:
     debug: false
     name: elevator
     description: Does something
-    usage: /elevator fix|adjust [material]
+    usage: /elevator fix|adjust|giveblock [material]
     tab completions:
-      1: fix|adjust
-      2: <context.args.get[1].equals[adjust].if_true[<server.material_types.filter[is_solid].parse[name].exclude[dragon_egg]>].if_false[<empty>]>
+      1: fix|adjust|giveblock
+      2: <context.args.get[1].if_null[false].equals[adjust].if_true[<server.material_types.filter[is_solid].parse[name].exclude[dragon_egg]>].if_false[<empty>]>
     permission: poleis.admin.dElevators
     script:
     - choose <context.args.first>:
