@@ -4,6 +4,8 @@ AnnounceToggle:
     name: announcement
     description: Does something
     usage: /announcement
+    aliases:
+    - announcements
     permission: poleis.user.announce
     script:
     - if <player.has_flag[NoAnnounce]>:
