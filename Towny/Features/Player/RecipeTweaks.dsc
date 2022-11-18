@@ -1047,5 +1047,4 @@ WoolToString:
     1:
       type: shapeless
       output_quantity: 4
-      input:
-      - vanilla_tagged:WOOL
+      input: *_wool
