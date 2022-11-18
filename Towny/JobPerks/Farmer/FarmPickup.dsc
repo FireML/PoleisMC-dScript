@@ -4,31 +4,26 @@ Farmer_FarmPickupCommand:
     name: farmpickup
     description: Picks up crops for you.
     usage: /farmpickup
+    tab completions:
+      1: seeds
     permission: poleis.jobperk.farmer.farmpickup
     permission message: <&c>Sorry, you can't use this command until you are <&e>Farmer Level x.
     script:
-    - if <player.has_flag[farmpickup].not>:
-        - flag player farmpickup
-        - narrate "<&a>Farmer <&7>» <&f>Enabled Farm Pickup"
-    - else:
-        - flag player farmpickup:!
-        - narrate "<&a>Farmer <&7>» <&f>Disabled Farm Pickup"
-
-Farmer_SeedsCommand:
-    type: command
-    debug: false
-    name: seeds
-    description: Toggles seeds for Farm Pickup.
-    usage: /seeds
-    permission: poleis.jobperk.farmer.farmpickup
-    permission message: <&c>Sorry, you can't use this command until you are <&e>Farmer Level x.
-    script:
-    - if <player.has_flag[giveseeds].not>:
-        - flag player giveseeds
-        - narrate "<&a>Farmer <&7>» <&f>Enabled Seeds in Farm Pickup"
-    - else:
-        - flag player giveseeds:!
-        - narrate "<&a>Farmer <&7>» <&f>Disabled Seeds in Farm Pickup"
+    - choose <context.args.first.if_null[null]>:
+        - case seeds:
+            - if <player.has_flag[giveseeds].not>:
+                - flag player giveseeds
+                - narrate "<&a>Farmer <&7>» <&f>Enabled Seeds in Farm Pickup"
+            - else:
+               - flag player giveseeds:!
+               - narrate "<&a>Farmer <&7>» <&f>Disabled Seeds in Farm Pickup"
+        - default:
+            - if <player.has_flag[farmpickup].not>:
+                - flag player farmpickup
+                - narrate "<&a>Farmer <&7>» <&f>Enabled Farm Pickup"
+            - else:
+                - flag player farmpickup:!
+                - narrate "<&a>Farmer <&7>» <&f>Disabled Farm Pickup"
 
 Farmer_FarmPickupHandler:
     type: world
