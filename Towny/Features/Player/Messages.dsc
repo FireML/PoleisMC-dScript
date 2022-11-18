@@ -1,13 +1,13 @@
-MessageToggle_Command:
+Messages_Command:
     type: command
-    name: messagetoggle
+    name: messages
     description: Allows you to toggle certain messages
-    usage: /messagetoggle
+    usage: /messages
     tab completions:
       1: msg|join|leave
-    permission: poleis.user.messagetoggle
+    permission: poleis.user.messages
     script:
-    - choose <context.args.first>:
+    - choose <context.args.first.if_null[null]>:
         - case msg:
             - execute as_player msgtoggle
         - case join:
@@ -29,4 +29,4 @@ MessageToggle_Command:
                     - flag <player> NoLeaveMSG
                 - narrate "<server.flag[ServerName]> <&7>» <&c>Disabled Leave Messages"
         - default:
-            - execute as_player "cp messagetoggle"
+            - execute as_player "cp messages"
