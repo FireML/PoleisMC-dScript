@@ -1,5 +1,6 @@
 Miner_HasteCommand:
     type: command
+    debug: false
     name: haste
     description: Gives you a random burst of haste 3
     usage: /haste
@@ -10,11 +11,12 @@ Miner_HasteCommand:
         - flag <player> hasteboost
         - narrate "<&e>Miner <&7>» <&a>Enabled Haste Boost"
     - else:
-        - flag player hasteboost:!
+        - flag <player> hasteboost:!
         - narrate "<&e>Miner <&7>» <&c>Disabled Haste Boost"
 
 Miner_HasteHandler:
     type: world
+    debug: false
     events:
         on player breaks block flagged:hasteboost:
         - if <util.random.int[1].to[15]> == 1:
