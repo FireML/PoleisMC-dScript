@@ -1039,3 +1039,13 @@ ClayBallToBrick:
       input: material:clay_ball
       cook_time: 5s
       experience: 0.3
+WoolToString:
+  type: item
+  material: string
+  no_id: true
+  recipes:
+    1:
+      type: shapeless
+      output_quantity: 4
+      input:
+      - vanilla_tagged:WOOL
