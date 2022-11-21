@@ -18,12 +18,3 @@ Creative_Command:
     usage: /creative
     script:
     - adjust <player> send_to:creative
-
-Hub_Command:
-    type: command
-    debug: false
-    name: hub
-    description: Moves the player to the hub server
-    usage: /hub
-    script:
-    - adjust <player> send_to:hub

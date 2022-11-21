@@ -10,15 +10,6 @@ Towny_Command:
     script:
     - adjust <player> send_to:towny
 
-Creative_Command:
-    type: command
-    debug: false
-    name: creative
-    description: Moves the player to the creative server
-    usage: /creative
-    script:
-    - adjust <player> send_to:creative
-
 Hub_Command:
     type: command
     debug: false
