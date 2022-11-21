@@ -16,7 +16,7 @@ JobsJoinAll_Command:
     debug: false
     name: jja
     description: Joins all jobs
-    usage: /jja
+    usage: /jja [auto]
     tab completions:
       1: auto
     permission: jobs.command.joinall

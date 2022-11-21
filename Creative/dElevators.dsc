@@ -243,7 +243,7 @@ Elevator_Command:
     debug: false
     name: elevator
     description: Does something
-    usage: /elevator fix|adjust|giveblock [material]
+    usage: /elevator [fix/adjust/giveblock] [material]
     tab completions:
       1: fix|adjust|giveblock
       2: <context.args.get[1].if_null[false].equals[adjust].if_true[<server.material_types.filter[is_solid].parse[name].exclude[dragon_egg]>].if_false[<empty>]>
@@ -251,7 +251,7 @@ Elevator_Command:
     script:
     - choose <context.args.first>:
         - default:
-            - narrate "<&e>Usage<&co> <&a>/elevator fix/adjust [material]"
+            - narrate "<&e>Usage<&co> <&a>/elevator fix/adjust/giveblock [material]"
             - stop
         - case adjust:
             - define possibleblocks <server.material_types.filter[is_solid].parse[name]>

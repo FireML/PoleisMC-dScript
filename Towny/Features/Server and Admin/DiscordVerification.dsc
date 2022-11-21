@@ -35,7 +35,7 @@ DiscordVerifyCommand:
     debug: false
     name: discordverify
     description: Handles Discord Verification
-    usage: /discordverify confirm|reset
+    usage: /discordverify [confirm/reset]
     tab completions:
       1: confirm|reset
     permission: poleis.user.discordverify

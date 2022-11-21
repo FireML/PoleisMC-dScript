@@ -70,7 +70,7 @@ AntiDrop_Command:
     debug: false
     name: antidrop
     description: Manage how, when, and which items you can drop
-    usage: /antidrop [<&lt>enable|disable<&gt>] [hand]
+    usage: /antidrop [enable/disable] [hand]
     permission: poleis.user.antidrop
     tab completions:
         1: enable|disable
@@ -147,7 +147,7 @@ AntiPlace_Command:
     debug: false
     name: antiplace
     description: Manage whether items in your hand can be placed on the ground
-    usage: /antiplace enable|disable
+    usage: /antiplace [enable/disable]
     permission: poleis.user.antiplace
     tab completions:
         1: enable|disable
@@ -180,7 +180,7 @@ Durability_Command:
     debug: false
     name: durability
     description: Toggle and set durability warnings for your equipment
-    usage: /durability off|percent
+    usage: /durability [off/percent]
     permission: poleis.user.durability
     tab completions:
         1: off

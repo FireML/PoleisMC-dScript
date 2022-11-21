@@ -3,7 +3,7 @@ ContentCommand:
     debug: false
     name: content
     description: Handles the content team
-    usage: /content add|remove|list
+    usage: /content [add/remove/list]
     tab completions:
       1: add|remove|list
       2: <context.args.get[1].equals[add].if_true[<server.online_players.parse[name]>].if_false[<context.args.get[1].equals[remove].if_true[<server.players.filter[in_group[content]].parse[name]>].if_false[<empty>]>]>

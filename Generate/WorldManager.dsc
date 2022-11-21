@@ -12,7 +12,7 @@ ResourceAdmin_Command:
     debug: false
     name: resourceadmin
     description: A command to easily set up the Resource Worlds
-    usage: /resourceadmin delete|setup
+    usage: /resourceadmin [delete|setup]
     tab completions:
         1: delete|setup
     script:

@@ -5,7 +5,7 @@ DisposeFilterCMD:
     aliases:
     - trashfilter
     description: Allows you to protect items when using /dispose
-    usage: /disposefilter add|remove|toggle [item]
+    usage: /disposefilter [add/remove/toggle] [item]
     tab completions:
       1: add|remove|toggle
       2: <context.args.get[1].equals[add].if_true[<server.material_types.parse[name]>].if_false[<context.args.get[1].equals[remove].if_true[<player.flag[DisposeFilter].if_null[<empty>]>].if_false[<empty>]>]>
@@ -21,7 +21,7 @@ DisposeFilterCMD:
             - narrate "<&b>Enabled the Dispose Filter"
             - stop
     - if <context.args.get[1].if_null[null]> == null:
-        - narrate "<&b>Usage<&co> <&a>/<context.alias> add|remove|toggle"
+        - narrate "<&b>Usage<&co> <&a>/<context.alias> add/remove/toggle"
         - stop
     - define item <context.args.get[2].if_null[null].to_lowercase>
     - if <[item]> == null && <context.args.get[1]> != toggle:
@@ -50,7 +50,7 @@ DisposeFilterCMD:
                 - flag <player> DisposeFilterEnabled
                 - narrate "<&b>Enabled the Dispose Filter"
         - default:
-            - narrate "<&b>Usage<&co> <&a>/<context.alias> add|remove|toggle"
+            - narrate "<&b>Usage<&co> <&a>/<context.alias> add/remove/toggle"
 
 DisposeCommand:
     type: command

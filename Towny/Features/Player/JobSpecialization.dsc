@@ -6,7 +6,7 @@ SpecializationCommand:
     debug: false
     name: specialization
     description: Allows you to choose a Job Specialization.
-    usage: /specialization
+    usage: /specialization [add/remove] [job]
     tab completions:
       1: add|remove
       2: <context.args.get[1].equals[add].if_true[<jobs.parse[name]>].if_false[<context.args.get[1].equals[remove].if_true[<player.flag[Specializations].if_null[<empty>]>].if_false[<empty>]>]>

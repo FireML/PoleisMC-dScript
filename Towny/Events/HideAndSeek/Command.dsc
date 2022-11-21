@@ -2,8 +2,8 @@ HnS_Setup_Command:
     type: command
     debug: false
     name: hideandseek
-    description: Manage the status of the hide and seek items
-    usage: /hideandseek <&lt>arg<&gt>
+    description: Manage the Hide and Seek Event
+    usage: /hideandseek [reset/setlocation/getstick/help]
     permission: poleis.event.hideandseek
     tab completions:
         1: reset|setlocation|getstick|help

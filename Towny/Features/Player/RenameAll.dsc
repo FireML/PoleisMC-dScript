@@ -5,7 +5,7 @@ RenameAllCommand:
     type: command
     name: renameall
     description: Renames all matching items in the player's inventory
-    usage: /renameall
+    usage: /renameall [remove/<&lt>name<&gt>]
     tab completions:
       1: remove|<&lt>name<&gt>
     permission: poleis.user.renameall

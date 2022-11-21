@@ -6,7 +6,7 @@ Digger_InventoryFilterCommand:
     - invfilter
     - filter
     description: Filters items entering your inventory
-    usage: /inventoryfilter add|remove|toggle [item]
+    usage: /inventoryfilter [add/remove/toggle] [item]
     tab completions:
       1: add|remove|toggle
       2: <context.args.get[1].equals[add].if_true[<server.material_types.parse[name]>].if_false[<context.args.get[1].equals[remove].if_true[<player.flag[InventoryFilter].if_null[<empty>]>].if_false[<empty>]>]>

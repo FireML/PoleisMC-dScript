@@ -2,13 +2,13 @@ Messages_Command:
     type: command
     name: messages
     description: Allows you to toggle certain messages
-    usage: /messages
+    usage: /messages [pm/join/leave]
     tab completions:
-      1: msg|join|leave
+      1: pm|join|leave
     permission: poleis.user.messages
     script:
     - choose <context.args.first.if_null[null]>:
-        - case msg:
+        - case pm:
             - execute as_player msgtoggle
         - case join:
             - if <player.has_flag[NoJoinMSG]>:

@@ -2,8 +2,8 @@ PlayerHeadCommand:
     type: command
     debug: false
     name: playerhead
-    description: Lets you handle player heads
-    usage: /playerhead lock|update
+    description: Allows you to handle player heads
+    usage: /playerhead [lock/update]
     tab completions:
       1: lock|update
     permission: poleis.user.playerhead

@@ -3,7 +3,7 @@ ResourceAdmin_Command:
     debug: false
     name: resourceadmin
     description: A command to easily set up the Resource Worlds
-    usage: /resourceadmin delete|setup|announce|setevac
+    usage: /resourceadmin [delete/setup/announce/setevac]
     tab completions:
         1: delete|setup|announce|setevac
     permission: poleis.admin.resource
