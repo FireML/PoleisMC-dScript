@@ -5,30 +5,22 @@ VanishFlag:
         # Runs when a CMI Command is Executed
         on cmi command:
         # Stops if the command isn't /cmi vanish
-        - stop if:<context.args.get[1].equals[vanish].not>
+        - stop if:<context.args.get[1].if_null[null].equals[vanish].not>
+        # Check if the command should not be auto flagged
+        - stop if:<context.args.contains[noautoflag]>
         # Check for target name
         - define arg <context.args.get[2].if_null[null]>
         # If none specified, use player's name
         - if <[arg]> == null:
             - if <player.has_flag[Vanished]>:
                 - flag <player> Vanished:!
-                - bungee <bungee.list_servers.exclude[<bungee.server>]>:
-                    - wait 2t
-                    - if <player.has_flag[VanishLoopPrevention]>:
-                        - flag <player> VanishLoopPrevention:!
-                        - determine fulfilled
-                    - execute as_server "cmi vanish <player.name> off"
-                    - flag <player> VanishLoopPrevention
+                - bungee <bungee.list_servers>:
+                    - execute as_server "cmi vanish <player.name> off noautoflag"
                     - flag <player> Vanished:!
             - else:
                 - flag <player> Vanished
-                - bungee <bungee.list_servers.exclude[<bungee.server>]>:
-                    - wait 2t
-                    - if <player.has_flag[VanishLoopPrevention]>:
-                        - flag <player> VanishLoopPrevention:!
-                        - determine fulfilled
-                    - execute as_server "cmi vanish <player.name> on"
-                    - flag <player> VanishLoopPrevention
+                - bungee <bungee.list_servers>:
+                    - execute as_server "cmi vanish <player.name> on noautoflag"
                     - flag <player> Vanished
         - else:
             - define target <server.match_offline_player[<context.args.get[2]>].if_null[null]>
@@ -36,27 +28,16 @@ VanishFlag:
             - stop if:<[target].name.equals[<context.args.get[2]>].not>
             - if <[target].has_flag[Vanished]>:
                 - flag <[target]> Vanished:!
-                - bungee <bungee.list_servers.exclude[<bungee.server>]>:
-                    - wait 2t
-                    - if <[target].has_flag[VanishLoopPrevention]>:
-                        - flag <[target]> VanishLoopPrevention:!
-                        - determine fulfilled
-                    - execute as_server "cmi vanish <[target].name> off"
-                    - flag <[target]> VanishLoopPrevention
+                - bungee <bungee.list_servers>:
+                    - execute as_server "cmi vanish <[target].name> off noautoflag"
                     - flag <[target]> Vanished:!
             - else:
                 - flag <[target]> Vanished
-                - bungee <bungee.list_servers.exclude[<bungee.server>]>:
-                    - wait 2t
-                    - if <[target].has_flag[VanishLoopPrevention]>:
-                        - flag <[target]> VanishLoopPrevention:!
-                        - determine fulfilled
-                    - execute as_server "cmi vanish <[target].name> on"
-                    - flag <[target]> VanishLoopPrevention
+                - bungee <bungee.list_servers>:
+                    - execute as_server "cmi vanish <[target].name> on noautoflag"
                     - flag <[target]> Vanished
 
         on tab complete:
         - stop if:<context.server>
         - stop if:<player.has_permission[cmi.seevanished]>
-        - if <context.completions.contains[<server.players_flagged[Vanished].parse[name].random.if_null[null]>]>:
-            - determine <context.completions.exclude[<server.online_players.filter[has_flag[Vanished]].parse[name]>]>
+        - determine <context.completions.exclude[<server.online_players.filter[has_flag[Vanished]].parse[name]>]>
