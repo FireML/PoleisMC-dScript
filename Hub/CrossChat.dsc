@@ -32,12 +32,12 @@ CrossChat:
         - ~discordmessage id:ChatBot channel:1036364849195790357 "<player.name> joined the network"
         - bungee <bungee.list_servers>:
             - wait 10t
-            - announce "<&7><&lb><&a>+<&7><&rb> <player.name>" to_flagged:!NoJoinMSG
+            - narrate "<&7><&lb><&a>+<&7><&rb> <player.name>" targets:<server.online_players_flagged[!NoJoinMSG]>
         on bungee player leaves network:
         - ~discordmessage id:ChatBot channel:1036364849195790357 "<player.name> left the network"
         - bungee <bungee.list_servers>:
             - wait 10t
-            - announce "<&7><&lb><&c>-<&7><&rb> <player.name>" to_flagged:!NoLeaveMSG
+            - narrate "<&7><&lb><&c>-<&7><&rb> <player.name>" targets:<server.online_players_flagged[!NoLeaveMSG]>
 
 BotHandler:
     type: world
