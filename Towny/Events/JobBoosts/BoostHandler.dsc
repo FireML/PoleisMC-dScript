@@ -29,7 +29,7 @@ BoostHandler:
             - determine MONEY:<context.money.if_null[0].mul[2]>
             - stop
         - if <player.flag[IncomeBoost].if_null[0]> > 0:
-            - determine MONEY:<context.money.if_null[0].mul[1.<player.flag[EXPBoost]>]>
+            - determine MONEY:<context.money.if_null[0].mul[1.<player.flag[IncomeBoost]>]>
             - stop
 
         ## Personal Boost Handler
