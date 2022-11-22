@@ -19,7 +19,7 @@ HnS_Seeker_Wand:
                     id: CB3F55D3-645C-4F38-A497-9C13A33DB5CF
     flags:
         gameId: <server.flag[HideAndSeek.GameID].if_null[0]>
-        createdBy: <player>
+        createdBy: <player.if_null[null]>
         createdTimestamp: <util.current_time_millis>
 
 HnS_Seeker_World:
