@@ -7,7 +7,9 @@ VanishFlag:
         # Stops if the command isn't /cmi vanish
         - stop if:<context.args.get[1].if_null[null].equals[vanish].not>
         # Check if the command should not be auto flagged
-        - stop if:<context.args.contains[noautoflag]>
+        - if <server.has_flag[noautoflag]>:
+            - flag server noautoflag:!
+            - stop
         # Check for target name
         - define arg <context.args.get[2].if_null[null]>
         # If none specified, use player's name
@@ -15,12 +17,14 @@ VanishFlag:
             - if <player.has_flag[Vanished]>:
                 - flag <player> Vanished:!
                 - bungee <bungee.list_servers>:
-                    - execute as_server "cmi vanish <player.name> off noautoflag"
+                    - execute as_server "cmi vanish <player.name> off"
+                    - flag server noautoflag
                     - flag <player> Vanished:!
             - else:
                 - flag <player> Vanished
                 - bungee <bungee.list_servers>:
-                    - execute as_server "cmi vanish <player.name> on noautoflag"
+                    - execute as_server "cmi vanish <player.name> on"
+                    - flag server noautoflag
                     - flag <player> Vanished
         - else:
             - define target <server.match_offline_player[<context.args.get[2]>].if_null[null]>
@@ -29,12 +33,14 @@ VanishFlag:
             - if <[target].has_flag[Vanished]>:
                 - flag <[target]> Vanished:!
                 - bungee <bungee.list_servers>:
-                    - execute as_server "cmi vanish <[target].name> off noautoflag"
+                    - execute as_server "cmi vanish <[target].name> off"
+                    - flag server noautoflag
                     - flag <[target]> Vanished:!
             - else:
                 - flag <[target]> Vanished
                 - bungee <bungee.list_servers>:
-                    - execute as_server "cmi vanish <[target].name> on noautoflag"
+                    - execute as_server "cmi vanish <[target].name> on"
+                    - flag server noautoflag
                     - flag <[target]> Vanished
 
         on tab complete:
