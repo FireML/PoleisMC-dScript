@@ -111,8 +111,8 @@ ResourceAnnounce:
     type: task
     debug: false
     script:
-    - discordmessage id:ResourceAnnounce channel:914436365616283653 "The resource worlds have been reset."
-    - narrate "<&b>Announcement made."
+    - ~discordmessage id:ResourceAnnounce channel:995811463488884767 "The resource worlds have been reset."
+    - narrate "<&b>Announcement has been sent out."
 
 ResourceAnnounceBot:
     type: world
