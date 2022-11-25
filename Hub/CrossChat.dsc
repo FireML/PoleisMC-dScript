@@ -24,9 +24,9 @@ CrossChat:
             - define player <player.name>
             - bungee <bungee.list_servers>:
                 - narrate "<&color[#8FCEEB]>Welcome <&6><[player]> <&color[#8FCEEB]>to <server.flag[ServerName]>" targets:<server.online_players_flagged[!NoJoinMSG].exclude[<player>]>
+                - wait 10t
+                - narrate "<&color[#8FCEEB]>Welcome <&6><[player]> <&color[#8FCEEB]>to <server.flag[ServerName]>" if:<player.exists.and[<player.is_online>]>
             - flag <player> FirstJoined
-            - wait 10t
-            - narrate "<&color[#8FCEEB]>Welcome <&6><[player]> <&color[#8FCEEB]>to <server.flag[ServerName]>"
         on player quits:
         - determine none
         on bungee player joins network flagged:FirstJoined:
@@ -35,8 +35,8 @@ CrossChat:
         - define player <player.name>
         - bungee <bungee.list_servers>:
             - narrate "<&7><&lb><&a>+<&7><&rb> <[player]>" targets:<server.online_players_flagged[!NoJoinMSG].exclude[<player>]>
-        - wait 10t
-        - narrate "<&7><&lb><&a>+<&7><&rb> <[player]>"
+            - wait 10t
+            - narrate "<&7><&lb><&a>+<&7><&rb> <[player]>" if:<player.exists.and[<player.is_online>]>
         on bungee player leaves network:
         - ~discordmessage id:ChatBot channel:1036364849195790357 "<player.name> left the network"
         - stop if:<player.has_flag[Vanished]>
