@@ -281,7 +281,7 @@ PT_Spawners_getSpawnerItem:
         - adjust def:dropitem lore:<[dropitem].lore.include_single[]>
         - foreach <[location].flag[Upgrades].keys.alphanumeric> as:upgrade:
           - define level <[location].flag[Upgrades.<[upgrade]>]>
-          - adjust def:dropitem "lore:<[dropitem].lore.include_single[<script[PT_SpawnerConfig].data_key[data.Upgrades.<[upgrade]>.Name].parse_color><&f>: <&6><[level]>]>"
+          - adjust def:dropitem "lore:<[dropitem].lore.include_single[<script[PT_SpawnerConfig].parsed_key[data.Upgrades.<[upgrade]>.Name]><&f>: <&6><[level]>]>"
           - adjust def:dropitem flag:Upgrades.<[upgrade]>:<[level]>
       - determine <[dropitem]>
     - else:
@@ -302,8 +302,8 @@ PT_Spawners_getUpgradeItemSingle:
   definitions: location|player|id
   script:
   - define item <script[PT_SpawnerConfig].data_key[data.Upgrades.<[id]>.Material].as[item]>
-  - adjust def:item display_name:<script[PT_SpawnerConfig].data_key[data.Upgrades.<[id]>.Name].parse_color>
-  - adjust def:item lore:<script[PT_SpawnerConfig].data_key[data.Upgrades.<[id]>.Description].parse[parse_color]>
+  - adjust def:item display_name:<script[PT_SpawnerConfig].parsed_key[data.Upgrades.<[id]>.Name]>
+  - adjust def:item lore:<script[PT_SpawnerConfig].parsed_key[data.Upgrades.<[id]>.Description]>
   - define maxlevel <[location].flag[script].as[script].data_key[data.Upgrades.<[id]>.MaxLevel]>
   - define currentlevel <[location].flag[Upgrades.<[id]>].if_null[0]>
   - adjust def:item lore:<[item].lore.include_single[<empty>]>
