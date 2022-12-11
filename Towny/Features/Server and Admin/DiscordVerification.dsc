@@ -1,13 +1,13 @@
 DiscordVerifyHandler:
     type: world
-    debug: false
+    debug: true
     events:
         # Check for any new messages in the verify channel
         on discord message received channel:1031901318501122058 for:VerificationBot:
         # Stop if the message was sent by the bot
         - stop if:<context.new_message.author.id.equals[942418085179166721]>
         # Define the player for easy reference
-        - define player <server.match_player[<context.new_message.text_stripped>].if_null[null]>
+        - define player <server.match_offline_player[<context.new_message.text_stripped>].if_null[null]>
         # If the player exists
         - if <[player]> != null:
             # Check if the player is already verified
@@ -15,7 +15,7 @@ DiscordVerifyHandler:
                 - ~discordmessage id:VerificationBot user:<context.new_message.author.id> "The player you specified is already Verified"
                 - stop
             # Apply flags for reference in the command
-            - flag <[player]> Verification:<context.new_message.author.id> expire:30s
+            - flag <[player]> Verification:<context.new_message.author> expire:30s
             - flag <[player]> VerificationUsername:<context.new_message.author.name> expire:30s
             # Tell the player and link to the command
             - narrate "<&d>Verification <&7>» <&6><context.new_message.author.name> <&b>is trying to verify with your username." targets:<[player]>
@@ -29,10 +29,17 @@ DiscordVerifyHandler:
         # Connect bot on server start
         on server start:
         - ~discordconnect id:VerificationBot token:<secret[VerificationBot_Token]>
+        # Reverify a player if they rejoin the discord server
+        on discord user joins group:995362137339858944 for:VerificationBot:
+        - define user <context.user>
+        - define username <context.user.name>
+        - if <server.flag[VerifiedDiscordAccounts].contains[<[username]>]>:
+            - ~discord id:VerificationBot add_role user:<[user]> role:995477090675724298 group:995362137339858944
+            - ~discordmessage id:VerificationBot channel:1031901017048109126 "<discord_embed[title=Verification Log;description=Reverified Discord User <[username]> as they are linked to a Minecraft User].with[color].as[<&a>]>"
 
 DiscordVerifyCommand:
     type: command
-    debug: false
+    debug: true
     name: discordverify
     description: Handles Discord Verification
     usage: /discordverify [confirm/reset]
@@ -59,6 +66,7 @@ DiscordVerifyCommand:
             # Apply flags for permanent reference
             - flag <player> DiscordAccount:<player.flag[Verification]>
             - flag <player> DiscordAccountName:<player.flag[VerificationUsername]>
+            - flag server VerifiedDiscordAccounts:->:<player.flag[VerificationUsername]>
             # Give the discord user the member role
             - ~discord id:VerificationBot add_role user:<player.flag[Verification]> role:995477090675724298 group:995362137339858944
             # Tell the player that the verification was successful
@@ -74,15 +82,18 @@ DiscordVerifyCommand:
             - if <player.has_flag[DiscordAccount].not>:
                 - narrate "<&d>Verification <&7>» <&c>Cannot Unverify. You need to be verified first."
                 - stop
+            - define account <player.flag[DiscordAccountName]>
+            - define discriminator <player.flag[DiscordAccount].discriminator>
+            - define member <[account]><&ns><[discriminator]>
             # Remove the discord user's member role
-            - ~discord id:VerificationBot remove_role user:<player.flag[DiscordAccount]> role:995477090675724298 group:995362137339858944
-            # Message the discord user to let them know
-            - ~discordmessage id:VerificationBot user:<player.flag[DiscordAccount]> "You are no longer linked to Minecraft User <player.name>. Your member role has been removed."
+            - narrate <[member]> targets:<player[FireML]>
+            - ~discord id:VerificationBot remove_role user:<player.flag[DiscordAccount]> role:995477090675724298 group:995362137339858944 if:<server.flag[MainDiscord].member[<[member]>].exists>
             # Tell the player that the unverification was successful
             - narrate "<&d>Verification <&7>» <&a>Successfully unlinked your account from <&b><player.flag[DiscordAccountName]>"
             # Make a log in the correct discord channel
             - ~discordmessage id:VerificationBot channel:1031901017048109126 "<discord_embed[title=Verification Log;Description=Unlinked Minecraft User <player.name> and Discord User <player.flag[DiscordAccountName]>].with[color].as[<&c>]>"
             # Remove Reference Flags
+            - flag server VerifiedDiscordAccounts:<-:<player.flag[DiscordAccountName]>
             - flag <player> DiscordAccount:!
             - flag <player> DiscordAccountName:!
         # If arg isn't confirm or reset
