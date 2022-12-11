@@ -74,7 +74,7 @@ dElevators_world:
         - stop if:<player.is_flying>
         - if <player.standing_on.has_flag[dElevator].if_null[false]>:
             - define sourceElevator <player.standing_on>
-        - else if <player.standing_on.material.advanced_matches[vanilla_tagged:wool_carpets].if_null[false]> || <player.standing_on.material.name> == moss_carpet || <player.standing_on.material.name> == snow && <player.standing_on.below[1].has_flag[dElevator].if_null[false]>:
+        - else if <player.standing_on.material.advanced_matches[vanilla_tagged:wool_carpets].if_null[false]> || <player.standing_on.material.name> matches moss_carpet|snow && <player.standing_on.below[1].has_flag[dElevator].if_null[false]>:
             - define sourceElevator <player.standing_on.below[1]>
         - else:
             - stop
@@ -89,7 +89,7 @@ dElevators_world:
             # Store the next location so we can check that it's clear
             - define targetLocation <player.location.with_y[<[sorted].get[<[currentIndex].add[1]>].add[1]>]>
             - define matchFlag false
-            - if <[targetLocation].material.name> == air || <[targetLocation].material.advanced_matches[vanilla_tagged:wool_carpets]> || <[targetLocation].material.advanced_matches[vanilla_tagged:signs]> || <[targetlocation].material.name> == moss_carpet || <[targetlocation].material.name> == snow:
+            - if <[targetLocation].material.name> matches air|moss_carpet|snow|twisting_vines|weeping_vines|vine || <[targetLocation].material.advanced_matches[vanilla_tagged:wool_carpets|signs]>:
                 - teleport <player> <[targetLocation]>
             - else:
                 - narrate "<&c>The next elevator destination is unsafe!"
@@ -100,7 +100,7 @@ dElevators_world:
         - stop if:<player.is_flying>
         - if <player.standing_on.has_flag[dElevator].if_null[false]>:
             - define sourceElevator <player.standing_on>
-        - else if <player.standing_on.material.advanced_matches[vanilla_tagged:wool_carpets].if_null[false]> || <player.standing_on.material.name.if_null[false]> == moss_carpet || <player.standing_on.material.name.if_null[false]> == snow && <player.standing_on.below[1].has_flag[dElevator].if_null[false]>:
+        - else if <player.standing_on.material.advanced_matches[vanilla_tagged:wool_carpets].if_null[false]> || <player.standing_on.material.name.if_null[false]> matches moss_carpet|snow && <player.standing_on.below[1].has_flag[dElevator].if_null[false]>:
             - define sourceElevator <player.standing_on.below[1]>
         - else:
             - stop
@@ -115,7 +115,7 @@ dElevators_world:
             # Store the previous location so we can check that it's clear
             - define targetLocation <player.location.with_y[<[sorted].get[<[currentIndex].sub[1]>].add[1]>]>
             - define matchFlag false
-            - if <[targetLocation].material.name> == air || <[targetLocation].material.advanced_matches[vanilla_tagged:wool_carpets]> || <[targetLocation].material.advanced_matches[vanilla_tagged:signs]> || <[targetlocation].material.name> == moss_carpet || <[targetlocation].material.name> == snow:
+            - if <[targetLocation].material.name> matches air|moss_carpet|snow|twisting_vines|weeping_vines|vine || <[targetLocation].material.advanced_matches[vanilla_tagged:wool_carpets|signs]>:
                 - teleport <[targetLocation]>
             - else:
                 - narrate "<&c>The previous elevator destination is unsafe!"
@@ -175,9 +175,8 @@ dElevators_world:
 
         ## Prevent interactable blocks from being interacted with
         on player right clicks block location_flagged:dElevator:
-        - stop if:<player.item_in_hand.material.advanced_matches[vanilla_tagged:wool_carpets]>
-        - stop if:<player.item_in_hand.material.name.equals[moss_carpet]>
-        - stop if:<player.item_in_hand.material.name.equals[snow]>
+        - if <player.item_in_hand.material.advanced_matches[vanilla_tagged:wool_carpets|signs]> || <player.item_in_hand.material.name> matches moss_carpet|snow|twisting_vines|weeping_vines|vine:
+            - stop
         - determine cancelled
 
         ## Prevent Burnable Elevators from Burning
