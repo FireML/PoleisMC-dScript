@@ -1,4 +1,4 @@
-BottleXPCommand:
+XPBottle_Command:
     type: command
     name: xpbottle
     description: Does something
@@ -31,18 +31,23 @@ BottleXPCommand:
         - else:
             - narrate "<server.flag[ServerName]> <&7>» <&c>You don't have enough XP!"
 
-XPBottleItem:
+XPBottle_Item:
     type: item
     material: experience_bottle
     display name: <&a><&l>Experience Bottle <&7>(Throw)
     lore:
-    - <&d>Value<&co> <&5><player.flag[XPBottle].if_null[0]> XP
+    - <&d>Value<&co> <&5><proc[XPBottle_Proc]> XP
     flags:
-      XP: <player.flag[XPBottle].if_null[0]>
+      XP: <proc[XPBottle_Proc]>
     mechanisms:
       custom_model_data: 1
 
-XPBottleEvents:
+XPBottle_Proc:
+    type: procedure
+    script:
+    - determine <player.flag[XPBottle].if_null[0]>
+
+XPBottle_Handler:
     type: world
     events:
         on player right clicks block with:XPBottleItem:
