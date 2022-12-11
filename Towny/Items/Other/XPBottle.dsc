@@ -16,8 +16,8 @@ BottleXPCommand:
         - narrate "<server.flag[ServerName]> <&7>» <&c><[arg]> is not a number!"
         - stop
     - if <[arg].is_integer>:
-        - if <[arg]> > 10000:
-            - narrate "<server.flag[ServerName]> <&7>» <&c>You can't bottle this much XP! <&e>(Max: 10000)"
+        - if <[arg]> > 20000:
+            - narrate "<server.flag[ServerName]> <&7>» <&c>You can't bottle this much XP! <&e>(Max: 20000)"
             - stop
         - if <[arg]> <= 0:
             - narrate "<server.flag[ServerName]> <&7>» <&c>Value must be over 0"
