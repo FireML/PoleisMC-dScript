@@ -28,3 +28,7 @@ CustomItemHandler:
         on player prepares anvil craft item:
         - if <context.inventory.slot[2].enchantments.contains[mending]> && <context.item.script.exists>:
             - determine air
+
+        on player prepares grindstone craft item:
+        - if <context.result.script.exists>:
+            - determine air
