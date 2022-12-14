@@ -29,3 +29,6 @@ ItemFlag_Handler:
     ## Prevent the item from being used as fuel
     on furnace burns item_flagged:PreventFuel:
     - determine cancelled
+    ## Prevent the item from being enchanted
+    on item_flagged:PreventEnchant enchanted:
+    - determine cancelled
