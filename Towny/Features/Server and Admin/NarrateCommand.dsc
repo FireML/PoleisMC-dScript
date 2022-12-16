@@ -1,5 +1,6 @@
 Narrate_Command:
     type: command
+    debug: false
     name: narrate
     description: Does something
     usage: /narrate
@@ -15,7 +16,7 @@ Narrate_Command:
     - if <[target]> == null:
         - narrate "<&c>Target is invalid or no target was specified"
         - stop
-    - define message <context.args.get[2].to[last].if_null[null]>
+    - define message <context.args.get[2].to[last].separated_by[<&nbsp>].if_null[null]>
     - if <[message]> == null:
         - narrate "<&c>Message is Invalid"
         - stop
