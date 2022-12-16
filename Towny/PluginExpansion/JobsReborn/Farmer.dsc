@@ -8,15 +8,9 @@ FarmerJobAddon:
           mushroom_cow:
             income: 1
             experience: 1
-      # Till Config
-      till:
-        grass_block:
-          income: 1
-          experience: 1
-        dirt:
-          income: 1
-          experience: 1
-        dirt_path:
+      # Place Config
+      place:
+        farmland:
           income: 1
           experience: 1
         ## Config End ##
@@ -35,13 +29,13 @@ FarmerJobAddon:
             - money give quantity:<[income]>
 
         ## Till Land
-        on player right clicks block with:*_hoe:
+        on player places farmland:
         - stop if:<player.current_jobs.parse[name].contains[Farmer].not>
         # Check if the new item is a bucket of aquatic mob
-        - if <script.data_key[data.till].contains[<context.location.material.name>]>:
+        - if <script.data_key[data.place].contains[farmland]>:
             # Define Income and EXP for easy reference
-            - define income <proc[FarmerAddonIncome].context[<script.data_key[data.till.<context.location.material.name>.income]>|<player>]>
-            - define exp <proc[FarmerAddonExperience].context[<script.data_key[data.till.<context.location.material.name>.experience]>|<player>]>
+            - define income <proc[FarmerAddonIncome].context[<script.data_key[data.place.farmland.income]>|<player>]>
+            - define exp <proc[FarmerAddonExperience].context[<script.data_key[data.place.farmland.experience]>|<player>]>
             # Add values
             - adjust <player.job[Farmer]> xp:<player.job[Farmer].xp.if_null[0].add[<[exp]>]>
             - money give quantity:<[income]>
@@ -50,9 +44,9 @@ FarmerAddonIncome:
   type: procedure
   definitions: income|player
   script:
-  - define afterformula <[income].add[<[income].mul[<player.job[Farmer].level.sub[1]>].mul[0.007]>]>
+  - define afterformula <[income]>
   - define afterspecialization <[afterformula].mul[<[player].flag[Specializations].if_null[null].contains[Farmer].if_true[1.50].if_false[<[afterformula]>]>]>
-  - define afterjobboost <[afterspecialization].mul[<player.flag[IncomeBoost].if_null[1]>]>
+  - define afterjobboost <[afterspecialization].mul[<[player].flag[XPBoost].is[more].than[0].if_true[<player.flag[XPBoost]>].if_false[<[afterspecialization]>].if_null[<[afterspecialization]>]>]>
   - determine <[afterjobboost]>
 
 FarmerAddonExperience:
