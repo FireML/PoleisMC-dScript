@@ -4,17 +4,7 @@ FarmerJobAddon:
       ## Config Start ##
       # Shear Config
       shear:
-        #block:
-          #beehive:
-            #income: 1
-            #experience: 1
-          #bee_nest:
-            #income: 1
-            #experience: 1
         entity:
-          #snowman:
-            #income: 1
-            #experience: 1
           mushroom_cow:
             income: 1
             experience: 1
@@ -32,29 +22,6 @@ FarmerJobAddon:
         ## Config End ##
 
     events:
-        ## Block Shear
-        #on player right clicks block with:shears:
-        #- ratelimit <player> 5t
-        #- stop if:<player.current_jobs.parse[name].contains[Farmer].not>
-        # Check if the block can pay
-        #- if <script.data_key[data.shear.block].contains[<context.location.material.name>]>:
-            # Stop if you can't harvest the hive yet
-            #- if <context.location.material.level.exists>:
-                #- stop if:<context.location.material.level.is[!=].than[<context.location.material.maximum_level>]>
-                # Define Income and EXP for easy reference
-                #- define income <script.data_key[data.shear.block.<context.location.material.name>.income]>
-                #- define exp <script.data_key[data.shear.block.<context.location.material.name>.experience]>
-                # Add values
-                #- adjust <player.job[Farmer]> xp:<player.job[Farmer].xp.if_null[0].add[<[exp]>]>
-                #- money give quantity:<[income]>
-            #- else:
-                # Define Income and EXP for easy reference
-                #- define income <script.data_key[data.shear.block.<context.location.material.name>.income]>
-                #- define exp <script.data_key[data.shear.block.<context.location.material.name>.experience]>
-                # Add values
-                #- adjust <player.job[Farmer]> xp:<player.job[Farmer].xp.if_null[0].add[<[exp]>]>
-                #- money give quantity:<[income]>
-
         ## Entity Shear
         on player shears entity:
         - stop if:<player.current_jobs.parse[name].contains[Farmer].not>
