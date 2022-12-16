@@ -31,4 +31,10 @@ ItemFlag_Handler:
     - determine cancelled
     ## Prevent the item from being enchanted
     on item_flagged:PreventEnchant enchanted:
-    - determine cancelled
+    - determine passively cancelled
+    - inventory close
+    - narrate "<&c>You cannot enchant this item!"
+    ## Prevent the item from being grindstoned
+    on player prepares grindstone craft item:
+    - if <context.inventory.slot[1].has_flag[PreventEnchant]> || <context.inventory.slot[2].has_flag[PreventEnchant]>:
+        - determine result:air
