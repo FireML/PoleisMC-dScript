@@ -22,5 +22,6 @@ ChatAnnouncer:
         on delta time minutely every:30:
         - stop if:<server.online_players.is_empty>
         - random:
-            - narrate "This is an announcement" targets:<server.online_players.filter[has_flag[NoAnnounce].not]>
-            - narrate "This is also an announcement" targets:<server.online_players.filter[has_flag[NoAnnounce].not]>
+            - repeat 1:
+                - narrate "<&nbsp.repeat[20]><&color[#87CEEB]>Join our Discord Server!" targets:<server.online_players_flagged[!NoAnnounce]>
+                - narrate <&nbsp.repeat[16]><&e>https://discord.gg/eCTUsrgJnG targets:<server.online_players_flagged[!NoAnnounce]>
