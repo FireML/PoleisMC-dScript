@@ -4,23 +4,23 @@ AquanautJobAddon:
       ## Config Start ##
       Bucket:
         axolotl:
-          income: 1
-          experience: 1
+          income: 2
+          experience: 1.25
         tadpole:
-          income: 1
-          experience: 1
+          income: 2
+          experience: 1.25
         cod:
-          income: 1
-          experience: 1
+          income: 2
+          experience: 1.25
         salmon:
-          income: 1
-          experience: 1
+          income: 2
+          experience: 1.25
         pufferfish:
-          income: 1
-          experience: 1
+          income: 2
+          experience: 1.25
         tropical_fish:
-          income: 1
-          experience: 1
+          income: 2
+          experience: 1.25
         ## Config End ##
 
     events:

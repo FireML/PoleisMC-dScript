@@ -7,13 +7,13 @@ FarmerJobAddon:
         entity:
           mushroom_cow:
             income: 1
-            experience: 1
+            experience: 0.4
       # Place Config
       place:
         farmland:
           income: 0.25
           experience: 0.15
-        ## Config End ##
+        ## Config End ##C
 
     events:
         ## Entity Shear
