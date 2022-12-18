@@ -38,3 +38,6 @@ ItemFlag_Handler:
     on player prepares grindstone craft item:
     - if <context.inventory.slot[1].has_flag[PreventEnchant]> || <context.inventory.slot[2].has_flag[PreventEnchant]>:
         - determine result:air
+    ## Prevent the item from being hung on a wall (Item Frame, Painting)
+    on player places hanging item:item_flagged:PreventHang:
+    - determine cancelled
