@@ -1,10 +1,10 @@
-dAdvancements_Command:
+dAdvancement_Command:
     type: command
     debug: false
-    name: dadvancements
+    name: dadvancement
     description: Manages Denizen Advancements
-    usage: /dadvancements
-    permission: poleis.admin.dadvancements
+    usage: /dadvancement
+    permission: poleis.admin.dadvancement
     tab completions:
       1: delete|grant|revoke
       2: <proc[dAdvancements_Proc]>
