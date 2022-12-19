@@ -163,7 +163,6 @@ PT_SpawnerConfig:
       # Remove the entity's awareness
       - adjust <context.entity> is_aware:false
       # Remove the entity's equipment
-      - adjust <context.entity> equipment:air|air|air|air
       - equip <context.entity> head:air chest:air legs:air boots:air hand:air offhand:air
       # If the entity is riding or being ridden, remove the mount or the rider
       - if <context.entity.is_inside_vehicle>:
