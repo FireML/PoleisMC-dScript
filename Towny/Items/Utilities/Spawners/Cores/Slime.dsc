@@ -31,6 +31,7 @@ PT_SpawnerCore_Slime_Register:
         - determine <context.drops.include_single[PT_SpawnerCore_Slime]>
     on loot generates:
       - stop if:<context.loot_table_id.equals[minecraft:chests/abandoned_mineshaft].not>
+      - stop if:<player.exists.not>
       - if <util.random.int[1].to[512]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
         - flag server SpawnerDrops.Cores.Slime:++
         - determine LOOT:<context.items.include_single[PT_SpawnerCore_Slime]>

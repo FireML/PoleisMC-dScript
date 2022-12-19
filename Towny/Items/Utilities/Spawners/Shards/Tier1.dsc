@@ -31,6 +31,7 @@ PT_SpawnerShard_1_Register:
     on loot generates for:chest:
       - define id <context.loot_table_id.substring[<context.loot_table_id.last_index_of[/].add[1]>]>
       - stop if:<[id].equals[jungle_temple_dispenser]>
+      - stop if:<player.exists.not>
       - if <[id].starts_with[village_]>:
         # Village chests are much more common so the shards should be rarer and drop in lower quantities
         - if <util.random.int[1].to[70]> <= <proc[PT_Spawners_BoostThreshold].context[1|Shards|<player>]>:
@@ -50,6 +51,7 @@ PT_SpawnerShard_1_Register:
         - determine LOOT:<context.items.include_single[PT_SpawnerShard_1]>
         - stop
     on loot generates:
+      - stop if:<player.exists.not>
       - if <context.loot_table_id.starts_with[minecraft:gameplay/hero_of_the_village]>:
         - if <util.random.int[1].to[64]> <= <proc[PT_Spawners_BoostThreshold].context[1|Shards|<player>]>:
           - determine LOOT:PT_SpawnerShard_1[quantity=<util.random.int[1].to[4]>]
