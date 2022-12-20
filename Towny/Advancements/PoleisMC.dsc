@@ -1,5 +1,6 @@
 PoleisMC_Advancement:
     type: world
+    debug: false
     events:
         on server prestart:
         - advancement create id:PoleisMC icon:DIAMOND_BLOCK title:PoleisMC "description:<&b>PoleisMC's Custom Advancements" toast:false announce:false
