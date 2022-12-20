@@ -6,8 +6,9 @@ TestSettlement:
         - announce to_ops "<context.resident> <context.state> <context.settlement>"
         on settlements settlement leave:
         - announce to_ops "<context.resident> <context.state> <context.settlement>"
-        on player damages !bedrock with:item_flagged:instabreak:
-        - determine instabreak
+        on player damages block with:item_flagged:instabreak:
+        - if <context.material.name> != bedrock:
+            - determine passively instabreak
 
 Proc_Proc:
     type: procedure
