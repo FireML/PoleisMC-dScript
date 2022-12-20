@@ -28,6 +28,9 @@ PT_Spawners_Command:
       -   <&f>spawner drops specified by <&b><&lt>type<&gt><&f>. Activating
       -   <&f>multiple boosts will increase the duration.
       - <&b><&lt>type<&gt><&f> Can be <&b>cores<&f>, <&b>shards<&f>, or <&b>all<&f>.
+      - <&3><&l>/spawner update
+      -   <&f>Updates all spawner items in your
+      -   <&f>inventory to their latest versions
     Injects:
       Help:
       - choose <context.source_type>:
@@ -52,7 +55,7 @@ PT_Spawners_Command:
     - define result <list>
     - choose "<tern[<context.raw_args.ends_with[ ]>].pass[<context.args.size.add[1]>].fail[<context.args.size.max[1]>]>":
       - case 1:
-        - define result <[result].include[help|upgrade|boost|recipe]>
+        - define result <[result].include[help|upgrade|boost|recipe|update]>
         - if <context.server> || <player.has_permission[ApeironSpawners.Admin]>:
           - define result <[result].include[give|giveshards]>
       - case 2:
@@ -102,6 +105,19 @@ PT_Spawners_Command:
         - narrate "<&c>Natural spawners cannot be upgraded"
         - stop
       - inventory open d:<proc[PT_Spawners_getUpgradeGui].context[<[upgradeBlock]>|<player>]>
+    ## /spawner update
+    - case update:
+      - repeat 36:
+          - if <player.inventory.slot[<[value]>].all_raw_nbt.get[DenizenItemScript].exists> && <player.inventory.slot[<[value]>].all_raw_nbt.get[DenizenItemScript].after[string<&co>].starts_with[PT_SpawnerCore]> || <player.inventory.slot[<[value]>].all_raw_nbt.get[DenizenItemScript].after[string<&co>].starts_with[PT_SpawnerShard]>:
+              - define slot <player.inventory.slot[<[value]>]>
+              - inventory set slot:<[value]> origin:<[slot].all_raw_nbt.get[DenizenItemScript].after[string<&co>]>
+              - inventory adjust slot:<[value]> quantity:<[slot].quantity>
+              - define updated:++
+      - if <[updated].exists>:
+        - narrate "<&a>Updated all valid spawner items in your inventory"
+        - stop
+      - else:
+        - narrate "<&c>You have no valid spawner items in your inventory"
     ## /spawner give <player> <type> [quantity]
     - case give:
       - if <context.source_type> == PLAYER && <player.has_permission[ApeironSpawners.Admin].not>:
