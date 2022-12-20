@@ -17,10 +17,7 @@ PT_SpawnerCore_Sheep:
   - <empty>
   - Used to craft a Sheep spawner
   - <&f>[<&9>Rare<&f>]
-  recipes:
-    1:
-      type: shapeless
-      input: PT_SpawnerCore_Sheep
+
 PT_SpawnerCore_Sheep_Register:
   type: world
   debug: false

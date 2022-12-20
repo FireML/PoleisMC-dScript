@@ -18,10 +18,7 @@ PT_SpawnerCore_Pig:
   - <empty>
   - Used to craft a Pig spawner
   - <&f>[<&a>Uncommon<&f>]
-  recipes:
-    1:
-      type: shapeless
-      input: PT_SpawnerCore_Pig
+
 PT_SpawnerCore_Pig_Register:
   type: world
   debug: false
