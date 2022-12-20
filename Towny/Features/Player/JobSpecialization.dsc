@@ -168,6 +168,7 @@ JobSpecializationHandler:
 
 SpecializationChecker:
     type: procedure
+    debug: false
     definitions: input
     script:
     - choose <[input]>:

@@ -1,5 +1,6 @@
 BeekeeperHelmet:
     type: item
+    debug: false
     material: leather_helmet
     display name: <&e>Beekeeper Helmet
     mechanisms:

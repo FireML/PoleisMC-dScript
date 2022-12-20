@@ -1,5 +1,6 @@
 PersonalEXPBoost:
     type: item
+    debug: false
     material: paper
     display name: <&b>Personal EXP Boost
     lore:
@@ -12,6 +13,7 @@ PersonalEXPBoost:
 
 PersonalIncomeBoost:
     type: item
+    debug: false
     material: paper
     display name: <&a>Personal Income Boost
     lore:

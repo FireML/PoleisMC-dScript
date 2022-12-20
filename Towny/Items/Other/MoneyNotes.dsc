@@ -1,5 +1,6 @@
 MoneyNoteCommand:
     type: command
+    debug: false
     name: moneynote
     description: Does something
     usage: /moneynote [value]
@@ -37,6 +38,7 @@ MoneyNoteCommand:
 
 MoneyNoteItem:
     type: item
+    debug: false
     material: paper
     display name: <&6><&l>Money Note
     mechanisms:
@@ -46,25 +48,14 @@ MoneyNoteItem:
     enchantments:
     - unbreaking:10
     lore:
-    - <&d>Value<&co> <&5>$<proc[MoneyNoteItem_Proc].context[value]>
+    - <&d>Value<&co> <&5>$<player.flag[MoneyNote].if_null[0]>
     flags:
-      MoneyContained: <proc[MoneyNoteItem_Proc].context[value]>
-      dUUID: <proc[MoneyNoteItem_Proc].context[dUUID]>
-
-MoneyNoteItem_Proc:
-    type: procedure
-    definitions: type
-    script:
-    - choose <[type]>:
-        - case value:
-            - determine <player.flag[MoneyNote].if_null[0]>
-        - case dUUID:
-            - determine <player.flag[MoneyNote_dUUID].if_null[<empty>]>
-        - default:
-            - determine <&c>Error
+      MoneyContained: <player.flag[MoneyNote].if_null[0]>
+      dUUID: <player.flag[MoneyNote_dUUID].if_null[<empty>]>
 
 MoneyNoteEvents:
     type: world
+    debug: false
     events:
         on player right clicks block with:MoneyNoteItem:
         - determine passively cancelled

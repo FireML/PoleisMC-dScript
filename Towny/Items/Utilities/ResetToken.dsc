@@ -1,9 +1,10 @@
 # Reset Token
 # Written by FireML (14/10/2022)
-# Resets an item's repairs
+# Resets an item's repair value
 
 ResetToken:
     type: item
+    debug: false
     material: player_head
     display name: <&6>Reset Token
     lore:
@@ -23,6 +24,7 @@ ResetToken:
 
 ResetTokenHandler:
     type: world
+    debug: false
     events:
         on player clicks item in inventory with:ResetToken:
         - ratelimit <player> 10t

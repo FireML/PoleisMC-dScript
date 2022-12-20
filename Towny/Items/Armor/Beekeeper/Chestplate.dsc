@@ -1,5 +1,6 @@
 BeekeeperChestplate:
     type: item
+    debug: false
     material: leather_chestplate
     display name: <&e>Beekeeper Chestplate
     mechanisms:

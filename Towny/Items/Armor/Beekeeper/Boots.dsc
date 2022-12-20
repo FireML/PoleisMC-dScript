@@ -1,5 +1,6 @@
 BeekeeperBoots:
     type: item
+    debug: false
     material: leather_boots
     display name: <&e>Beekeeper Boots
     mechanisms:

@@ -3,6 +3,7 @@
 
 RepairToken:
     type: item
+    debug: false
     material: player_head
     display name: <&d>Repair Token
     lore:
@@ -30,6 +31,7 @@ RepairToken:
 
 RepairTokenHandler:
     type: world
+    debug: false
     events:
         on player clicks item in inventory with:RepairToken:
         - stop if:<context.item.material.name.equals[air]>

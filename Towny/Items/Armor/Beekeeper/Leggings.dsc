@@ -1,5 +1,6 @@
 BeekeeperLeggings:
     type: item
+    debug: false
     material: leather_leggings
     display name: <&e>Beekeeper Leggings
     mechanisms:

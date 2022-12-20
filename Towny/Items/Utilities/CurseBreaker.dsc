@@ -1,5 +1,6 @@
 CurseBreakerItem:
     type: item
+    debug: false
     material: player_head
     display name: <&b>Curse Breaker
     lore:
@@ -22,6 +23,7 @@ CurseBreakerItem:
 
 CurseBreakHandler:
     type: world
+    debug: false
     events:
         on player left clicks item in inventory with:CurseBreakerItem:
         - stop if:<context.clicked_inventory.slot[<context.slot>].material.name.equals[air]>

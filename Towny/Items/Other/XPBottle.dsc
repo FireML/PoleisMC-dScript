@@ -1,5 +1,6 @@
 XPBottle_Command:
     type: command
+    debug: false
     name: xpbottle
     description: Does something
     usage: /xpbottle
@@ -33,22 +34,19 @@ XPBottle_Command:
 
 XPBottle_Item:
     type: item
+    debug: false
     material: experience_bottle
     display name: <&a><&l>Experience Bottle <&7>(Throw)
     lore:
-    - <&d>Value<&co> <&5><proc[XPBottle_Proc]> XP
+    - <&d>Value<&co> <&5><player.flag[XPBottle].if_null[0]> XP
     flags:
-      XP: <proc[XPBottle_Proc]>
+      XP: <player.flag[XPBottle].if_null[0]>
     mechanisms:
       custom_model_data: 1
 
-XPBottle_Proc:
-    type: procedure
-    script:
-    - determine <player.flag[XPBottle].if_null[0]>
-
 XPBottle_Handler:
     type: world
+    debug: false
     events:
         on player right clicks block with:XPBottleItem:
         - determine passively cancelled

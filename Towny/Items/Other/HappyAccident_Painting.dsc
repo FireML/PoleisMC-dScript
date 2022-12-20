@@ -1,5 +1,6 @@
 HappyAccident_Painting:
     type: item
+    debug: false
     material: painting
     display name: <&a>Happy Accident
     mechanisms:

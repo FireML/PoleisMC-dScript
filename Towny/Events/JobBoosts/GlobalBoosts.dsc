@@ -1,5 +1,6 @@
 GlobalEXPBoost:
     type: item
+    debug: false
     material: paper
     display name: <&b>Global EXP Boost
     lore:
@@ -12,6 +13,7 @@ GlobalEXPBoost:
 
 GlobalIncomeBoost:
     type: item
+    debug: false
     material: paper
     display name: <&a>Global Income Boost
     lore:
