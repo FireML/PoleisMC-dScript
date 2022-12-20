@@ -15,7 +15,7 @@ BlockLimiter_Command:
     name: blocklimiter
     description: Resets all block limits in your current chunk
     usage: /blocklimiter [reset|decrement|increment]
-    permission: poleis.admin.blocklimiterreset
+    permission: poleis.admin.blocklimiter
     script:
     - stop if:<context.source_type.is[!=].than[player]>
     - choose <context.args.first.if_null[null]>:
@@ -66,7 +66,7 @@ BlockLimiter_Handler:
         - if <context.location.chunk.flag[limits.hoppers].if_null[0]> > 0:
             - flag <context.location.chunk> limits.hoppers:--
         ## Item Frames
-        on player places item_frame:
+        on player places hanging item:item_frame:
         - if <context.hanging.location.chunk.flag[limits.itemframes].if_null[0]> < 300:
             - flag <context.hanging.location.chunk> limits.itemframes:++
         - else:
