@@ -25,5 +25,5 @@ PT_SpawnerCore_Allay_Register:
       - run PT_Spawners_registerCore def:ALLAY|PT_SpawnerCore_Allay
     on player kills ALLAY:
       - stop if:<context.entity.has_flag[from_spawner]>
-      - if <util.random.int[1].to[192]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
+      - if <util.random.int[1].to[1024]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
         - drop PT_SpawnerCore_Allay <context.entity.location>
