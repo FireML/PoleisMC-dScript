@@ -1,5 +1,6 @@
 Yeet:
     type: command
+    debug: false
     name: yeet
     description: Resets all player data
     usage: /yeet

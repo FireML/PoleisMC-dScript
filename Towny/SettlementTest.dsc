@@ -12,5 +12,6 @@ TestSettlement:
 
 Proc_Proc:
     type: procedure
+    debug: false
     script:
     - determine <player.name>

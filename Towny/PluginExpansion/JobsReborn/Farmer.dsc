@@ -1,5 +1,6 @@
 FarmerJobAddon:
     type: world
+    debug: false
     data:
       ## Config Start ##
       # Shear Config
@@ -42,6 +43,7 @@ FarmerJobAddon:
 
 FarmerAddonIncome:
   type: procedure
+  debug: false
   definitions: income|player
   script:
   - define afterformula <[player].job[Farmer].level.mul[<element[0.5].mul[<[income]>]>].add[0.5]>
@@ -51,6 +53,7 @@ FarmerAddonIncome:
 
 FarmerAddonExperience:
   type: procedure
+  debug: false
   definitions: experience|player
   script:
   - define afterformula <[experience]>
