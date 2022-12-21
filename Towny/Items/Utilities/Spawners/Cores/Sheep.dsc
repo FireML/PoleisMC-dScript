@@ -1,6 +1,7 @@
 # Sheep can be used to obtain wool, but without awareness they won't be infinite wool
 PT_SpawnerCore_Sheep:
   type: item
+  debug: false
   material: white_wool
   display name: <&e>Sheep Core
   mechanisms:

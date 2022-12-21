@@ -1,6 +1,7 @@
 # Sheep can be used to obtain wool, but without awareness they won't be infinite wool
 PT_SpawnerCore_Rabbit:
   type: item
+  debug: false
   material: rabbit_foot
   display name: <&e>Rabbit Core
   mechanisms:

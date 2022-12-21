@@ -1,5 +1,6 @@
 PT_SpawnerCore_Shulker:
   type: item
+  debug: false
   material: shulker_shell
   display name: <&e>Shulker Core
   mechanisms:

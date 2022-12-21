@@ -3,6 +3,7 @@
 # rare and cave spiders do not spawn naturally
 PT_SpawnerCore_CaveSpider:
   type: item
+  debug: false
   material: cobweb
   display name: <&e>Cave Spider Core
   mechanisms:
