@@ -1,5 +1,6 @@
 Aquanaut_DolphinCommand:
     type: command
+    debug: false
     name: dolphin
     description: Grants Permanent Water Breathing
     usage: /dolphin
@@ -17,6 +18,7 @@ Aquanaut_DolphinCommand:
 
 Aquanaut_DolphinHandler:
     type: world
+    debug: false
     events:
         on player login flagged:dolphin:
         - cast DOLPHINS_GRACE duration:99999999 hide_particles

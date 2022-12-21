@@ -1,7 +1,7 @@
 KitsCommand:
     type: command
-    name: kits
     debug: false
+    name: kits
     description: Allows the player to redeem kits
     usage: /kits
     aliases:
@@ -36,21 +36,25 @@ KitGUI:
 # Empty Item
 Item_KitGUI_Nothing:
     type: item
+    debug: false
     material: black_stained_glass_pane
 # Next Page
 Item_KitGUI_NextPage:
     type: item
+    debug: false
     material: arrow
     display name: Next Page
 # Previous Page
 Item_KitGUI_PrevPage:
     type: item
+    debug: false
     material: arrow
     display name: Previous Page
 
 # Event Handling
 Drag_Handler:
     type: world
+    debug: false
     events:
         on player drags in KitGUI:
         - determine passively cancelled

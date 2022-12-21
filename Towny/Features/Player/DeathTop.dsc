@@ -1,5 +1,6 @@
 DeathTop_Command:
     type: command
+    debug: false
     name: deathtop
     description: Shows the players with the most deaths
     usage: /deathtop

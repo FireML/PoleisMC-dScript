@@ -1,5 +1,6 @@
 Aquanaut_BreatheCommand:
     type: command
+    debug: false
     name: breathe
     description: Grants Permanent Water Breathing
     usage: /breathe
@@ -17,6 +18,7 @@ Aquanaut_BreatheCommand:
 
 Aquanaut_BreatheHandler:
     type: world
+    debug: false
     events:
         on player login flagged:breathe:
         - cast WATER_BREATHING duration:99999999 hide_particles

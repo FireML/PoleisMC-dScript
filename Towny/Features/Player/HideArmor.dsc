@@ -1,5 +1,6 @@
 HideArmorCommand:
     type: command
+    debug: false
     name: hidearmor
     description: Hides the armor of all online players
     usage: /hidearmor
@@ -18,6 +19,7 @@ HideArmorCommand:
 
 HideArmorHandler:
     type: world
+    debug: false
     events:
         on player quits flagged:HideArmor:
         - fakeequip <player.flag[PlayersHidden]> duration:reset

@@ -1,5 +1,6 @@
 JobQuestAdd_Command:
     type: command
+    debug: false
     name: jobquestadd
     description: Does something
     usage: /jobquestadd [player]

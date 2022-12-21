@@ -1,5 +1,6 @@
 Chunk_Command:
     type: command
+    debug: false
     name: chunk
     description: Shows chunk info
     usage: /chunk
@@ -12,6 +13,7 @@ Chunk_Command:
 
 BlockLimiter_Command:
     type: command
+    debug: false
     name: blocklimiter
     description: Resets all block limits in your current chunk
     usage: /blocklimiter [reset|decrement|increment]
@@ -54,6 +56,7 @@ BlockLimiter_Command:
 
 BlockLimiter_Handler:
     type: world
+    debug: false
     events:
         ## Hoppers
         on player places hopper:

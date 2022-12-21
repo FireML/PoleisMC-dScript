@@ -42,25 +42,30 @@ Title_Menu:
 ## Item Definitions
 Item_Title_Nothing:
     type: item
+    debug: false
     material: gray_stained_glass_pane
 
 Item_Title_NextPage:
     type: item
+    debug: false
     material: arrow
     display name: Next Page
 
 Item_Title_PrevPage:
     type: item
+    debug: false
     material: arrow
     display name: Previous Page
 
 Item_Title_Nametag:
     type: item
+    debug: false
     material: name_tag
     display name: Select a Title for <player.flag[target_player].as[player].name.if_null[<empty>]>
 
 Item_Title_Clear:
     type: item
+    debug: false
     material: barrier
     display name: <&f>Remove Title
     flags:
@@ -69,6 +74,7 @@ Item_Title_Clear:
 ## Example Title Definition
 #Item_Example_Title:
 #    type: item
+#    debug: false
 #    material: stone
 #    display name: <&b>Example
 #    lore:
@@ -83,6 +89,7 @@ Item_Title_Clear:
 ## Title definitions
 Item_Builder_Title:
     type: item
+    debug: false
     material: smithing_table
     display name: <&a>Builder
     lore:
@@ -95,6 +102,7 @@ Item_Builder_Title:
 
 Item_Content_Title:
     type: item
+    debug: false
     material: bell
     display name: <&3>Content
     lore:
@@ -107,6 +115,7 @@ Item_Content_Title:
 
 Item_Tester_Title:
     type: item
+    debug: false
     material: poppy
     display name: <&color[#e67e22]>Tester
     lore:

@@ -3,10 +3,10 @@
 
 AmethystProtectCommand:
     type: command
+    debug: false
     name: amethystprotect
     description: Protects Budding Amethyst
     usage: /amethystprotect
-    debug: false
     script:
     - if <player.has_flag[NoAmethystProtect]>:
         - flag player NoAmethystProtect:!

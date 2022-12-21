@@ -1,5 +1,6 @@
 Adventurer_KeepInventory:
     type: world
+    debug: false
     events:
         on player dies permission:poleis.jobperk.adventurer.adventurer.keepinventory:
         - determine passively KEEP_INV

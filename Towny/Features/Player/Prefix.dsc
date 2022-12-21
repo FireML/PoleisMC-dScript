@@ -42,25 +42,30 @@ Prefix_Menu:
 ## Item Definitions
 Item_Prefix_Nothing:
     type: item
+    debug: false
     material: gray_stained_glass_pane
 
 Item_Prefix_NextPage:
     type: item
+    debug: false
     material: arrow
     display name: Next Page
 
 Item_Prefix_PrevPage:
     type: item
+    debug: false
     material: arrow
     display name: Previous Page
 
 Item_Prefix_Nametag:
     type: item
+    debug: false
     material: name_tag
     display name: Select a Prefix for <player.flag[target_player].as[player].name.if_null[<empty>]>
 
 Item_Prefix_Clear:
     type: item
+    debug: false
     material: barrier
     display name: <&f>Reset Prefix
     flags:
@@ -69,6 +74,7 @@ Item_Prefix_Clear:
 ## Example Prefix Definition
 #Item_Example_Prefix:
 #    type: item
+#    debug: false
 #    material: stone
 #    display name: <&b>Example
 #    lore:
@@ -83,6 +89,7 @@ Item_Prefix_Clear:
 ## Prefix definitions
 Item_Mortal_Prefix:
     type: item
+    debug: false
     material: name_tag
     display name: <&color[#c70014]>Mortal
     lore:
@@ -94,6 +101,7 @@ Item_Mortal_Prefix:
 
 Item_Scholar_Prefix:
     type: item
+    debug: false
     material: name_tag
     display name: <&color[#323bf0]>Scholar
     lore:
@@ -105,6 +113,7 @@ Item_Scholar_Prefix:
 
 Item_Philosopher_Prefix:
     type: item
+    debug: false
     material: name_tag
     display name: <&color[#ff002f]>Philosopher
     lore:
@@ -116,6 +125,7 @@ Item_Philosopher_Prefix:
 
 Item_Shaman_Prefix:
     type: item
+    debug: false
     material: name_tag
     display name: <&color[#ff5900]>Shaman
     lore:
@@ -127,6 +137,7 @@ Item_Shaman_Prefix:
 
 Item_Muze_Prefix:
     type: item
+    debug: false
     material: name_tag
     display name: <&color[#337d02]>Muze
     lore:
@@ -138,6 +149,7 @@ Item_Muze_Prefix:
 
 Item_Seer_Prefix:
     type: item
+    debug: false
     material: name_tag
     display name: <&color[#000ed6]>Seer
     lore:
@@ -149,6 +161,7 @@ Item_Seer_Prefix:
 
 Item_Oracle_Prefix:
     type: item
+    debug: false
     material: name_tag
     display name: <&color[#fce14c]>Oracle
     lore:
@@ -160,6 +173,7 @@ Item_Oracle_Prefix:
 
 Item_DemiDeity_Prefix:
     type: item
+    debug: false
     material: name_tag
     display name: <&color[#abf5da]>DemiDeity
     lore:
@@ -171,6 +185,7 @@ Item_DemiDeity_Prefix:
 
 Item_Deity_Prefix:
     type: item
+    debug: false
     material: name_tag
     display name: <&color[#09eb7e]>D<&color[#2fee91]>e<&color[#54f0a5]>i<&color[#7af3b8]>t<&color[#9ff5cb]>y
     lore:

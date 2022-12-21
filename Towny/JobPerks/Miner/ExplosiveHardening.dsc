@@ -1,5 +1,6 @@
 Miner_ExplosiveHardeningCommand:
     type: command
+    debug: false
     name: explosivehardening
     description: Makes you immune to explosions.
     usage: /explosivehardening
@@ -15,6 +16,7 @@ Miner_ExplosiveHardeningCommand:
 
 Miner_ExplosiveHardeningHandler:
     type: world
+    debug: false
     events:
         on player flagged:explosivehardening damaged by block_explosion:
         - determine cancelled

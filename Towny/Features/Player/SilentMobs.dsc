@@ -1,5 +1,6 @@
 SilentCommand:
     type: command
+    debug: false
     name: silent
     description: Makes the mob you are looking at silent
     usage: /silent

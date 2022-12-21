@@ -5,6 +5,7 @@
 ## Oak
 Stonecutter_OakPlanks:
   type: item
+  debug: false
   no_id: true
   material: oak_planks
   recipes:
@@ -14,6 +15,7 @@ Stonecutter_OakPlanks:
       input: material:oak_log/oak_wood
 Stonecutter_OakSlabs:
   type: item
+  debug: false
   no_id: true
   material: oak_slab
   recipes:
@@ -27,6 +29,7 @@ Stonecutter_OakSlabs:
       input: material:oak_planks
 Stonecutter_OakStairs:
   type: item
+  debug: false
   no_id: true
   material: oak_stairs
   recipes:
@@ -36,6 +39,7 @@ Stonecutter_OakStairs:
       input: material:oak_log/oak_wood
 Stonecutter_OakFence:
   type: item
+  debug: false
   no_id: true
   material: oak_fence
   recipes:
@@ -45,6 +49,7 @@ Stonecutter_OakFence:
       input: material:oak_log/oak_wood
 Stonecutter_OakFenceGate:
   type: item
+  debug: false
   no_id: true
   material: oak_fence_gate
   recipes:
@@ -54,6 +59,7 @@ Stonecutter_OakFenceGate:
       input: material:oak_log/oak_wood
 Stonecutter_OakTrapdoor:
   type: item
+  debug: false
   no_id: true
   material: oak_trapdoor
   recipes:
@@ -63,6 +69,7 @@ Stonecutter_OakTrapdoor:
       input: material:oak_log/oak_wood
 Stonecutter_OakPressurePlate:
   type: item
+  debug: false
   no_id: true
   material: oak_pressure_plate
   recipes:
@@ -72,6 +79,7 @@ Stonecutter_OakPressurePlate:
       input: material:oak_log/oak_wood
 Stonecutter_OakButton:
   type: item
+  debug: false
   no_id: true
   material: oak_button
   recipes:
@@ -85,6 +93,7 @@ Stonecutter_OakButton:
       input: material:oak_planks
 Stonecutter_OakSign:
   type: item
+  debug: false
   no_id: true
   material: oak_sign
   recipes:
@@ -94,6 +103,7 @@ Stonecutter_OakSign:
       input: material:oak_log/oak_wood
 Stonecutter_OakDoor:
   type: item
+  debug: false
   no_id: true
   material: oak_door
   recipes:
@@ -105,6 +115,7 @@ Stonecutter_OakDoor:
 ## DarkOak
 Stonecutter_DarkOakPlanks:
   type: item
+  debug: false
   no_id: true
   material: dark_oak_planks
   recipes:
@@ -114,6 +125,7 @@ Stonecutter_DarkOakPlanks:
       input: material:dark_oak_log/dark_oak_wood
 Stonecutter_DarkOakSlabs:
   type: item
+  debug: false
   no_id: true
   material: dark_oak_slab
   recipes:
@@ -127,6 +139,7 @@ Stonecutter_DarkOakSlabs:
       input: material:dark_oak_planks
 Stonecutter_DarkOakStairs:
   type: item
+  debug: false
   no_id: true
   material: dark_oak_stairs
   recipes:
@@ -136,6 +149,7 @@ Stonecutter_DarkOakStairs:
       input: material:dark_oak_log/dark_oak_wood
 Stonecutter_DarkOakFence:
   type: item
+  debug: false
   no_id: true
   material: dark_oak_fence
   recipes:
@@ -145,6 +159,7 @@ Stonecutter_DarkOakFence:
       input: material:dark_oak_log/dark_oak_wood
 Stonecutter_DarkOakFenceGate:
   type: item
+  debug: false
   no_id: true
   material: dark_oak_fence_gate
   recipes:
@@ -154,6 +169,7 @@ Stonecutter_DarkOakFenceGate:
       input: material:dark_oak_log/dark_oak_wood
 Stonecutter_DarkOakTrapdoor:
   type: item
+  debug: false
   no_id: true
   material: dark_oak_trapdoor
   recipes:
@@ -163,6 +179,7 @@ Stonecutter_DarkOakTrapdoor:
       input: material:dark_oak_log/dark_oak_wood
 Stonecutter_DarkOakPressurePlate:
   type: item
+  debug: false
   no_id: true
   material: dark_oak_pressure_plate
   recipes:
@@ -172,6 +189,7 @@ Stonecutter_DarkOakPressurePlate:
       input: material:dark_oak_log/dark_oak_wood
 Stonecutter_DarkOakButton:
   type: item
+  debug: false
   no_id: true
   material: dark_oak_button
   recipes:
@@ -185,6 +203,7 @@ Stonecutter_DarkOakButton:
       input: material:dark_oak_planks
 Stonecutter_DarkOakSign:
   type: item
+  debug: false
   no_id: true
   material: dark_oak_sign
   recipes:
@@ -194,6 +213,7 @@ Stonecutter_DarkOakSign:
       input: material:dark_oak_log/dark_oak_wood
 Stonecutter_DarkOakDoor:
   type: item
+  debug: false
   no_id: true
   material: dark_oak_door
   recipes:
@@ -205,6 +225,7 @@ Stonecutter_DarkOakDoor:
 ## Spruce
 Stonecutter_SprucePlanks:
   type: item
+  debug: false
   no_id: true
   material: spruce_planks
   recipes:
@@ -214,6 +235,7 @@ Stonecutter_SprucePlanks:
       input: material:spruce_log/spruce_wood
 Stonecutter_SpruceSlabs:
   type: item
+  debug: false
   no_id: true
   material: spruce_slab
   recipes:
@@ -227,6 +249,7 @@ Stonecutter_SpruceSlabs:
       input: material:spruce_planks
 Stonecutter_SpruceStairs:
   type: item
+  debug: false
   no_id: true
   material: spruce_stairs
   recipes:
@@ -236,6 +259,7 @@ Stonecutter_SpruceStairs:
       input: material:spruce_log/spruce_wood
 Stonecutter_SpruceFence:
   type: item
+  debug: false
   no_id: true
   material: spruce_fence
   recipes:
@@ -245,6 +269,7 @@ Stonecutter_SpruceFence:
       input: material:spruce_log/spruce_wood
 Stonecutter_SpruceFenceGate:
   type: item
+  debug: false
   no_id: true
   material: spruce_fence_gate
   recipes:
@@ -254,6 +279,7 @@ Stonecutter_SpruceFenceGate:
       input: material:spruce_log/spruce_wood
 Stonecutter_SpruceTrapdoor:
   type: item
+  debug: false
   no_id: true
   material: spruce_trapdoor
   recipes:
@@ -263,6 +289,7 @@ Stonecutter_SpruceTrapdoor:
       input: material:spruce_log/spruce_wood
 Stonecutter_SprucePressurePlate:
   type: item
+  debug: false
   no_id: true
   material: spruce_pressure_plate
   recipes:
@@ -272,6 +299,7 @@ Stonecutter_SprucePressurePlate:
       input: material:spruce_log/spruce_wood
 Stonecutter_SpruceButton:
   type: item
+  debug: false
   no_id: true
   material: spruce_button
   recipes:
@@ -285,6 +313,7 @@ Stonecutter_SpruceButton:
       input: material:spruce_planks
 Stonecutter_SpruceSign:
   type: item
+  debug: false
   no_id: true
   material: spruce_sign
   recipes:
@@ -294,6 +323,7 @@ Stonecutter_SpruceSign:
       input: material:spruce_log/spruce_wood
 Stonecutter_SpruceDoor:
   type: item
+  debug: false
   no_id: true
   material: spruce_door
   recipes:
@@ -305,6 +335,7 @@ Stonecutter_SpruceDoor:
 ## Jungle
 Stonecutter_JunglePlanks:
   type: item
+  debug: false
   no_id: true
   material: jungle_planks
   recipes:
@@ -314,6 +345,7 @@ Stonecutter_JunglePlanks:
       input: material:jungle_log/jungle_wood
 Stonecutter_JungleSlabs:
   type: item
+  debug: false
   no_id: true
   material: jungle_slab
   recipes:
@@ -327,6 +359,7 @@ Stonecutter_JungleSlabs:
       input: material:jungle_planks
 Stonecutter_JungleStairs:
   type: item
+  debug: false
   no_id: true
   material: jungle_stairs
   recipes:
@@ -336,6 +369,7 @@ Stonecutter_JungleStairs:
       input: material:jungle_log/jungle_wood
 Stonecutter_JungleFence:
   type: item
+  debug: false
   no_id: true
   material: jungle_fence
   recipes:
@@ -345,6 +379,7 @@ Stonecutter_JungleFence:
       input: material:jungle_log/jungle_wood
 Stonecutter_JungleFenceGate:
   type: item
+  debug: false
   no_id: true
   material: jungle_fence_gate
   recipes:
@@ -354,6 +389,7 @@ Stonecutter_JungleFenceGate:
       input: material:jungle_log/jungle_wood
 Stonecutter_JungleTrapdoor:
   type: item
+  debug: false
   no_id: true
   material: jungle_trapdoor
   recipes:
@@ -363,6 +399,7 @@ Stonecutter_JungleTrapdoor:
       input: material:jungle_log/jungle_wood
 Stonecutter_JunglePressurePlate:
   type: item
+  debug: false
   no_id: true
   material: jungle_pressure_plate
   recipes:
@@ -372,6 +409,7 @@ Stonecutter_JunglePressurePlate:
       input: material:jungle_log/jungle_wood
 Stonecutter_JungleButton:
   type: item
+  debug: false
   no_id: true
   material: jungle_button
   recipes:
@@ -385,6 +423,7 @@ Stonecutter_JungleButton:
       input: material:jungle_planks
 Stonecutter_JungleSign:
   type: item
+  debug: false
   no_id: true
   material: jungle_sign
   recipes:
@@ -394,6 +433,7 @@ Stonecutter_JungleSign:
       input: material:jungle_log/jungle_wood
 Stonecutter_JungleDoor:
   type: item
+  debug: false
   no_id: true
   material: jungle_door
   recipes:
@@ -405,6 +445,7 @@ Stonecutter_JungleDoor:
 ## Acacia
 Stonecutter_AcaciaPlanks:
   type: item
+  debug: false
   no_id: true
   material: acacia_planks
   recipes:
@@ -414,6 +455,7 @@ Stonecutter_AcaciaPlanks:
       input: material:acacia_log/acacia_wood
 Stonecutter_AcaciaSlabs:
   type: item
+  debug: false
   no_id: true
   material: acacia_slab
   recipes:
@@ -427,6 +469,7 @@ Stonecutter_AcaciaSlabs:
       input: material:acacia_planks
 Stonecutter_AcaciaStairs:
   type: item
+  debug: false
   no_id: true
   material: acacia_stairs
   recipes:
@@ -436,6 +479,7 @@ Stonecutter_AcaciaStairs:
       input: material:acacia_log/acacia_wood
 Stonecutter_AcaciaFence:
   type: item
+  debug: false
   no_id: true
   material: acacia_fence
   recipes:
@@ -445,6 +489,7 @@ Stonecutter_AcaciaFence:
       input: material:acacia_log/acacia_wood
 Stonecutter_AcaciaFenceGate:
   type: item
+  debug: false
   no_id: true
   material: acacia_fence_gate
   recipes:
@@ -454,6 +499,7 @@ Stonecutter_AcaciaFenceGate:
       input: material:acacia_log/acacia_wood
 Stonecutter_AcaciaTrapdoor:
   type: item
+  debug: false
   no_id: true
   material: acacia_trapdoor
   recipes:
@@ -463,6 +509,7 @@ Stonecutter_AcaciaTrapdoor:
       input: material:acacia_log/acacia_wood
 Stonecutter_AcaciaPressurePlate:
   type: item
+  debug: false
   no_id: true
   material: acacia_pressure_plate
   recipes:
@@ -472,6 +519,7 @@ Stonecutter_AcaciaPressurePlate:
       input: material:acacia_log/acacia_wood
 Stonecutter_AcaciaButton:
   type: item
+  debug: false
   no_id: true
   material: acacia_button
   recipes:
@@ -485,6 +533,7 @@ Stonecutter_AcaciaButton:
       input: material:acacia_planks
 Stonecutter_AcaciaSign:
   type: item
+  debug: false
   no_id: true
   material: acacia_sign
   recipes:
@@ -494,6 +543,7 @@ Stonecutter_AcaciaSign:
       input: material:acacia_log/acacia_wood
 Stonecutter_AcaciaDoor:
   type: item
+  debug: false
   no_id: true
   material: acacia_door
   recipes:
@@ -505,6 +555,7 @@ Stonecutter_AcaciaDoor:
 ## Birch
 Stonecutter_BirchPlanks:
   type: item
+  debug: false
   no_id: true
   material: birch_planks
   recipes:
@@ -514,6 +565,7 @@ Stonecutter_BirchPlanks:
       input: material:birch_log/birch_wood
 Stonecutter_BirchSlabs:
   type: item
+  debug: false
   no_id: true
   material: birch_slab
   recipes:
@@ -527,6 +579,7 @@ Stonecutter_BirchSlabs:
       input: material:birch_planks
 Stonecutter_BirchStairs:
   type: item
+  debug: false
   no_id: true
   material: birch_stairs
   recipes:
@@ -536,6 +589,7 @@ Stonecutter_BirchStairs:
       input: material:birch_log/birch_wood
 Stonecutter_BirchFence:
   type: item
+  debug: false
   no_id: true
   material: birch_fence
   recipes:
@@ -545,6 +599,7 @@ Stonecutter_BirchFence:
       input: material:birch_log/birch_wood
 Stonecutter_BirchFenceGate:
   type: item
+  debug: false
   no_id: true
   material: birch_fence_gate
   recipes:
@@ -554,6 +609,7 @@ Stonecutter_BirchFenceGate:
       input: material:birch_log/birch_wood
 Stonecutter_BirchTrapdoor:
   type: item
+  debug: false
   no_id: true
   material: birch_trapdoor
   recipes:
@@ -563,6 +619,7 @@ Stonecutter_BirchTrapdoor:
       input: material:birch_log/birch_wood
 Stonecutter_BirchPressurePlate:
   type: item
+  debug: false
   no_id: true
   material: birch_pressure_plate
   recipes:
@@ -572,6 +629,7 @@ Stonecutter_BirchPressurePlate:
       input: material:birch_log/birch_wood
 Stonecutter_BirchButton:
   type: item
+  debug: false
   no_id: true
   material: birch_button
   recipes:
@@ -585,6 +643,7 @@ Stonecutter_BirchButton:
       input: material:birch_planks
 Stonecutter_BirchSign:
   type: item
+  debug: false
   no_id: true
   material: birch_sign
   recipes:
@@ -594,6 +653,7 @@ Stonecutter_BirchSign:
       input: material:birch_log/birch_wood
 Stonecutter_BirchDoor:
   type: item
+  debug: false
   no_id: true
   material: birch_door
   recipes:
@@ -605,6 +665,7 @@ Stonecutter_BirchDoor:
 ## Crimson
 Stonecutter_CrimsonPlanks:
   type: item
+  debug: false
   no_id: true
   material: crimson_planks
   recipes:
@@ -614,6 +675,7 @@ Stonecutter_CrimsonPlanks:
       input: material:crimson_stem/crimson_hyphae
 Stonecutter_CrimsonSlabs:
   type: item
+  debug: false
   no_id: true
   material: crimson_slab
   recipes:
@@ -627,6 +689,7 @@ Stonecutter_CrimsonSlabs:
       input: material:crimson_planks
 Stonecutter_CrimsonStairs:
   type: item
+  debug: false
   no_id: true
   material: crimson_stairs
   recipes:
@@ -636,6 +699,7 @@ Stonecutter_CrimsonStairs:
       input: material:crimson_stem/crimson_hyphae
 Stonecutter_CrimsonFence:
   type: item
+  debug: false
   no_id: true
   material: crimson_fence
   recipes:
@@ -645,6 +709,7 @@ Stonecutter_CrimsonFence:
       input: material:crimson_stem/crimson_hyphae
 Stonecutter_CrimsonFenceGate:
   type: item
+  debug: false
   no_id: true
   material: crimson_fence_gate
   recipes:
@@ -654,6 +719,7 @@ Stonecutter_CrimsonFenceGate:
       input: material:crimson_stem/crimson_hyphae
 Stonecutter_CrimsonTrapdoor:
   type: item
+  debug: false
   no_id: true
   material: crimson_trapdoor
   recipes:
@@ -663,6 +729,7 @@ Stonecutter_CrimsonTrapdoor:
       input: material:crimson_stem/crimson_hyphae
 Stonecutter_CrimsonPressurePlate:
   type: item
+  debug: false
   no_id: true
   material: crimson_pressure_plate
   recipes:
@@ -672,6 +739,7 @@ Stonecutter_CrimsonPressurePlate:
       input: material:crimson_stem/crimson_hyphae
 Stonecutter_CrimsonButton:
   type: item
+  debug: false
   no_id: true
   material: crimson_button
   recipes:
@@ -685,6 +753,7 @@ Stonecutter_CrimsonButton:
       input: material:crimson_planks
 Stonecutter_CrimsonSign:
   type: item
+  debug: false
   no_id: true
   material: crimson_sign
   recipes:
@@ -694,6 +763,7 @@ Stonecutter_CrimsonSign:
       input: material:crimson_stem/crimson_hyphae
 Stonecutter_CrimsonDoor:
   type: item
+  debug: false
   no_id: true
   material: crimson_door
   recipes:
@@ -705,6 +775,7 @@ Stonecutter_CrimsonDoor:
 ## Warped
 Stonecutter_WarpedPlanks:
   type: item
+  debug: false
   no_id: true
   material: warped_planks
   recipes:
@@ -714,6 +785,7 @@ Stonecutter_WarpedPlanks:
       input: material:warped_stem/warped_hyphae
 Stonecutter_WarpedSlabs:
   type: item
+  debug: false
   no_id: true
   material: warped_slab
   recipes:
@@ -727,6 +799,7 @@ Stonecutter_WarpedSlabs:
       input: material:warped_planks
 Stonecutter_WarpedStairs:
   type: item
+  debug: false
   no_id: true
   material: warped_stairs
   recipes:
@@ -736,6 +809,7 @@ Stonecutter_WarpedStairs:
       input: material:warped_stem/warped_hyphae
 Stonecutter_WarpedFence:
   type: item
+  debug: false
   no_id: true
   material: warped_fence
   recipes:
@@ -745,6 +819,7 @@ Stonecutter_WarpedFence:
       input: material:warped_stem/warped_hyphae
 Stonecutter_WarpedFenceGate:
   type: item
+  debug: false
   no_id: true
   material: warped_fence_gate
   recipes:
@@ -754,6 +829,7 @@ Stonecutter_WarpedFenceGate:
       input: material:warped_stem/warped_hyphae
 Stonecutter_WarpedTrapdoor:
   type: item
+  debug: false
   no_id: true
   material: warped_trapdoor
   recipes:
@@ -763,6 +839,7 @@ Stonecutter_WarpedTrapdoor:
       input: material:warped_stem/warped_hyphae
 Stonecutter_WarpedPressurePlate:
   type: item
+  debug: false
   no_id: true
   material: warped_pressure_plate
   recipes:
@@ -772,6 +849,7 @@ Stonecutter_WarpedPressurePlate:
       input: material:warped_stem/warped_hyphae
 Stonecutter_WarpedButton:
   type: item
+  debug: false
   no_id: true
   material: warped_button
   recipes:
@@ -785,6 +863,7 @@ Stonecutter_WarpedButton:
       input: material:warped_planks
 Stonecutter_WarpedSign:
   type: item
+  debug: false
   no_id: true
   material: warped_sign
   recipes:
@@ -794,6 +873,7 @@ Stonecutter_WarpedSign:
       input: material:warped_stem/warped_hyphae
 Stonecutter_WarpedDoor:
   type: item
+  debug: false
   no_id: true
   material: warped_door
   recipes:
@@ -805,6 +885,7 @@ Stonecutter_WarpedDoor:
 ## Mangrove
 Stonecutter_MangrovePlanks:
   type: item
+  debug: false
   no_id: true
   material: mangrove_planks
   recipes:
@@ -814,6 +895,7 @@ Stonecutter_MangrovePlanks:
       input: material:mangrove_log/mangrove_wood
 Stonecutter_MangroveSlabs:
   type: item
+  debug: false
   no_id: true
   material: mangrove_slab
   recipes:
@@ -827,6 +909,7 @@ Stonecutter_MangroveSlabs:
       input: material:mangrove_planks
 Stonecutter_MangroveStairs:
   type: item
+  debug: false
   no_id: true
   material: mangrove_stairs
   recipes:
@@ -836,6 +919,7 @@ Stonecutter_MangroveStairs:
       input: material:mangrove_log/mangrove_wood
 Stonecutter_MangroveFence:
   type: item
+  debug: false
   no_id: true
   material: mangrove_fence
   recipes:
@@ -845,6 +929,7 @@ Stonecutter_MangroveFence:
       input: material:mangrove_log/mangrove_wood
 Stonecutter_MangroveFenceGate:
   type: item
+  debug: false
   no_id: true
   material: mangrove_fence_gate
   recipes:
@@ -854,6 +939,7 @@ Stonecutter_MangroveFenceGate:
       input: material:mangrove_log/mangrove_wood
 Stonecutter_MangroveTrapdoor:
   type: item
+  debug: false
   no_id: true
   material: mangrove_trapdoor
   recipes:
@@ -863,6 +949,7 @@ Stonecutter_MangroveTrapdoor:
       input: material:mangrove_log/mangrove_wood
 Stonecutter_MangrovePressurePlate:
   type: item
+  debug: false
   no_id: true
   material: mangrove_pressure_plate
   recipes:
@@ -872,6 +959,7 @@ Stonecutter_MangrovePressurePlate:
       input: material:mangrove_log/mangrove_wood
 Stonecutter_MangroveButton:
   type: item
+  debug: false
   no_id: true
   material: mangrove_button
   recipes:
@@ -885,6 +973,7 @@ Stonecutter_MangroveButton:
       input: material:Mangrove_planks
 Stonecutter_MangroveSign:
   type: item
+  debug: false
   no_id: true
   material: mangrove_sign
   recipes:
@@ -894,6 +983,7 @@ Stonecutter_MangroveSign:
       input: material:mangrove_log/mangrove_wood
 Stonecutter_MangroveDoor:
   type: item
+  debug: false
   no_id: true
   material: mangrove_door
   recipes:
@@ -905,6 +995,7 @@ Stonecutter_MangroveDoor:
 ## Generic
 Stonecutter_Stick:
   type: item
+  debug: false
   no_id: true
   material: stick
   recipes:
@@ -918,6 +1009,7 @@ Stonecutter_Stick:
       input: material:*_planks
 Stonecutter_Ladder:
   type: item
+  debug: false
   no_id: true
   material: ladder
   recipes:
@@ -927,6 +1019,7 @@ Stonecutter_Ladder:
       input: material:*_log/*_wood/crimson_stem/crimson_hyphae/warped_stem/warped_hyphae
 Stonecutter_CraftingTable:
   type: item
+  debug: false
   no_id: true
   material: crafting_table
   recipes:
@@ -936,6 +1029,7 @@ Stonecutter_CraftingTable:
       input: material:*_log/*_wood/crimson_stem/crimson_hyphae/warped_stem/warped_hyphae
 Stonecutter_Composter:
   type: item
+  debug: false
   no_id: true
   material: composter
   recipes:
@@ -945,6 +1039,7 @@ Stonecutter_Composter:
       input: material:*_log/*_wood/crimson_stem/crimson_hyphae/warped_stem/warped_hyphae
 Stonecutter_Bowl:
   type: item
+  debug: false
   no_id: true
   material: bowl
   recipes:
@@ -954,6 +1049,7 @@ Stonecutter_Bowl:
       input: material:*_log/*_wood/crimson_stem/crimson_hyphae/warped_stem/warped_hyphae
 Smeltable_IronOreBlock:
   type: item
+  debug: false
   no_id: true
   material: iron_block
   recipes:
@@ -971,6 +1067,7 @@ Smeltable_IronOreBlock:
       experience: 6.3
 Smeltable_CopperOreBlock:
   type: item
+  debug: false
   no_id: true
   material: copper_block
   recipes:
@@ -988,6 +1085,7 @@ Smeltable_CopperOreBlock:
       experience: 6.3
 Smeltable_GoldOreBlock:
   type: item
+  debug: false
   no_id: true
   material: gold_block
   recipes:
@@ -1005,6 +1103,7 @@ Smeltable_GoldOreBlock:
       experience: 6.3
 QuartzBlockToSmoothQuartz:
   type: item
+  debug: false
   material: smooth_quartz
   no_id: true
   allow in material recipes: true
@@ -1017,6 +1116,7 @@ QuartzBlockToSmoothQuartz:
       experience: 0.1
 SandToGlass:
   type: item
+  debug: false
   material: glass
   no_id: true
   allow in material recipes: true
@@ -1029,6 +1129,7 @@ SandToGlass:
       experience: 0.1
 ClayBallToBrick:
   type: item
+  debug: false
   material: brick
   no_id: true
   allow in material recipes: true
@@ -1041,6 +1142,7 @@ ClayBallToBrick:
       experience: 0.3
 WoolToString:
   type: item
+  debug: false
   material: string
   no_id: true
   recipes:

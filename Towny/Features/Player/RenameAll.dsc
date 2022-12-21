@@ -3,6 +3,7 @@
 
 RenameAllCommand:
     type: command
+    debug: false
     name: renameall
     description: Renames all matching items in the player's inventory
     usage: /renameall [remove/<&lt>name<&gt>]

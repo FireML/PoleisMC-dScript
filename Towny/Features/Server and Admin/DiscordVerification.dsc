@@ -1,6 +1,6 @@
 DiscordVerifyHandler:
     type: world
-    debug: true
+    debug: false
     events:
         # Check for any new messages in the verify channel
         on discord message received channel:1031901318501122058 for:VerificationBot:
@@ -39,7 +39,7 @@ DiscordVerifyHandler:
 
 DiscordVerifyCommand:
     type: command
-    debug: true
+    debug: false
     name: discordverify
     description: Handles Discord Verification
     usage: /discordverify [confirm/reset]

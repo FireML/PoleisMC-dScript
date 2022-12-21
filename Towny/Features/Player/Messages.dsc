@@ -1,5 +1,6 @@
 Messages_Command:
     type: command
+    debug: false
     name: messages
     description: Allows you to toggle certain messages
     usage: /messages [pm/join/leave]

@@ -1,6 +1,6 @@
 TranslateCMIHex:
-    debug: false
     type: procedure
+    debug: false
     definitions: input
     script:
         - if <[input].if_null[null]> == null:

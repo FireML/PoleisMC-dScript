@@ -1,6 +1,6 @@
 GameModeInventories:
-    debug: false
     type: world
+    debug: false
     events:
         on player changes gamemode:
         - define from <player.gamemode>

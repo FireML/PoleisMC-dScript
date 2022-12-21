@@ -1,5 +1,6 @@
 TestKit:
     type: item
+    debug: false
     material: shulker_box
     display name: <&6><&l>Test Kit
     lore:
@@ -15,6 +16,7 @@ TestKit:
 
 GUI_TestKit:
     type: item
+    debug: false
     material: shulker_box
     display name: <&6><&l>Test Kit
     lore:

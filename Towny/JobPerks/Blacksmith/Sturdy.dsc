@@ -1,5 +1,6 @@
 Blacksmith_SturdyCommand:
     type: command
+    debug: false
     name: sturdy
     description: Reduces durability damage
     usage: /sturdy
@@ -15,6 +16,7 @@ Blacksmith_SturdyCommand:
 
 Blacksmith_SturdyHandler:
     type: world
+    debug: false
     events:
         on player item takes damage flagged:sturdy:
         - if <util.random.int[1].to[10]> == 1:
