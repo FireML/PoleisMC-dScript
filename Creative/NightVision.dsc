@@ -1,5 +1,6 @@
 NightVision_Command:
     type: command
+    debug: false
     name: nightvision
     description: Gives the player night vision
     usage: /nightvision
