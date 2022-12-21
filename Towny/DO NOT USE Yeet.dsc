@@ -1,9 +1,9 @@
-YeetEverything:
+Yeet:
     type: command
-    name: yeeteverything
+    name: yeet
     description: Resets all player data
-    usage: /yeeteverything
-    permission: poleis.admin.yeeteverything
+    usage: /yeet
+    permission: poleis.admin.yeet
     script:
     - foreach <server.players> as:yeeted:
         - wait 1t
