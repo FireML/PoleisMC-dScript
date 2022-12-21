@@ -14,7 +14,8 @@ Marathon_Command:
         - case rules:
             - narrate "<&a>Marathon Rules<&co>"
             - narrate "<&f>- <&b>Flying will not count towards your score"
-            - narrate "<&f>- <&b>"
+            - narrate "<&f>- <&b>Riding an animal will not count towards your score"
+            - narrate "<&f>- <&b>Using boats will not count towards your score"
         - case join:
             - flag <player> marathon
             - flag server marathon.<player>
