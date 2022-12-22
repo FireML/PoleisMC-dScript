@@ -17,8 +17,12 @@ DiscordPunishCommands:
         on discord slash command for:Assistant channel:1036364849195790357 name:unban:
         - inject DefineUser
         - define reason <context.options.get[reason]>
-        - bungeeexecute "litebans:unban <[user].name> <[reason]>"
-        - ~discordinteraction reply interaction:<context.interaction> "<[user].name> was unbanned for <&dq><[reason]><&dq>"
+        - define silent <context.options.get[silent]>
+        - bungeeexecute "litebans:unban <proc[IsSilent].context[<[silent]>]> <[user].name> <[reason]>"
+        - if <[silent]>:
+            - ~discordinteraction reply interaction:<context.interaction> "<[user].name> was silently unbanned for <&dq><[reason]><&dq>"
+        - else:
+            - ~discordinteraction reply interaction:<context.interaction> "<[user].name> was unbanned for <&dq><[reason]><&dq>"
 
         ## Warn Command
         on discord slash command for:Assistant channel:1036364849195790357 name:warn:
@@ -46,15 +50,23 @@ DiscordPunishCommands:
         on discord slash command for:Assistant channel:1036364849195790357 name:unmute:
         - inject DefineUser
         - define reason <context.options.get[reason]>
-        - bungeeexecute "litebans:unmute <[user].name> <[reason]>"
-        - ~discordinteraction reply interaction:<context.interaction> "<[user].name> was unmuted for <&dq><[reason]><&dq>"
+        - define silent <context.options.get[silent]>
+        - bungeeexecute "litebans:unmute <proc[IsSilent].context[<[silent]>]> <[user].name> <[reason]>"
+        - if <[silent]>:
+            - ~discordinteraction reply interaction:<context.interaction> "<[user].name> was silently unmuted for <&dq><[reason]><&dq>"
+        - else:
+            - ~discordinteraction reply interaction:<context.interaction> "<[user].name> was unmuted for <&dq><[reason]><&dq>"
 
         ## Kick Command
         on discord slash command for:Assistant channel:1036364849195790357 name:kick:
         - inject DefineUser
         - define reason <context.options.get[reason]>
-        - bungeeexecute "litebans:kick <[user].name> <[reason]>"
-        - ~discordinteraction reply interaction:<context.interaction> "<[user].name> was kicked for <&dq><[reason]><&dq>"
+        - define silent <context.options.get[silent]>
+        - bungeeexecute "litebans:kick <proc[IsSilent].context[<[silent]>]> <[user].name> <[reason]>"
+        - if <[silent]>:
+            - ~discordinteraction reply interaction:<context.interaction> "<[user].name> was silently kicked for <&dq><[reason]><&dq>"
+        - else:
+            - ~discordinteraction reply interaction:<context.interaction> "<[user].name> was kicked for <&dq><[reason]><&dq>"
 
         ## Tempban Command
         on discord slash command for:Assistant channel:1036364849195790357 name:tempban:
@@ -166,6 +178,11 @@ RegisterPunish:
             name: reason
             description: Why you are unbanning this player
             required: true
+        3:
+            type: boolean
+            name: silent
+            description: Should this mute be silent?
+            required: true
     - ~discordcommand id:Assistant create group:993151635327025182 name:unban "description:Unbans Players" options:<[unbanoptions]>
     - definemap warnoptions:
         1:
@@ -212,6 +229,11 @@ RegisterPunish:
             name: reason
             description: Why you are unmuting this player
             required: true
+        3:
+            type: boolean
+            name: silent
+            description: Should this mute be silent?
+            required: true
     - ~discordcommand id:Assistant create group:993151635327025182 name:unmute "description:Unmutes Players" options:<[unmuteoptions]>
     - definemap kickoptions:
         1:
@@ -223,6 +245,11 @@ RegisterPunish:
             type: string
             name: reason
             description: Why you are kicking this player
+            required: true
+        3:
+            type: boolean
+            name: silent
+            description: Should this mute be silent?
             required: true
     - ~discordcommand id:Assistant create group:993151635327025182 name:kick "description:Kicks Players" options:<[kickoptions]>
     - definemap tempbanoptions:
