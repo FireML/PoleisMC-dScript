@@ -1,30 +1,85 @@
 DiscordPunishCommands:
     type: world
+    debug: false
     events:
         ## Ban Command
         on discord slash command for:Assistant channel:1036364849195790357 name:ban:
-        - ~discordinteraction reply interaction:<context.interaction> ephemeral "This is still a Work in Progress"
+        - inject DefineUser
+        - define reason <context.options.get[reason]>
+        - define silent <context.options.get[silent]>
+        - bungeeexecute "litebans:ban <proc[IsSilent].context[<[silent]>]> <[user].name> <[reason]>"
+        - if <[silent]>:
+            - ~discordinteraction reply interaction:<context.interaction> "<[user].name> was silently banned for <&dq><[reason]><&dq>"
+        - else:
+            - ~discordinteraction reply interaction:<context.interaction> "<[user].name> was banned for <&dq><[reason]><&dq>"
+
         ## Unban Command
         on discord slash command for:Assistant channel:1036364849195790357 name:unban:
-        - ~discordinteraction reply interaction:<context.interaction> ephemeral "This is still a Work in Progress"
+        - inject DefineUser
+        - define reason <context.options.get[reason]>
+        - bungeeexecute "litebans:unban <[user].name> <[reason]>"
+        - ~discordinteraction reply interaction:<context.interaction> "<[user].name> was unbanned for <&dq><[reason]><&dq>"
+
         ## Warn Command
         on discord slash command for:Assistant channel:1036364849195790357 name:warn:
-        - ~discordinteraction reply interaction:<context.interaction> ephemeral "This is still a Work in Progress"
+        - inject DefineUser
+        - define reason <context.options.get[reason]>
+        - define silent <context.options.get[silent]>
+        - bungeeexecute "litebans:warn <proc[IsSilent].context[<[silent]>]> <[user].name> <[reason]>"
+        - if <[silent]>:
+            - ~discordinteraction reply interaction:<context.interaction> "<[user].name> was silently warned for <&dq><[reason]><&dq>"
+        - else:
+            - ~discordinteraction reply interaction:<context.interaction> "<[user].name> was warned for <&dq><[reason]><&dq>"
+
         ## Mute Command
         on discord slash command for:Assistant channel:1036364849195790357 name:mute:
-        - ~discordinteraction reply interaction:<context.interaction> ephemeral "This is still a Work in Progress"
+        - inject DefineUser
+        - define reason <context.options.get[reason]>
+        - define silent <context.options.get[silent]>
+        - bungeeexecute "litebans:mute <proc[IsSilent].context[<[silent]>]> <[user].name> <[reason]>"
+        - if <[silent]>:
+            - ~discordinteraction reply interaction:<context.interaction> "<[user].name> was silently muted for <&dq><[reason]><&dq>"
+        - else:
+            - ~discordinteraction reply interaction:<context.interaction> "<[user].name> was muted for <&dq><[reason]><&dq>"
+
         ## Unmute Command
         on discord slash command for:Assistant channel:1036364849195790357 name:unmute:
-        - ~discordinteraction reply interaction:<context.interaction> ephemeral "This is still a Work in Progress"
+        - inject DefineUser
+        - define reason <context.options.get[reason]>
+        - bungeeexecute "litebans:unmute <[user].name> <[reason]>"
+        - ~discordinteraction reply interaction:<context.interaction> "<[user].name> was unmuted for <&dq><[reason]><&dq>"
+
         ## Kick Command
         on discord slash command for:Assistant channel:1036364849195790357 name:kick:
-        - ~discordinteraction reply interaction:<context.interaction> ephemeral "This is still a Work in Progress"
+        - inject DefineUser
+        - define reason <context.options.get[reason]>
+        - bungeeexecute "litebans:kick <[user].name> <[reason]>"
+        - ~discordinteraction reply interaction:<context.interaction> "<[user].name> was kicked for <&dq><[reason]><&dq>"
+
         ## Tempban Command
         on discord slash command for:Assistant channel:1036364849195790357 name:tempban:
-        - ~discordinteraction reply interaction:<context.interaction> ephemeral "This is still a Work in Progress"
+        - inject DefineUser
+        - define reason <context.options.get[reason]>
+        - define silent <context.options.get[silent]>
+        - inject DurationHandler
+        - bungeeexecute "litebans:tempban <proc[IsSilent].context[<[silent]>]> <[user].name> <[duration]> <[reason]>"
+        - if <[silent]>:
+            - ~discordinteraction reply interaction:<context.interaction> "<[user].name> was silently banned for <[duration]> for <&dq><[reason]><&dq>"
+        - else:
+            - ~discordinteraction reply interaction:<context.interaction> "<[user].name> was banned for <[duration]> for <&dq><[reason]><&dq>"
+
         ## Tempmute Command
         on discord slash command for:Assistant channel:1036364849195790357 name:tempmute:
-        - ~discordinteraction reply interaction:<context.interaction> ephemeral "This is still a Work in Progress"
+        - inject DefineUser
+        - define reason <context.options.get[reason]>
+        - define silent <context.options.get[silent]>
+        - inject DurationHandler
+        - bungeeexecute "litebans:tempmute <proc[IsSilent].context[<[silent]>]> <[user].name> <[duration]> <[reason]>"
+        - if <[silent]>:
+            - ~discordinteraction reply interaction:<context.interaction> "<[user].name> was silently muted for <[duration]> for <&dq><[reason]><&dq>"
+        - else:
+            - ~discordinteraction reply interaction:<context.interaction> "<[user].name> was muted for <[duration]> for <&dq><[reason]><&dq>"
+
         ## Mutechat Command
         on discord slash command for:Assistant channel:1036364849195790357 name:mutechat:
         - bungeeexecute mutechat
@@ -44,27 +99,43 @@ DiscordPunishCommands:
 
 DefineUser:
     type: task
+    debug: false
     script:
     - define user <server.match_offline_player[<context.options.get[user]>].if_null[null]>
     - if <[user]> == null:
         - ~discordinteraction reply interaction:<context.interaction> ephemeral "No valid user was specified"
         - stop
 
-DefineSilence:
+DurationHandler:
+    type: task
+    debug: false
+    script:
+    - define duration <context.options.get[duration]>
+    - if <[duration].ends_with[m]> || <[duration].ends_with[s]> || <[duration].ends_with[h]> || <[duration].ends_with[d]>:
+        - if <[duration].ends_with[d]> && <[duration].before[d]> > 7:
+            - ~discordinteraction reply interaction:<context.interaction> ephemeral "Duration is too long! 7d Maximum."
+            - stop
+    - else:
+        - ~discordinteraction reply interaction:<context.interaction> ephemeral "Duration must end with a time identifier. (s/m/h/d)"
+        - stop
+
+IsSilent:
     type: procedure
+    debug: false
     definitions: silent
     script:
-    - if <[silent]> != true:
-        - determine <empty>
-    - else:
+    - if <[silent]>:
         - determine -s
-
+    - else:
+        - determine <empty>
 
 RegisterPunish:
     type: command
-    name: rpunish
+    debug: false
+    name: registerpunish
     description: Does something
-    usage: /rpunish
+    usage: /registerpunish
+    permission: poleis.admin.registerpunish
     script:
     - ~discordcommand id:Assistant create group:993151635327025182 name:mutechat "description:Mutes Chat"
     - definemap banoptions:
