@@ -12,6 +12,7 @@ CrossChat:
         - define cleanprefix <proc[TranslateCMIHex].context[<player.chat_prefix>].parse_color.strip_color>
         - bungee <bungee.list_servers>:
             - announce "<&7><&lb><&b>H<&7><&rb> <[prefix]> <&f><[playername]> <&b>➦ <&f><[message]>"
+            - announce "<&lb>H<&rb> <[cleanprefix]> <[cleanplayername]> ➦ <[cleanmessage]>" to_console
         - ~discordmessage id:Assistant channel:1036364849195790357 "<&lb>H<&rb> <[cleanprefix]> <[cleanplayername]> ➦ <[cleanmessage]>"
         - if <[cleanmessage].contains[@Admin]> && <player.has_permission[poleis.staff]>:
             - ~discordmessage id:Assistant channel:1036364849195790357 <discord[Assistant].group[Poleis Staff Team].role[Admin].mention>
