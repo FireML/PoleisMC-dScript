@@ -30,13 +30,9 @@ ResetTokenHandler:
         - ratelimit <player> 10t
         - stop if:<context.item.material.name.equals[air]>
         - determine passively cancelled
-        - if <context.cursor_item.has_flag[LevelUnlocked].not> || <context.cursor_item.has_flag[JobType].not>:
-            - narrate "<server.flag[ServerName]> <&7>» <&c>This item doesn't seem to have an Unlock Level.<&nl>Please contact an admin immediately."
-            - stop
-        - if <player.job[<context.cursor_item.flag[JobType]>].level.if_null[0]> >= <context.cursor_item.flag[LevelUnlocked]>:
-            - if <context.item.flag[Repairs].if_null[0]> > 0:
-                - inventory flag slot:<context.slot> Repairs:0
-                - take cursoritem quantity:1
-                - narrate "<server.flag[ServerName]> <&7>» <&b>Successfully reset your item's repairs"
-            - else:
-                - narrate "<server.flag[ServerName]> <&7>» <&c>This item has never been repaired"
+        - if <context.item.flag[Repairs].if_null[0]> > 0:
+            - inventory flag slot:<context.slot> Repairs:0
+            - take cursoritem quantity:1
+            - narrate "<server.flag[ServerName]> <&7>» <&b>Successfully reset your item's repairs"
+        - else:
+            - narrate "<server.flag[ServerName]> <&7>» <&c>This item has never been repaired"
