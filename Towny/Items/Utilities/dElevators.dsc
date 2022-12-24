@@ -89,7 +89,7 @@ dElevators_world:
             # Store the next location so we can check that it's clear
             - define targetLocation <player.location.with_y[<[sorted].get[<[currentIndex].add[1]>].add[1]>]>
             - define matchFlag false
-            - if <[targetLocation].material.name> matches air|moss_carpet|snow|twisting_vines|weeping_vines|vine || <[targetLocation].material.advanced_matches[vanilla_tagged:wool_carpets|signs]>:
+            - if <[targetLocation].material.name> matches air|void_air|moss_carpet|snow|twisting_vines|weeping_vines|vine || <[targetLocation].material.advanced_matches[vanilla_tagged:wool_carpets|signs]>:
                 - teleport <player> <[targetLocation]>
             - else:
                 - narrate "<&c>The next elevator destination is unsafe!"
@@ -115,7 +115,7 @@ dElevators_world:
             # Store the previous location so we can check that it's clear
             - define targetLocation <player.location.with_y[<[sorted].get[<[currentIndex].sub[1]>].add[1]>]>
             - define matchFlag false
-            - if <[targetLocation].material.name> matches air|moss_carpet|snow|twisting_vines|weeping_vines|vine || <[targetLocation].material.advanced_matches[vanilla_tagged:wool_carpets|signs]>:
+            - if <[targetLocation].material.name> matches air|void_air|moss_carpet|snow|twisting_vines|weeping_vines|vine || <[targetLocation].material.advanced_matches[vanilla_tagged:wool_carpets|signs]>:
                 - teleport <[targetLocation]>
             - else:
                 - narrate "<&c>The previous elevator destination is unsafe!"
