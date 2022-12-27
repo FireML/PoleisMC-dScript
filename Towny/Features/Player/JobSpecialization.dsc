@@ -131,6 +131,7 @@ JobSpecializationHandler:
         - inventory set slot:<context.slot> destination:<player.open_inventory> origin:SpecializationGUI_<[Job]>
         ## Run the money event at top priority
         on jobs player earns money for job priority:-1:
+        - stop if:<context.action.exists.not>
         - define job <context.job.name>
         # Check if player is specialized in this job
         - if <player.flag[specializations].if_null[null].contains[<[job]>]>:
@@ -149,6 +150,7 @@ JobSpecializationHandler:
                 - stop
         ## Run the exp event at top priority
         on jobs player earns exp for job priority:-1:
+        - stop if:<context.action.exists.not>
         - define job <context.job.name>
         # Check if player is specialized in this job
         - if <player.flag[specializations].if_null[null].contains[<[job]>]>:

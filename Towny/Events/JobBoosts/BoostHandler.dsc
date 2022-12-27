@@ -16,6 +16,7 @@ BoostHandler:
 
         # EXP Multiplier
         on jobs player earns exp for job priority:5:
+        - stop if:<context.action.exists.not>
         - if <player.flag[EXPBoost].if_null[0]> >= 100:
             - determine EXP:<context.experience.if_null[0].mul[2]>
             - stop
@@ -25,6 +26,7 @@ BoostHandler:
 
         # Income Multiplier
         on jobs player earns money for job priority:5:
+        - stop if:<context.action.exists.not>
         - if <player.flag[IncomeBoost].if_null[0]> >= 100:
             - determine MONEY:<context.money.if_null[0].mul[2]>
             - stop
