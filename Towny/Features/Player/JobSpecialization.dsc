@@ -106,7 +106,7 @@ JobSpecializationHandler:
     events:
         ## Remove Specialization on Job Quit
         after jobs player leaves job:
-        - if <player.flag[Specializations].contains[<context.job.name>]>:
+        - if <player.flag[Specializations].if_null[null].contains[<context.job.name>]>:
             - flag <player> Specializations:<-:<context.job.name>
             - narrate "<&b>You are no longer specialized in <&6><context.job.name>"
         ## Add Specialization for Job
