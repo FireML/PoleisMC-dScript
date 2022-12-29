@@ -27,14 +27,14 @@ JobsJoinAll_Command:
             - narrate "<&f>You have disabled Jobs Auto Join"
         - else:
             - flag <player> AutoJobJoin
-            - inject JobsJoinAll_Task
             - narrate "<&f>You have enabled Jobs Auto Join"
+            - inject JobsJoinAll_Task
     - else:
         - if <player.current_jobs.size> == <jobs.size>:
             - narrate "<&f>You are already in all jobs"
             - stop
-        - inject JobsJoinAll_Task
         - narrate "<&f>You have joined all jobs"
+        - inject JobsJoinAll_Task
 
 JobsJoinAll_Task:
     type: task
