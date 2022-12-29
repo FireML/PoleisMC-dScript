@@ -16,7 +16,7 @@ Marathon_Command:
             - narrate "<&e>To join, type <&b>/marathon join" targets:<server.online_players>
             - narrate <empty> targets:<server.online_players>
             - wait 24h
-            - inject MarathonComplete
+            - inject Marathon_Complete
         - case score:
             - narrate "<&b>Marathon Score<&co> <&e><player.flag[marathon.blocks].if_null[0]> Blocks"
             - stop
