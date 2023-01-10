@@ -5,14 +5,15 @@ CustomItemCommand:
     description: Gives you or a target player custom items
     usage: /customitem [item] [quantity] [target]
     tab completions:
-      1: <util.scripts.filter[container_type.equals[item]].parse[name]>
+      1: <util.scripts.filter[container_type.equals[item]].parse[name].include[<util.scripts.filter[container_type.equals[book]].parse[name]>]>
+      2: <&lb>quantity<&rb>
       3: <server.online_players.filter[has_flag[Vanished].not].parse[name]>
     permission: poleis.admin.customitem
     script:
     - if <context.args.size> == 0:
         - narrate "<&e>Usage<&co> <&b>/customitem [item] [quantity] [target]"
         - stop
-    - define possibleitems <util.scripts.filter[container_type.equals[item]].parse[name]>
+    - define possibleitems <util.scripts.filter[container_type.equals[item]].parse[name].include[<util.scripts.filter[container_type.equals[book]].parse[name]>]>
     - define item <context.args.get[1].if_null[null]>
     - if <[possibleitems].contains[<[item]>].not>:
         - narrate "<server.flag[ServerName]> <&7>» <&c>You must specify an item"
