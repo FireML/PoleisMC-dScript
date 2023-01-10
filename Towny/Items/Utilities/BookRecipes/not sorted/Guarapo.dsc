@@ -1,6 +1,6 @@
-x_BrewBook_Guarapo:
-    type: book
-    title: Guarapo Recipe
-    author: PoleisMC
-    text:
-    - <&f>Guarapo
+x_brewbook_Guarapo:
+  type: book
+  title: Guarapo Recipe
+  author: PoleisMC
+  text:
+  - <&f>Guarapo

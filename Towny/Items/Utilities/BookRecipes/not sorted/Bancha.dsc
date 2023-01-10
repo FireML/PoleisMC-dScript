@@ -1,6 +1,6 @@
-x_BrewBook_Bandrek:
-    type: book
-    title: Bandrek Recipe
-    author: PoleisMC
-    text:
-    - <&f>Bandrek
+x_brewbook_Bancha:
+  type: book
+  title: Bancha Recipe
+  author: PoleisMC
+  text:
+  - <&f>Bancha

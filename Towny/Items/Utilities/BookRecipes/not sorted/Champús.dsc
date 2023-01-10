@@ -1,6 +1,6 @@
-x_BrewBook_Champus:
-    type: book
-    title: Champús Recipe
-    author: PoleisMC
-    text:
-    - <&f>Champús
+x_brewbook_Champus:
+  type: book
+  title: Champús Recipe
+  author: PoleisMC
+  text:
+  - <&f>Champús

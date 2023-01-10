@@ -1,6 +1,6 @@
-x_BrewBook_Burbom:
-    type: book
-    title: Burbom Recipe
-    author: PoleisMC
-    text:
-    - <&f>Burbom
+x_brewbook_Burbom:
+  type: book
+  title: Burbom Recipe
+  author: PoleisMC
+  text:
+  - <&f>Burbom

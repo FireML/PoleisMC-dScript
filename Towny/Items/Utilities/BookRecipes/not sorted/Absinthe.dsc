@@ -1,6 +1,6 @@
-x_BrewBook_Absinthe:
-    type: book
-    title: Absinthe Recipe
-    author: PoleisMC
-    text:
-    - <&f>Absinthe
+x_brewbook_Absinthe:
+  type: book
+  title: Absinthe Recipe
+  author: PoleisMC
+  text:
+  - <&f>Absinthe
