@@ -34,3 +34,6 @@ VanishFlag:
         - stop if:<context.server>
         - stop if:<player.has_permission[cmi.seevanished]>
         - determine <context.completions.exclude[<server.online_players.filter[has_flag[Vanished]].parse[name]>]>
+
+        on player completes advancement flagged:vanished:
+        - determine NO_MESSAGE
