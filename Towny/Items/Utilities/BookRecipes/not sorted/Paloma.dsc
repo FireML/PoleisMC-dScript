@@ -3,4 +3,4 @@ x_brewbook_Paloma:
   title: Paloma Recipe
   author: PoleisMC
   text:
-  - <&f>Paloma
+  - Paloma

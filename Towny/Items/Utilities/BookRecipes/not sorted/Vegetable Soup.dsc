@@ -3,4 +3,4 @@ x_brewbook_Vegetable_Soup:
   title: Vegetable Soup Recipe
   author: PoleisMC
   text:
-  - <&f>Vegetable Soup
+  - Vegetable Soup

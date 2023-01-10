@@ -3,4 +3,4 @@ x_brewbook_Caramel_Milkshake:
   title: Caramel Milkshake Recipe
   author: PoleisMC
   text:
-  - <&f>Caramel Milkshake
+  - Caramel Milkshake

@@ -3,4 +3,4 @@ x_brewbook_Mud_Soup:
   title: Mud Soup Recipe
   author: PoleisMC
   text:
-  - <&f>Mud Soup
+  - Mud Soup

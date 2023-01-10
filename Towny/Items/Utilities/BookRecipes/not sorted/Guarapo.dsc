@@ -3,4 +3,4 @@ x_brewbook_Guarapo:
   title: Guarapo Recipe
   author: PoleisMC
   text:
-  - <&f>Guarapo
+  - Guarapo

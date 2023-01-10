@@ -3,4 +3,4 @@ x_brewbook_Barley_Tea:
   title: Barley Tea Recipe
   author: PoleisMC
   text:
-  - <&f>Barley Tea
+  - Barley Tea

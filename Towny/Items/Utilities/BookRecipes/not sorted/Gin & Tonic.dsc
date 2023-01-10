@@ -3,4 +3,4 @@ x_brewbook_Gin_&_Tonic:
   title: Gin & Tonic Recipe
   author: PoleisMC
   text:
-  - <&f>Gin & Tonic
+  - Gin & Tonic

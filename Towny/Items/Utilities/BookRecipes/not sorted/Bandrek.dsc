@@ -3,4 +3,4 @@ x_brewbook_Bandrek:
   title: Bandrek Recipe
   author: PoleisMC
   text:
-  - <&f>Bandrek
+  - Bandrek

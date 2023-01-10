@@ -3,4 +3,4 @@ x_brewbook_Assam_Tea:
   title: Assam Tea Recipe
   author: PoleisMC
   text:
-  - <&f>Assam Tea
+  - Assam Tea

@@ -3,4 +3,4 @@ x_brewbook_Espresso:
   title: Espresso Recipe
   author: PoleisMC
   text:
-  - <&f>Espresso
+  - Espresso

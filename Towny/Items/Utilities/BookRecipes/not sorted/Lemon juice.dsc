@@ -3,4 +3,4 @@ x_brewbook_Lemon_juice:
   title: Lemon juice Recipe
   author: PoleisMC
   text:
-  - <&f>Lemon juice
+  - Lemon juice

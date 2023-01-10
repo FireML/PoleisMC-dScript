@@ -3,4 +3,4 @@ x_brewbook_Dongfang_Meiren:
   title: Dongfang Meiren Recipe
   author: PoleisMC
   text:
-  - <&f>Dongfang Meiren
+  - Dongfang Meiren

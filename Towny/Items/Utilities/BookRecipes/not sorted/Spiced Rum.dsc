@@ -3,4 +3,4 @@ x_brewbook_Spiced_Rum:
   title: Spiced Rum Recipe
   author: PoleisMC
   text:
-  - <&f>Spiced Rum
+  - Spiced Rum

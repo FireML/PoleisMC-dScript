@@ -3,4 +3,4 @@ x_brewbook_Ponche_Navideno:
   title: Ponche Navideno Recipe
   author: PoleisMC
   text:
-  - <&f>Ponche Navideno
+  - Ponche Navideno

@@ -3,4 +3,4 @@ x_brewbook_Kukicha:
   title: Kukicha Recipe
   author: PoleisMC
   text:
-  - <&f>Kukicha
+  - Kukicha

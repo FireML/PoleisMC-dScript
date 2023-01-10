@@ -3,4 +3,4 @@ x_brewbook_Frappe:
   title: Frappe Recipe
   author: PoleisMC
   text:
-  - <&f>Frappe
+  - Frappe

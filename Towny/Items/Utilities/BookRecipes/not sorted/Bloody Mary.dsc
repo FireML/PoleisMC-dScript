@@ -3,4 +3,4 @@ x_brewbook_Bloody_Mary:
   title: Bloody Mary Recipe
   author: PoleisMC
   text:
-  - <&f>Bloody Mary
+  - Bloody Mary

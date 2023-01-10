@@ -3,4 +3,4 @@ x_brewbook_Burbom:
   title: Burbom Recipe
   author: PoleisMC
   text:
-  - <&f>Burbom
+  - Burbom

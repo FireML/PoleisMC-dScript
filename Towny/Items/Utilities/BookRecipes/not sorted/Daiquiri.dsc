@@ -3,4 +3,4 @@ x_brewbook_Daiquiri:
   title: Daiquiri Recipe
   author: PoleisMC
   text:
-  - <&f>Daiquiri
+  - Daiquiri

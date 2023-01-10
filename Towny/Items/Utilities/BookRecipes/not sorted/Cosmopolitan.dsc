@@ -3,4 +3,4 @@ x_brewbook_Cosmopolitan:
   title: Cosmopolitan Recipe
   author: PoleisMC
   text:
-  - <&f>Cosmopolitan
+  - Cosmopolitan

@@ -3,4 +3,4 @@ x_brewbook_Salep:
   title: Salep Recipe
   author: PoleisMC
   text:
-  - <&f>Salep
+  - Salep

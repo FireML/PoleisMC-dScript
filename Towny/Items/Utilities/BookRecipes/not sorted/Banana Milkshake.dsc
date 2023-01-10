@@ -3,4 +3,4 @@ x_brewbook_Banana_Milkshake:
   title: Banana Milkshake Recipe
   author: PoleisMC
   text:
-  - <&f>Banana Milkshake
+  - Banana Milkshake

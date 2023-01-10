@@ -3,4 +3,4 @@ x_brewbook_Malbec:
   title: Malbec Recipe
   author: PoleisMC
   text:
-  - <&f>Malbec
+  - Malbec

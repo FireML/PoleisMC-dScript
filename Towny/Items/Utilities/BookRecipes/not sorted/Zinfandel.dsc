@@ -3,4 +3,4 @@ x_brewbook_Zinfandel:
   title: Zinfandel Recipe
   author: PoleisMC
   text:
-  - <&f>Zinfandel
+  - Zinfandel

@@ -3,4 +3,4 @@ x_brewbook_Mai_Tai:
   title: Mai Tai Recipe
   author: PoleisMC
   text:
-  - <&f>Mai Tai
+  - Mai Tai

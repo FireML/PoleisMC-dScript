@@ -3,4 +3,4 @@ x_brewbook_Amethyst_Infused_Tea:
   title: Amethyst Infused Tea Recipe
   author: PoleisMC
   text:
-  - <&f>Amethyst Infused Tea
+  - Amethyst Infused Tea

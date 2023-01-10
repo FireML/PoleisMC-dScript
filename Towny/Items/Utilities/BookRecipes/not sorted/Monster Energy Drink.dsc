@@ -3,4 +3,4 @@ x_brewbook_Monster_Energy_Drink:
   title: Monster Energy Drink Recipe
   author: PoleisMC
   text:
-  - <&f>Monster Energy Drink
+  - Monster Energy Drink

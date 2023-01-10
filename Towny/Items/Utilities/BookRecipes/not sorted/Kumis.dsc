@@ -3,4 +3,4 @@ x_brewbook_Kumis:
   title: Kumis Recipe
   author: PoleisMC
   text:
-  - <&f>Kumis
+  - Kumis

@@ -3,4 +3,4 @@ x_brewbook_Ryazhenka:
   title: Ryazhenka Recipe
   author: PoleisMC
   text:
-  - <&f>Ryazhenka
+  - Ryazhenka

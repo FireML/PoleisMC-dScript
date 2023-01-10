@@ -3,4 +3,4 @@ x_brewbook_Long_Black:
   title: Long Black Recipe
   author: PoleisMC
   text:
-  - <&f>Long Black
+  - Long Black

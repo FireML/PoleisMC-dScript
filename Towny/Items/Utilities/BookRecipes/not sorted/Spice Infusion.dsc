@@ -3,4 +3,4 @@ x_brewbook_Spice_Infusion:
   title: Spice Infusion Recipe
   author: PoleisMC
   text:
-  - <&f>Spice Infusion
+  - Spice Infusion

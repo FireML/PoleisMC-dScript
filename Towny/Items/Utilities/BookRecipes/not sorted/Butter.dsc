@@ -3,4 +3,4 @@ x_brewbook_Butter:
   title: Butter Recipe
   author: PoleisMC
   text:
-  - <&f>Butter
+  - Butter

@@ -3,4 +3,4 @@ x_brewbook_Tempranillo:
   title: Tempranillo Recipe
   author: PoleisMC
   text:
-  - <&f>Tempranillo
+  - Tempranillo

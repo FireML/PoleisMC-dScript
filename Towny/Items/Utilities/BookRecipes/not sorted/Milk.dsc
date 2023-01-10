@@ -3,4 +3,4 @@ x_brewbook_Milk:
   title: Milk Recipe
   author: PoleisMC
   text:
-  - <&f>Milk
+  - Milk

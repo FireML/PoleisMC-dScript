@@ -3,4 +3,4 @@ x_brewbook_Julmust:
   title: Julmust Recipe
   author: PoleisMC
   text:
-  - <&f>Julmust
+  - Julmust

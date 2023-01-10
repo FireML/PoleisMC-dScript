@@ -3,4 +3,4 @@ x_brewbook_Eiskaffee:
   title: Eiskaffee Recipe
   author: PoleisMC
   text:
-  - <&f>Eiskaffee
+  - Eiskaffee

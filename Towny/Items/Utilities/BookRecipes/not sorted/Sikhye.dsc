@@ -3,4 +3,4 @@ x_brewbook_Sikhye:
   title: Sikhye Recipe
   author: PoleisMC
   text:
-  - <&f>Sikhye
+  - Sikhye

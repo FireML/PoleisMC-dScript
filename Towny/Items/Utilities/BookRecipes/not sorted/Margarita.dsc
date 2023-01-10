@@ -3,4 +3,4 @@ x_brewbook_Margarita:
   title: Margarita Recipe
   author: PoleisMC
   text:
-  - <&f>Margarita
+  - Margarita

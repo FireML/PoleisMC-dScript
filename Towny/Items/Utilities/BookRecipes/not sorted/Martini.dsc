@@ -3,4 +3,4 @@ x_brewbook_Martini:
   title: Martini Recipe
   author: PoleisMC
   text:
-  - <&f>Martini
+  - Martini

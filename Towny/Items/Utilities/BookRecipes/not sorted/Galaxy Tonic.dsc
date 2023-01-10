@@ -3,4 +3,4 @@ x_brewbook_Galaxy_Tonic:
   title: Galaxy Tonic Recipe
   author: PoleisMC
   text:
-  - <&f>Galaxy Tonic
+  - Galaxy Tonic

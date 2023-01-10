@@ -3,4 +3,4 @@ x_brewbook_Tap_Water:
   title: Tap Water Recipe
   author: PoleisMC
   text:
-  - <&f>Tap Water
+  - Tap Water

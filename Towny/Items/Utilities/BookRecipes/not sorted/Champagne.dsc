@@ -3,4 +3,4 @@ x_brewbook_Champagne:
   title: Champagne Recipe
   author: PoleisMC
   text:
-  - <&f>Champagne
+  - Champagne

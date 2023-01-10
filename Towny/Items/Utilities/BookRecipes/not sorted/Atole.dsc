@@ -3,4 +3,4 @@ x_brewbook_Atole:
   title: Atole Recipe
   author: PoleisMC
   text:
-  - <&f>Atole
+  - Atole

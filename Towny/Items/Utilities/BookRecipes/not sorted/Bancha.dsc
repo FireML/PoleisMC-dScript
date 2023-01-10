@@ -3,4 +3,4 @@ x_brewbook_Bancha:
   title: Bancha Recipe
   author: PoleisMC
   text:
-  - <&f>Bancha
+  - Bancha

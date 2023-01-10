@@ -3,4 +3,4 @@ x_brewbook_Saison:
   title: Saison Recipe
   author: PoleisMC
   text:
-  - <&f>Saison
+  - Saison

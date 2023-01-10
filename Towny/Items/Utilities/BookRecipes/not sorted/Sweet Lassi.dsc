@@ -3,4 +3,4 @@ x_brewbook_Sweet_Lassi:
   title: Sweet Lassi Recipe
   author: PoleisMC
   text:
-  - <&f>Sweet Lassi
+  - Sweet Lassi

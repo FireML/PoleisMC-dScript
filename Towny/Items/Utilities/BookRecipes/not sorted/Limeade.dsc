@@ -3,4 +3,4 @@ x_brewbook_Limeade:
   title: Limeade Recipe
   author: PoleisMC
   text:
-  - <&f>Limeade
+  - Limeade

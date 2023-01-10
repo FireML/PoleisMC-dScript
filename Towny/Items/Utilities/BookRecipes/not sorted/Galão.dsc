@@ -3,4 +3,4 @@ x_brewbook_Galao:
   title: Galão Recipe
   author: PoleisMC
   text:
-  - <&f>Galão
+  - Galão

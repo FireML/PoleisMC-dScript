@@ -3,4 +3,4 @@ x_brewbook_Nonalcoholic_Vodka:
   title: Nonalcoholic Vodka Recipe
   author: PoleisMC
   text:
-  - <&f>Nonalcoholic Vodka
+  - Nonalcoholic Vodka

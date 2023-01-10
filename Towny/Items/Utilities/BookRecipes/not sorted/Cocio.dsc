@@ -3,4 +3,4 @@ x_brewbook_Cocio:
   title: Cocio Recipe
   author: PoleisMC
   text:
-  - <&f>Cocio
+  - Cocio

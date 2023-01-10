@@ -3,4 +3,4 @@ x_brewbook_Pink_Lemonade:
   title: Pink Lemonade Recipe
   author: PoleisMC
   text:
-  - <&f>Pink Lemonade
+  - Pink Lemonade

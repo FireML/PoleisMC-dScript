@@ -3,4 +3,4 @@ x_brewbook_Strawberry_Float:
   title: Strawberry Float Recipe
   author: PoleisMC
   text:
-  - <&f>Strawberry Float
+  - Strawberry Float

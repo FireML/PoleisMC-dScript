@@ -3,4 +3,4 @@ x_brewbook_Merlot:
   title: Merlot Recipe
   author: PoleisMC
   text:
-  - <&f>Merlot
+  - Merlot

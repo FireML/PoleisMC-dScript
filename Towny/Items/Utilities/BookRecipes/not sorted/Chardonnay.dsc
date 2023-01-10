@@ -3,4 +3,4 @@ x_brewbook_Chardonnay:
   title: Chardonnay Recipe
   author: PoleisMC
   text:
-  - <&f>Chardonnay
+  - Chardonnay

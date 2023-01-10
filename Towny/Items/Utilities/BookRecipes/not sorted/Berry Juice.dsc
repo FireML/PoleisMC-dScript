@@ -3,4 +3,4 @@ x_brewbook_Berry_Juice:
   title: Berry Juice Recipe
   author: PoleisMC
   text:
-  - <&f>Berry Juice
+  - Berry Juice

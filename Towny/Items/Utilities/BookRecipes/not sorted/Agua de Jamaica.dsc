@@ -3,4 +3,4 @@ x_brewbook_Agua_de_Jamaica:
   title: Agua de Jamaica Recipe
   author: PoleisMC
   text:
-  - <&f>Agua de Jamaica
+  - Agua de Jamaica

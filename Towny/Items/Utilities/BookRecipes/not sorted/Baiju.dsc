@@ -3,4 +3,4 @@ x_brewbook_Baiju:
   title: Baiju Recipe
   author: PoleisMC
   text:
-  - <&f>Baiju
+  - Baiju

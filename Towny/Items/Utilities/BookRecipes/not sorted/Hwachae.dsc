@@ -3,4 +3,4 @@ x_brewbook_Hwachae:
   title: Hwachae Recipe
   author: PoleisMC
   text:
-  - <&f>Hwachae
+  - Hwachae

@@ -3,4 +3,4 @@ x_brewbook_Rice_water:
   title: Rice water Recipe
   author: PoleisMC
   text:
-  - <&f>Rice water
+  - Rice water

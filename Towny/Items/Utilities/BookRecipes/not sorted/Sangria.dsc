@@ -3,4 +3,4 @@ x_brewbook_Sangria:
   title: Sangria Recipe
   author: PoleisMC
   text:
-  - <&f>Sangria
+  - Sangria

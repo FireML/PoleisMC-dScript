@@ -3,4 +3,4 @@ x_brewbook_Chai_Masala:
   title: Chai Masala Recipe
   author: PoleisMC
   text:
-  - <&f>Chai Masala
+  - Chai Masala

@@ -3,4 +3,4 @@ x_brewbook_Scottish_Gin:
   title: Scottish Gin Recipe
   author: PoleisMC
   text:
-  - <&f>Scottish Gin
+  - Scottish Gin

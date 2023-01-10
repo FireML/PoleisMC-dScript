@@ -3,4 +3,4 @@ x_brewbook_Mazagran:
   title: Mazagran Recipe
   author: PoleisMC
   text:
-  - <&f>Mazagran
+  - Mazagran

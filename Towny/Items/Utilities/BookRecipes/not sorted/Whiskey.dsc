@@ -3,4 +3,4 @@ x_brewbook_Whiskey:
   title: Whiskey Recipe
   author: PoleisMC
   text:
-  - <&f>Whiskey
+  - Whiskey

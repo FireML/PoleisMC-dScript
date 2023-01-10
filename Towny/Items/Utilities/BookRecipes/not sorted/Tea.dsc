@@ -3,4 +3,4 @@ x_brewbook_Tea:
   title: Tea Recipe
   author: PoleisMC
   text:
-  - <&f>Tea
+  - Tea

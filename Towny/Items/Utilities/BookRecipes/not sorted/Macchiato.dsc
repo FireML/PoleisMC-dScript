@@ -3,4 +3,4 @@ x_brewbook_Macchiato:
   title: Macchiato Recipe
   author: PoleisMC
   text:
-  - <&f>Macchiato
+  - Macchiato

@@ -3,4 +3,4 @@ x_brewbook_Mezcal:
   title: Mezcal Recipe
   author: PoleisMC
   text:
-  - <&f>Mezcal
+  - Mezcal

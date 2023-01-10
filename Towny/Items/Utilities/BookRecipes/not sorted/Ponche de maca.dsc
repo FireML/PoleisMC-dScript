@@ -3,4 +3,4 @@ x_brewbook_Ponche_de_maca:
   title: Ponche de maca Recipe
   author: PoleisMC
   text:
-  - <&f>Ponche de maca
+  - Ponche de maca

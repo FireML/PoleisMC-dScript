@@ -3,4 +3,4 @@ x_brewbook_Gin:
   title: Gin Recipe
   author: PoleisMC
   text:
-  - <&f>Gin
+  - Gin

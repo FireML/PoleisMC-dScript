@@ -3,4 +3,4 @@ x_brewbook_Cholado:
   title: Cholado Recipe
   author: PoleisMC
   text:
-  - <&f>Cholado
+  - Cholado

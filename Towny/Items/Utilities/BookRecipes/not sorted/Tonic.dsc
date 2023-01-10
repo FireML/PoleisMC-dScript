@@ -3,4 +3,4 @@ x_brewbook_Tonic:
   title: Tonic Recipe
   author: PoleisMC
   text:
-  - <&f>Tonic
+  - Tonic

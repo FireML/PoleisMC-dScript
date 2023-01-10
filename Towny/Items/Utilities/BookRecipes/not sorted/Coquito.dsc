@@ -3,4 +3,4 @@ x_brewbook_Coquito:
   title: Coquito Recipe
   author: PoleisMC
   text:
-  - <&f>Coquito
+  - Coquito

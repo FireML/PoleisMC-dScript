@@ -3,4 +3,4 @@ x_brewbook_Kopi_Tubruk:
   title: Kopi Tubruk Recipe
   author: PoleisMC
   text:
-  - <&f>Kopi Tubruk
+  - Kopi Tubruk

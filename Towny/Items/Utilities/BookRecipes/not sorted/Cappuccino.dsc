@@ -3,4 +3,4 @@ x_brewbook_Cappuccino:
   title: Cappuccino Recipe
   author: PoleisMC
   text:
-  - <&f>Cappuccino
+  - Cappuccino

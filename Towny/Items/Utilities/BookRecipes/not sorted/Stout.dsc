@@ -3,4 +3,4 @@ x_brewbook_Stout:
   title: Stout Recipe
   author: PoleisMC
   text:
-  - <&f>Stout
+  - Stout

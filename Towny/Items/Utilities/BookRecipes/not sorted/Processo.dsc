@@ -3,4 +3,4 @@ x_brewbook_Processo:
   title: Processo Recipe
   author: PoleisMC
   text:
-  - <&f>Processo
+  - Processo

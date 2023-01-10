@@ -3,4 +3,4 @@ x_brewbook_Ipoh_White_Coffee:
   title: Ipoh White Coffee Recipe
   author: PoleisMC
   text:
-  - <&f>Ipoh White Coffee
+  - Ipoh White Coffee

@@ -3,4 +3,4 @@ x_brewbook_Orange_Float:
   title: Orange Float Recipe
   author: PoleisMC
   text:
-  - <&f>Orange Float
+  - Orange Float

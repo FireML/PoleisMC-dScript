@@ -3,4 +3,4 @@ x_brewbook_Bandung:
   title: Bandung Recipe
   author: PoleisMC
   text:
-  - <&f>Bandung
+  - Bandung

@@ -3,4 +3,4 @@ x_brewbook_Hojicha:
   title: Hōjicha Recipe
   author: PoleisMC
   text:
-  - <&f>Hōjicha
+  - Hōjicha

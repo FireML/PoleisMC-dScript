@@ -3,4 +3,4 @@ x_brewbook_Amazake:
   title: Amazake Recipe
   author: PoleisMC
   text:
-  - <&f>Amazake
+  - Amazake

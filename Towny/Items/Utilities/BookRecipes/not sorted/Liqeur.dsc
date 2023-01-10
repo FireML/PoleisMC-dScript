@@ -3,4 +3,4 @@ x_brewbook_Liqeur:
   title: Liqeur Recipe
   author: PoleisMC
   text:
-  - <&f>Liqeur
+  - Liqeur

@@ -3,4 +3,4 @@ x_brewbook_Ayran:
   title: Ayran Recipe
   author: PoleisMC
   text:
-  - <&f>Ayran
+  - Ayran

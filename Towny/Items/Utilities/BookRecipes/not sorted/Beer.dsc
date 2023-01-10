@@ -3,4 +3,4 @@ x_brewbook_Beer:
   title: Beer Recipe
   author: PoleisMC
   text:
-  - <&f>Beer
+  - Beer

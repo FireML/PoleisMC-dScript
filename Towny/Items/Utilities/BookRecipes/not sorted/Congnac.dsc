@@ -3,4 +3,4 @@ x_brewbook_Congnac:
   title: Congnac Recipe
   author: PoleisMC
   text:
-  - <&f>Congnac
+  - Congnac

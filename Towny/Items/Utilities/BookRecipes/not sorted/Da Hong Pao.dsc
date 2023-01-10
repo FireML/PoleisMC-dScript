@@ -3,4 +3,4 @@ x_brewbook_Da_Hong_Pao:
   title: Da Hong Pao Recipe
   author: PoleisMC
   text:
-  - <&f>Da Hong Pao
+  - Da Hong Pao

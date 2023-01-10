@@ -3,4 +3,4 @@ x_brewbook_Kombucha:
   title: Kombucha Recipe
   author: PoleisMC
   text:
-  - <&f>Kombucha
+  - Kombucha

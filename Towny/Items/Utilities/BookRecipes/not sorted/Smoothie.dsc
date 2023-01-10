@@ -3,4 +3,4 @@ x_brewbook_Smoothie:
   title: Smoothie Recipe
   author: PoleisMC
   text:
-  - <&f>Smoothie
+  - Smoothie

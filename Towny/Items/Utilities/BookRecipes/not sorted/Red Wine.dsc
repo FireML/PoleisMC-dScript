@@ -3,4 +3,4 @@ x_brewbook_Red_Wine:
   title: Red Wine Recipe
   author: PoleisMC
   text:
-  - <&f>Red Wine
+  - Red Wine

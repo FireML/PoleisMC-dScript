@@ -3,4 +3,4 @@ x_brewbook_Pisco_Sour:
   title: Pisco Sour Recipe
   author: PoleisMC
   text:
-  - <&f>Pisco Sour
+  - Pisco Sour

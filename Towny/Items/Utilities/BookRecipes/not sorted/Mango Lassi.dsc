@@ -3,4 +3,4 @@ x_brewbook_Mango_Lassi:
   title: Mango Lassi Recipe
   author: PoleisMC
   text:
-  - <&f>Mango Lassi
+  - Mango Lassi

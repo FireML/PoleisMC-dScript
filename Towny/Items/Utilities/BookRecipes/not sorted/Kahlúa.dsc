@@ -3,4 +3,4 @@ x_brewbook_Kahlua:
   title: Kahlúa Recipe
   author: PoleisMC
   text:
-  - <&f>Kahlúa
+  - Kahlúa

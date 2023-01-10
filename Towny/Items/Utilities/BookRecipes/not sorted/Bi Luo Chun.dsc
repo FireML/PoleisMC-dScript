@@ -3,4 +3,4 @@ x_brewbook_Bi_Luo_Chun:
   title: Bi Luo Chun Recipe
   author: PoleisMC
   text:
-  - <&f>Bi Luo Chun
+  - Bi Luo Chun

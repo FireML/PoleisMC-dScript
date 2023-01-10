@@ -3,4 +3,4 @@ x_brewbook_Pintoge:
   title: Pintoge Recipe
   author: PoleisMC
   text:
-  - <&f>Pintoge
+  - Pintoge

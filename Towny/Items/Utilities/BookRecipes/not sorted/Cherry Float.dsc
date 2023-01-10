@@ -3,4 +3,4 @@ x_brewbook_Cherry_Float:
   title: Cherry Float Recipe
   author: PoleisMC
   text:
-  - <&f>Cherry Float
+  - Cherry Float

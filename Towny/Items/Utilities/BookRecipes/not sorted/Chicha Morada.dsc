@@ -3,4 +3,4 @@ x_brewbook_Chicha_Morada:
   title: Chicha Morada Recipe
   author: PoleisMC
   text:
-  - <&f>Chicha Morada
+  - Chicha Morada

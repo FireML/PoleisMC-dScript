@@ -3,4 +3,4 @@ x_brewbook_Love_potion:
   title: Love potion Recipe
   author: PoleisMC
   text:
-  - <&f>Love potion
+  - Love potion

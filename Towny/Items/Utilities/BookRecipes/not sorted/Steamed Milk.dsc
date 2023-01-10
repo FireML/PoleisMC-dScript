@@ -3,4 +3,4 @@ x_brewbook_Steamed_Milk:
   title: Steamed Milk Recipe
   author: PoleisMC
   text:
-  - <&f>Steamed Milk
+  - Steamed Milk

@@ -3,4 +3,4 @@ x_brewbook_Cinnamon_Infusion:
   title: Cinnamon Infusion Recipe
   author: PoleisMC
   text:
-  - <&f>Cinnamon Infusion
+  - Cinnamon Infusion

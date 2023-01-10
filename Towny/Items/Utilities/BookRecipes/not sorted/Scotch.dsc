@@ -3,4 +3,4 @@ x_brewbook_Scotch:
   title: Scotch Recipe
   author: PoleisMC
   text:
-  - <&f>Scotch
+  - Scotch

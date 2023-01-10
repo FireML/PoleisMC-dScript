@@ -3,4 +3,4 @@ x_brewbook_Anisette:
   title: Anisette Recipe
   author: PoleisMC
   text:
-  - <&f>Anisette
+  - Anisette

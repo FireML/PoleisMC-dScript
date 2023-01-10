@@ -3,4 +3,4 @@ x_brewbook_Mojito:
   title: Mojito Recipe
   author: PoleisMC
   text:
-  - <&f>Mojito
+  - Mojito

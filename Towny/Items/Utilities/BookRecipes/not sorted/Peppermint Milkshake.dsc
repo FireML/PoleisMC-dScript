@@ -3,4 +3,4 @@ x_brewbook_Peppermint_Milkshake:
   title: Peppermint Milkshake Recipe
   author: PoleisMC
   text:
-  - <&f>Peppermint Milkshake
+  - Peppermint Milkshake

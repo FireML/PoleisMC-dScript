@@ -3,4 +3,4 @@ x_brewbook_Pinot_Noir:
   title: Pinot Noir Recipe
   author: PoleisMC
   text:
-  - <&f>Pinot Noir
+  - Pinot Noir

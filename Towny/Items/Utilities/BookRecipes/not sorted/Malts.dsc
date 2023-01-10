@@ -3,4 +3,4 @@ x_brewbook_Malts:
   title: Malts Recipe
   author: PoleisMC
   text:
-  - <&f>Malts
+  - Malts

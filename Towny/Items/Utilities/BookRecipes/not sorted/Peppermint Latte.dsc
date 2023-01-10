@@ -3,4 +3,4 @@ x_brewbook_Peppermint_Latte:
   title: Peppermint Latte Recipe
   author: PoleisMC
   text:
-  - <&f>Peppermint Latte
+  - Peppermint Latte

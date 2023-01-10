@@ -3,4 +3,4 @@ x_brewbook_Eggnog:
   title: Eggnog Recipe
   author: PoleisMC
   text:
-  - <&f>Eggnog
+  - Eggnog

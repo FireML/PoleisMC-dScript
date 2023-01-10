@@ -3,4 +3,4 @@ x_brewbook_Vanilla_Milkshake:
   title: Vanilla Milkshake Recipe
   author: PoleisMC
   text:
-  - <&f>Vanilla Milkshake
+  - Vanilla Milkshake

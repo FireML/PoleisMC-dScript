@@ -3,4 +3,4 @@ x_brewbook_Irish_Coffee:
   title: Irish Coffee Recipe
   author: PoleisMC
   text:
-  - <&f>Irish Coffee
+  - Irish Coffee

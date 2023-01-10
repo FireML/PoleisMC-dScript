@@ -3,4 +3,4 @@ x_brewbook_Shamrock_Shake:
   title: Shamrock Shake Recipe
   author: PoleisMC
   text:
-  - <&f>Shamrock Shake
+  - Shamrock Shake

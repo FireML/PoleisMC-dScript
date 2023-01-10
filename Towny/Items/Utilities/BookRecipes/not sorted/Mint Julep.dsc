@@ -3,4 +3,4 @@ x_brewbook_Mint_Julep:
   title: Mint Julep Recipe
   author: PoleisMC
   text:
-  - <&f>Mint Julep
+  - Mint Julep

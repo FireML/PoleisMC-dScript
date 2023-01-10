@@ -3,4 +3,4 @@ x_brewbook_Cabernet_Franc:
   title: Cabernet Franc Recipe
   author: PoleisMC
   text:
-  - <&f>Cabernet Franc
+  - Cabernet Franc

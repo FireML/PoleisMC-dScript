@@ -3,4 +3,4 @@ x_brewbook_Michelada:
   title: Michelada Recipe
   author: PoleisMC
   text:
-  - <&f>Michelada
+  - Michelada

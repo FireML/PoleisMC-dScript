@@ -3,4 +3,4 @@ x_brewbook_Cabernet_Sauvignon:
   title: Cabernet Sauvignon Recipe
   author: PoleisMC
   text:
-  - <&f>Cabernet Sauvignon
+  - Cabernet Sauvignon

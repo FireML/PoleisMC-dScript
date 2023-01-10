@@ -3,4 +3,4 @@ x_brewbook_Rum:
   title: Rum Recipe
   author: PoleisMC
   text:
-  - <&f>Rum
+  - Rum

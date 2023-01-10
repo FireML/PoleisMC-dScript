@@ -3,4 +3,4 @@ x_brewbook_Qishar:
   title: Qishar Recipe
   author: PoleisMC
   text:
-  - <&f>Qishar
+  - Qishar

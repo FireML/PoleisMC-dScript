@@ -3,4 +3,4 @@ x_brewbook_Terere:
   title: Tereré Recipe
   author: PoleisMC
   text:
-  - <&f>Tereré
+  - Tereré

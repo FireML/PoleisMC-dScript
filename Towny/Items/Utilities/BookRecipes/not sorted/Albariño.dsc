@@ -3,4 +3,4 @@ x_brewbook_Albarino:
   title: Albariño Recipe
   author: PoleisMC
   text:
-  - <&f>Albariño
+  - Albariño

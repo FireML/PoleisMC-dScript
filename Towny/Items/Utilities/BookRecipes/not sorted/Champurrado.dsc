@@ -3,4 +3,4 @@ x_brewbook_Champurrado:
   title: Champurrado Recipe
   author: PoleisMC
   text:
-  - <&f>Champurrado
+  - Champurrado

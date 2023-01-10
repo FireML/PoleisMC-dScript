@@ -3,4 +3,4 @@ x_brewbook_Marini:
   title: Marini Recipe
   author: PoleisMC
   text:
-  - <&f>Marini
+  - Marini

@@ -3,4 +3,4 @@ x_brewbook_Mate:
   title: Mate Recipe
   author: PoleisMC
   text:
-  - <&f>Mate
+  - Mate

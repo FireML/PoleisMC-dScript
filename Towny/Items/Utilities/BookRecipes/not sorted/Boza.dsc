@@ -3,4 +3,4 @@ x_brewbook_Boza:
   title: Boza Recipe
   author: PoleisMC
   text:
-  - <&f>Boza
+  - Boza

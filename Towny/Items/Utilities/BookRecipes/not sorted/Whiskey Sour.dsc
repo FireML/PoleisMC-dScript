@@ -3,4 +3,4 @@ x_brewbook_Whiskey_Sour:
   title: Whiskey Sour Recipe
   author: PoleisMC
   text:
-  - <&f>Whiskey Sour
+  - Whiskey Sour

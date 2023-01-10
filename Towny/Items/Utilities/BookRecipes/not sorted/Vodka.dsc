@@ -3,4 +3,4 @@ x_brewbook_Vodka:
   title: Vodka Recipe
   author: PoleisMC
   text:
-  - <&f>Vodka
+  - Vodka

@@ -3,4 +3,4 @@ x_brewbook_Pumpkin_Spice_Latte:
   title: Pumpkin Spice Latte Recipe
   author: PoleisMC
   text:
-  - <&f>Pumpkin Spice Latte
+  - Pumpkin Spice Latte

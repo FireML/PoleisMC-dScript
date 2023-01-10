@@ -3,4 +3,4 @@ x_brewbook_Irish_Whiskey:
   title: Irish Whiskey Recipe
   author: PoleisMC
   text:
-  - <&f>Irish Whiskey
+  - Irish Whiskey

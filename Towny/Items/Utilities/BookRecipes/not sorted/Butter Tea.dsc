@@ -3,4 +3,4 @@ x_brewbook_Butter_Tea:
   title: Butter Tea Recipe
   author: PoleisMC
   text:
-  - <&f>Butter Tea
+  - Butter Tea

@@ -3,4 +3,4 @@ x_brewbook_Shou_pu_erh:
   title: Shou pu erh Recipe
   author: PoleisMC
   text:
-  - <&f>Shou pu erh
+  - Shou pu erh

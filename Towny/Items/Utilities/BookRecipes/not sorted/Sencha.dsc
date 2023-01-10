@@ -3,4 +3,4 @@ x_brewbook_Sencha:
   title: Sencha Recipe
   author: PoleisMC
   text:
-  - <&f>Sencha
+  - Sencha

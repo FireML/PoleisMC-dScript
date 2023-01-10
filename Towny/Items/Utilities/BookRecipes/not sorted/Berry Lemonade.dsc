@@ -3,4 +3,4 @@ x_brewbook_Berry_Lemonade:
   title: Berry Lemonade Recipe
   author: PoleisMC
   text:
-  - <&f>Berry Lemonade
+  - Berry Lemonade

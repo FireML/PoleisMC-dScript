@@ -3,4 +3,4 @@ x_brewbook_Tepache:
   title: Tepache Recipe
   author: PoleisMC
   text:
-  - <&f>Tepache
+  - Tepache

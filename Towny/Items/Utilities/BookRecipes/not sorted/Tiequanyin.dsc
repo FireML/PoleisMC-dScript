@@ -3,4 +3,4 @@ x_brewbook_Tiequanyin:
   title: Tiequanyin Recipe
   author: PoleisMC
   text:
-  - <&f>Tiequanyin
+  - Tiequanyin

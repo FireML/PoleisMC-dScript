@@ -3,4 +3,4 @@ x_brewbook_Agua_Fresca:
   title: Agua Fresca Recipe
   author: PoleisMC
   text:
-  - <&f>Agua Fresca
+  - Agua Fresca

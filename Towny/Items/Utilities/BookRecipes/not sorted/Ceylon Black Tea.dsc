@@ -3,4 +3,4 @@ x_brewbook_Ceylon_Black_Tea:
   title: Ceylon Black Tea Recipe
   author: PoleisMC
   text:
-  - <&f>Ceylon Black Tea
+  - Ceylon Black Tea

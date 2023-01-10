@@ -3,4 +3,4 @@ x_brewbook_Coffee:
   title: Coffee Recipe
   author: PoleisMC
   text:
-  - <&f>Coffee
+  - Coffee

@@ -3,4 +3,4 @@ x_brewbook_Chocolate_Caliente:
   title: Chocolate Caliente Recipe
   author: PoleisMC
   text:
-  - <&f>Chocolate Caliente
+  - Chocolate Caliente

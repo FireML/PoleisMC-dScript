@@ -3,4 +3,4 @@ x_brewbook_Yuja_cha:
   title: Yuja-cha Recipe
   author: PoleisMC
   text:
-  - <&f>Yuja-cha
+  - Yuja-cha

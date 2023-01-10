@@ -3,4 +3,4 @@ x_brewbook_Dalgona:
   title: Dalgona Recipe
   author: PoleisMC
   text:
-  - <&f>Dalgona
+  - Dalgona

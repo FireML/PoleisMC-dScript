@@ -3,4 +3,4 @@ x_brewbook_Chocolate_Milkshake:
   title: Chocolate Milkshake Recipe
   author: PoleisMC
   text:
-  - <&f>Chocolate Milkshake
+  - Chocolate Milkshake

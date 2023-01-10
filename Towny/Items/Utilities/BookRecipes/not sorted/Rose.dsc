@@ -3,4 +3,4 @@ x_brewbook_Rose:
   title: Rose Recipe
   author: PoleisMC
   text:
-  - <&f>Rose
+  - Rose

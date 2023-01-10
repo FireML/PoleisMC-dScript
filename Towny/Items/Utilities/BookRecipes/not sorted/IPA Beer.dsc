@@ -3,4 +3,4 @@ x_brewbook_IPA_Beer:
   title: IPA Beer Recipe
   author: PoleisMC
   text:
-  - <&f>IPA Beer
+  - IPA Beer

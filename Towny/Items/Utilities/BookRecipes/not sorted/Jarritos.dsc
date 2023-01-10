@@ -3,4 +3,4 @@ x_brewbook_Jarritos:
   title: Jarritos Recipe
   author: PoleisMC
   text:
-  - <&f>Jarritos
+  - Jarritos

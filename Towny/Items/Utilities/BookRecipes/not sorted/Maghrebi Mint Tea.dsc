@@ -3,4 +3,4 @@ x_brewbook_Maghrebi_Mint_Tea:
   title: Maghrebi Mint Tea Recipe
   author: PoleisMC
   text:
-  - <&f>Maghrebi Mint Tea
+  - Maghrebi Mint Tea

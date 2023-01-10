@@ -3,4 +3,4 @@ x_brewbook_English_Breakfast_Tea:
   title: English Breakfast Tea Recipe
   author: PoleisMC
   text:
-  - <&f>English Breakfast Tea
+  - English Breakfast Tea

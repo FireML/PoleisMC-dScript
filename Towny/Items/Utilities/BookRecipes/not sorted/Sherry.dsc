@@ -3,4 +3,4 @@ x_brewbook_Sherry:
   title: Sherry Recipe
   author: PoleisMC
   text:
-  - <&f>Sherry
+  - Sherry

@@ -3,4 +3,4 @@ x_brewbook_Orxata:
   title: Orxata Recipe
   author: PoleisMC
   text:
-  - <&f>Orxata
+  - Orxata

@@ -3,4 +3,4 @@ x_brewbook_Amaretto:
   title: Amaretto Recipe
   author: PoleisMC
   text:
-  - <&f>Amaretto
+  - Amaretto

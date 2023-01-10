@@ -3,4 +3,4 @@ x_brewbook_Red_Bull:
   title: Red Bull Recipe
   author: PoleisMC
   text:
-  - <&f>Red Bull
+  - Red Bull

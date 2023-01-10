@@ -3,4 +3,4 @@ x_brewbook_Purim:
   title: Purim Recipe
   author: PoleisMC
   text:
-  - <&f>Purim
+  - Purim

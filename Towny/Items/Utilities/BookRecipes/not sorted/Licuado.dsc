@@ -3,4 +3,4 @@ x_brewbook_Licuado:
   title: Licuado Recipe
   author: PoleisMC
   text:
-  - <&f>Licuado
+  - Licuado

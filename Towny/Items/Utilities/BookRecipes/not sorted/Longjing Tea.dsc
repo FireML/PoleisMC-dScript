@@ -3,4 +3,4 @@ x_brewbook_Longjing_Tea:
   title: Longjing Tea Recipe
   author: PoleisMC
   text:
-  - <&f>Longjing Tea
+  - Longjing Tea

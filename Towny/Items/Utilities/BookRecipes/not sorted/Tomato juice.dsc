@@ -3,4 +3,4 @@ x_brewbook_Tomato_juice:
   title: Tomato juice Recipe
   author: PoleisMC
   text:
-  - <&f>Tomato juice
+  - Tomato juice

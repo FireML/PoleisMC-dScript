@@ -3,4 +3,4 @@ x_brewbook_Moonshine:
   title: Moonshine Recipe
   author: PoleisMC
   text:
-  - <&f>Moonshine
+  - Moonshine

@@ -3,4 +3,4 @@ x_brewbook_Arabic_Coffee:
   title: Arabic Coffee Recipe
   author: PoleisMC
   text:
-  - <&f>Arabic Coffee
+  - Arabic Coffee

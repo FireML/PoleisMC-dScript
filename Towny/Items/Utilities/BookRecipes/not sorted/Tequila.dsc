@@ -3,4 +3,4 @@ x_brewbook_Tequila:
   title: Tequila Recipe
   author: PoleisMC
   text:
-  - <&f>Tequila
+  - Tequila

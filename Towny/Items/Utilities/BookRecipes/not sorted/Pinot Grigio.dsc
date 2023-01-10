@@ -3,4 +3,4 @@ x_brewbook_Pinot_Grigio:
   title: Pinot Grigio Recipe
   author: PoleisMC
   text:
-  - <&f>Pinot Grigio
+  - Pinot Grigio

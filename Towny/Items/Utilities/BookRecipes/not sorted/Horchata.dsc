@@ -3,4 +3,4 @@ x_brewbook_Horchata:
   title: Horchata Recipe
   author: PoleisMC
   text:
-  - <&f>Horchata
+  - Horchata

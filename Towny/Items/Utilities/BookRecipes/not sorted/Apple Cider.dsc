@@ -3,4 +3,4 @@ x_brewbook_Apple_Cider:
   title: Apple Cider Recipe
   author: PoleisMC
   text:
-  - <&f>Apple Cider
+  - Apple Cider

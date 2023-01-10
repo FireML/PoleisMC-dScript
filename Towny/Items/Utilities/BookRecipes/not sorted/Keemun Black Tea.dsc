@@ -3,4 +3,4 @@ x_brewbook_Keemun_Black_Tea:
   title: Keemun Black Tea Recipe
   author: PoleisMC
   text:
-  - <&f>Keemun Black Tea
+  - Keemun Black Tea

@@ -3,4 +3,4 @@ x_brewbook_Strawberry_Milkshake:
   title: Strawberry Milkshake Recipe
   author: PoleisMC
   text:
-  - <&f>Strawberry Milkshake
+  - Strawberry Milkshake

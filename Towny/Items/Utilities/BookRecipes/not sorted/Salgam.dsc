@@ -3,4 +3,4 @@ x_brewbook_Salgam:
   title: Salgam Recipe
   author: PoleisMC
   text:
-  - <&f>Salgam
+  - Salgam

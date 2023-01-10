@@ -3,4 +3,4 @@ x_brewbook_Buttered_Rum:
   title: Buttered Rum Recipe
   author: PoleisMC
   text:
-  - <&f>Buttered Rum
+  - Buttered Rum

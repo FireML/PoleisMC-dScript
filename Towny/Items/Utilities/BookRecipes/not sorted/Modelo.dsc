@@ -3,4 +3,4 @@ x_brewbook_Modelo:
   title: Modelo Recipe
   author: PoleisMC
   text:
-  - <&f>Modelo
+  - Modelo

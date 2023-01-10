@@ -3,4 +3,4 @@ x_brewbook_Rooibos:
   title: Rooibos Recipe
   author: PoleisMC
   text:
-  - <&f>Rooibos
+  - Rooibos

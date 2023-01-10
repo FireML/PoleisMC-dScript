@@ -3,4 +3,4 @@ x_brewbook_Absinthe:
   title: Absinthe Recipe
   author: PoleisMC
   text:
-  - <&f>Absinthe
+  - Absinthe

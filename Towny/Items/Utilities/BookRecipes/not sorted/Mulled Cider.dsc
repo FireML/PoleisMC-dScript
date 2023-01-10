@@ -3,4 +3,4 @@ x_brewbook_Mulled_Cider:
   title: Mulled Cider Recipe
   author: PoleisMC
   text:
-  - <&f>Mulled Cider
+  - Mulled Cider

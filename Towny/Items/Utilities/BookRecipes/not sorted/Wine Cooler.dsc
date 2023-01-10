@@ -3,4 +3,4 @@ x_brewbook_Wine_Cooler:
   title: Wine Cooler Recipe
   author: PoleisMC
   text:
-  - <&f>Wine Cooler
+  - Wine Cooler

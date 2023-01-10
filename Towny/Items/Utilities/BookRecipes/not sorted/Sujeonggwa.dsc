@@ -3,4 +3,4 @@ x_brewbook_Sujeonggwa:
   title: Sujeonggwa Recipe
   author: PoleisMC
   text:
-  - <&f>Sujeonggwa
+  - Sujeonggwa

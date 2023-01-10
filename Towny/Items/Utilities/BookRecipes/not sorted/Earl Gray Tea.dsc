@@ -3,4 +3,4 @@ x_brewbook_Earl_Gray_Tea:
   title: Earl Gray Tea Recipe
   author: PoleisMC
   text:
-  - <&f>Earl Gray Tea
+  - Earl Gray Tea

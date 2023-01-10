@@ -3,4 +3,4 @@ x_brewbook_Mimosa:
   title: Mimosa Recipe
   author: PoleisMC
   text:
-  - <&f>Mimosa
+  - Mimosa

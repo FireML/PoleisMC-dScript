@@ -3,4 +3,4 @@ x_brewbook_Cafe_de_Olla:
   title: Café de Olla Recipe
   author: PoleisMC
   text:
-  - <&f>Café de Olla
+  - Café de Olla

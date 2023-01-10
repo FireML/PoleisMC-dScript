@@ -3,4 +3,4 @@ x_brewbook_Yellow_Tea:
   title: Yellow Tea Recipe
   author: PoleisMC
   text:
-  - <&f>Yellow Tea
+  - Yellow Tea

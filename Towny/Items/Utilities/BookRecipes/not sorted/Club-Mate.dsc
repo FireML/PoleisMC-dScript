@@ -3,4 +3,4 @@ x_brewbook_Club_Mate:
   title: Club-Mate Recipe
   author: PoleisMC
   text:
-  - <&f>Club-Mate
+  - Club-Mate

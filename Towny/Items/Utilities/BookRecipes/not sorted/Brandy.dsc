@@ -3,4 +3,4 @@ x_brewbook_Brandy:
   title: Brandy Recipe
   author: PoleisMC
   text:
-  - <&f>Brandy
+  - Brandy

@@ -3,4 +3,4 @@ x_brewbook_Hot_Toddy:
   title: Hot Toddy Recipe
   author: PoleisMC
   text:
-  - <&f>Hot Toddy
+  - Hot Toddy

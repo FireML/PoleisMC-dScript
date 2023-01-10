@@ -3,4 +3,4 @@ x_brewbook_Pina_Colada:
   title: Pina Colada Recipe
   author: PoleisMC
   text:
-  - <&f>Pina Colada
+  - Pina Colada

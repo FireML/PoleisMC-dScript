@@ -3,4 +3,4 @@ x_brewbook_Champus:
   title: Champús Recipe
   author: PoleisMC
   text:
-  - <&f>Champús
+  - Champús

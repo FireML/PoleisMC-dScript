@@ -3,4 +3,4 @@ x_brewbook_Lime_Juice:
   title: Lime Juice Recipe
   author: PoleisMC
   text:
-  - <&f>Lime Juice
+  - Lime Juice

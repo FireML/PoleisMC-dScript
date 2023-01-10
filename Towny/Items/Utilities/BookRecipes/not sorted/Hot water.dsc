@@ -3,4 +3,4 @@ x_brewbook_Hot_water:
   title: Hot water Recipe
   author: PoleisMC
   text:
-  - <&f>Hot water
+  - Hot water

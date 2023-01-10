@@ -3,4 +3,4 @@ x_brewbook_Cafe_Au_Lait:
   title: Café Au Lait Recipe
   author: PoleisMC
   text:
-  - <&f>Café Au Lait
+  - Café Au Lait
