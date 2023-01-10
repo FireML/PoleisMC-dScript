@@ -30,4 +30,4 @@ CustomItemCommand:
     - stop if:<[target].equals[null]>
     - give <[item]> quantity:<[quantity]> to:<[target].inventory>
     - narrate "<server.flag[ServerName]> <&7>» <&a>Given <&6><[target].name> <&b><[quantity]>x <[item]>"
-    - narrate "<server.flag[ServerName]> <&7>» <&a>You have been given <&b><[quantity]>x <[item]>" if:<[target].equals[<player>].not>
+    - narrate "<server.flag[ServerName]> <&7>» <&a>You have been given <&b><[quantity]>x <[item]>" targets:<[target]> if:<[target].equals[<player>].not>
