@@ -1,5 +1,12 @@
+# HEY FIRE!!!!!!!!
+        # Add Aristos please
+        # Update the names within this script to match what the player sees
+        # Add an exit block that will take you back to jobsmenu at the end please :)
+        # PS, You're doing awesome!
+
 # Job Specializations
 # Written by FireML (13/10/2022)
+# Penguin helped with the GUI! (11/01/2023)
 
 SpecializationCommand:
     type: command
@@ -199,39 +206,56 @@ SpecializationChecker:
         - case Woodcutter:
             - determine <player.flag[Specializations].if_null[null].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
 
-SpecializationGUI_Adventurer:
-    type: item
-    debug: false
-    material: leather_boots
-    display name: <&a>Adventurer
-    lore:
-    - <empty>
-    - <proc[SpecializationChecker].context[Adventurer]>
-    - <empty>
-    - <&e>Left Click to Specialize
-    - <&e>Right Click to Unspecialize
-    flags:
-      Job: Adventurer
 
-SpecializationGUI_Aquanaut:
+#   GUI detail
+SpecializationGUI_Hellwalker:
     type: item
     debug: false
-    material: fishing_rod
-    display name: <&color[#FFC0CB]>Aquanaut
+    material: Glowstone
+    display name: <color [#f0551a]>AgesanderGuest
     lore:
     - <empty>
-    - <proc[SpecializationChecker].context[Aquanaut]>
+    - <proc[SpecializationChecker].context[Hellwalker]>
     - <empty>
     - <&e>Left Click to Specialize
     - <&e>Right Click to Unspecialize
     flags:
-      Job: Aquanaut
+      Job: Hellwalker
+
+SpecializationGUI_Digger:
+    type: item
+    debug: false
+    material: diamond_shovel
+    display name: <color [#b56e28]>Archaeologist
+    lore:
+    - <empty>
+    - <proc[SpecializationChecker].context[Digger]>
+    - <empty>
+    - <&e>Left Click to Specialize
+    - <&e>Right Click to Unspecialize
+    flags:
+      Job: Digger
+
+#Aristos Needs creation
+SpecializationGUI_Aristos:
+    type: item
+    debug: false
+    material: Beehive
+    display name: <&color [#eba937]>Aristos
+    lore:
+    - <empty>
+    - <proc[SpecializationChecker].context[Aristos]>
+    - <empty>
+    - <&e>Left Click to Specialize
+    - <&e>Right Click to Unspecialize
+    flags:
+      Job: Aristos
 
 SpecializationGUI_Blacksmith:
     type: item
     debug: false
-    material: anvil
-    display name: <&3>Blacksmith
+    material: Furnace
+    display name: <color [#c4a602]>Blacksmith
     lore:
     - <empty>
     - <proc[SpecializationChecker].context[Blacksmith]>
@@ -245,7 +269,7 @@ SpecializationGUI_Builder:
     type: item
     debug: false
     material: brick_stairs
-    display name: <&a>Builder
+    display name: <color [#9c17a6]>Carpenter
     lore:
     - <empty>
     - <proc[SpecializationChecker].context[Builder]>
@@ -259,7 +283,7 @@ SpecializationGUI_Chef:
     type: item
     debug: false
     material: cooked_beef
-    display name: <&3>Chef
+    display name: <color [#b09f71]>Chef
     lore:
     - <empty>
     - <proc[SpecializationChecker].context[Chef]>
@@ -269,81 +293,11 @@ SpecializationGUI_Chef:
     flags:
       Job: Chef
 
-SpecializationGUI_Digger:
-    type: item
-    debug: false
-    material: diamond_shovel
-    display name: <&6>Digger
-    lore:
-    - <empty>
-    - <proc[SpecializationChecker].context[Digger]>
-    - <empty>
-    - <&e>Left Click to Specialize
-    - <&e>Right Click to Unspecialize
-    flags:
-      Job: Digger
-
-SpecializationGUI_Farmer:
-    type: item
-    debug: false
-    material: wooden_hoe
-    display name: <&a>Farmer
-    lore:
-    - <empty>
-    - <proc[SpecializationChecker].context[Farmer]>
-    - <empty>
-    - <&e>Left Click to Specialize
-    - <&e>Right Click to Unspecialize
-    flags:
-      Job: Farmer
-
-SpecializationGUI_Hellwalker:
-    type: item
-    debug: false
-    material: lava_bucket
-    display name: <&color[#FFC0CB]>Hellwalker
-    lore:
-    - <empty>
-    - <proc[SpecializationChecker].context[Hellwalker]>
-    - <empty>
-    - <&e>Left Click to Specialize
-    - <&e>Right Click to Unspecialize
-    flags:
-      Job: Hellwalker
-
-SpecializationGUI_Miner:
-    type: item
-    debug: false
-    material: diamond_pickaxe
-    display name: <&6>Miner
-    lore:
-    - <empty>
-    - <proc[SpecializationChecker].context[Miner]>
-    - <empty>
-    - <&e>Left Click to Specialize
-    - <&e>Right Click to Unspecialize
-    flags:
-      Job: Miner
-
-SpecializationGUI_Voidborn:
-    type: item
-    debug: false
-    material: ender_pearl
-    display name: <&color[#FFC0CB]>Voidborn
-    lore:
-    - <empty>
-    - <proc[SpecializationChecker].context[Voidborn]>
-    - <empty>
-    - <&e>Left Click to Specialize
-    - <&e>Right Click to Unspecialize
-    flags:
-      Job: Voidborn
-
 SpecializationGUI_Wizard:
     type: item
     debug: false
-    material: enchanting_table
-    display name: <&3>Wizard
+    material: Brewing_Stand
+    display name: <color [#de5273]>Chemist
     lore:
     - <empty>
     - <proc[SpecializationChecker].context[Wizard]>
@@ -353,11 +307,67 @@ SpecializationGUI_Wizard:
     flags:
       Job: Wizard
 
+SpecializationGUI_Adventurer:
+    type: item
+    debug: false
+    material: leather_boots
+    display name: <&color [#1e8005]>Explorer
+    lore:
+    - <empty>
+    - <proc[SpecializationChecker].context[Adventurer]>
+    - <empty>
+    - <&e>Left Click to Specialize
+    - <&e>Right Click to Unspecialize
+    flags:
+      Job: Adventurer
+
+SpecializationGUI_Farmer:
+    type: item
+    debug: false
+    material: Composter
+    display name: <color [#07ab80]>Farmer
+    lore:
+    - <empty>
+    - <proc[SpecializationChecker].context[Farmer]>
+    - <empty>
+    - <&e>Left Click to Specialize
+    - <&e>Right Click to Unspecialize
+    flags:
+      Job: Farmer
+
+SpecializationGUI_Miner:
+    type: item
+    debug: false
+    material: diamond_pickaxe
+    display name: <color [#858177]>Miner
+    lore:
+    - <empty>
+    - <proc[SpecializationChecker].context[Miner]>
+    - <empty>
+    - <&e>Left Click to Specialize
+    - <&e>Right Click to Unspecialize
+    flags:
+      Job: Miner
+
+SpecializationGUI_Aquanaut:
+    type: item
+    debug: false
+    material: fishing_rod
+    display name: <color [#0202ab]>Seafarer
+    lore:
+    - <empty>
+    - <proc[SpecializationChecker].context[Aquanaut]>
+    - <empty>
+    - <&e>Left Click to Specialize
+    - <&e>Right Click to Unspecialize
+    flags:
+      Job: Aquanaut
+
 SpecializationGUI_Woodcutter:
     type: item
     debug: false
     material: birch_log
-    display name: <&6>Woodcutter
+    display name: <color [#69522c]>Tekton
     lore:
     - <empty>
     - <proc[SpecializationChecker].context[Woodcutter]>
@@ -367,6 +377,21 @@ SpecializationGUI_Woodcutter:
     flags:
       Job: Woodcutter
 
+SpecializationGUI_Voidborn:
+    type: item
+    debug: false
+    material: Dragon_Breath
+    display name: <color [#72017a]>VoidKhaos
+    lore:
+    - <empty>
+    - <proc[SpecializationChecker].context[Voidborn]>
+    - <empty>
+    - <&e>Left Click to Specialize
+    - <&e>Right Click to Unspecialize
+    flags:
+      Job: Voidborn
+
+
 SpecializationGUI_Info:
     type: item
     debug: false
@@ -374,16 +399,16 @@ SpecializationGUI_Info:
     display name: <&e>Specialization Information
     lore:
     - <empty>
-    - <&b>When chosen, Job Specializations can
-    - <&b>boost Job Income and EXP.
-    - <&b>Here are the boosts you will gain<&co>
+    - <&b>When chosen, Job Specializations
+    - <&b>boosts both Income and EXP for the job.
+    - <&b>Below are the percentages of the boosts:<&co>
     - <empty>
-    - <&b>Levels 1-25<&co> <&e>2<&pc> EXP and Income Boost
-    - <&b>Levels 25-50<&co> <&e>3<&pc> EXP and Income Boost
-    - <&b>Levels 50-75<&co> <&e>4<&pc> EXP and Income Boost
-    - <&b>Levels 75+<&co> <&e>5<&pc> EXP and Income Boost
+    - <&b>╾⊰ Job Levels 1-25<&co> <&e>2<&pc> 
+    - <&b>╾⊰ Job Levels 25-50<&co> <&e>3<&pc> 
+    - <&b>╾⊰ Job Levels 50-75<&co> <&e>4<&pc> 
+    - <&b>╾⊰ Job Levels 75+<&co> <&e>5<&pc> 
 
 SpecializationGUI_Empty:
     type: item
     debug: false
-    material: black_stained_glass_pane
+    material: blue_stained_glass_pane
