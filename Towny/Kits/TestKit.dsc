@@ -12,7 +12,7 @@ TestKit:
     - <empty>
     - <&a>Right Click to Claim
     flags:
-        Contains: Diamond|Netherite_Ingot|Dirt|RepairToken
+        Contents: Diamond|Netherite_Ingot|Dirt|RepairToken
 
 GUI_TestKit:
     type: item
