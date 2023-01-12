@@ -1,9 +1,3 @@
-# HEY FIRE!!!!!!!!
-        # Add Aristos please
-        # Update the names within this script to match what the player sees
-        # Add an exit block that will take you back to jobsmenu at the end please :)
-        # PS, You're doing awesome!
-
 # Job Specializations
 # Written by FireML (13/10/2022)
 # Penguin helped with the GUI! (11/01/2023)
@@ -66,16 +60,14 @@ SpecializationGUI:
     type: inventory
     debug: false
     inventory: chest
-    title: <&e>Choose your Specialization!
+    title: <&1>Job Specializations
     gui: true
-    procedural items:
-    - determine SpecializationGUI_Empty
     slots:
     - [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty]
-    - [SpecializationGUI_Empty] [SpecializationGUI_Adventurer] [SpecializationGUI_Aquanaut] [SpecializationGUI_Blacksmith] [SpecializationGUI_Builder] [SpecializationGUI_Chef] [SpecializationGUI_Digger] [SpecializationGUI_Farmer] [SpecializationGUI_Empty]
-    - [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Hellwalker] [SpecializationGUI_Miner] [SpecializationGUI_Voidborn] [SpecializationGUI_Wizard] [SpecializationGUI_Woodcutter] [SpecializationGUI_Empty] [SpecializationGUI_Empty]
-    - [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Info] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty]
+    - [SpecializationGUI_Empty] [SpecializationGUI_Explorer] [SpecializationGUI_Seafarer] [SpecializationGUI_Blacksmith] [SpecializationGUI_Carpenter] [SpecializationGUI_Chef] [SpecializationGUI_Archaeologist] [SpecializationGUI_Farmer] [SpecializationGUI_Empty]
+    - [SpecializationGUI_Empty] [SpecializationGUI_AgesanderGuest] [SpecializationGUI_Miner] [SpecializationGUI_VoidKhaos] [SpecializationGUI_Empty] [SpecializationGUI_Chemist] [SpecializationGUI_Tekton] [SpecializationGUI_Aristos] [SpecializationGUI_Empty]
     - [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty]
+    - [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Info] [SpecializationGUI_Empty] [SpecializationGUI_Exit] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty]
 
 SpecializationAdd_Task:
     type: task
@@ -136,6 +128,9 @@ JobSpecializationHandler:
         - define job <context.item.flag[Job]>
         - inject SpecializationRemove_Task
         - inventory set slot:<context.slot> destination:<player.open_inventory> origin:SpecializationGUI_<[Job]>
+        ## Exit
+        on player clicks SpecializationGUI_Exit in SpecializationGUI:
+        - execute as_player "cp jobs"
         ## Run the money event at top priority
         on jobs player earns money for job priority:-1:
         - stop if:<context.action.exists.not>
@@ -181,67 +176,68 @@ SpecializationChecker:
     definitions: input
     script:
     - choose <[input]>:
-        - case Adventurer:
+        - case Explorer:
             - determine <player.flag[Specializations].if_null[null].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
-        - case Aquanaut:
+        - case Seafarer:
             - determine <player.flag[Specializations].if_null[null].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
         - case Blacksmith:
             - determine <player.flag[Specializations].if_null[null].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
-        - case Builder:
+        - case Carpenter:
             - determine <player.flag[Specializations].if_null[null].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
         - case Chef:
             - determine <player.flag[Specializations].if_null[null].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
-        - case Digger:
+        - case Archaeologist:
             - determine <player.flag[Specializations].if_null[null].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
         - case Farmer:
             - determine <player.flag[Specializations].if_null[null].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
-        - case Hellwalker:
+        - case AgesanderGuest:
             - determine <player.flag[Specializations].if_null[null].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
         - case Miner:
             - determine <player.flag[Specializations].if_null[null].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
-        - case Voidborn:
+        - case VoidKhaos:
             - determine <player.flag[Specializations].if_null[null].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
-        - case Wizard:
+        - case Chemist:
             - determine <player.flag[Specializations].if_null[null].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
-        - case Woodcutter:
+        - case Tekton:
             - determine <player.flag[Specializations].if_null[null].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
-
+        - case Aristos:
+            - determine <player.flag[Specializations].if_null[null].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
 
 #   GUI detail
-SpecializationGUI_Hellwalker:
+SpecializationGUI_AgesanderGuest:
     type: item
     debug: false
     material: Glowstone
-    display name: <color [#f0551a]>AgesanderGuest
+    display name: <&color[#f0551a]>AgesanderGuest
     lore:
     - <empty>
-    - <proc[SpecializationChecker].context[Hellwalker]>
+    - <proc[SpecializationChecker].context[AgesanderGuest]>
     - <empty>
     - <&e>Left Click to Specialize
     - <&e>Right Click to Unspecialize
     flags:
-      Job: Hellwalker
+      Job: AgesanderGuest
 
-SpecializationGUI_Digger:
+SpecializationGUI_Archaeologist:
     type: item
     debug: false
     material: diamond_shovel
-    display name: <color [#b56e28]>Archaeologist
+    display name: <&color[#b56e28]>Archaeologist
     lore:
     - <empty>
-    - <proc[SpecializationChecker].context[Digger]>
+    - <proc[SpecializationChecker].context[Archaeologist]>
     - <empty>
     - <&e>Left Click to Specialize
     - <&e>Right Click to Unspecialize
     flags:
-      Job: Digger
+      Job: Archaeologist
 
 #Aristos Needs creation
 SpecializationGUI_Aristos:
     type: item
     debug: false
     material: Beehive
-    display name: <&color [#eba937]>Aristos
+    display name: <&color[#eba937]>Aristos
     lore:
     - <empty>
     - <proc[SpecializationChecker].context[Aristos]>
@@ -255,7 +251,7 @@ SpecializationGUI_Blacksmith:
     type: item
     debug: false
     material: Furnace
-    display name: <color [#c4a602]>Blacksmith
+    display name: <&color[#c4a602]>Blacksmith
     lore:
     - <empty>
     - <proc[SpecializationChecker].context[Blacksmith]>
@@ -265,25 +261,25 @@ SpecializationGUI_Blacksmith:
     flags:
       Job: Blacksmith
 
-SpecializationGUI_Builder:
+SpecializationGUI_Carpenter:
     type: item
     debug: false
     material: brick_stairs
-    display name: <color [#9c17a6]>Carpenter
+    display name: <&color[#9c17a6]>Carpenter
     lore:
     - <empty>
-    - <proc[SpecializationChecker].context[Builder]>
+    - <proc[SpecializationChecker].context[Carpenter]>
     - <empty>
     - <&e>Left Click to Specialize
     - <&e>Right Click to Unspecialize
     flags:
-      Job: Builder
+      Job: Carpenter
 
 SpecializationGUI_Chef:
     type: item
     debug: false
     material: cooked_beef
-    display name: <color [#b09f71]>Chef
+    display name: <&color[#b09f71]>Chef
     lore:
     - <empty>
     - <proc[SpecializationChecker].context[Chef]>
@@ -293,39 +289,39 @@ SpecializationGUI_Chef:
     flags:
       Job: Chef
 
-SpecializationGUI_Wizard:
+SpecializationGUI_Chemist:
     type: item
     debug: false
     material: Brewing_Stand
-    display name: <color [#de5273]>Chemist
+    display name: <&color[#de5273]>Chemist
     lore:
     - <empty>
-    - <proc[SpecializationChecker].context[Wizard]>
+    - <proc[SpecializationChecker].context[Chemist]>
     - <empty>
     - <&e>Left Click to Specialize
     - <&e>Right Click to Unspecialize
     flags:
-      Job: Wizard
+      Job: Chemist
 
-SpecializationGUI_Adventurer:
+SpecializationGUI_Explorer:
     type: item
     debug: false
     material: leather_boots
-    display name: <&color [#1e8005]>Explorer
+    display name: <&color[#1e8005]>Explorer
     lore:
     - <empty>
-    - <proc[SpecializationChecker].context[Adventurer]>
+    - <proc[SpecializationChecker].context[Explorer]>
     - <empty>
     - <&e>Left Click to Specialize
     - <&e>Right Click to Unspecialize
     flags:
-      Job: Adventurer
+      Job: Explorer
 
 SpecializationGUI_Farmer:
     type: item
     debug: false
     material: Composter
-    display name: <color [#07ab80]>Farmer
+    display name: <&color[#07ab80]>Farmer
     lore:
     - <empty>
     - <proc[SpecializationChecker].context[Farmer]>
@@ -339,7 +335,7 @@ SpecializationGUI_Miner:
     type: item
     debug: false
     material: diamond_pickaxe
-    display name: <color [#858177]>Miner
+    display name: <&color[#858177]>Miner
     lore:
     - <empty>
     - <proc[SpecializationChecker].context[Miner]>
@@ -349,48 +345,53 @@ SpecializationGUI_Miner:
     flags:
       Job: Miner
 
-SpecializationGUI_Aquanaut:
+SpecializationGUI_Seafarer:
     type: item
     debug: false
     material: fishing_rod
-    display name: <color [#0202ab]>Seafarer
+    display name: <&color[#0202ab]>Seafarer
     lore:
     - <empty>
-    - <proc[SpecializationChecker].context[Aquanaut]>
+    - <proc[SpecializationChecker].context[Seafarer]>
     - <empty>
     - <&e>Left Click to Specialize
     - <&e>Right Click to Unspecialize
     flags:
-      Job: Aquanaut
+      Job: Seafarer
 
-SpecializationGUI_Woodcutter:
+SpecializationGUI_Tekton:
     type: item
     debug: false
     material: birch_log
-    display name: <color [#69522c]>Tekton
+    display name: <&color[#69522c]>Tekton
     lore:
     - <empty>
-    - <proc[SpecializationChecker].context[Woodcutter]>
+    - <proc[SpecializationChecker].context[Tekton]>
     - <empty>
     - <&e>Left Click to Specialize
     - <&e>Right Click to Unspecialize
     flags:
-      Job: Woodcutter
+      Job: Tekton
 
-SpecializationGUI_Voidborn:
+SpecializationGUI_VoidKhaos:
     type: item
     debug: false
     material: Dragon_Breath
-    display name: <color [#72017a]>VoidKhaos
+    display name: <&color[#72017a]>VoidKhaos
     lore:
     - <empty>
-    - <proc[SpecializationChecker].context[Voidborn]>
+    - <proc[SpecializationChecker].context[VoidKhaos]>
     - <empty>
     - <&e>Left Click to Specialize
     - <&e>Right Click to Unspecialize
     flags:
-      Job: Voidborn
+      Job: VoidKhaos
 
+SpecializationGUI_Exit:
+    type: item
+    debug: false
+    material: structure_void
+    display name: <&color[#77dd77]>Exit
 
 SpecializationGUI_Info:
     type: item
@@ -403,10 +404,10 @@ SpecializationGUI_Info:
     - <&b>boosts both Income and EXP for the job.
     - <&b>Below are the percentages of the boosts:<&co>
     - <empty>
-    - <&b>╾⊰ Job Levels 1-25<&co> <&e>2<&pc> 
-    - <&b>╾⊰ Job Levels 25-50<&co> <&e>3<&pc> 
-    - <&b>╾⊰ Job Levels 50-75<&co> <&e>4<&pc> 
-    - <&b>╾⊰ Job Levels 75+<&co> <&e>5<&pc> 
+    - <&b>╾⊰ Job Levels 1-25<&co> <&e>2<&pc>
+    - <&b>╾⊰ Job Levels 25-50<&co> <&e>3<&pc>
+    - <&b>╾⊰ Job Levels 50-75<&co> <&e>4<&pc>
+    - <&b>╾⊰ Job Levels 75+<&co> <&e>5<&pc>
 
 SpecializationGUI_Empty:
     type: item
