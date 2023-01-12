@@ -1,0 +1,23 @@
+ShulkerDump:
+    type: world
+    debug: false
+    events:
+        on player right clicks block with:*Shulker_Box using:hand:
+        - ratelimit <player> 1t
+        - stop if:<player.is_sneaking.not>
+        - determine passively cancelled
+        - define block <context.location.material.name>
+        - define items <context.item.inventory_contents.if_null[null]>
+        - if <[block]> matches barrel|chest|ender_chest:
+            - if <[items]> == null || <[items].is_empty>:
+                - narrate "<server.flag[ServerName]> <&7>» <&c>This Shulker does not have any contents."
+                - stop
+            - if <[block]> == ender_chest:
+                - define inventory <player.enderchest>
+            - else:
+                - define inventory <context.location.inventory>
+            - if <[inventory].can_fit[<[items]>].not>:
+                - narrate "<server.flag[ServerName]> <&7>» <&c>There is not enough space in this container to dump this shulker."
+                - stop
+            - inventory adjust slot:hand inventory_contents:<list>
+            - give <[items]> to:<[inventory]>
