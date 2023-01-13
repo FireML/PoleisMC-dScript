@@ -356,6 +356,10 @@ SpecializationGUI_Seafarer:
     - <empty>
     - <&e>Left Click to Specialize
     - <&e>Right Click to Unspecialize
+    mechanisms:
+        hides: enchants
+    enchantments:
+        - unbreaking:50
     flags:
       Job: Seafarer
 
@@ -384,6 +388,10 @@ SpecializationGUI_VoidKhaos:
     - <empty>
     - <&e>Left Click to Specialize
     - <&e>Right Click to Unspecialize
+    mechanisms:
+        hides: enchants
+    enchantments:
+        - unbreaking:50
     flags:
       Job: VoidKhaos
 
