@@ -46,7 +46,7 @@ FarmerAddonIncome:
   debug: false
   definitions: income|player
   script:
-  - define afterformula <[player].job[Farmer].level.mul[<element[0.5].mul[<[income]>]>].add[0.5]>
+  - define afterformula <proc[jobincomeprogression].context[<[income]>|Farmer]>
   - define afterspecialization <[afterformula].mul[<[player].flag[Specializations].if_null[null].contains[Farmer].if_true[1.50].if_false[<[afterformula]>]>]>
   - define afterjobboost <[afterspecialization].mul[<[player].flag[XPBoost].is[more].than[0].if_true[<player.flag[XPBoost]>].if_false[<[afterspecialization]>].if_null[<[afterspecialization]>]>]>
   - determine <[afterjobboost]>
