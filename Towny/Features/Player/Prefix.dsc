@@ -91,108 +91,108 @@ Item_Mortal_Prefix:
     type: item
     debug: false
     material: name_tag
-    display name: <&color[#c70014]>Mortal
+    display name: <&gradient[from=#8b0000;to=#ff6347]>Mortal
     lore:
     - <empty>
     - <&f>Prefix for the Mortal Rank
     flags:
-        prefix: <&color[#c70014]>Mortal
+        prefix: &x&8&b&0&0&0&0Mo&x&a&7&2&0&1&2r&x&c&4&3&8&2&4t&x&e&1&4&d&3&5a&x&f&f&6&3&4&7l
         permission: poleis.prefix.mortal
 
 Item_Scholar_Prefix:
     type: item
     debug: false
     material: name_tag
-    display name: <&color[#323bf0]>Scholar
+    display name: <&gradient[from=#ff6347;to=#ff8c00]>Scholar
     lore:
     - <empty>
     - <&f>Prefix for the Scholar Rank
     flags:
-        prefix: <&color[#323bf0]>Scholar
+        prefix: §x§f§f§6§3§4§7Sc§x§f§f§6§a§3§eh§x§f§f§7§2§3§4o§x§f§f§7§b§2§8l§x§f§f§8§3§1§aa§x§f§f§8§c§0§0r
         permission: poleis.prefix.scholar
 
 Item_Philosopher_Prefix:
     type: item
     debug: false
     material: name_tag
-    display name: <&color[#ff002f]>Philosopher
+    display name: <&gradient[from=#ff8c00;to=#ffd700]>Philosopher
     lore:
     - <empty>
     - <&f>Prefix for the Philosopher Rank
     flags:
-        prefix: <&color[#ff002f]>Philosopher
+        prefix: §x§f§f§8§c§0§0Ph§x§f§f§9§4§0§0i§x§f§f§9§d§0§0l§x§f§f§a§5§0§0o§x§f§f§a§e§0§0s§x§f§f§b§6§0§0o§x§f§f§b§e§0§0p§x§f§f§c§7§0§0h§x§f§f§c§f§0§0e§x§f§f§d§7§0§0r
         permission: poleis.prefix.philosopher
 
 Item_Shaman_Prefix:
     type: item
     debug: false
     material: name_tag
-    display name: <&color[#ff5900]>Shaman
+    display name: <&gradient[from=#ffd700;to=#556b2f]>Shaman
     lore:
     - <empty>
     - <&f>Prefix for the Shaman Rank
     flags:
-        prefix: <&color[#ff5900]>Shaman
+        prefix: §x§f§f§d§7§0§0Sh§x§c§a§b§e§1§aa§x§9§d§a§3§2§7m§x§7§5§8§7§2§da§x§5§5§6§b§2§fn
         permission: poleis.prefix.shaman
 
 Item_Muze_Prefix:
     type: item
     debug: false
     material: name_tag
-    display name: <&color[#337d02]>Muze
+    display name: <&gradient[from=#556b2f;to=#32cd32]>Muze
     lore:
     - <empty>
     - <&f>Prefix for the Muze Rank
     flags:
-        prefix: <&color[#337d02]>Muze
+        prefix: §x§5§5§6§b§2§fMu§x§5§8§9§a§2§bz§x§3§2§c§d§3§2e
         permission: poleis.prefix.muze
 
 Item_Seer_Prefix:
     type: item
     debug: false
     material: name_tag
-    display name: <&color[#000ed6]>Seer
+    display name: <&gradient[from=#32cd32;to=#7868ee]>Seer
     lore:
     - <empty>
     - <&f>Prefix for the Seer Rank
     flags:
-        prefix: <&color[#000ed6]>Seer
+        prefix: §x§3§2§c§d§3§2Se§x§0§0§b§5§f§5e§x§7§8§6§8§e§er
         permission: poleis.prefix.seer
 
 Item_Oracle_Prefix:
     type: item
     debug: false
     material: name_tag
-    display name: <&color[#fce14c]>Oracle
+    display name: <&gradient[from=#7868ee;to=#00bfff]>Oracle
     lore:
     - <empty>
     - <&f>Prefix for the Oracle Rank
     flags:
-        prefix: <&color[#fce14c]>Oracle
+        prefix: §x§7§8§6§8§e§eOr§x§4§d§8§3§f§da§x§0§4§9§a§f§fc§x§0§0§a§e§f§fl§x§0§0§b§f§f§fe
         permission: poleis.prefix.oracle
 
 Item_DemiDeity_Prefix:
     type: item
     debug: false
     material: name_tag
-    display name: <&color[#abf5da]>DemiDeity
+    display name: <&gradient[from=#00bfff;to=#9932cc]>DemiDeity
     lore:
     - <empty>
     - <&f>Prefix for the DemiDeity Rank
     flags:
-        prefix: <&color[#abf5da]>DemiDeity
+        prefix: §x§0§0§b§f§f§fDe§x§0§0§b§2§f§fm§x§0§0§a§3§f§fi§x§0§0§9§3§f§fD§x§4§1§8§1§f§ce§x§6§4§6§c§f§1i§x§8§1§5§4§e§1t§x§9§9§3§2§c§cy
         permission: poleis.prefix.demideity
 
 Item_Deity_Prefix:
     type: item
     debug: false
     material: name_tag
-    display name: <&color[#09eb7e]>D<&color[#2fee91]>e<&color[#54f0a5]>i<&color[#7af3b8]>t<&color[#9ff5cb]>y
+    display name: <&gradient[from=#9932cc;to=#c30df7]>Deity
     lore:
     - <empty>
     - <&f>Prefix for the Deity Rank
     flags:
-        prefix: <&color[#09eb7e]>D<&color[#2fee91]>e<&color[#54f0a5]>i<&color[#7af3b8]>t<&color[#9ff5cb]>y
+        prefix: §x§9§9§3§2§c§cDe§x§a§6§2§c§d§bi§x§b§4§2§2§e§9t§x§c§3§0§d§f§7y
         permission: poleis.prefix.deity
 
 # Event Handling
@@ -204,7 +204,7 @@ Prefix_Menu_Handler:
         - determine passively cancelled
         - if <context.item.has_flag[prefix]>:
             - execute as_server "lp user <player.flag[target_player].as[player].name> meta setprefix <context.item.flag[prefix]>" silent
-            - narrate "Set <player.flag[target_player].as[player].name>'s prefix to <context.item.flag[prefix]>"
+            - narrate "Set <player.flag[target_player].as[player].name>'s prefix to <context.item.flag[prefix].parse_color>"
             - inventory close destination:Prefix_Menu
             - flag player target_player:!
         - else if <context.item.has_flag[clear]>:
