@@ -1,0 +1,44 @@
+ChunkLoad_Command:
+    type: command
+    debug: false
+    name: chunkload
+    description: Keeps a single chunk loaded
+    usage: /chunkload [remove]
+    tab completions:
+        1: remove
+    permission: poleis.user.chunkload
+    script:
+    - define chunk <player.location.chunk>
+    - if <context.args.get[1].if_null[null]> == remove:
+        - if <player.has_flag[LoadedChunk].not>:
+            - narrate "<server.flag[ServerName]> <&7>» <&c>You do not have a loaded chunk"
+        - else:
+            - chunkload remove <player.flag[LoadedChunk]>
+            - flag server LoadedChunks:<-:<player.flag[LoadedChunk]>
+            - flag <player> LoadedChunk:!
+            - narrate "<server.flag[ServerName]> <&7>» <&6><[chunk].x>,<[chunk].z>,<[chunk].world.name> <&b>will no longer stay loaded."
+    - else:
+        - if <server.flag[LoadedChunks].if_null[<list>].contains[<[chunk]>]>:
+            - narrate "<server.flag[ServerName]> <&7>» <&c>This command has already been used on this chunk!"
+            - stop
+        - if <player.has_flag[LoadedChunk].not>:
+            - flag <player> LoadedChunk:<[chunk]>
+            - flag server LoadedChunks:->:<[chunk]>
+            - chunkload <[chunk]>
+            - narrate "<server.flag[ServerName]> <&7>» <&6><[chunk].x>,<[chunk].z>,<[chunk].world.name> <&b>will now stay loaded while you are online"
+        - else:
+            - chunkload remove <player.flag[LoadedChunk]>
+            - flag server LoadedChunks:<-:<player.flag[LoadedChunk]>
+            - flag <player> LoadedChunk:<[chunk]>
+            - flag server LoadedChunks:->:<[chunk]>
+            - chunkload <[chunk]>
+            - narrate "<server.flag[ServerName]> <&7>» <&6><[chunk].x>,<[chunk].z>,<[chunk].world.name> <&b>will now stay loaded while you are online."
+
+ChunkLoad_Handler:
+    type: world
+    debug: false
+    events:
+        after player joins flagged:loadedchunk:
+        - chunkload <player.flag[LoadedChunk]>
+        after player quits flagged:loadedchunk:
+        - chunkload remove <player.flag[LoadedChunk]>
