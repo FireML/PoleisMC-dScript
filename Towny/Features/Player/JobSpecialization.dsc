@@ -132,7 +132,7 @@ JobSpecializationHandler:
         on player clicks SpecializationGUI_Exit in SpecializationGUI:
         - execute as_player "cp jobs"
         ## Run the money event at top priority
-        on jobs player earns money for job priority:-1:
+        on jobs player earns money for job:
         - stop if:<context.action.exists.not>
         - define job <context.job.name>
         # Check if player is specialized in this job
@@ -140,18 +140,14 @@ JobSpecializationHandler:
             # Add a Multiplier if they are
             - if <player.job[<[job]>].level> < 25:
                 - determine MONEY:<context.money.mul[1.02]>
-                - stop
             - if <player.job[<[job]>].level> < 50:
                 - determine MONEY:<context.money.mul[1.03]>
-                - stop
             - if <player.job[<[job]>].level> < 75:
                 - determine MONEY:<context.money.mul[1.04]>
-                - stop
-            - if <player.job[<[job]>].level> <= 75:
+            - if <player.job[<[job]>].level> >= 75:
                 - determine MONEY:<context.money.mul[1.05]>
-                - stop
         ## Run the exp event at top priority
-        on jobs player earns exp for job priority:-1:
+        on jobs player earns exp for job:
         - stop if:<context.action.exists.not>
         - define job <context.job.name>
         # Check if player is specialized in this job
@@ -159,16 +155,12 @@ JobSpecializationHandler:
             # Add a Multiplier if they are
             - if <player.job[<[job]>].level> < 25:
                 - determine EXP:<context.experience.mul[1.02]>
-                - stop
             - if <player.job[<[job]>].level> < 50:
                 - determine EXP:<context.experience.mul[1.03]>
-                - stop
             - if <player.job[<[job]>].level> < 75:
                 - determine EXP:<context.experience.mul[1.04]>
-                - stop
             - if <player.job[<[job]>].level> <= 75:
                 - determine EXP:<context.experience.mul[1.05]>
-                - stop
 
 SpecializationChecker:
     type: procedure
