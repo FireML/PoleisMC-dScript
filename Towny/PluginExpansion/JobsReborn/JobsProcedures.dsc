@@ -23,7 +23,7 @@ JobBoostProc:
         - else:
             - define value2 0
     ## Determine
-    - define finalvalue <[value1].add[<[value2]>]>
+    - define finalvalue <[value1].add[<[value2].if_null[0]>]>
     - determine <[finalvalue]>
 
 JobIncomeProgression:
