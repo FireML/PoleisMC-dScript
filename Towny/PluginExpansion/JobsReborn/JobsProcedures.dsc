@@ -5,9 +5,9 @@ JobBoostProc:
     ## Job Boosts
     - choose <[type]>:
         - case exp:
-            - define value1 <placeholder[jobsr_user_boost_<[job]>_exp].mul[100]>
+            - define value1 <placeholder[jobsr_user_boost_<[job]>_exp]>
         - case money:
-            - define value1 <placeholder[jobsr_user_boost_<[job]>_money].mul[100]>
+            - define value1 <placeholder[jobsr_user_boost_<[job]>_money]>
         - default:
             - define value1 0
     ## Specializations
