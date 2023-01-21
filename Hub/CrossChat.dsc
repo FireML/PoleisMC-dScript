@@ -37,7 +37,7 @@ CrossChat:
         - bungee <bungee.list_servers>:
             - narrate "<&7><&lb><&a>+<&7><&rb> <[player]>" targets:<server.online_players_flagged[!NoJoinMSG].exclude[<player>]>
             - wait 10t
-            - narrate "<&7><&lb><&a>+<&7><&rb> <[player]>" if:<player.exists.and[<player.is_online>]>
+            - narrate "<&7><&lb><&a>+<&7><&rb> <[player]>" if:<player.exists>
         on bungee player leaves network:
         - ~discordmessage id:Assistant channel:1036364849195790357 "<player.name> left the network"
         - stop if:<player.has_flag[Vanished]>
