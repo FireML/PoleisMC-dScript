@@ -11,7 +11,7 @@ BoostHandler:
         - define boost <context.item.flag[boost]>
         - define duration <context.item.flag[duration]>
         - take iteminhand
-        - flag <player> PersonalEXP expire:<[duration]>
+        - flag <player> PersonalEXP:<util.time_now.add[<[duration]>]> expire:<[duration]>
         - execute as_server "lp user <player.name> permission settemp jobs.boost.all.exp.<[boost].div[100]> true <[duration]> server=towny"
         - narrate "<server.flag[ServerName]> <&7>» <&a>Started a <&b><[boost]><&pc> <&a>Personal EXP Boost for <&b><[duration]>"
         - wait <[duration]>
@@ -25,7 +25,7 @@ BoostHandler:
         - define boost <context.item.flag[boost]>
         - define duration <context.item.flag[duration]>
         - take iteminhand
-        - flag <player> PersonalIncome expire:<[duration]>
+        - flag <player> PersonalIncome:<util.time_now.add[<[duration]>]> expire:<[duration]>
         - execute as_server "lp user <player.name> permission settemp jobs.boost.all.money.<[boost].div[100]> true <[duration]> server=towny"
         - narrate "<server.flag[ServerName]> <&7>» <&a>Started a <&b><[boost]><&pc> <&a>Personal Income Boost for <&b><[duration]>"
         - wait <[duration]>
@@ -40,7 +40,7 @@ BoostHandler:
         - define boost <context.item.flag[boost]>
         - define duration <context.item.flag[duration]>
         - take iteminhand
-        - flag server GlobalEXP expire:<[duration]>
+        - flag server GlobalEXP:<util.time_now.add[<[duration]>]> expire:<[duration]>
         - execute as_server "jobs expboost all <[boost].div[100]> <[duration]>"
         - announce "<server.flag[ServerName]> <&7>» <&b><player.name> <&a>has started a <&b><context.item.flag[boost]><&pc> <&a>Global EXP Boost for <&b><[duration]>"
         - wait <[duration]>
@@ -54,8 +54,15 @@ BoostHandler:
         - define boost <context.item.flag[boost]>
         - define duration <context.item.flag[duration]>
         - take iteminhand
-        - flag server GlobalIncome expire:<[duration]>
+        - flag server GlobalIncome:<util.time_now.add[<[duration]>]> expire:<[duration]>
         - execute as_server "jobs moneyboost all <[boost].div[100]> <[duration]>"
         - announce "<server.flag[ServerName]> <&7>» <&b><player.name> <&a>has started a <&b><context.item.flag[boost]><&pc> <&a>Global Income Boost for <&b><[duration]>"
         - wait <[duration]>
         - announce "<server.flag[ServerName]> <&7>» <&a>The <&b><context.item.flag[boost]><&pc> <&a>Global Income Boost has ended"
+
+        # Boost Notifier
+        on player joins:
+        - if <server.has_flag[globalincome]> || <server.has_flag[randomboost]>:
+            - wait 5s
+            - narrate "<server.flag[ServerName]> <&7>» <&b>There is currently a Global Job Boost active."
+            - narrate <&a><element[Click here to see your current boosts].on_click[/jobs boost]>
