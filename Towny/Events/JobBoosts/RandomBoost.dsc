@@ -1,4 +1,4 @@
-   RandomBoost_Handler:
+RandomBoost_Handler:
     type: world
     events:
         on server start server_flagged:!RandomBoost:
