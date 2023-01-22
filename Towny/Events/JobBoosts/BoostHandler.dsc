@@ -62,7 +62,7 @@ BoostHandler:
 
         # Boost Notifier
         on player joins:
-        - if <server.has_flag[globalincome]> || <server.has_flag[randomboost]>:
+        - if <server.has_flag[globalincome]> || <server.has_flag[globalexp]> || <server.has_flag[randomboostactive]>:
             - wait 5s
             - narrate "<server.flag[ServerName]> <&7>» <&b>There is currently a Global Job Boost active."
             - narrate <&a><element[Click here to see your current boosts].on_click[/jobs boost]>
