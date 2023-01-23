@@ -10,7 +10,7 @@ ResetToken:
     lore:
     - <&b>Click an item with this to reset its Repairs!
     mechanisms:
-        custom_model_data: 1
+        custom_model_data: 2
         hides:
         - ENCHANTS
         skull_skin: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDJjM2Q3MzE3NzA3OTdlMTdhYmNiMTRhZTBmYzlkOWUwNjhkZWI3NDlkZGRiOTI1MDFjMGY2MTQ1NzY5ZTI1YyJ9fX0=
