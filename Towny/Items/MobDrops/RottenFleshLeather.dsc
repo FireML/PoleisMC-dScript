@@ -11,3 +11,5 @@ RottenFleshLeather:
             - rotten_flesh|rotten_flesh|rotten_flesh
             - rotten_flesh|rotten_flesh|rotten_flesh
             - rotten_flesh|rotten_flesh|rotten_flesh
+    mechanisms:
+      custom_model_data: 1
