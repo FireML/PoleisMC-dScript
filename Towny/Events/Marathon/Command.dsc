@@ -21,11 +21,21 @@ Marathon_Command:
             - narrate "<&b>Marathon Score<&co> <&e><player.flag[marathon.blocks].if_null[0]> Blocks"
             - stop
         - case top:
+            - if <server.has_flag[marathon].not>:
+                - narrate "<&c>There is currently no active marathon event"
+                - stop
+            - if <server.flag[marathon].is_empty>:
+                - narrate "<&b><&m>-----<&6> Top Marathon Scores <&b><&m>-----"
+                - narrate <empty>
+                - narrate "<&c>No scores at this time"
+                - narrate <empty>
+                - narrate "<&b><&m>-----<&6> Top Marathon Scores <&b><&m>-----"
+                - stop
             - define toplist <server.flag[marathon].highest[flag[marathon.blocks]].count[10]>
             - narrate "<&b><&m>-----<&6> Top Marathon Scores <&b><&m>-----"
             - narrate <empty>
             - repeat 10:
-                - repeat next if:<[toplist].get[<[value]>].name.exists.not>
+                - repeat stop if:<[toplist].get[<[value]>].name.exists.not>
                 - narrate "<&b><[value]>. <&6><[toplist].get[<[value]>].name.if_null[<empty>]><&co> <&e><[toplist].get[<[value]>].flag[marathon.blocks].if_null[<empty>]> Blocks"
             - narrate <empty>
             - narrate "<&b><&m>-----<&6> Top Marathon Scores <&b><&m>-----"
