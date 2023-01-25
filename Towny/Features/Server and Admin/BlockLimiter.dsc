@@ -7,8 +7,11 @@ Chunk_Command:
     permission: poleis.user.chunk
     script:
     - narrate "<&color[#87CEEB]><&l><&m>-----<&6> Chunk Info <&color[#87CEEB]><&l><&m>-----"
-    - narrate "<&color[#87CEEB]>Hoppers<&co> <&f><player.location.chunk.flag[limits.hoppers].if_null[0]>"
-    - narrate "<&color[#87CEEB]>Item Frames<&co> <&f><player.location.chunk.flag[limits.itemframes].if_null[0]>"
+    - narrate <empty>
+    - narrate "<&color[#87CEEB]>Hoppers<&co> <&f><player.location.chunk.flag[limits.hoppers].if_null[0]>/<script[BlockLimiter_Handler].data_key[data.hoppers]>"
+    - narrate "<&color[#87CEEB]>Item Frames / Armor Stands<&co> <&f><player.location.chunk.flag[limits.itemframes-armorstands].if_null[0]>/<script[BlockLimiter_Handler].data_key[data.itemframes-armorstands]>"
+    - narrate "<&color[#87CEEB]>Chests<&co> <&f><player.location.chunk.flag[limits.chests].if_null[0]>/<script[BlockLimiter_Handler].data_key[data.chests]>"
+    - narrate <empty>
     - narrate "<&color[#87CEEB]><&l><&m>-----<&6> Chunk Info <&color[#87CEEB]><&l><&m>-----"
 
 BlockLimiter_Command:
@@ -17,64 +20,137 @@ BlockLimiter_Command:
     name: blocklimiter
     description: Resets all block limits in your current chunk
     usage: /blocklimiter [reset|decrement|increment]
+    tab completions:
+        1: reset|decrement|increment
+        2: hopper|item_frame|armor_stand|chest
     permission: poleis.admin.blocklimiter
     script:
     - stop if:<context.source_type.is[!=].than[player]>
     - choose <context.args.first.if_null[null]>:
-        - case confirm:
+        - case veryawesomeconfirmcommandnobodywillguess:
             - flag <player.location.chunk> limits:!
             - narrate "<&color[#87CEEB]>Reset block limits in this chunk"
         - case decrement:
             - define type <context.args.get[2].if_null[null]>
-            - if <[type]> == null || <[type]> != hopper || <[type]> != item_frame:
-                - narrate "<&c>Please specify a type (Hopper/Item_Frame)"
+            - if <[type]> matches null|!item_frame|!hopper|!armor_stand|!chest:
+                - narrate "<&c>Please specify a type (Hopper/Item_Frame/Armor_Stand/Chest))"
                 - stop
             - else:
                 - choose <[type]>:
                     - case hopper:
-                        - flag <player.location.chunk> limits.hoppers:--
-                        - narrate "<&color[#87CEEB]>Successfully decremented the number of Hoppers in this chunk"
-                    - case item_frame:
-                        - flag <player.location.chunk> limits.itemframes:--
-                        - narrate "<&color[#87CEEB]>Successfully decremented the number of Item Frames in this chunk"
+                        - if <context.location.chunk.flag[limits.hoppers].if_null[0]> > 0:
+                            - flag <player.location.chunk> limits.hoppers:--
+                            - narrate "<&color[#87CEEB]>Successfully decremented the number of Hoppers in this chunk"
+                        - else:
+                            - narrate "<&c>Cannot decrement Hopper count"
+                    - case item_frame armor_stand:
+                        - if <context.location.chunk.flag[limits.itemframes-armorstands].if_null[0]> > 0:
+                            - flag <player.location.chunk> limits.itemframes-armorstands:--
+                            - narrate "<&color[#87CEEB]>Successfully decremented the number of Item Frames / Armor Stands in this chunk"
+                        - else:
+                            - narrate "<&c>Cannot decrement Item Frame / Armor Stand count"
+                    - case chest:
+                        - if <context.location.chunk.flag[limits.chests].if_null[0]> > 0:
+                            - flag <player.location.chunk> limits.chests:--
+                            - narrate "<&color[#87CEEB]>Successfully decremented the number of Chests in this chunk"
+                        - else:
+                            - narrate "<&c>Cannot decrement Chest count"
         - case increment:
             - define type <context.args.get[2].if_null[null]>
-            - if <[type]> == null || <[type]> != hopper || <[type]> != item_frame:
-                - narrate "<&c>Please specify a type (Hopper/Item_Frame)"
+            - if <[type]> matches null|!item_frame|!hopper|!armor_stand|!chest:
+                - narrate "<&c>Please specify a type (Hopper/Item_Frame/Armor_Stand/Chest)"
                 - stop
             - else:
                 - choose <[type]>:
                     - case hopper:
-                        - flag <player.location.chunk> limits.hoppers:++
-                        - narrate "<&color[#87CEEB]>Successfully incremented the number of Hoppers in this chunk"
-                    - case item_frame:
-                        - flag <player.location.chunk> limits.itemframes:++
-                        - narrate "<&color[#87CEEB]>Successfully incremented the number of Item Frames in this chunk"
+                        - if <context.location.chunk.flag[limits.hoppers].if_null[0]> > <script[BlockLimiter_Handler].data_key[data.hoppers]>:
+                            - flag <player.location.chunk> limits.hoppers:--
+                            - narrate "<&color[#87CEEB]>Successfully incremented the number of Hoppers in this chunk"
+                        - else:
+                            - narrate "<&c>Cannot increment Hopper count"
+                    - case item_frame armor_stand:
+                        - if <context.location.chunk.flag[limits.itemframes-armorstands].if_null[0]> > <script[BlockLimiter_Handler].data_key[data.itemframes-armorstands]>:
+                            - flag <player.location.chunk> limits.itemframes-armorstands:--
+                            - narrate "<&color[#87CEEB]>Successfully incremented the number of Item Frames / Armor Stands in this chunk"
+                        - else:
+                            - narrate "<&c>Cannot increment Item Frame / Armor Stand count"
+                    - case chest:
+                        - if <context.location.chunk.flag[limits.chests].if_null[0]> > <script[BlockLimiter_Handler].data_key[data.chests]>:
+                            - flag <player.location.chunk> limits.chests:--
+                            - narrate "<&color[#87CEEB]>Successfully incremented the number of Chests in this chunk"
+                        - else:
+                            - narrate "<&c>Cannot increment Chest count"
         - case reset:
             - narrate "<&color[#87CEEB]>Are you sure you'd like to reset all block limits in your current chunk?"
-            - narrate <element[<&a>Click here to confirm].on_click[/blocklimiter confirm]>
+            - narrate <element[<&a>Click here to confirm].on_click[/blocklimiter veryawesomeconfirmcommandnobodywillguess]>
 
 BlockLimiter_Handler:
     type: world
     debug: false
+    data:
+        hoppers: 100
+        chests: 500
+        itemframes-armorstands: 200
     events:
         ## Hoppers
         on player places hopper:
-        - if <context.location.chunk.flag[limits.hoppers].if_null[0]> < 250:
+        - if <context.location.chunk.flag[limits.hoppers].if_null[0]> < <script[BlockLimiter_Handler].data_key[data.hoppers]>:
             - flag <context.location.chunk> limits.hoppers:++
         - else:
-            - narrate "<&c>The hopper limit in this chunk has been reached. (250)"
+            - narrate "<&c>The hopper limit in this chunk has been reached. (<script[BlockLimiter_Handler].data_key[data.hoppers]>)"
             - determine cancelled
         on player breaks hopper:
         - if <context.location.chunk.flag[limits.hoppers].if_null[0]> > 0:
             - flag <context.location.chunk> limits.hoppers:--
+        on hopper destroyed by explosion:
+        - if <context.block.chunk.flag[limits.hoppers].if_null[0]> > 0:
+            - flag <context.block.chunk> limits.hoppers:--
+
+        ## Chests
+        on player places chest:
+        - if <context.location.chunk.flag[limits.chests].if_null[0]> < <script[BlockLimiter_Handler].data_key[data.chests]>:
+            - flag <context.location.chunk> limits.chests:++
+        - else:
+            - narrate "<&c>The chest limit in this chunk has been reached. (<script[BlockLimiter_Handler].data_key[data.chests]>)"
+            - determine cancelled
+        on player breaks chest:
+        - if <context.location.chunk.flag[limits.chests].if_null[0]> > 0:
+            - flag <context.location.chunk> limits.chests:--
+        on chest destroyed by explosion:
+        - if <context.block.chunk.flag[limits.chests].if_null[0]> > 0:
+            - flag <context.block.chunk> limits.chests:--
+        on player places trapped_chest:
+        - if <context.location.chunk.flag[limits.chests].if_null[0]> < <script[BlockLimiter_Handler].data_key[data.chests]>:
+            - flag <context.location.chunk> limits.chests:++
+        - else:
+            - narrate "<&c>The chest limit in this chunk has been reached. (<script[BlockLimiter_Handler].data_key[data.chests]>)"
+            - determine cancelled
+        on player breaks trapped_chest:
+        - if <context.location.chunk.flag[limits.chests].if_null[0]> > 0:
+            - flag <context.location.chunk> limits.chests:--
+        on trapped_chest destroyed by explosion:
+        - if <context.block.chunk.flag[limits.chests].if_null[0]> > 0:
+            - flag <context.block.chunk> limits.chests:--
+
         ## Item Frames
         on player places hanging item:item_frame:
-        - if <context.hanging.location.chunk.flag[limits.itemframes].if_null[0]> < 300:
-            - flag <context.hanging.location.chunk> limits.itemframes:++
+        - if <context.hanging.location.chunk.flag[limits.itemframes-armorstands].if_null[0]> < <script[BlockLimiter_Handler].data_key[data.itemframes-armorstands]>:
+            - flag <context.location.chunk> limits.itemframes-armorstands:++
         - else:
-            - narrate "<&c>The item frame limit in this chunk has been reached. (300)"
             - determine cancelled
         on item_frame breaks:
-        - if <context.hanging.location.chunk.flag[limits.itemframes].if_null[0]> > 0:
-            - flag <context.hanging.location.chunk> limits.itemframes:--
+        - if <context.hanging.location.chunk.flag[limits.itemframes-armorstands].if_null[0]> > 0:
+            - flag <context.entity.location.chunk> limits.itemframes-armorstands:--
+
+        ## Armor Stands
+        on armor_stand spawns:
+        - if <context.location.chunk.flag[limits.itemframes-armorstands].if_null[0]> < <script[BlockLimiter_Handler].data_key[data.itemframes-armorstands]>:
+            - flag <context.location.chunk> limits.itemframes-armorstands:++
+        - else:
+            - determine cancelled
+        on armor_stand dies:
+        - if <context.entity.location.chunk.flag[limits.itemframes-armorstands].if_null[0]> > 0:
+            - flag <context.entity.location.chunk> limits.itemframes-armorstands:--
+        on armor_stand killed:
+        - if <context.entity.location.chunk.flag[limits.itemframes-armorstands].if_null[0]> > 0:
+            - flag <context.entity.location.chunk> limits.itemframes-armorstands:--
