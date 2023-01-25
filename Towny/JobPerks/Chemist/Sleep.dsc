@@ -9,8 +9,8 @@ SleepCommand:
     usage: /sleep [auto]
     tab completions:
       1: auto
-    permission: poleis.jobperk.wizard.sleep
-    permission message: <&c>Sorry, you can't use this command until you are <&e>Wizard Level x.
+    permission: poleis.jobperk.chemist.sleep
+    permission message: <&c>Sorry, you can't use this command until you are <&e>Chemist Level x.
     script:
     - if <context.args.is_empty> || <context.args.get[1]> != auto:
         - if <player.statistic[time_since_rest]> < 72000:
@@ -36,8 +36,8 @@ WakeCommand:
     usage: /wake
     aliases:
     - awake
-    permission: poleis.jobperk.wizard.wake
-    permission message: <&c>Sorry, you can't use this command until you are <&e>Wizard Level x.
+    permission: poleis.jobperk.chemist.wake
+    permission message: <&c>Sorry, you can't use this command until you are <&e>Chemist Level x.
     script:
     - if <player.statistic[time_since_rest]> > 72000:
         - narrate "<server.flag[ServerName]> <&7>» <&b>You don't feel tired yet...."

@@ -1,14 +1,14 @@
 # Oxidize Command
 # Written by FireML (18/10/2022)
 
-Builder_OxidizeCommand:
+Carpenter_OxidizeCommand:
     type: command
     debug: false
     name: oxidize
     description: Makes all copper inside your inventory oxidize one level
     usage: /oxidize
-    permission: poleis.jobperk.builder.oxidize
-    permission message: <&c>Sorry, you can't use this command until you are <&e>Builder Level x.
+    permission: poleis.jobperk.carpenter.oxidize
+    permission message: <&c>Sorry, you can't use this command until you are <&e>Carpenter Level x.
     script:
     # Add a ratelimit to prevent spam
     - ratelimit <player> 3s
@@ -46,21 +46,21 @@ Builder_OxidizeCommand:
         - define Oxidized:++
     # Success messages
     - if <[Oxidized]> == 0:
-        - narrate "<&a>Builder <&7>» <&c>You have no items to Oxidize!"
+        - narrate "<&a>Carpenter <&7>» <&c>You have no items to Oxidize!"
     - else:
-        - narrate "<&a>Builder <&7>» <&a>Successfully Oxidized <[Oxidized]> items!"
+        - narrate "<&a>Carpenter <&7>» <&a>Successfully Oxidized <[Oxidized]> items!"
 
 # Unoxidize Command
 # Written by FireML (18/10/2022)
 
-Builder_UnoxidizeCommand:
+Carpenter_UnoxidizeCommand:
     type: command
     debug: false
     name: unoxidize
     description: Makes all copper inside your inventory unoxidize one level
     usage: /unoxidize
-    permission: poleis.jobperk.builder.oxidize
-    permission message: <&c>Sorry, you can't use this command until you are <&e>Builder Level x.
+    permission: poleis.jobperk.carpenter.oxidize
+    permission message: <&c>Sorry, you can't use this command until you are <&e>Carpenter Level x.
     script:
     # Add a ratelimit to prevent spam
     - ratelimit <player> 3s
@@ -98,6 +98,6 @@ Builder_UnoxidizeCommand:
         - define Unoxidized:++
     # Success messages
     - if <[Unoxidized]> == 0:
-        - narrate "<&a>Builder <&7>» <&c>You have no items to Unoxidize!"
+        - narrate "<&a>Carpenter <&7>» <&c>You have no items to Unoxidize!"
     - else:
-        - narrate "<&a>Builder <&7>» <&a>Successfully Unoxidized <[Unoxidized]> items!"
+        - narrate "<&a>Carpenter <&7>» <&a>Successfully Unoxidized <[Unoxidized]> items!"

@@ -1,14 +1,14 @@
 # Polish Command
 # Written by FireML (23/09/2022)
 
-Builder_PolishCommand:
+Carpenter_PolishCommand:
     type: command
     debug: false
     name: polish
     description: Turns all Andesite/Granite/Diorite Items into their polished versions
     usage: /polish
-    permission: poleis.jobperk.builder.polish
-    permission message: <&c>Sorry, you can't use this command until you are <&e>Builder Level x.
+    permission: poleis.jobperk.carpenter.polish
+    permission message: <&c>Sorry, you can't use this command until you are <&e>Carpenter Level x.
     script:
     # Add a ratelimit to prevent spam
     - ratelimit <player> 3s
@@ -32,21 +32,21 @@ Builder_PolishCommand:
             - inventory adjust slot:<[AndesitePolish]> material:Polished_<player.inventory.slot[<[AndesitePolish]>].material.name>
     # Success messages
     - if <[Polished]> == 0:
-        - narrate "<&a>Builder <&7>» <&c>You have no items to Polish!"
+        - narrate "<&a>Carpenter <&7>» <&c>You have no items to Polish!"
     - else:
-        - narrate "<&a>Builder <&7>» <&a>Successfully Polished <[Polished]> items!"
+        - narrate "<&a>Carpenter <&7>» <&a>Successfully Polished <[Polished]> items!"
 
 # Unpolish Command
 # Written by FireML (23/09/2022)
 
-Builder_UnpolishCommand:
+Carpenter_UnpolishCommand:
     type: command
     debug: false
     name: unpolish
     description: Turns all Polished Andesite/Granite/Diorite Items into their unpolished versions
     usage: /unpolish
-    permission: poleis.jobperk.builder.polish
-    permission message: <&c>Sorry, you can't use this command until you are <&e>Builder Level x.
+    permission: poleis.jobperk.carpenter.polish
+    permission message: <&c>Sorry, you can't use this command until you are <&e>Carpenter Level x.
     script:
     # Add a ratelimit to prevent spam
     - ratelimit <player> 3s
@@ -70,6 +70,6 @@ Builder_UnpolishCommand:
             - inventory adjust slot:<[AndesiteUnpolish]> material:<player.inventory.slot[<[AndesiteUnpolish]>].material.name.after[polished_]>
     # Success messages
     - if <[Unpolished]> == 0:
-        - narrate "<&a>Builder <&7>» <&c>You have no items to Unpolish!"
+        - narrate "<&a>Carpenter <&7>» <&c>You have no items to Unpolish!"
     - else:
-        - narrate "<&a>Builder <&7>» <&a>Successfully Unpolished <[Unpolished]> items!"
+        - narrate "<&a>Carpenter <&7>» <&a>Successfully Unpolished <[Unpolished]> items!"
