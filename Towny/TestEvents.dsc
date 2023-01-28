@@ -6,4 +6,4 @@ TestEvents:
         - if <context.material.name> != bedrock:
             - determine passively instabreak
         on reload scripts:
-        - announce to_ops "<server.flag[ServerName]> <&7>» <&b>Denizen Scripts Reloaded"
+        - announce to_ops "<&7><&o><&lb>Server<&co> Denizen Scripts Reloaded<&rb>"
