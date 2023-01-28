@@ -30,13 +30,23 @@ JobBoostProc:
         - define value2 0
     ## Determine
     - define finalvalue <[value1].add[<[value2]>]>
-    - determine <[finalvalue]>
+    - determine <[finalvalue].if_null[0]>
 
 JobIncomeProgression:
     type: procedure
     debug: false
     definitions: value|job
     script:
-    - define formula <[value].mul[<element[0.01].mul[<player.job[<[job]>].level.if_null[1]>].add[1]>]>
+    # baseincome+(joblevel*0.1)
+    - define formula <player.job[<[job]>].level.mul[0.1].add[<[value]>]>
     - define boosts <proc[JobBoostProc].context[<[job]>|money]>
+    - determine <[formula].mul[<[boosts].add[1]>]>
+
+JobEXPProgression:
+    type: procedure
+    debug: false
+    definitions: value|job
+    script:
+    - define formula <[value]>
+    - define boosts <proc[JobBoostProc].context[<[job]>|exp]>
     - determine <[formula].mul[<[boosts].add[1]>]>
