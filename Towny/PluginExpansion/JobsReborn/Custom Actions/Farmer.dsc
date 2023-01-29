@@ -7,8 +7,8 @@ FarmerJobAddon:
       shear:
         entity:
           mushroom_cow:
-            income: 1
-            experience: 0.4
+            income: 2
+            experience: 0.8
       # Place Config
       place:
         farmland:
