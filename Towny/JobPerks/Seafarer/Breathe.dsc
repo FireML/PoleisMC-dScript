@@ -9,11 +9,11 @@ Seafarer_BreatheCommand:
     script:
     - if <player.has_flag[breathe]>:
         - flag <player> breathe:!
-        - cast WATER_BREATHING remove
+        - cast WATER_BREATHING remove <player>
         - narrate "<&color[#FFC0CB]>Seafarer <&7>» <&c>Disabled Water Breathing"
     - else:
         - flag <player> breathe
-        - cast WATER_BREATHING duration:99999999 hide_particles
+        - cast WATER_BREATHING duration:99999999 hide_particles <player>
         - narrate "<&color[#FFC0CB]>Seafarer <&7>» <&a>Enabled Water Breathing"
 
 Seafarer_BreatheHandler:
@@ -21,4 +21,4 @@ Seafarer_BreatheHandler:
     debug: false
     events:
         on player login flagged:breathe:
-        - cast WATER_BREATHING duration:99999999 hide_particles
+        - cast WATER_BREATHING duration:99999999 hide_particles <player>
