@@ -3,7 +3,7 @@ CustomItemCommand:
     debug: false
     name: customitem
     description: Gives you or a target player custom items
-    usage: /customitem [item] [quantity] [target]
+    usage: /customitem [item] [quantity] [target] -s
     tab completions:
       1: <util.scripts.filter[container_type.equals[item]].parse[name].include[<util.scripts.filter[container_type.equals[book]].parse[name]>]>
       2: <&lb>quantity<&rb>
@@ -29,5 +29,6 @@ CustomItemCommand:
     - define target <server.match_offline_player[<context.args.get[3].if_null[null]>].if_null[null]> if:<player.if_null[null].equals[null]>
     - stop if:<[target].equals[null]>
     - give <[item]> quantity:<[quantity]> to:<[target].inventory>
-    - narrate "<server.flag[ServerName]> <&7>» <&a>Given <&6><[target].name> <&b><[quantity]>x <[item]>"
-    - narrate "<server.flag[ServerName]> <&7>» <&a>You have been given <&b><[quantity]>x <[item]>" targets:<[target]> if:<[target].equals[<player>].not>
+    - if <context.args.get[4].if_null[null]> != -s:
+        - narrate "<server.flag[ServerName]> <&7>» <&a>Given <&6><[target].name> <&b><[quantity]>x <[item]>"
+        - narrate "<server.flag[ServerName]> <&7>» <&a>You have been given <&b><[quantity]>x <[item]>" targets:<[target]> if:<[target].equals[<player>].not>
