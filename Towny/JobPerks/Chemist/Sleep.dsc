@@ -7,6 +7,7 @@ SleepCommand:
     name: sleep
     description: Stops phantoms from spawning
     usage: /sleep [auto]
+    aliases: asleep
     tab completions:
       1: auto
     permission: poleis.jobperk.chemist.sleep
