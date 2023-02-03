@@ -26,9 +26,10 @@ JobPerks_GUI_Handler:
         on player opens JobPerks_GUI:
         - repeat 45:
             - define slot <context.inventory.slot[<[value]>]>
-            - repeat next if:<[slot].material.name.equals[air]>
-            - repeat next if:<[slot].material.name.equals[blue_stained_glass_pane]>
-            - repeat next if:<[slot].material.name.equals[structure_void]>
+            - repeat next if:<[slot].has_flag[permission1].not>
+            - repeat next if:<[slot].has_flag[permission2].not>
+            - repeat next if:<[slot].has_flag[permission3].not>
+            - repeat next if:<[slot].has_flag[permission4].not>
             - define 1 <[slot].flag[permission1]>
             - define 2 <[slot].flag[permission2]>
             - define 3 <[slot].flag[permission3]>
