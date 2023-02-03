@@ -26,7 +26,7 @@ XPBottle_Command:
         - if <player.calculate_xp.round_down> >= <[arg]>:
             - experience take <[arg]>
             - flag <player> XPBottle:<[arg]>
-            - give XPBottleItem
+            - give XPBottle_Item
             - flag <player> XPBottle:!
             - narrate "<&c>- <[arg]> XP"
         - else:
@@ -48,7 +48,7 @@ XPBottle_Handler:
     type: world
     debug: false
     events:
-        on player right clicks block with:XPBottleItem:
+        on player right clicks block with:XPBottle_Item:
         - determine passively cancelled
         - stop if:<context.location.material.advanced_matches[vanilla_tagged:signs]>
         - experience give <context.item.flag[XP]>
