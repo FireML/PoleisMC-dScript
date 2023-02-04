@@ -13,6 +13,9 @@ Blacksmith_DisenchantCommand:
     - if <[item]> != book:
         - narrate "<server.flag[ServerName]> <&7>» <&c>You must be holding a book in your offhand"
         - stop
+    - if <player.item_in_offhand.quantity> != 1:
+        - narrate "<server.flag[ServerName]> <&7>» <&c>There are too many books in your offhand."
+        - stop
     - if <[item]> == enchanted_book:
         - narrate "<server.flag[ServerName]> <&7>» <&c>You must be holding an unenchanted book in your offhand"
         - stop
