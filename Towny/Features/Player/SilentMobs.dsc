@@ -1,4 +1,4 @@
-SilentCommand:
+Silent_Command:
     type: command
     debug: false
     name: silent
