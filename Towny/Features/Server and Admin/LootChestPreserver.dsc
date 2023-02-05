@@ -1,7 +1,7 @@
 # Loot Chest Preserver
 # Created by Bushpeng with help from Spider & MiniMuleNZ
 
-# Fix bed explosions destroying chests. Line 30. - FireML (05/10/2022)
+# Fix bed explosions destroying chests. - FireML (05/10/2022)
 
 LootChestPreserver:
     type: world
