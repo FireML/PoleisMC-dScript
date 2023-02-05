@@ -1,7 +1,7 @@
-# Protect all the Amethysts!!!
-# Written by FireML
+## Protect all the Amethysts!!!
+## Written by FireML
 
-AmethystProtectCommand:
+AmethystProtect_Command:
     type: command
     debug: false
     name: amethystprotect
@@ -15,7 +15,7 @@ AmethystProtectCommand:
         - flag player NoAmethystProtect
         - narrate "<&b>Disabled Amethyst Protection"
 
-AmethystProtectFunction:
+AmethystProtect_Handler:
     type: world
     debug: false
     events:
