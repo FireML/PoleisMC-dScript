@@ -1,4 +1,4 @@
-Miner_HasteCommand:
+Miner_Haste_Command:
     type: command
     debug: false
     name: haste
@@ -14,7 +14,7 @@ Miner_HasteCommand:
         - flag <player> hasteboost:!
         - narrate "<&e>Miner <&7>» <&c>Disabled Haste Boost"
 
-Miner_HasteHandler:
+Miner_Haste_Handler:
     type: world
     debug: false
     events:

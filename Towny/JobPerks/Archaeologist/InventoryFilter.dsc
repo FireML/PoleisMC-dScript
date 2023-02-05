@@ -1,4 +1,4 @@
-Archaeologist_InventoryFilterCommand:
+Archaeologist_InventoryFilter_Command:
     type: command
     debug: false
     name: inventoryfilter
@@ -54,7 +54,7 @@ Archaeologist_InventoryFilterCommand:
         - default:
             - narrate "<&b>Usage<&co> <&a>/<context.alias> add|remove|toggle"
 
-Archaeologist_InventoryFilterHandler:
+Archaeologist_InventoryFilter_Handler:
     type: world
     debug: false
     events:

@@ -1,4 +1,4 @@
-Explorer_KeepInventory:
+Explorer_KeepInventory_Handler:
     type: world
     debug: false
     events:

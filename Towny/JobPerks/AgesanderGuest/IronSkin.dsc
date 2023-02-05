@@ -1,4 +1,4 @@
-Agesanderguest_IronSkinCommand:
+Agesanderguest_IronSkin_Command:
     type: command
     debug: false
     name: ironskin
@@ -14,7 +14,7 @@ Agesanderguest_IronSkinCommand:
         - flag player ironskin:!
         - narrate "<&c>Agesanderguest <&7>» <&c>Disabled Iron Skin"
 
-Agesanderguest_IronSkinHandler:
+Agesanderguest_IronSkin_Handler:
     type: world
     debug: false
     events:

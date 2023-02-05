@@ -1,7 +1,7 @@
 ## Bee Command
 ## Written by FireML (03/02/2023) <- dd/mm/yyyy
 
-Aristos_BeeCommand:
+Aristos_Bee_Command:
     type: command
     name: bee
     description: Summons a bee

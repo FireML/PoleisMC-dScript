@@ -1,7 +1,7 @@
 ## LogStrip Command
 ## Written by FireML (03/02/2023) <- dd/mm/yyyy
 
-Tekton_LogStripCommand:
+Tekton_LogStrip_Command:
     type: command
     name: logstrip
     description: Strips all logs inside your inventory

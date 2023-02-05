@@ -1,7 +1,7 @@
 ## Refill
 ## Written by FireML (03/02/2023) <- dd/mm/yyyy
 
-Carpenter_RefillCommand:
+Carpenter_Refill_Command:
     type: command
     name: refill
     description: Replenishes the blocks in your hand if you run out
@@ -16,7 +16,7 @@ Carpenter_RefillCommand:
         - flag <player> refill
         - narrate "<&color[#9c17a6]>Carpenter <&7>» <&a>Enabled Refill"
 
-Carpenter_RefillHandler:
+Carpenter_Refill_Handler:
     type: world
     events:
         after player places block flagged:refill:

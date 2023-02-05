@@ -1,7 +1,7 @@
 ## Disenchant Command
 ## Written by FireML (03/02/2023) <- dd/mm/yyyy
 
-Blacksmith_DisenchantCommand:
+Blacksmith_Disenchant_Command:
     type: command
     name: disenchant
     description: Puts your item's enchants onto a book

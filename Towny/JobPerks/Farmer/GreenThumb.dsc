@@ -1,4 +1,4 @@
-GreenThumb_Command:
+Farmer_GreenThumb_Command:
     type: command
     name: greenthumb
     description: Allows conversion of dirt on right click

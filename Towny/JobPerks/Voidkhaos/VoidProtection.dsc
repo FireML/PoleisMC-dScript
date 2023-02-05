@@ -1,4 +1,4 @@
-Voidkhaos_VoidHandler:
+Voidkhaos_Void_Handler:
     type: world
     debug: false
     events:

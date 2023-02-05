@@ -1,7 +1,7 @@
 # Dry Command
 # Written by FireML (01/11/2022)
 
-Seafarer_DryCommand:
+Seafarer_Dry_Command:
     type: command
     debug: false
     name: dry
@@ -28,7 +28,7 @@ Seafarer_DryCommand:
 # Undry Command
 # Written by FireML (01/11/2022)
 
-Builder_UndryCommand:
+Builder_Undry_Command:
     type: command
     debug: false
     name: undry

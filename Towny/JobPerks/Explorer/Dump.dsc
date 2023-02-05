@@ -1,4 +1,4 @@
-Dump_Command:
+Explorer_Dump_Command:
     type: command
     name: dump
     description: Dumps your inventory into a container

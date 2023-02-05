@@ -1,4 +1,4 @@
-Miner_ExplosiveHardeningCommand:
+Miner_ExplosiveHardening_Command:
     type: command
     debug: false
     name: explosivehardening
@@ -14,7 +14,7 @@ Miner_ExplosiveHardeningCommand:
         - flag <player> explosivehardening:!
         - narrate "<&e>Miner <&7>» <&c>Disabled Explosive Hardening"
 
-Miner_ExplosiveHardeningHandler:
+Miner_ExplosiveHardening_Handler:
     type: world
     debug: false
     events:

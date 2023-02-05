@@ -1,7 +1,7 @@
 # Oxidize Command
 # Written by FireML (18/10/2022)
 
-Carpenter_OxidizeCommand:
+Carpenter_Oxidize_Command:
     type: command
     debug: false
     name: oxidize
@@ -53,7 +53,7 @@ Carpenter_OxidizeCommand:
 # Unoxidize Command
 # Written by FireML (18/10/2022)
 
-Carpenter_UnoxidizeCommand:
+Carpenter_Unoxidize_Command:
     type: command
     debug: false
     name: unoxidize

@@ -1,4 +1,4 @@
-Blacksmith_SturdyCommand:
+Blacksmith_Sturdy_Command:
     type: command
     debug: false
     name: sturdy
@@ -14,7 +14,7 @@ Blacksmith_SturdyCommand:
         - flag player sturdy:!
         - narrate "<&3>Blacksmith <&7>» <&c>Disabled Sturdy"
 
-Blacksmith_SturdyHandler:
+Blacksmith_Sturdy_Handler:
     type: world
     debug: false
     events:

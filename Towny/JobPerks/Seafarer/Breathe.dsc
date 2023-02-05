@@ -1,4 +1,4 @@
-Seafarer_BreatheCommand:
+Seafarer_Breathe_Command:
     type: command
     debug: false
     name: breathe
@@ -16,7 +16,7 @@ Seafarer_BreatheCommand:
         - cast WATER_BREATHING duration:99999999 hide_particles <player>
         - narrate "<&color[#FFC0CB]>Seafarer <&7>» <&a>Enabled Water Breathing"
 
-Seafarer_BreatheHandler:
+Seafarer_Breathe_Handler:
     type: world
     debug: false
     events:

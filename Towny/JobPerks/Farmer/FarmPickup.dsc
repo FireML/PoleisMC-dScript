@@ -1,4 +1,4 @@
-Farmer_FarmPickupCommand:
+Farmer_FarmPickup_Command:
     type: command
     debug: false
     name: farmpickup
@@ -25,7 +25,7 @@ Farmer_FarmPickupCommand:
                 - flag player farmpickup:!
                 - narrate "<&a>Farmer <&7>» <&f>Disabled Farm Pickup"
 
-Farmer_FarmPickupHandler:
+Farmer_FarmPickup_Handler:
     type: world
     debug: false
     events:

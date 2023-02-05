@@ -1,7 +1,7 @@
 ## Cook Command
 ## Written by FireML (03/02/2023) <- dd/mm/yyyy
 
-Chef_CookCommand:
+Chef_Cook_Command:
     type: command
     debug: false
     name: cook

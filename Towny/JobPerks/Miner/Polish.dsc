@@ -1,7 +1,7 @@
 # Polish Command
 # Written by FireML (23/09/2022)
 
-Miner_PolishCommand:
+Miner_Polish_Command:
     type: command
     debug: false
     name: polish

@@ -1,7 +1,7 @@
 # Concrete Command
 # Written by FireML (26/10/2022)
 
-Carpenter_ConcreteCommand:
+Carpenter_Concrete_Command:
     type: command
     debug: false
     name: concrete
@@ -28,7 +28,7 @@ Carpenter_ConcreteCommand:
 # Unconcrete Command
 # Written by FireML (26/10/2022)
 
-Carpenter_UnconcreteCommand:
+Carpenter_Unconcrete_Command:
     type: command
     debug: false
     name: unconcrete

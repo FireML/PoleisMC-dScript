@@ -1,4 +1,4 @@
-Seafarer_DolphinCommand:
+Seafarer_Dolphin_Command:
     type: command
     debug: false
     name: dolphin
@@ -16,9 +16,13 @@ Seafarer_DolphinCommand:
         - cast DOLPHINS_GRACE duration:99999999 hide_particles <player>
         - narrate "<&color[#FFC0CB]>Seafarer <&7>» <&a>Enabled Dolphin's Grace"
 
-Seafarer_DolphinHandler:
+Seafarer_Dolphin_Handler:
     type: world
     debug: false
     events:
-        on player login flagged:dolphin:
+        after player login flagged:dolphin:
+        - cast DOLPHINS_GRACE duration:99999999 hide_particles <player>
+        after player potion effects removed effect:DOLPHINS_GRACE flagged:dolphin:
+        - cast DOLPHINS_GRACE duration:99999999 hide_particles <player>
+        after player potion effects cleared effect:DOLPHINS_GRACE flagged:dolphin:
         - cast DOLPHINS_GRACE duration:99999999 hide_particles <player>

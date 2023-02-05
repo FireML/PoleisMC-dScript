@@ -1,7 +1,7 @@
 # Sleep and Wake Commands
 # Written by FireML (08/10/2022)
 
-SleepCommand:
+Chemist_Sleep_Command:
     type: command
     debug: false
     name: sleep
@@ -29,7 +29,7 @@ SleepCommand:
             - flag <player> AutoSleep
             - narrate "<server.flag[ServerName]> <&7>» <&b>Enabled Auto Sleep"
 
-WakeCommand:
+Chemist_Wake_Command:
     type: command
     debug: false
     name: wake
@@ -48,7 +48,7 @@ WakeCommand:
         - narrate "<server.flag[ServerName]> <&7>» <&b>You suddenly feel refreshed"
         - stop
 
-AutoSleepHandler:
+Chemist_AutoSleep_Handler:
     type: world
     debug: false
     events:
