@@ -1,4 +1,4 @@
-ContentCommand:
+Content_Command:
     type: command
     debug: false
     name: content
@@ -34,7 +34,7 @@ ContentCommand:
         - default:
             - narrate "<&b>Usage<&co> <&e>/content add/remove|list"
 
-ContentModeCommand:
+ContentMode_Command:
     type: command
     debug: false
     name: contentmode
@@ -58,10 +58,9 @@ ContentModeHandler:
     type: world
     debug: false
     events:
-        on player changes world from Events flagged:ContentMode:
-        - flag <player> ContentMode:!
-        - adjust <player> gamemode:survival
-        - narrate "<&b>Left content mode"
+        on player changes world from Events:
+        - if <player.gamemode> != survival:
+            - adjust <player> gamemode:survival
 
 EventWorldCommand:
     type: command
