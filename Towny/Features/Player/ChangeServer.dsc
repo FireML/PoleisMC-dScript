@@ -1,5 +1,5 @@
-# Allows the player to switch servers with simple commands
-# Written by FireML (14/08/22)
+## Allows the player to switch servers with simple commands
+## Written by FireML (14/08/22)
 
 Creative_Command:
     type: command
