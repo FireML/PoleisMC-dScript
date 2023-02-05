@@ -12,5 +12,5 @@ NightVision_Command:
         - cast night_vision remove
         - narrate "<&c>Disabled Night Vision!"
     - else:
-        - cast night_vision amplifier:1 duration:99999 hide_particles
+        - cast night_vision amplifier:1 duration:9999999 hide_particles
         - narrate "<&a>Enabled Night Vision!"
