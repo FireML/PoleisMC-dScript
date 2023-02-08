@@ -24,12 +24,12 @@ Carpenter_Refill_Handler:
         - if <context.hand> == hand:
             - stop if:<player.item_in_hand.quantity.equals[0].not>
             - define item <player.inventory.find_item[<context.material.name>]>
-            - if <[item].exists> && <player.item_in_hand.material.name> == air:
+            - if <[item].exists> && <[item]> != -1 && <player.item_in_hand.material.name> == air:
                 - inventory set slot:hand origin:<player.inventory.slot[<[item]>]>
                 - inventory set slot:<[item]> origin:air
         - else:
             - stop if:<player.item_in_offhand.quantity.equals[0].not>
             - define item <player.inventory.find_item[<context.material.name>]>
-            - if <[item].exists> && <player.item_in_offhand.material.name> == air:
+            - if <[item].exists> && <[item]> != -1 && <player.item_in_offhand.material.name> == air:
                 - inventory set slot:offhand origin:<player.inventory.slot[<[item]>]>
                 - inventory set slot:<[item]> origin:air
