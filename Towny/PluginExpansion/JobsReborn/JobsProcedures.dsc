@@ -16,13 +16,13 @@ JobBoostProc:
         - define value1 0
     ## Specializations
     - if <player.flag[specializations].if_null[null].contains[<[job]>]>:
-        - if <player.job[<[job]>].level> < 25:
+        - if <player.job[<[job]>].level.if_null[1]> < 25:
             - define value2 0.02
-        - else if <player.job[<[job]>].level> < 50:
+        - else if <player.job[<[job]>].level.if_null[1]> < 50:
             - define value2 0.03
-        - else if <player.job[<[job]>].level> < 75:
+        - else if <player.job[<[job]>].level.if_null[1]> < 75:
             - define value2 0.04
-        - else if <player.job[<[job]>].level> >= 75:
+        - else if <player.job[<[job]>].level.if_null[1]> >= 75:
             - define value2 0.05
         - else:
             - define value2 0
@@ -38,7 +38,7 @@ JobIncomeProgression:
     definitions: value|job
     script:
     # baseincome+(joblevel*0.1)
-    - define formula <player.job[<[job]>].level.mul[0.1].add[<[value]>]>
+    - define formula <player.job[<[job]>].level.if_null[1].mul[0.1].add[<[value]>]>
     - define boosts <proc[JobBoostProc].context[<[job]>|money]>
     - determine <[formula].mul[<[boosts].add[1]>]>
 
