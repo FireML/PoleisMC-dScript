@@ -1,5 +1,6 @@
 JobPerks_Command:
   type: command
+  debug: false
   name: jobperks
   description: Shows you all Job Perks
   usage: /jobperks
@@ -9,6 +10,7 @@ JobPerks_Command:
 
 JobPerks_GUI:
     type: inventory
+    debug: false
     inventory: chest
     gui: true
     title: <&color[#000fff]><&l>Job Perks: /jobs perks
@@ -21,6 +23,7 @@ JobPerks_GUI:
 
 JobPerks_GUI_Handler:
     type: world
+    debug: false
     events:
         # Glowy Handler
         on player opens JobPerks_GUI:
@@ -42,28 +45,39 @@ JobPerks_GUI_Handler:
             - execute as_player jobsmenu
         - else:
             - inventory open destination:<context.item.flag[open]>_GUI
+        on player clicks JobPerks_GUI_ExitTo in inventory:
+        - inventory open destination:JobPerks_GUI
 
 JobPerks_GUI_Exit:
-  type: item
-  material: structure_void
-  display name: <&color[#77DD77]>Exit
-  flags:
-    open: exit
+    type: item
+    debug: false
+    material: structure_void
+    display name: <&color[#77DD77]>Exit
+    flags:
+      open: exit
+
+## To be used in Child GUIs
+JobPerks_GUI_ExitTo:
+    type: item
+    debug: false
+    material: structure_void
+    display name: <&color[#77DD77]>Return to Job Perks
 
 JobPerks_GUI_AgesanderGuest:
     type: item
+    debug: false
     material: Glowstone
     display name: <&color[#f0551a]><&l>Agesander Perks
     lore:
-    -      <&b>╾⊰  Recipe: unlocks at level 25
-    -      <&b>╾⊰  Perk 1: unlocks at level 50
-    -      <&b>╾⊰  Perk 2: unlocks at level 75
-    -      <&b>╾⊰  Perk 3: unlocks at level 100
+    -      <&b>╾⊰  Recipe: Unlocks at Level 25
+    -      <&b>╾⊰  Perk 1: Unlocks at Level 50
+    -      <&b>╾⊰  Perk 2: Unlocks at Level 75
+    -      <&b>╾⊰  Perk 3: Unlocks at Level 100
     - <empty>
     - <&f>╾⊰ Click to open AgesanderGuest Perks
     - <empty>
     flags:
-      open: agesanderguestperks
+      open: agesanderguest
       permission1: permission.1.example
       permission2: permission.2.example
       permission3: permission.3.example
@@ -74,18 +88,19 @@ JobPerks_GUI_AgesanderGuest:
 
 JobPerks_GUI_Archaeologist:
     type: item
+    debug: false
     material: Diamond_Shovel
     display name: <&color[#b56e28]><&l>Archaeologist Perks
     lore:
-    -      <&b>╾⊰  Recipe: unlocks at level 25
-    -      <&b>╾⊰  Perk 1: unlocks at level 50
-    -      <&b>╾⊰  Perk 2: unlocks at level 75
-    -      <&b>╾⊰  Perk 3: unlocks at level 100
+    -      <&b>╾⊰  Recipe: Unlocks at Level 25
+    -      <&b>╾⊰  Perk 1: Unlocks at Level 50
+    -      <&b>╾⊰  Perk 2: Unlocks at Level 75
+    -      <&b>╾⊰  Perk 3: Unlocks at Level 100
     - <empty>
     - <&f>╾⊰ Click to open Archaeologist perks
     - <empty>
     flags:
-      open: archaeologistperks
+      open: archaeologist
       permission1: permission.1.example
       permission2: permission.2.example
       permission3: permission.3.example
@@ -96,18 +111,19 @@ JobPerks_GUI_Archaeologist:
 
 JobPerks_GUI_Aristos:
     type: item
+    debug: false
     material: Beehive
     display name: <&color[#eba937]><&l>Aristos Perks
     lore:
-    -      <&b>╾⊰  Recipe: unlocks at level 25
-    -      <&b>╾⊰  Perk 1: unlocks at level 50
-    -      <&b>╾⊰  Perk 2: unlocks at level 75
-    -      <&b>╾⊰  Perk 3: unlocks at level 100
+    -      <&b>╾⊰  Recipe: Unlocks at Level 25
+    -      <&b>╾⊰  Perk 1: Unlocks at Level 50
+    -      <&b>╾⊰  Perk 2: Unlocks at Level 75
+    -      <&b>╾⊰  Perk 3: Unlocks at Level 100
     - <empty>
     - <&f>╾⊰ Click to open Aristos perks
     - <empty>
     flags:
-      open: aristosperks
+      open: aristos
       permission1: permission.1.example
       permission2: permission.2.example
       permission3: permission.3.example
@@ -118,18 +134,19 @@ JobPerks_GUI_Aristos:
 
 JobPerks_GUI_Blacksmith:
     type: item
+    debug: false
     material: Furnace
     display name: <&color[#c4a602]><&l>Blacksmith Perks
     lore:
-    -      <&b>╾⊰  Recipe: unlocks at level 25
-    -      <&b>╾⊰  Perk 1: unlocks at level 50
-    -      <&b>╾⊰  Perk 2: unlocks at level 75
-    -      <&b>╾⊰  Perk 3: unlocks at level 100
+    -      <&b>╾⊰  Recipe: Unlocks at Level 25
+    -      <&b>╾⊰  Perk 1: Unlocks at Level 50
+    -      <&b>╾⊰  Perk 2: Unlocks at Level 75
+    -      <&b>╾⊰  Perk 3: Unlocks at Level 100
     - <empty>
     - <&f>╾⊰ Click to open Blacksmith perks
     - <empty>
     flags:
-      open: blacksmithperks
+      open: blacksmith
       permission1: permission.1.example
       permission2: permission.2.example
       permission3: permission.3.example
@@ -140,18 +157,19 @@ JobPerks_GUI_Blacksmith:
   
 JobPerks_GUI_Carpenter:
     type: item
+    debug: false
     material: Brick_Stairs
     display name: <&color[#9c17a6]><&l>Carpenter Perks
     lore:
-    -      <&b>╾⊰  Recipe: unlocks at level 25
-    -      <&b>╾⊰  Perk 1: unlocks at level 50
-    -      <&b>╾⊰  Perk 2: unlocks at level 75
-    -      <&b>╾⊰  Perk 3: unlocks at level 100
+    -      <&b>╾⊰  Recipe: Unlocks at Level 25
+    -      <&b>╾⊰  Perk 1: Unlocks at Level 50
+    -      <&b>╾⊰  Perk 2: Unlocks at Level 75
+    -      <&b>╾⊰  Perk 3: Unlocks at Level 100
     - <empty>
     - <&f>╾⊰ Click to open Carpenter perks
     - <empty>
     flags:
-      open: carpenterperks
+      open: carpenter
       permission1: permission.1.example
       permission2: permission.2.example
       permission3: permission.3.example
@@ -162,18 +180,19 @@ JobPerks_GUI_Carpenter:
 
 JobPerks_GUI_Chef:
     type: item
+    debug: false
     material: Cooked_Beef
     display name: <&color[#b09f71]><&l>Chef Perks
     lore:
-    -      <&b>╾⊰  Recipe: unlocks at level 25
-    -      <&b>╾⊰  Perk 1: unlocks at level 50
-    -      <&b>╾⊰  Perk 2: unlocks at level 75
-    -      <&b>╾⊰  Perk 3: unlocks at level 100
+    -      <&b>╾⊰  Recipe: Unlocks at Level 25
+    -      <&b>╾⊰  Perk 1: Unlocks at Level 50
+    -      <&b>╾⊰  Perk 2: Unlocks at Level 75
+    -      <&b>╾⊰  Perk 3: Unlocks at Level 100
     - <empty>
     - <&f>╾⊰ Click to open Chef perks
     - <empty>
     flags:
-      open: chefperks
+      open: chef
       permission1: permission.1.example
       permission2: permission.2.example
       permission3: permission.3.example
@@ -184,18 +203,19 @@ JobPerks_GUI_Chef:
 
 JobPerks_GUI_Chemist:
     type: item
+    debug: false
     material: Brewing_Stand
     display name: <&color[#de5273]><&l>Chemist Perks
     lore:
-    -      <&b>╾⊰  Recipe: unlocks at level 25
-    -      <&b>╾⊰  Perk 1: unlocks at level 50
-    -      <&b>╾⊰  Perk 2: unlocks at level 75
-    -      <&b>╾⊰  Perk 3: unlocks at level 100
+    -      <&b>╾⊰  Recipe: Unlocks at Level 25
+    -      <&b>╾⊰  Perk 1: Unlocks at Level 50
+    -      <&b>╾⊰  Perk 2: Unlocks at Level 75
+    -      <&b>╾⊰  Perk 3: Unlocks at Level 100
     - <empty>
     - <&f>╾⊰ Click to open Chemist perks
     - <empty>
     flags:
-      open: chemistperks
+      open: chemist
       permission1: permission.1.example
       permission2: permission.2.example
       permission3: permission.3.example
@@ -206,18 +226,19 @@ JobPerks_GUI_Chemist:
 
 JobPerks_GUI_Explorer:
     type: item
+    debug: false
     material: Leather_Boots
     display name: <&color[#1e8005]><&l>Explorer Perks
     lore:
-    -      <&b>╾⊰  Recipe: unlocks at level 25
-    -      <&b>╾⊰  Perk 1: unlocks at level 50
-    -      <&b>╾⊰  Perk 2: unlocks at level 75
-    -      <&b>╾⊰  Perk 3: unlocks at level 100
+    -      <&b>╾⊰  Recipe: Unlocks at Level 25
+    -      <&b>╾⊰  Perk 1: Unlocks at Level 50
+    -      <&b>╾⊰  Perk 2: Unlocks at Level 75
+    -      <&b>╾⊰  Perk 3: Unlocks at Level 100
     - <empty>
     - <&f>╾⊰ Click to open Explorer perks
     - <empty>
     flags:
-      open: explorerperks
+      open: explorer
       permission1: permission.1.example
       permission2: permission.2.example
       permission3: permission.3.example
@@ -228,18 +249,19 @@ JobPerks_GUI_Explorer:
 
 JobPerks_GUI_Farmer:
     type: item
+    debug: false
     material: Composter
     display name: <&color[#07ab80]><&l>Farmer Perks
     lore:
-    -      <&b>╾⊰  Recipe: unlocks at level 25
-    -      <&b>╾⊰  Perk 1: unlocks at level 50
-    -      <&b>╾⊰  Perk 2: unlocks at level 75
-    -      <&b>╾⊰  Perk 3: unlocks at level 100
+    -      <&b>╾⊰  Recipe: Unlocks at Level 25
+    -      <&b>╾⊰  Perk 1: Unlocks at Level 50
+    -      <&b>╾⊰  Perk 2: Unlocks at Level 75
+    -      <&b>╾⊰  Perk 3: Unlocks at Level 100
     - <empty>
     - <&f>╾⊰ Click to open Farmer perks
     - <empty>
     flags:
-      open: farmerperks
+      open: farmer
       permission1: permission.1.example
       permission2: permission.2.example
       permission3: permission.3.example
@@ -250,18 +272,19 @@ JobPerks_GUI_Farmer:
 
 JobPerks_GUI_Miner:
     type: item
+    debug: false
     material: Diamond_Pickaxe
     display name: <&color[#858177]><&l>Miner Perks
     lore:
-    -      <&b>╾⊰  Recipe: unlocks at level 25
-    -      <&b>╾⊰  Perk 1: unlocks at level 50
-    -      <&b>╾⊰  Perk 2: unlocks at level 75
-    -      <&b>╾⊰  Perk 3: unlocks at level 100
+    -      <&b>╾⊰  Recipe: Unlocks at Level 25
+    -      <&b>╾⊰  Perk 1: Unlocks at Level 50
+    -      <&b>╾⊰  Perk 2: Unlocks at Level 75
+    -      <&b>╾⊰  Perk 3: Unlocks at Level 100
     - <empty>
     - <&f>╾⊰ Click to open Miner perks
     - <empty>
     flags:
-      open: minerperks
+      open: miner
       permission1: permission.1.example
       permission2: permission.2.example
       permission3: permission.3.example
@@ -272,18 +295,19 @@ JobPerks_GUI_Miner:
 
 JobPerks_GUI_Seafarer:
     type: item
+    debug: false
     material: Fishing_Rod
     display name: <&color[#0202ab]><&l>Seafarer Perks
     lore:
-    -      <&b>╾⊰  Recipe: unlocks at level 25
-    -      <&b>╾⊰  Perk 1: unlocks at level 50
-    -      <&b>╾⊰  Perk 2: unlocks at level 75
-    -      <&b>╾⊰  Perk 3: unlocks at level 100
+    -      <&b>╾⊰  Recipe: Unlocks at Level 25
+    -      <&b>╾⊰  Perk 1: Unlocks at Level 50
+    -      <&b>╾⊰  Perk 2: Unlocks at Level 75
+    -      <&b>╾⊰  Perk 3: Unlocks at Level 100
     - <empty>
     - <&f>╾⊰ Click to open Seafarer perks
     - <empty>
     flags:
-      open: seafarerperks
+      open: seafarer
       permission1: permission.1.example
       permission2: permission.2.example
       permission3: permission.3.example
@@ -294,18 +318,19 @@ JobPerks_GUI_Seafarer:
 
 JobPerks_GUI_Tekton:
     type: item
+    debug: false
     material: Birch_Log
     display name: <&color[#69522c]><&l>Tekton Perks
     lore:
-    -      <&b>╾⊰  Recipe: unlocks at level 25
-    -      <&b>╾⊰  Perk 1: unlocks at level 50
-    -      <&b>╾⊰  Perk 2: unlocks at level 75
-    -      <&b>╾⊰  Perk 3: unlocks at level 100
+    -      <&b>╾⊰  Recipe: Unlocks at Level 25
+    -      <&b>╾⊰  Perk 1: Unlocks at Level 50
+    -      <&b>╾⊰  Perk 2: Unlocks at Level 75
+    -      <&b>╾⊰  Perk 3: Unlocks at Level 100
     - <empty>
     - <&f>╾⊰ Click to open Tekton perks
     - <empty>
     flags:
-      open: tektonperks
+      open: tekton
       permission1: permission.1.example
       permission2: permission.2.example
       permission3: permission.3.example
@@ -316,18 +341,19 @@ JobPerks_GUI_Tekton:
 
 JobPerks_GUI_VoidKhaos:
     type: item
+    debug: false
     material: Dragon_Breath
     display name: <&color[#72017a]><&l>VoidKhaos Perks
     lore:
-    -      <&b>╾⊰  Recipe: unlocks at level 25
-    -      <&b>╾⊰  Perk 1: unlocks at level 50
-    -      <&b>╾⊰  Perk 2: unlocks at level 75
-    -      <&b>╾⊰  Perk 3: unlocks at level 100
+    -      <&b>╾⊰  Recipe: Unlocks at Level 25
+    -      <&b>╾⊰  Perk 1: Unlocks at Level 50
+    -      <&b>╾⊰  Perk 2: Unlocks at Level 75
+    -      <&b>╾⊰  Perk 3: Unlocks at Level 100
     - <empty>
     - <&f>╾⊰ Click to open VoidKhaos perks
     - <empty>
     flags:
-      open: voidkhaosperks
+      open: voidkhaos
       permission1: permission.1.example
       permission2: permission.2.example
       permission3: permission.3.example
