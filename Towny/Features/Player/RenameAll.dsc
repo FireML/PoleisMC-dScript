@@ -19,6 +19,8 @@ RenameAllCommand:
     - if <context.args.size> == 0:
         - narrate "<server.flag[ServerName]> <&7>» <&c>You must provide a new name for the item(s)!"
         - stop
+    # Add a ratelimit to prevent spam
+    - ratelimit <player> 10s
     # Define the item to mass-rename
     - define Item <player.item_in_hand>
     # Define the slot of the item
@@ -54,6 +56,6 @@ RenameAllCommand:
         - stop
     # Success messages
     - if <context.raw_args> == remove:
-        - narrate "<server.flag[ServerName]> <&7>» <&a>Successfully removed the name of <[Renamed]> items!"
+        - narrate "<server.flag[ServerName]> <&7>» <&a>Successfully removed the name of <[Renamed]> inventory slots of items!"
     - else:
-        - narrate "<server.flag[ServerName]> <&7>» <&a>Successfully renamed <&b><[Renamed]> <&a>items to <&r><[NewName]><&a>!"
+        - narrate "<server.flag[ServerName]> <&7>» <&a>Successfully renamed <&b><[Renamed]> <&a>inventory slots of items to <&r><[NewName]><&a>!"
