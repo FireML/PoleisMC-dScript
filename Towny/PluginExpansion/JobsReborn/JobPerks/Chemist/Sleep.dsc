@@ -14,12 +14,14 @@ Chemist_Sleep_Command:
     permission message: <&c>Sorry, you can't use this command until you are <&e>Chemist Level 75.
     script:
     - if <context.args.is_empty> || <context.args.get[1]> != auto:
+        # Check if the player doesn't have phantoms spawning
         - if <player.statistic[time_since_rest]> < 72000:
-            - narrate "<server.flag[ServerName]> <&7>» <&b>You already feel tired..."
+            - narrate "<server.flag[ServerName]> <&7>» <&b>You don't feel tired"
             - stop
+        # If they do, stop it
         - else:
             - statistic time_since_rest set 0
-            - narrate "<server.flag[ServerName]> <&7>» <&b>You suddenly feel tired"
+            - narrate "<server.flag[ServerName]> <&7>» <&b>You suddenly feel refreshed"
             - stop
     - else:
         - if <player.has_flag[AutoSleep]>:
@@ -40,12 +42,14 @@ Chemist_Wake_Command:
     permission: poleis.jobperk.chemist.wake
     permission message: <&c>Sorry, you can't use this command until you are <&e>Chemist Level 75.
     script:
+    # Check if the player has phantoms spawning
     - if <player.statistic[time_since_rest]> > 72000:
-        - narrate "<server.flag[ServerName]> <&7>» <&b>You don't feel tired yet...."
+        - narrate "<server.flag[ServerName]> <&7>» <&b>You already feel tired...."
         - stop
+    # If they don't, make them
     - else:
         - statistic time_since_rest set 72000
-        - narrate "<server.flag[ServerName]> <&7>» <&b>You suddenly feel refreshed"
+        - narrate "<server.flag[ServerName]> <&7>» <&b>You suddenly feel tired"
         - stop
 
 Chemist_AutoSleep_Handler:
