@@ -1,0 +1,413 @@
+# Job Specializations
+# Written by FireML (13/10/2022)
+# Penguin helped with the GUI! (11/01/2023)
+
+SpecializationCommand:
+    type: command
+    debug: false
+    name: specialization
+    description: Allows you to choose a Job Specialization.
+    usage: /specialization [add/remove] [job]
+    tab completions:
+      1: add|remove
+      2: <context.args.get[1].equals[add].if_true[<jobs.parse[name]>].if_false[<context.args.get[1].equals[remove].if_true[<player.flag[Specializations].if_null[<empty>]>].if_false[<empty>]>]>
+    script:
+    # Check if nothing was specified
+    - if <context.args.size> == 0:
+        - inventory open d:SpecializationGUI
+        - stop
+    # Check if arg 1 is empty
+    - if <context.args.get[1].if_null[null]> == null:
+        - inventory open d:SpecializationGUI
+        - stop
+    # Define the job so we don't need to repeat the tag
+    - define job <context.args.get[2].if_null[null]>
+    # If job wasn't specified, ask player to specify
+    - if <[job]> == null:
+        - narrate "<&c>Please specify a job"
+        - stop
+    # If server doesn't have the specified job, tell the player
+    - if <jobs.parse[name].contains[<[job]>].not>:
+        - narrate "<&c>This job doesn't exist"
+        - stop
+    # Get arg 1
+    - choose <context.args.first>:
+        # If it is "add", run this
+        - case add:
+            # Check if player is at the maximum specializations
+            - if <player.flag[Specializations].size> == 3:
+                - narrate "<&c>You have reached the maximum Specializations (3)"
+                - stop
+            # Check if the player is already specialized in this job
+            - if <player.flag[Specializations].if_null[null].contains[<[job]>]>:
+                - narrate "<&c>You are already specialized in this job"
+                - stop
+            # Add the job to the player's specializations
+            - flag <player> Specializations:->:<[job]>
+            - narrate "<&b>You are now specialized in <&6><[job]>"
+        # If it is "remove", run this
+        - case remove:
+            # Check if the player has the specialization, if they don't, tell them
+            - if <player.flag[Specializations].if_null[null].contains[<[job]>].not>:
+                - narrate "<&c>You are not specialized in this job"
+                - stop
+            # Remove the job from the player's specializations
+            - flag <player> Specializations:<-:<[job]>
+            - narrate "<&b>You are no longer specialized in <&6><[job]>"
+
+SpecializationGUI:
+    type: inventory
+    debug: false
+    inventory: chest
+    title: <&1>Job Specializations
+    gui: true
+    slots:
+    - [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty]
+    - [SpecializationGUI_Empty] [SpecializationGUI_AgesanderGuest] [SpecializationGUI_Archaeologist] [SpecializationGUI_Aristos] [SpecializationGUI_Blacksmith] [SpecializationGUI_Carpenter] [SpecializationGUI_Chef] [SpecializationGUI_Chemist] [SpecializationGUI_Empty]
+    - [SpecializationGUI_Empty] [SpecializationGUI_Explorer] [SpecializationGUI_Farmer] [SpecializationGUI_Miner] [SpecializationGUI_Empty] [SpecializationGUI_Seafarer] [SpecializationGUI_Tekton] [SpecializationGUI_VoidKhaos] [SpecializationGUI_Empty]
+    - [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty]
+    - [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Info] [SpecializationGUI_Empty] [SpecializationGUI_Exit] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty]
+
+SpecializationAdd_Task:
+    type: task
+    debug: false
+    script:
+    - if <player.flag[Specializations].size> == 3:
+        - narrate "<&c>You have reached the maximum Specializations (3)"
+        - inventory close
+        - stop
+    # Check if the player is already specialized in this job
+    - if <player.flag[Specializations].if_null[null].contains[<[job]>]>:
+        - narrate "<&c>You are already specialized in this job"
+        - inventory close
+        - stop
+    # Add the job to the player's specializations
+    - flag <player> Specializations:->:<[job]>
+    - narrate "<&b>You are now specialized in <&6><[job]>"
+
+SpecializationRemove_Task:
+    type: task
+    debug: false
+    script:
+    # Check if the player has the specialization, if they don't, tell them
+    - if <player.flag[Specializations].if_null[null].contains[<[job]>].not>:
+        - narrate "<&c>You are not specialized in this job"
+        - inventory close
+        - stop
+    # Remove the job from the player's specializations
+    - flag <player> Specializations:<-:<[job]>
+    - narrate "<&b>You are no longer specialized in <&6><[job]>"
+
+JobSpecializationHandler:
+    type: world
+    debug: false
+    events:
+        ## Remove Specialization on Job Quit
+        after jobs player leaves job:
+        - if <player.flag[Specializations].if_null[null].contains[<context.job.name>]>:
+            - flag <player> Specializations:<-:<context.job.name>
+            - narrate "<&b>You are no longer specialized in <&6><context.job.name>"
+        ## Add Specialization for Job
+        on player left clicks item in SpecializationGUI:
+        - ratelimit <player> 5t
+        - stop if:<context.item.has_flag[Job].not>
+        - if <player.current_jobs.parse[name].contains[<context.item.flag[Job]>].not>:
+            - narrate "<&c>You must be in this job to specialize"
+            - stop
+        - define job <context.item.flag[Job]>
+        - inject SpecializationAdd_Task
+        - inventory set slot:<context.slot> destination:<player.open_inventory> origin:SpecializationGUI_<[Job]>
+        ## Remove Specialization for Job
+        on player right clicks item in SpecializationGUI:
+        - ratelimit <player> 5t
+        - stop if:<context.item.has_flag[Job].not>
+        - if <player.current_jobs.parse[name].contains[<context.item.flag[Job]>].not>:
+            - narrate "<&c>You must be in this job to specialize"
+            - stop
+        - define job <context.item.flag[Job]>
+        - inject SpecializationRemove_Task
+        - inventory set slot:<context.slot> destination:<player.open_inventory> origin:SpecializationGUI_<[Job]>
+        ## Exit
+        on player clicks SpecializationGUI_Exit in SpecializationGUI:
+        - execute as_player "cp jobs"
+        ## Run the money event at top priority
+        on jobs player earns money for job:
+        - stop if:<context.action.exists.not>
+        - define job <context.job.name>
+        # Check if player is specialized in this job
+        - if <player.flag[specializations].if_null[null].contains[<[job]>]>:
+            # Add a Multiplier if they are
+            - if <player.job[<[job]>].level> < 25:
+                - determine MONEY:<context.money.mul[1.02]>
+            - if <player.job[<[job]>].level> < 50:
+                - determine MONEY:<context.money.mul[1.03]>
+            - if <player.job[<[job]>].level> < 75:
+                - determine MONEY:<context.money.mul[1.04]>
+            - if <player.job[<[job]>].level> >= 75:
+                - determine MONEY:<context.money.mul[1.05]>
+        ## Run the exp event at top priority
+        on jobs player earns exp for job:
+        - stop if:<context.action.exists.not>
+        - define job <context.job.name>
+        # Check if player is specialized in this job
+        - if <player.flag[specializations].if_null[null].contains[<[job]>]>:
+            # Add a Multiplier if they are
+            - if <player.job[<[job]>].level> < 25:
+                - determine EXP:<context.experience.mul[1.02]>
+            - if <player.job[<[job]>].level> < 50:
+                - determine EXP:<context.experience.mul[1.03]>
+            - if <player.job[<[job]>].level> < 75:
+                - determine EXP:<context.experience.mul[1.04]>
+            - if <player.job[<[job]>].level> <= 75:
+                - determine EXP:<context.experience.mul[1.05]>
+
+SpecializationChecker:
+    type: procedure
+    debug: false
+    definitions: input
+    script:
+    - choose <[input]>:
+        - case Explorer:
+            - determine <player.flag[Specializations].if_null[null].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
+        - case Seafarer:
+            - determine <player.flag[Specializations].if_null[null].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
+        - case Blacksmith:
+            - determine <player.flag[Specializations].if_null[null].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
+        - case Carpenter:
+            - determine <player.flag[Specializations].if_null[null].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
+        - case Chef:
+            - determine <player.flag[Specializations].if_null[null].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
+        - case Archaeologist:
+            - determine <player.flag[Specializations].if_null[null].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
+        - case Farmer:
+            - determine <player.flag[Specializations].if_null[null].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
+        - case AgesanderGuest:
+            - determine <player.flag[Specializations].if_null[null].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
+        - case Miner:
+            - determine <player.flag[Specializations].if_null[null].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
+        - case VoidKhaos:
+            - determine <player.flag[Specializations].if_null[null].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
+        - case Chemist:
+            - determine <player.flag[Specializations].if_null[null].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
+        - case Tekton:
+            - determine <player.flag[Specializations].if_null[null].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
+        - case Aristos:
+            - determine <player.flag[Specializations].if_null[null].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
+
+# GUI detail
+SpecializationGUI_AgesanderGuest:
+    type: item
+    debug: false
+    material: Glowstone
+    display name: <&color[#f0551a]>AgesanderGuest
+    lore:
+    - <empty>
+    - <proc[SpecializationChecker].context[AgesanderGuest]>
+    - <empty>
+    - <&e>Left Click to Specialize
+    - <&e>Right Click to Unspecialize
+    flags:
+      Job: AgesanderGuest
+
+SpecializationGUI_Archaeologist:
+    type: item
+    debug: false
+    material: diamond_shovel
+    display name: <&color[#b56e28]>Archaeologist
+    lore:
+    - <empty>
+    - <proc[SpecializationChecker].context[Archaeologist]>
+    - <empty>
+    - <&e>Left Click to Specialize
+    - <&e>Right Click to Unspecialize
+    flags:
+      Job: Archaeologist
+
+#Aristos Needs creation
+SpecializationGUI_Aristos:
+    type: item
+    debug: false
+    material: Beehive
+    display name: <&color[#eba937]>Aristos
+    lore:
+    - <empty>
+    - <proc[SpecializationChecker].context[Aristos]>
+    - <empty>
+    - <&e>Left Click to Specialize
+    - <&e>Right Click to Unspecialize
+    flags:
+      Job: Aristos
+
+SpecializationGUI_Blacksmith:
+    type: item
+    debug: false
+    material: Furnace
+    display name: <&color[#c4a602]>Blacksmith
+    lore:
+    - <empty>
+    - <proc[SpecializationChecker].context[Blacksmith]>
+    - <empty>
+    - <&e>Left Click to Specialize
+    - <&e>Right Click to Unspecialize
+    flags:
+      Job: Blacksmith
+
+SpecializationGUI_Carpenter:
+    type: item
+    debug: false
+    material: brick_stairs
+    display name: <&color[#9c17a6]>Carpenter
+    lore:
+    - <empty>
+    - <proc[SpecializationChecker].context[Carpenter]>
+    - <empty>
+    - <&e>Left Click to Specialize
+    - <&e>Right Click to Unspecialize
+    flags:
+      Job: Carpenter
+
+SpecializationGUI_Chef:
+    type: item
+    debug: false
+    material: cooked_beef
+    display name: <&color[#b09f71]>Chef
+    lore:
+    - <empty>
+    - <proc[SpecializationChecker].context[Chef]>
+    - <empty>
+    - <&e>Left Click to Specialize
+    - <&e>Right Click to Unspecialize
+    flags:
+      Job: Chef
+
+SpecializationGUI_Chemist:
+    type: item
+    debug: false
+    material: Brewing_Stand
+    display name: <&color[#de5273]>Chemist
+    lore:
+    - <empty>
+    - <proc[SpecializationChecker].context[Chemist]>
+    - <empty>
+    - <&e>Left Click to Specialize
+    - <&e>Right Click to Unspecialize
+    flags:
+      Job: Chemist
+
+SpecializationGUI_Explorer:
+    type: item
+    debug: false
+    material: leather_boots
+    display name: <&color[#1e8005]>Explorer
+    lore:
+    - <empty>
+    - <proc[SpecializationChecker].context[Explorer]>
+    - <empty>
+    - <&e>Left Click to Specialize
+    - <&e>Right Click to Unspecialize
+    flags:
+      Job: Explorer
+
+SpecializationGUI_Farmer:
+    type: item
+    debug: false
+    material: Composter
+    display name: <&color[#07ab80]>Farmer
+    lore:
+    - <empty>
+    - <proc[SpecializationChecker].context[Farmer]>
+    - <empty>
+    - <&e>Left Click to Specialize
+    - <&e>Right Click to Unspecialize
+    flags:
+      Job: Farmer
+
+SpecializationGUI_Miner:
+    type: item
+    debug: false
+    material: diamond_pickaxe
+    display name: <&color[#858177]>Miner
+    lore:
+    - <empty>
+    - <proc[SpecializationChecker].context[Miner]>
+    - <empty>
+    - <&e>Left Click to Specialize
+    - <&e>Right Click to Unspecialize
+    flags:
+      Job: Miner
+
+SpecializationGUI_Seafarer:
+    type: item
+    debug: false
+    material: fishing_rod
+    display name: <&color[#0202ab]>Seafarer
+    lore:
+    - <empty>
+    - <proc[SpecializationChecker].context[Seafarer]>
+    - <empty>
+    - <&e>Left Click to Specialize
+    - <&e>Right Click to Unspecialize
+    mechanisms:
+        hides: enchants
+    enchantments:
+        - unbreaking:50
+    flags:
+      Job: Seafarer
+
+SpecializationGUI_Tekton:
+    type: item
+    debug: false
+    material: birch_log
+    display name: <&color[#69522c]>Tekton
+    lore:
+    - <empty>
+    - <proc[SpecializationChecker].context[Tekton]>
+    - <empty>
+    - <&e>Left Click to Specialize
+    - <&e>Right Click to Unspecialize
+    flags:
+      Job: Tekton
+
+SpecializationGUI_VoidKhaos:
+    type: item
+    debug: false
+    material: Dragon_Breath
+    display name: <&color[#72017a]>VoidKhaos
+    lore:
+    - <empty>
+    - <proc[SpecializationChecker].context[VoidKhaos]>
+    - <empty>
+    - <&e>Left Click to Specialize
+    - <&e>Right Click to Unspecialize
+    mechanisms:
+        hides: enchants
+    enchantments:
+        - unbreaking:50
+    flags:
+      Job: VoidKhaos
+
+SpecializationGUI_Exit:
+    type: item
+    debug: false
+    material: structure_void
+    display name: <&color[#77dd77]>Exit
+
+SpecializationGUI_Info:
+    type: item
+    debug: false
+    material: paper
+    display name: <&e>Specialization Information
+    lore:
+    - <empty>
+    - <&b>When chosen, Job Specializations
+    - <&b>boost both Income and EXP for a job.
+    - <empty>
+    - <&b>╾⊰ Job Levels 1-25<&co> <&e>2<&pc>
+    - <&b>╾⊰ Job Levels 25-50<&co> <&e>3<&pc>
+    - <&b>╾⊰ Job Levels 50-75<&co> <&e>4<&pc>
+    - <&b>╾⊰ Job Levels 75+<&co> <&e>5<&pc>
+
+SpecializationGUI_Empty:
+    type: item
+    debug: false
+    material: blue_stained_glass_pane
