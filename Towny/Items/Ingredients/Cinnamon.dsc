@@ -1,5 +1,6 @@
 Cinnamon_Ingredient:
     type: item
+    debug: false
     material: bamboo
     display name: <&color[#D2691E]>Cinnamon
     recipes:

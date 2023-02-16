@@ -3,6 +3,7 @@
 
 Blacksmith_Disenchant_Command:
     type: command
+    debug: false
     name: disenchant
     description: Puts your item's enchants onto a book
     usage: /disenchant

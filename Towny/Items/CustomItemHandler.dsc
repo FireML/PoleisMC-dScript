@@ -1,5 +1,6 @@
 CustomItemHandler:
     type: world
+    debug: false
     events:
         on player crafts item_flagged:JobType:
         - if <context.item.has_flag[LevelUnlocked].not>:

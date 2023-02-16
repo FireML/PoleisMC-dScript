@@ -3,6 +3,7 @@
 
 Aristos_Bee_Command:
     type: command
+    debug: false
     name: bee
     description: Summons a bee
     usage: /bee

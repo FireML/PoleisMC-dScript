@@ -3,6 +3,7 @@
 
 Carpenter_Refill_Command:
     type: command
+    debug: false
     name: refill
     description: Replenishes the blocks in your hand if you run out
     usage: /refill
@@ -18,6 +19,7 @@ Carpenter_Refill_Command:
 
 Carpenter_Refill_Handler:
     type: world
+    debug: false
     events:
         after player places block flagged:refill:
         - define material <context.material>
