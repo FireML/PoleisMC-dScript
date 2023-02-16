@@ -32,7 +32,7 @@ ResourceAdmin_Command:
                 # Set up Resource
                 - createworld Resource
                 - waituntil <world[Resource].exists>
-                - execute as_player "mvimport Resource normal"
+                - execute as_server "mvimport Resource normal"
                 - worldborder Resource size:16000
                 - adjust <world[Resource]> difficulty:HARD
                 - narrate "<&b>Resource has been set up!"
@@ -42,7 +42,7 @@ ResourceAdmin_Command:
                 # Set up Resource_nether
                 - createworld Resource_nether environment:nether
                 - waituntil <world[Resource_nether].exists>
-                - execute as_player "mvimport Resource_nether nether"
+                - execute as_server "mvimport Resource_nether nether"
                 - adjust <world[Resource_nether]> difficulty:HARD
                 - worldborder Resource_nether size:16000
                 - narrate "<&b>Resource_nether has been set up!"
@@ -52,14 +52,14 @@ ResourceAdmin_Command:
                 # Set up Resource_the_end
                 - createworld Resource_the_end environment:the_end
                 - waituntil <world[Resource_the_end].exists>
-                - execute as_player "mvimport Resource_the_end end"
+                - execute as_server "mvimport Resource_the_end end"
                 - worldborder Resource_the_end size:16000
                 - adjust <world[Resource_the_end]> difficulty:HARD
                 - narrate "<&b>Resource_the_end has been set up!"
             - else:
                 - narrate "<&c>Resource End already exists!"
             # Reload CMI
-            - execute as_player "cmi reload"
+            - execute as_server "cmi reload"
             - narrate "<&a>Resource Setup Complete!"
         - case setevac:
             - flag server ResourceEvacuation:<player.location>
@@ -85,19 +85,19 @@ ResourceDeletion:
     - narrate "<&a>Sent all players in Resource to spawn"
     - wait 1s
     # Delete Resource
-    - execute as_player "mvdelete Resource"
-    - execute as_player mvconfirm
+    - execute as_server "mvdelete Resource"
+    - execute as_server mvconfirm
     - waituntil <world[Resource].exists.not>
     # Delete Resource_nether
-    - execute as_player "mvdelete Resource_nether"
-    - execute as_player mvconfirm
+    - execute as_server "mvdelete Resource_nether"
+    - execute as_server mvconfirm
     - waituntil <world[Resource_nether].exists.not>
     # Delete Resource_the_end
-    - execute as_player "mvdelete Resource_the_end"
-    - execute as_player mvconfirm
+    - execute as_server "mvdelete Resource_the_end"
+    - execute as_server mvconfirm
     - waituntil <world[Resource_the_end].exists.not>
     # Reload CMI
-    - execute as_player "cmi reload"
+    - execute as_server "cmi reload"
     - wait 1s
     - execute as_server "cmi resetdbfields Homes -w:Resource"
     - narrate "<&c>Resource Homes Deleted"
