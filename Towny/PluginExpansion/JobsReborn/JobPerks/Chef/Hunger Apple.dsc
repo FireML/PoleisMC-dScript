@@ -1,5 +1,6 @@
 Chef_HungerApple_Item:
     type: item
+    debug: false
     material: golden_apple
     display name: <&c>Hunger Apple
     lore:
@@ -15,6 +16,7 @@ Chef_HungerApple_Item:
 
 Chef_HungerApple_Handler:
     type: world
+    debug: false
     events:
         on player consumes Chef_HungerApple_Item:
         - determine cancelled if:<player.food_level.equals[0]>

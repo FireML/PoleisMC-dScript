@@ -1,5 +1,6 @@
 RandomBoost_Handler:
     type: world
+    debug: false
     events:
         on server start server_flagged:!RandomBoost:
         - flag server RandomBoost
@@ -37,6 +38,7 @@ RandomBoost_Handler:
 
 RandomBoost_Command:
     type: command
+    debug: false
     name: randomboost
     description: Does something
     usage: /randomboost

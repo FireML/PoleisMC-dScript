@@ -1,5 +1,6 @@
 PlayerHead_Item:
     type: item
+    debug: false
     material: player_head
     display name: <&e><player.name.if_null[N/A]>'s Head
     mechanisms:
