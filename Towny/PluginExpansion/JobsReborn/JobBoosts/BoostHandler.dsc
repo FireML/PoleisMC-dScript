@@ -1,10 +1,10 @@
-BoostHandler:
+Boost_Handler:
     type: world
     debug: false
     events:
         ## Personal Boost Handler
         # EXP Boost
-        on player right clicks block with:PersonalEXPBoost:
+        on player right clicks block with:PersonalEXPBoost_Item:
         - if <player.has_flag[PersonalEXP]>:
             - narrate "<server.flag[ServerName]> <&7>» <&c>You already have a Personal EXP Boost Active"
             - stop
@@ -18,7 +18,7 @@ BoostHandler:
         - narrate "<server.flag[ServerName]> <&7>» <&a>Your <&b><[boost]><&pc> <&a>Personal EXP Boost has ended"
 
         # Income Boost
-        on player right clicks block with:PersonalIncomeBoost:
+        on player right clicks block with:PersonalIncomeBoost_Item:
         - if <player.has_flag[PersonalIncome]>:
             - narrate "<server.flag[ServerName]> <&7>» <&c>You already have a Personal Income Boost Active"
             - stop
@@ -33,7 +33,7 @@ BoostHandler:
 
         ## Global Boost Handler
         # EXP Boost
-        on player right clicks block with:GlobalEXPBoost:
+        on player right clicks block with:GlobalEXPBoost_Item:
         - if <server.has_flag[GlobalEXP]>:
             - narrate "<server.flag[ServerName]> <&7>» <&c>There is already a Global EXP Boost active"
             - stop
@@ -47,7 +47,7 @@ BoostHandler:
         - announce "<server.flag[ServerName]> <&7>» <&a>The <&b><context.item.flag[boost]><&pc> <&a>Global EXP Boost has ended"
 
         # Income Boost
-        on player right clicks block with:GlobalIncomeBoost:
+        on player right clicks block with:GlobalIncomeBoost_Item:
         - if <server.has_flag[GlobalIncome]>:
             - narrate "<server.flag[ServerName]> <&7>» <&c>There is already a Global Income Boost active"
             - stop

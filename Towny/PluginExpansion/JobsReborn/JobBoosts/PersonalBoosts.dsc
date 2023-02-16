@@ -1,4 +1,4 @@
-PersonalEXPBoost:
+PersonalEXPBoost_Item:
     type: item
     debug: false
     material: paper
@@ -11,7 +11,7 @@ PersonalEXPBoost:
     mechanisms:
       custom_model_data: 3
 
-PersonalIncomeBoost:
+PersonalIncomeBoost_Item:
     type: item
     debug: false
     material: paper

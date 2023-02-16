@@ -1,4 +1,4 @@
-GlobalEXPBoost:
+GlobalEXPBoost_Item:
     type: item
     debug: false
     material: paper
@@ -11,7 +11,7 @@ GlobalEXPBoost:
     mechanisms:
       custom_model_data: 1
 
-GlobalIncomeBoost:
+GlobalIncomeBoost_Item:
     type: item
     debug: false
     material: paper

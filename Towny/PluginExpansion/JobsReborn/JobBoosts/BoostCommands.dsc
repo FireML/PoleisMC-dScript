@@ -1,4 +1,4 @@
-CustomBoostCommand:
+CustomBoost_Command:
     type: command
     debug: false
     name: customboost
