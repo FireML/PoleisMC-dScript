@@ -223,7 +223,6 @@ SpecializationGUI_Archaeologist:
     flags:
       Job: Archaeologist
 
-#Aristos Needs creation
 SpecializationGUI_Aristos:
     type: item
     debug: false
