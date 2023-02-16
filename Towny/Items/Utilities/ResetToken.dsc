@@ -2,7 +2,7 @@
 # Written by FireML (14/10/2022)
 # Resets an item's repair value
 
-ResetToken:
+ResetToken_Item:
     type: item
     debug: false
     material: player_head
@@ -22,7 +22,7 @@ ResetToken:
       PreventPlace: true
       PreventEquip: true
 
-ResetTokenHandler:
+ResetToken_Handler:
     type: world
     debug: false
     events:

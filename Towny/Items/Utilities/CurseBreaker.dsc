@@ -1,4 +1,4 @@
-CurseBreakerItem:
+CurseBreaker_Item:
     type: item
     debug: false
     material: player_head

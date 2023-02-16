@@ -1,7 +1,7 @@
 # Repair Token
 # Written by FireML (23/09/2022)
 
-RepairToken:
+RepairToken_Item:
     type: item
     debug: false
     material: player_head
@@ -29,7 +29,7 @@ RepairToken:
             - Diamond|Emerald|Diamond
             - Diamond|Diamond|Diamond
 
-RepairTokenHandler:
+RepairToken_Handler:
     type: world
     debug: false
     events:
