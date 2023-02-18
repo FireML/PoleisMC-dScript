@@ -26,7 +26,11 @@ PT_SpawnerCore_Ghast_Register:
       - stop if:<context.entity.has_flag[from_spawner]>
       - stop if:<context.entity.has_flag[fireballed].not>
       - if <util.random.int[1].to[192]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<context.entity.flag[fireballed]>]>:
-        - determine <context.drops.include_single[PT_SpawnerCore_Ghast]>
+        - define shooter <context.projectile.shooter>
+        - if <[shooter]> matches <server.online_players>:
+          - give PT_SpawnerCore_Ghast to:<context.projectile.shooter.inventory>
+        - else:
+          - determine <context.drops.include_single[PT_SpawnerCore_Ghast]>
     on FIREBALL hits GHAST:
       - stop if:<context.shooter.is_player.not>
       - flag <context.hit_entity> fireballed:<context.shooter>
