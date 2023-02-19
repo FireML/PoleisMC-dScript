@@ -4,6 +4,8 @@ Titles_Command:
     debug: false
     description: Change the title displayed in your prefix
     usage: /titles [<&lt>player<&gt>]
+    aliases:
+    - title
     permission: poleis.user.titles
     tab completions:
         1: <server.online_players.filter[has_flag[Vanished].not].parse[name]>
@@ -14,9 +16,9 @@ Titles_Command:
         - if <[target_player]> == null:
             - narrate "Specified player (<context.args.get[1]>) not found."
             - stop
-        - flag player target_player:<[target_player]>
+        - flag <player> target_player:<[target_player]>
     - else:
-        - flag player target_player:<player>
+        - flag <player> target_player:<player>
     - inventory open destination:Title_Menu
 
 Title_Menu:
@@ -26,12 +28,8 @@ Title_Menu:
     title: Title: <player.flag[target_player].as[player].name>
     size: 45
     procedural items:
-        - define masteritems <list[Item_Builder_Title|Item_Content_Title|Item_Tester_Title]>
-        - define allowedItems <list>
-        - foreach <[masteritems]>:
-            - if <player.flag[target_player].as[player].has_permission[<[value].as[item].flag[permission]>]>:
-                - define allowedItems:->:<[value].as[item]>
-        - determine <[allowedItems]>
+        - define items <list[Item_Builder_Title|Item_Content_Title|Item_Tester_Title]>
+        - determine <[items]>
     slots:
     - [Item_Title_Nothing] [Item_Title_Nothing] [Item_Title_Nothing] [Item_Title_Nothing] [Item_Title_Nametag] [Item_Title_Nothing] [Item_Title_Nothing] [Item_Title_Nothing] [Item_Title_Nothing]
     - [Item_Title_Nothing] [] [] [] [] [] [] [] [Item_Title_Nothing]
@@ -44,18 +42,6 @@ Item_Title_Nothing:
     type: item
     debug: false
     material: gray_stained_glass_pane
-
-Item_Title_NextPage:
-    type: item
-    debug: false
-    material: arrow
-    display name: Next Page
-
-Item_Title_PrevPage:
-    type: item
-    debug: false
-    material: arrow
-    display name: Previous Page
 
 Item_Title_Nametag:
     type: item
@@ -82,6 +68,8 @@ Item_Title_Clear:
 #    - <empty> (empty line)
 #    - <&f>Lore Line 3
 #    - <&f>Lore Line 4
+#    - <empty>
+#    - <proc[Prefix_Menu_ItemProc].context[poleis.title.example]>
 #    flags:
 #        title: <&b>Example
 #        permission: poleis.title.example
@@ -94,8 +82,11 @@ Item_Builder_Title:
     display name: <&a>Builder
     lore:
     - <empty>
+    - <&a>Builder Title<&co>
     - <&f>Received by official PoleisMC
     - <&f>Build Team members
+    - <empty>
+    - <proc[Prefix_Menu_ItemProc].context[poleis.title.builder]>
     flags:
         title: <&a>Builder
         permission: poleis.title.builder
@@ -107,8 +98,11 @@ Item_Content_Title:
     display name: <&3>Content
     lore:
     - <empty>
+    - <&3>Content Title<&co>
     - <&f>Received by official PoleisMC
     - <&f>Content Team Members
+    - <empty>
+    - <proc[Prefix_Menu_ItemProc].context[poleis.title.content]>
     flags:
         title: <&3>Content
         permission: poleis.title.content
@@ -120,8 +114,11 @@ Item_Tester_Title:
     display name: <&color[#e67e22]>Tester
     lore:
     - <empty>
+    - <&color[#e67e22]>Tester Title<&co>
     - <&f>Received by people who helped
     - <&f>test PoleisMC before launch
+    - <empty>
+    - <proc[Prefix_Menu_ItemProc].context[poleis.title.tester]>
     flags:
         title: <&color[#e67e22]>Tester
         permission: poleis.title.tester
@@ -133,17 +130,32 @@ Title_Menu_Handler:
     events:
         on player clicks in Title_Menu:
         - determine passively cancelled
-        - if <context.item.has_flag[title]>:
-            - execute as_server "lp user <player.flag[target_player].as[player].name> meta setprefix <context.item.flag[title]>" silent
-            - narrate "Set <player.flag[target_player].as[player].name>'s title to <context.item.flag[title]>"
+        - define player <player.flag[target_player]>
+        - define playername <[player].name>
+        - if <context.item.has_flag[title]> && <[player].has_permission[<context.item.flag[permission]>]>:
+            - execute as_server "lp user <[playername]> meta setprefix <context.item.flag[title]>" silent
+            - narrate "Set <[playername]>'s title to <context.item.flag[title]>"
             - inventory close destination:Title_Menu
-            - flag player target_player:!
+            - flag <player> target_player:!
         - else if <context.item.has_flag[clear]>:
-            - execute as_server "lp user <player.flag[target_player].as[player].name> meta clear prefixes" silent
-            - narrate "Cleared <player.flag[target_player].as[player].name>'s title"
+            - execute as_server "lp user <[playername]> meta clear prefixes" silent
+            - narrate "Cleared <[playername]>'s title"
             - inventory close destination:Title_Menu
-            - flag player target_player:!
+            - flag <player> target_player:!
         on player drags in Title_Menu:
         - determine passively cancelled
         on player closes Title_Menu:
-        - flag player target_player:!
+        - flag <player> target_player:!
+
+Title_Menu_ItemProc:
+    type: procedure
+    debug: false
+    definitions: permission
+    script:
+    - define target <player.flag[target_player].if_null[null]>
+    - determine <&e>Unknown if:<[permission].exists.not>
+    - determine <&e>Unknown if:<[target].equals[null]>
+    - if <[target].has_permission[<[permission]>]>:
+        - determine <&a>Unlocked
+    - else:
+        - determine <&c>Locked
