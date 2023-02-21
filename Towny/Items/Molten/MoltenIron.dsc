@@ -15,3 +15,5 @@ MoltenIron_Item:
     flags:
       PreventUse: true
       PreventFuel: true
+    mechanisms:
+      custom_model_data: 3
