@@ -10,3 +10,5 @@ Cinnamon_Ingredient:
             - sugar|cocoa_beans|sugar
             - cocoa_beans|sugar|cocoa_beans
             - sugar|cocoa_beans|sugar
+    mechanisms:
+      custom_model_data: 1
