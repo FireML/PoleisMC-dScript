@@ -2,36 +2,14 @@ RandomBoost_Handler:
     type: world
     debug: false
     events:
-        on server start server_flagged:!RandomBoost:
-        - flag server RandomBoost
-        on system time hourly every:6 server_flagged:!RandomBoost:
-        - flag server RandomBoost
-        after system time hourly every:3 server_flagged:RandomBoost:
+        on system time hourly every:6:
         - define RandomMinute <util.random.int[60].to[180]>m
         - define Boost <util.random.int[20].to[25]>
         - define CommandBoost <[boost].div[100]>
         - wait <[RandomMinute]>
-        - execute as_server "jobsbooststart1 <[CommandBoost]>"
-        - wait 1t
-        - execute as_server "jobsbooststart2 <[CommandBoost]>"
-        - wait 1t
-        - execute as_server "jobsbooststart3 <[CommandBoost]>"
-        - wait 1t
-        - execute as_server "jobsbooststart4 <[CommandBoost]>"
-        - wait 1t
-        - execute as_server "jobsbooststart5 <[CommandBoost]>"
+        - execute as_server "lp group default permission set jobs.boost.all.all.<[CommandBoost]> server=towny"
         - announce "<server.flag[ServerName]> <&7>» <&a>A <&b><[boost]><&pc> <&a>Global EXP and Income Boost for <&b>30 Minutes <&a>has started"
-        - flag server RandomBoostActive:<util.time_now.add[<duration[30m]>]>
+        - flag server RandomBoostActive:<util.time_now.add[<duration[30m]>]> expire:30m
         - wait 30m
-        - execute as_server jobsboostremove1
-        - wait 1t
-        - execute as_server jobsboostremove2
-        - wait 1t
-        - execute as_server jobsboostremove3
-        - wait 1t
-        - execute as_server jobsboostremove4
-        - wait 1t
-        - execute as_server jobsboostremove5
+        - execute as_server "lp group default permission unset jobs.boost.all.all.<[CommandBoost]> server=towny"
         - announce "<server.flag[ServerName]> <&7>» <&a>The <&b><[boost]><&pc> <&a>Global EXP and Income Boost has ended."
-        - announce "<&b>Thank you for participating. The next Boost will be between 4 and 7 hours from now"
-        - flag server RandomBoostActive:!
