@@ -5,7 +5,7 @@ Treasure_Command:
     usage: /treasure [player]
     permission: poleis.console.treasure
     script:
-    - define __player <server.match_offline_player[<context.args.first>].if_null[null]>
+    - define player <server.match_offline_player[<context.args.first>].if_null[null]>
     - stop if:<[player].equals[null]>
     - ~fileread path:configs/BuriedTreasure.yml save:treasure
     - define yaml <entry[treasure].data.utf8_decode.parse_yaml>
