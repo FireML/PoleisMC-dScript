@@ -39,13 +39,13 @@ CustomBoost_Command:
     - flag <player> BoostMinutes:<[duration]>
     - choose <context.args.first>:
         - case globalexp:
-            - give GlobalEXPBoost to:<player.inventory>
+            - give GlobalEXPBoost_Item to:<player.inventory>
         - case globalincome:
-            - give GlobalIncomeBoost to:<player.inventory>
+            - give GlobalIncomeBoost_Item to:<player.inventory>
         - case personalexp:
-            - give PersonalEXPBoost to:<player.inventory>
+            - give PersonalEXPBoost_Item to:<player.inventory>
         - case personalincome:
-            - give PersonalIncomeBoost to:<player.inventory>
+            - give PersonalIncomeBoost_Item to:<player.inventory>
     - flag <player> BoostPC:!
     - flag <player> BoostMinutes:!
     - narrate "<server.flag[ServerName]> <&7>» <&a>Custom Boost Created"
