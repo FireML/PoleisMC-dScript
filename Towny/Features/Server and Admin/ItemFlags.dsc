@@ -41,3 +41,10 @@ ItemFlag_Handler:
     ## Prevent the item from being hung on a wall (Item Frame, Painting)
     on player places hanging item:item_flagged:PreventHang:
     - determine cancelled
+    ## Prevent the map from being cloned
+    on player clicks item_flagged:PreventClone in inventory:
+    - if <player.open_inventory.inventory_type> == cartography:
+        - determine cancelled
+    on player drags item_flagged:PreventClone in inventory:
+    - if <player.open_inventory.inventory_type> == cartography:
+        - determine cancelled
