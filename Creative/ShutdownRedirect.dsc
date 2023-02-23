@@ -1,8 +1,16 @@
 ShutdownRedirect:
-    type: world
+    type: command
     debug: false
-    events:
-        on stop|restart command:
-        - define players <server.online_players>
-        - narrate "<server.flag[ServerName]> <&7>» <&c>The Creative Server is Restarting" targets:<[players]>
-        - adjust <[players]> send_to:hub
+    name: stop
+    description: Stops the server
+    usage: /stop
+    aliases:
+    - restart
+    permission: poleis.admin.stop
+    script:
+    - define players <server.online_players>
+    - narrate "<server.flag[ServerName]> <&7>» <&c>The Creative Server is restarting" targets:<[players]>
+    - wait 1t
+    - adjust <[players]> send_to:hub
+    - wait 5t
+    - adjust server shutdown
