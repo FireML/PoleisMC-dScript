@@ -28,9 +28,6 @@ PT_Spawners_Command:
       -   <&f>spawner drops specified by <&b><&lt>type<&gt><&f>. Activating
       -   <&f>multiple boosts will increase the duration.
       - <&b><&lt>type<&gt><&f> Can be <&b>cores<&f>, <&b>shards<&f>, or <&b>all<&f>.
-      - <&3><&l>/spawner update
-      -   <&f>Updates all spawner items in your
-      -   <&f>inventory to their latest versions
     Injects:
       Help:
       - choose <context.source_type>:
@@ -55,7 +52,7 @@ PT_Spawners_Command:
     - define result <list>
     - choose "<tern[<context.raw_args.ends_with[ ]>].pass[<context.args.size.add[1]>].fail[<context.args.size.max[1]>]>":
       - case 1:
-        - define result <[result].include[help|upgrade|boost|recipe|update]>
+        - define result <[result].include[help|upgrade|boost|recipe|radiuscharge]>
         - if <context.server> || <player.has_permission[ApeironSpawners.Admin]>:
           - define result <[result].include[give|giveshards]>
       - case 2:
@@ -105,19 +102,6 @@ PT_Spawners_Command:
         - narrate "<&c>Natural spawners cannot be upgraded"
         - stop
       - inventory open d:<proc[PT_Spawners_getUpgradeGui].context[<[upgradeBlock]>|<player>]>
-    ## /spawner update
-    - case update:
-      - repeat 36:
-          - if <player.inventory.slot[<[value]>].all_raw_nbt.get[DenizenItemScript].exists> && <player.inventory.slot[<[value]>].all_raw_nbt.get[DenizenItemScript].after[string<&co>].starts_with[PT_SpawnerCore]> || <player.inventory.slot[<[value]>].all_raw_nbt.get[DenizenItemScript].after[string<&co>].starts_with[PT_SpawnerShard]>:
-              - define slot <player.inventory.slot[<[value]>]>
-              - inventory set slot:<[value]> origin:<[slot].all_raw_nbt.get[DenizenItemScript].after[string<&co>]>
-              - inventory adjust slot:<[value]> quantity:<[slot].quantity>
-              - define updated:++
-      - if <[updated].exists>:
-        - narrate "<&a>Updated all valid spawner items in your inventory"
-        - stop
-      - else:
-        - narrate "<&c>You have no valid spawner items in your inventory"
     ## /spawner give <player> <type> [quantity]
     - case give:
       - if <context.source_type> == PLAYER && <player.has_permission[ApeironSpawners.Admin].not>:
@@ -257,6 +241,45 @@ PT_Spawners_Command:
           - stop
       # Open the recipe gui
       - execute as_player "cmi recipe spawner"
+    ## /spawner radiuscharge <radius>
+    - case radiuscharge:
+      - ratelimit <player> 5t
+      - define radius <context.args.get[2].if_null[5]>
+      - if <[radius]> > 15:
+        - narrate "<script[PT_SpawnerConfig].parsed_key[data.Prefix]><&c>Radius is too big. (The Maximum is 15 Blocks)"
+        - stop
+      - define locations <player.location.find_blocks_flagged[spawner].within[<[radius]>]>
+      - if <[locations].is_empty>:
+        - narrate "<script[PT_SpawnerConfig].parsed_key[data.Prefix]><&c>No Spawners Found"
+        - stop
+      - foreach <[locations]> as:location:
+        # Get the recharge information
+        - define rechargeData <[location].flag[script].as[script].data_key[data.Recharge]>
+        # See whether the player has the items to perform the recharge
+        - define hasItems <proc[PT_Spawners_hasAllItems].context[<player>|<[rechargeData].get[Cost]>]>
+        - define canRecharge <[location].flag_expiration[rechargeduration].from_now.if_null[<duration[0]>].add[<[rechargeData].get[CostDuration]>].is_less_than[<[rechargeData].get[MaxDuration]>]>
+        - if <[canRecharge].not>:
+          - foreach next
+        - if <[hasItems].not>:
+          - narrate "<script[PT_SpawnerConfig].parsed_key[data.Prefix]><&c>You are missing items to recharge more spawners."
+          - foreach stop
+        # Take the items
+        - foreach <[rechargeData].get[Cost]> as:item:
+          - if <[item].starts_with[money:]>:
+            - money take quantity:<[item].substring[<[item].last_index_of[:].add[1]>]>
+          - else:
+            - define itagitem <[item].as[item]>
+            - if <[itagitem].script.exists>:
+              - take item:<[itagitem].script.name> quantity:<[itagitem].quantity>
+            - else:
+              - take raw_exact:<[itagitem]> quantity:<[itagitem].quantity>
+        # Increase the duration
+        - flag <[location]> rechargeduration expire:<[location].flag_expiration[rechargeduration].from_now.if_null[<duration[0]>].add[<[rechargeData].get[CostDuration]>]>
+        - define charged:++
+      - if <[charged].if_null[0]> >= 1:
+        - narrate "<script[PT_SpawnerConfig].parsed_key[data.Prefix]>Successfully charged <[charged]> Spawner(s) within <[radius]> Blocks"
+      - else:
+        - narrate "<script[PT_SpawnerConfig].parsed_key[data.Prefix]><&c>No Spawners were Charged."
     ## Default path
     - default:
       - inject <script> path:data.Injects.Help
