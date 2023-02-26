@@ -85,14 +85,20 @@ ResourceDeletion:
     - narrate "<&a>Sent all players in Resource to spawn"
     - wait 1s
     # Delete Resource
+    - execute as_server "adminwarps purge Resource"
+    - wait 5t
     - execute as_server "mvdelete Resource"
     - execute as_server mvconfirm
     - waituntil <world[Resource].exists.not>
     # Delete Resource_nether
+    - execute as_server "adminwarps purge Resource_nether"
+    - wait 5t
     - execute as_server "mvdelete Resource_nether"
     - execute as_server mvconfirm
     - waituntil <world[Resource_nether].exists.not>
     # Delete Resource_the_end
+    - execute as_server "adminwarps purge Resource_the_end"
+    - wait 5t
     - execute as_server "mvdelete Resource_the_end"
     - execute as_server mvconfirm
     - waituntil <world[Resource_the_end].exists.not>
