@@ -7,6 +7,7 @@ VanishFlag:
         - ratelimit <script> 5t
         # Stops if the command isn't /cmi vanish
         - stop if:<context.args.get[1].if_null[null].equals[vanish].not>
+        - stop if:<context.source_type.equals[player].not>
         # Check for target name
         - define target <server.match_offline_player[<context.args.get[2].if_null[null]>].if_null[null]>
         # If none specified, use player's name
