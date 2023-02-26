@@ -6,7 +6,8 @@ Coaster_Handler:
         - if <context.location> == <server.flag[Masquerade.luckrefill].if_null[<location>]>:
             - give <item[lingering_potion].with_single[potion_effects=[type=luck;amplifier=0]]> to:<server.flag[Masquerade.luckrefill].inventory>
         on delta time minutely every:30:
-        - cast invisibility <server.flag[Masquerade.invisrefill]> duration:3600
+        - if <server.flag[Masquerade.invisrefill].location.chunk.is_loaded>:
+            - cast invisibility <server.flag[Masquerade.invisrefill]> duration:3600
         after redstone recalculated location_flagged:Masquerade.nbredstone:
         - modifyblock <context.location> air
         - wait 32s
