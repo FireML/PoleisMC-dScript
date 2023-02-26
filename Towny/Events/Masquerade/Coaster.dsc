@@ -12,3 +12,15 @@ Coaster_Handler:
         - modifyblock <context.location> air
         - wait 32s
         - modifyblock <context.location> <server.flag[Masquerade.redstone]>
+        on player exits vehicle:
+        - if <context.vehicle.has_flag[Masquerade]> && <player.has_flag[noleave]>:
+            - determine cancelled
+        on player enters vehicle:
+        - if <context.vehicle.has_flag[Masquerade]>:
+            - flag <player> noleave
+
+Coaster_Item:
+    type: item
+    material: minecart
+    flags:
+      Masquerade: true
