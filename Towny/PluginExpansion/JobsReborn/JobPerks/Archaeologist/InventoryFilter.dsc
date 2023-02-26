@@ -38,7 +38,7 @@ Archaeologist_InventoryFilter_Command:
             - narrate "<&b>Added <&6><[item]> <&b>to your filter"
 
         - case remove:
-            - if <player.flag[InventoryFilter].if_null[null].contains[<[item]>].not>:
+            - if <player.flag[InventoryFilter].if_null[<list>].contains[<[item]>].not>:
                 - narrate "<&c>This item is not part of the filter"
                 - stop
             - flag <player> InventoryFilter:<-:<[item]>
@@ -59,5 +59,5 @@ Archaeologist_InventoryFilter_Handler:
     debug: false
     events:
         on player picks up item flagged:InventoryFilterEnabled:
-        - if <player.flag[InventoryFilter].contains[<context.item.material.name>]>:
+        - if <player.flag[InventoryFilter].if_null[<list>].contains[<context.item.material.name>]>:
             - determine cancelled
