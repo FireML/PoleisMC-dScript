@@ -10,10 +10,12 @@ CrossChat:
         - define cleanplayername <placeholder[cmi_user_cleannickname]>
         - define prefix <player.chat_prefix.parse_color>
         - define cleanprefix <player.chat_prefix.parse_color.strip_color>
+        - define suffix <player.chat_suffix.parse_color>
+        - define cleansuffix <player.chat_suffix.parse_color.strip_color>
         - bungee <bungee.list_servers>:
-            - announce "<&7><&lb><&b>C<&7><&rb> <[prefix]> <&f><[playername]> <&b>➦ <&f><[message]>"
-            - announce "<&lb>C<&rb> <[cleanprefix]> <[cleanplayername]> ➦ <[cleanmessage]>" to_console
-        - ~discordmessage id:Assistant channel:1036364849195790357 "<&lb>C<&rb> <[cleanprefix]> <[cleanplayername]> ➦ <[cleanmessage]>"
+            - announce "<&7><&lb><&b>C<&7><&rb> <[prefix]><[suffix]> <&f><[playername]> <&b>➦ <&f><[message]>"
+            - announce "<&lb>C<&rb> <[cleanprefix]><[cleansuffix]> <[cleanplayername]> ➦ <[cleanmessage]>" to_console
+        - ~discordmessage id:Assistant channel:1036364849195790357 "<&lb>C<&rb> <[cleanprefix]><[cleansuffix]> <[cleanplayername]> ➦ <[cleanmessage]>"
         - if <[cleanmessage].contains[@Admin]> && <player.has_permission[poleis.staff]>:
             - ~discordmessage id:Assistant channel:1036364849195790357 <discord[Assistant].group[Poleis Staff Team].role[Admin].mention>
         - if <[cleanmessage].contains[@Staff]> && <player.has_permission[poleis.staff]>:
