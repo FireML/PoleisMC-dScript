@@ -10,3 +10,5 @@ ShutdownKick:
     script:
     - define players <server.online_players>
     - kick <[players]> "reason:<server.flag[ServerName]> <&7>» <&c>The Hub Server is restarting"
+    - wait 5t
+    - adjust server shutdown
