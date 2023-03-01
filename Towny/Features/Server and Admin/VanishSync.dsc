@@ -3,6 +3,7 @@ VanishSync:
     debug: false
     events:
         on cmi player vanish flagged:!NoFire:
+        - execute as_player "pets deactivate" if:<player.is_online>
         - flag <player> Vanished
         - bungee <bungee.list_servers.exclude[<bungee.server>]>:
             - if <player.exists>:
@@ -27,3 +28,6 @@ VanishSync:
 
         on player completes advancement flagged:vanished:
         - determine NO_MESSAGE
+
+        after player login flagged:Vanished:
+        - execute as_player "pets deactivate"
