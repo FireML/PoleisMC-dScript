@@ -23,3 +23,6 @@ CrossChat:
         - determine none
         on player quits:
         - determine none
+        after server start:
+        - wait 5s
+        - ~discordmessage id:Assistant channel:1036364849195790357 "> Towny Server Online"

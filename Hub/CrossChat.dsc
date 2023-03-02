@@ -46,6 +46,9 @@ CrossChat:
         - define player <player.name>
         - bungee <bungee.list_servers>:
             - narrate "<&7><&lb><&c>-<&7><&rb> <[player]>" targets:<server.online_players_flagged[!NoLeaveMSG].exclude[<player>]>
+        after server start:
+        - wait 5s
+        - ~discordmessage id:Assistant channel:1036364849195790357 "> Hub Server Online"
 
 BotHandler:
     type: world
