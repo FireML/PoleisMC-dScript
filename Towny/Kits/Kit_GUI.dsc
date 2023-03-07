@@ -19,7 +19,7 @@ KitGUI:
     title: <&8>Kits
     size: 45
     procedural items:
-        - define kititems <list[GUI_TestKit]>
+        - define kititems <list[TestKit]>
         - define allowedItems <list>
         - foreach <[kititems]>:
             - if <player.has_permission[<[value].as[item].flag[permission]>]>:
@@ -58,10 +58,10 @@ KitGUI_Handler:
     events:
         on player drags in KitGUI:
         - determine passively cancelled
-        on player clicks GUI_*Kit in KitGUI:
+        on player clicks *Kit in KitGUI:
         - determine passively cancelled
         - if <player.has_flag[kitsclaimed.<context.item.script>].not>:
-            - give <context.item.flag[KitName]>
+            - give <context.item.script.name>
             - inventory close destination:KitGUI
             - flag <player> kitsclaimed.<context.item.script> expire:24h
         - else:
