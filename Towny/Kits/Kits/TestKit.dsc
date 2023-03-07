@@ -3,27 +3,14 @@ TestKit:
     debug: false
     material: shulker_box
     display name: <&6><&l>Test Kit
+    contents:
+    - RepairToken[Quantity=1]
+    - Netherite_Ingot[Quantity=1]
+    - Diamond[Quantity=2]
     lore:
-    - <&e>Contains<&co>
-    - <&e>1x <&b>Diamond
-    - <&e>1x <&b>Netherite Ingot
-    - <&e>1x <&b>Dirt
-    - <&e>1x <&b>Repair Token
+    - <&e>Kit for Testing Purposes
     - <empty>
+    - <&a>Left Click to Preview
     - <&a>Right Click to Claim
     flags:
-        Contents: Diamond[Quantity=2]|Netherite_Ingot[Quantity=1]|RepairToken[Quantity=1]
-
-GUI_TestKit:
-    type: item
-    debug: false
-    material: shulker_box
-    display name: <&6><&l>Test Kit
-    lore:
-    - <&e>Contains<&co>
-    - <&e>2x <&b>Diamond
-    - <&e>1x <&b>Netherite Ingot
-    - <&e>1x <&b>Repair Token
-    flags:
-        KitName: TestKit
-        Permission: poleis.kit.test
+        Contents: <script.data_key[contents]>
