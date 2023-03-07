@@ -42,6 +42,11 @@ SeafarerJobAddon:
             # Add values
             - adjust <player.job[Seafarer]> xp:<player.job[seafarer].xp.if_null[0].add[<[exp]>]>
             - money give quantity:<[income]>
+            - if <player.has_flag[jobbossbarcooldown].not>:
+              - flag <player> jobbossbarcooldown expire:6s
+              - bossbar <player.uuid>JobNotif players:<player> color:BLUE "title:<&f>Lvl <player.job[Seafarer].level> <&color[#0202ab]>Seafarer<&co> <player.job[Seafarer].xp.add[<[exp]>].round_to[3]>/<player.job[Seafarer].max_xp.round_to[3]> <&7>(<&f>+<[exp].round_to[3]><&7>)"
+              - wait 2s
+              - bossbar <player.uuid>JobNotif players:<player> remove
 
 SeafarerAddonIncome:
   type: procedure

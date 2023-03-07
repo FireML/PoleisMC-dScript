@@ -14,7 +14,7 @@ FarmerJobAddon:
         farmland:
           income: 0.25
           experience: 0.15
-        ## Config End ##C
+        ## Config End ##
 
     events:
         ## Entity Shear
@@ -28,6 +28,11 @@ FarmerJobAddon:
             # Add values
             - adjust <player.job[Farmer]> xp:<player.job[Farmer].xp.if_null[0].add[<[exp]>]>
             - money give quantity:<[income]>
+            - if <player.has_flag[jobbossbarcooldown].not>:
+              - flag <player> jobbossbarcooldown expire:6s
+              - bossbar <player.uuid>JobNotif players:<player> color:BLUE "title:<&f>Lvl <player.job[Farmer].level> <&color[#07ab80]>Farmer<&co> <player.job[Farmer].xp.add[<[exp]>].round_to[3]>/<player.job[Farmer].max_xp.round_to[3]> <&7>(<&f>+<[exp].round_to[3]><&7>)"
+              - wait 2s
+              - bossbar <player.uuid>JobNotif players:<player> remove
 
         ## Till Land
         on player places farmland:
@@ -40,6 +45,11 @@ FarmerJobAddon:
             # Add values
             - adjust <player.job[Farmer]> xp:<player.job[Farmer].xp.if_null[0].add[<[exp]>]>
             - money give quantity:<[income]>
+            - if <player.has_flag[jobbossbarcooldown].not>:
+              - flag <player> jobbossbarcooldown expire:6s
+              - bossbar <player.uuid>JobNotif players:<player> color:BLUE "title:<&f>Lvl <player.job[Farmer].level> <&color[#07ab80]>Farmer<&co> <player.job[Farmer].xp.add[<[exp]>].round_to[3]>/<player.job[Farmer].max_xp.round_to[3]> <&7>(<&f>+<[exp].round_to[3]><&7>)"
+              - wait 2s
+              - bossbar <player.uuid>JobNotif players:<player> remove
 
 FarmerAddonIncome:
   type: procedure
