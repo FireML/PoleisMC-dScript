@@ -2,12 +2,13 @@ KitHandler:
     type: world
     debug: false
     events:
+        ## Claim
         on player right clicks block with:*Kit using:hand:
         - determine passively cancelled
         - ratelimit <player> 1t
         - define block <context.location.material.name>
-        - define items <context.item.flag[Contents].if_null[null]>
-        - if <[items]> == null || <[items].is_empty>:
+        - define items <context.item.flag[Contents].if_null[<list>]>
+        - if <[items].is_empty>:
             - narrate "<server.flag[ServerName]> <&7>» <&c>This Kit does not have any contents. Please report this to a Staff Member."
             - stop
 
@@ -35,3 +36,9 @@ KitHandler:
         ## Prevent Offhand
         on player right clicks block with:*Kit using:off_hand:
         - determine cancelled
+
+        ## Preview
+        on player left clicks block with:*Kit:
+        - define contents <context.item.flag[contents].if_null[<list>]>
+        - inventory open destination:KitPreview_GUI
+        - inventory set destination:<player.open_inventory> origin:<[contents]>
