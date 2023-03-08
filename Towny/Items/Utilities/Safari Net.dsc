@@ -1,5 +1,6 @@
 SafariNet_Item:
     type: item
+    debug: false
     material: cobweb
     display name: <&color[#65e645]>Safari Net <&7>(Empty)
     flags:

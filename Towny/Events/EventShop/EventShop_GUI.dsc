@@ -66,5 +66,6 @@ EventShop_GUI_Handler:
 
 EventShop_Filler:
     type: item
+    debug: false
     material: purple_stained_glass_pane
     display name: <&nbsp>
