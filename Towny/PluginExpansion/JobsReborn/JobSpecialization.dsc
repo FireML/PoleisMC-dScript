@@ -339,7 +339,7 @@ SpecializationGUI_Seafarer:
     type: item
     debug: false
     material: fishing_rod
-    display name: <&color[#0202ab]>Seafarer
+    display name: <&color[#0cfafa]>Seafarer
     lore:
     - <empty>
     - <proc[SpecializationChecker].context[Seafarer]>

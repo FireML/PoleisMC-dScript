@@ -297,7 +297,7 @@ JobPerks_GUI_Seafarer:
     type: item
     debug: false
     material: Fishing_Rod
-    display name: <&color[#0202ab]><&l>Seafarer Perks
+    display name: <&color[#0cfafa]><&l>Seafarer Perks
     lore:
     -      <&b>╾⊰  Recipe: Unlocks at Level 25
     -      <&b>╾⊰  Perk 1: Unlocks at Level 50
