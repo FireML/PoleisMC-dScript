@@ -1,3 +1,5 @@
+## Disabled due to easy exploitation
+
 SeafarerJobAddon:
     type: world
     debug: false
