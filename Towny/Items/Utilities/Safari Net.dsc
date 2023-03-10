@@ -9,6 +9,7 @@ SafariNet_Item:
 
 SafariNet_Handler:
     type: world
+    debug: false
     events:
         # Capture
         on player right clicks entity with:SafariNet_Item:
