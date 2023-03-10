@@ -3,6 +3,9 @@ Cinnamon_Ingredient:
     debug: false
     material: bamboo
     display name: <&color[#D2691E]>Cinnamon
+    lore:
+    - <empty>
+    - <&7><&lb><&a>Brewery Ingredient<&7><&rb>
     recipes:
         1:
             type: shaped
