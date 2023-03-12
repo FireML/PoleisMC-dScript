@@ -1,18 +1,29 @@
 Farmer_GreenThumb_Command:
     type: command
     name: greenthumb
-    description: Allows conversion of dirt on right click
-    usage: /greenthumb [help]
-    tab completions:
-      1: help
-    permission: poleis.jobperk.farmer.greenthumb
+    description: Allows conversion of dirt on shift + right click
+    usage: /greenthumb
+    permission: poleis.jobperk.farmer.1
     permission message: <&c>Sorry, you can't use this command until you are <&e>Farmer Level x.
     script:
-    - if <context.args.first.if_null[null]> == help:
-        - narrate "<&lb><&a>Green Thumb<&rb> <&f>"
     - if <player.has_flag[greenthumb].not>:
-        - flag player greenthumb
-        - narrate "<&a>Farmer <&7>» <&f>Enabled Green Thumb"
+        - flag <player> greenthumb
+        - narrate "<&color[#07ab80]>Farmer <&7>» <&a>Enabled Green Thumb"
     - else:
-        - flag player greenthumb:!
-        - narrate "<&a>Farmer <&7>» <&f>Disabled Green Thumb"
+        - flag <player> greenthumb:!
+        - narrate "<&color[#07ab80]>Farmer <&7>» <&c>Disabled Green Thumb"
+
+Farmer_GreenThumb_Handler:
+    type: world
+    events:
+        on player right clicks dirt flagged:greenthumb:
+        - stop if:<player.is_sneaking.not>
+        - if <player.item_in_hand> matches wheat_seeds[quantity=64]:
+            - inventory adjust slot:hand quantity:0
+            - modifyblock <context.location> grass_block
+        - else if <player.item_in_hand> matches red_mushroom[quantity=64]:
+            - inventory adjust slot:hand quantity:0
+            - modifyblock <context.location> mycelium
+        - else if <player.item_in_hand> matches brown_mushroom[quantity=64]:
+            - inventory adjust slot:hand quantity:0
+            - modifyblock <context.location> mycelium
