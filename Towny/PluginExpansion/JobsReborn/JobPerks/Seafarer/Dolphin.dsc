@@ -11,11 +11,11 @@ Seafarer_Dolphin_Command:
         - flag <player> dolphin:!
         - wait 1t
         - cast DOLPHINS_GRACE remove <player>
-        - narrate "<&color[#FFC0CB]>Seafarer <&7>» <&c>Disabled Dolphin's Grace"
+        - narrate "<&color[#0cfafa]>Seafarer <&7>» <&c>Disabled Dolphin's Grace"
     - else:
         - flag <player> dolphin
         - cast DOLPHINS_GRACE duration:999999 hide_particles <player>
-        - narrate "<&color[#FFC0CB]>Seafarer <&7>» <&a>Enabled Dolphin's Grace"
+        - narrate "<&color[#0cfafa]>Seafarer <&7>» <&a>Enabled Dolphin's Grace"
 
 Seafarer_Dolphin_Handler:
     type: world

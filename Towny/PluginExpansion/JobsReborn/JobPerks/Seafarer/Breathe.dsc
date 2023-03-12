@@ -11,11 +11,11 @@ Seafarer_Breathe_Command:
         - flag <player> breathe:!
         - wait 1t
         - cast WATER_BREATHING remove <player>
-        - narrate "<&color[#FFC0CB]>Seafarer <&7>» <&c>Disabled Water Breathing"
+        - narrate "<&color[#0cfafa]>Seafarer <&7>» <&c>Disabled Water Breathing"
     - else:
         - flag <player> breathe
         - cast WATER_BREATHING duration:999999 hide_particles <player>
-        - narrate "<&color[#FFC0CB]>Seafarer <&7>» <&a>Enabled Water Breathing"
+        - narrate "<&color[#0cfafa]>Seafarer <&7>» <&a>Enabled Water Breathing"
 
 Seafarer_Breathe_Handler:
     type: world

@@ -21,9 +21,9 @@ Seafarer_Dry_Command:
         - inventory adjust slot:<[Dry]> material:Sponge
     # Success messages
     - if <[Dried]> == 0:
-        - narrate "<&color[#FFC0CB]>Seafarer <&7>» <&c>You have no items to Dry!"
+        - narrate "<&color[#0cfafa]>Seafarer <&7>» <&c>You have no items to Dry!"
     - else:
-        - narrate "<&color[#FFC0CB]>Seafarer <&7>» <&a>Successfully Dried <[Dried]> items!"
+        - narrate "<&color[#0cfafa]>Seafarer <&7>» <&a>Successfully Dried <[Dried]> items!"
 
 # Undry Command
 # Written by FireML (01/11/2022)
@@ -48,6 +48,6 @@ Builder_Undry_Command:
         - inventory adjust slot:<[Undry]> material:Wet_Sponge
     # Success messages
     - if <[Undried]> == 0:
-        - narrate "<&color[#FFC0CB]>Seafarer <&7>» <&c>You have no items to Undry!"
+        - narrate "<&color[#0cfafa]>Seafarer <&7>» <&c>You have no items to Undry!"
     - else:
-        - narrate "<&color[#FFC0CB]>Seafarer <&7>» <&a>Successfully undried all sponge inside your inventory!"
+        - narrate "<&color[#0cfafa]>Seafarer <&7>» <&a>Successfully undried all sponge inside your inventory!"
