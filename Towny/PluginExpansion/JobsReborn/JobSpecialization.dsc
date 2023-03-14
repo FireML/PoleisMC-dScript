@@ -63,7 +63,7 @@ SpecializationGUI:
     gui: true
     slots:
     - [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty]
-    - [SpecializationGUI_Empty] [SpecializationGUI_AgesanderGuest] [SpecializationGUI_Archaeologist] [SpecializationGUI_Aristos] [SpecializationGUI_Blacksmith] [SpecializationGUI_Carpenter] [SpecializationGUI_Chef] [SpecializationGUI_Chemist] [SpecializationGUI_Empty]
+    - [SpecializationGUI_Empty] [SpecializationGUI_Agesander] [SpecializationGUI_Archaeologist] [SpecializationGUI_Aristos] [SpecializationGUI_Blacksmith] [SpecializationGUI_Carpenter] [SpecializationGUI_Chef] [SpecializationGUI_Chemist] [SpecializationGUI_Empty]
     - [SpecializationGUI_Empty] [SpecializationGUI_Explorer] [SpecializationGUI_Farmer] [SpecializationGUI_Miner] [SpecializationGUI_Empty] [SpecializationGUI_Seafarer] [SpecializationGUI_Tekton] [SpecializationGUI_VoidKhaos] [SpecializationGUI_Empty]
     - [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty]
     - [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Info] [SpecializationGUI_Empty] [SpecializationGUI_Exit] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty]
@@ -181,7 +181,7 @@ SpecializationChecker:
             - determine <player.flag[Specializations].if_null[null].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
         - case Farmer:
             - determine <player.flag[Specializations].if_null[null].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
-        - case AgesanderGuest:
+        - case Agesander:
             - determine <player.flag[Specializations].if_null[null].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
         - case Miner:
             - determine <player.flag[Specializations].if_null[null].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
@@ -195,19 +195,19 @@ SpecializationChecker:
             - determine <player.flag[Specializations].if_null[null].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
 
 # GUI detail
-SpecializationGUI_AgesanderGuest:
+SpecializationGUI_Agesander:
     type: item
     debug: false
     material: Glowstone
-    display name: <&color[#f0551a]>AgesanderGuest
+    display name: <&color[#f0551a]>Agesander
     lore:
     - <empty>
-    - <proc[SpecializationChecker].context[AgesanderGuest]>
+    - <proc[SpecializationChecker].context[Agesander]>
     - <empty>
     - <&e>Left Click to Specialize
     - <&e>Right Click to Unspecialize
     flags:
-      Job: AgesanderGuest
+      Job: Agesander
 
 SpecializationGUI_Archaeologist:
     type: item

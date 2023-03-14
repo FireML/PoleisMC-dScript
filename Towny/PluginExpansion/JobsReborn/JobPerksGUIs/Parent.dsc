@@ -16,7 +16,7 @@ JobPerks_GUI:
     title: <&color[#000fff]><&l>Job Perks: /jobs perks
     slots:
     - [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane]
-    - [blue_stained_glass_pane] [JobPerks_GUI_AgesanderGuest] [JobPerks_GUI_Archaeologist] [JobPerks_GUI_Aristos] [JobPerks_GUI_Blacksmith] [JobPerks_GUI_Carpenter] [JobPerks_GUI_Chef] [JobPerks_GUI_Chemist] [blue_stained_glass_pane]
+    - [blue_stained_glass_pane] [JobPerks_GUI_Agesander] [JobPerks_GUI_Archaeologist] [JobPerks_GUI_Aristos] [JobPerks_GUI_Blacksmith] [JobPerks_GUI_Carpenter] [JobPerks_GUI_Chef] [JobPerks_GUI_Chemist] [blue_stained_glass_pane]
     - [blue_stained_glass_pane] [JobPerks_GUI_Explorer] [JobPerks_GUI_Farmer] [JobPerks_GUI_Miner] [JobPerks_GUI_Seafarer] [JobPerks_GUI_Tekton] [JobPerks_GUI_VoidKhaos] [blue_stained_glass_pane] [blue_stained_glass_pane]
     - [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane]
     - [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [JobPerks_GUI_Exit] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane]
@@ -63,7 +63,7 @@ JobPerks_GUI_ExitTo:
     material: structure_void
     display name: <&color[#77DD77]>Return to Job Perks
 
-JobPerks_GUI_AgesanderGuest:
+JobPerks_GUI_Agesander:
     type: item
     debug: false
     material: Glowstone
@@ -74,10 +74,10 @@ JobPerks_GUI_AgesanderGuest:
     -      <&b>╾⊰  Perk 2: Unlocks at Level 75
     -      <&b>╾⊰  Perk 3: Unlocks at Level 100
     - <empty>
-    - <&f>╾⊰ Click to open AgesanderGuest Perks
+    - <&f>╾⊰ Click to open Agesander Perks
     - <empty>
     flags:
-      open: agesanderguest
+      open: Agesander
       permission1: permission.1.example
       permission2: permission.2.example
       permission3: permission.3.example
