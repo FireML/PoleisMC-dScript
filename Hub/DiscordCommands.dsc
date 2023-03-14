@@ -106,8 +106,8 @@ DiscordPunishCommands:
         on discord slash command for:Assistant channel:1036364849195790357 name:playerlist:
         - foreach <bungee.list_servers> as:server:
             - ~bungeetag server:<[server]> <server.online_players> save:online
-            - define players:|:<entry[online].result.parse[name]>
-        - ~discordinteraction reply interaction:<context.interaction> ephemeral "Playerlist (<[players].size>)<&co><&nl>- <[players].separated_by[<&nl>- ]>"
+            - define players:|:<entry[online].result>
+        - ~discordinteraction reply interaction:<context.interaction> ephemeral "Playerlist (<[players].size>)<&co><&nl>- <[players].parse[name].separated_by[<&nl>- ]>"
 
         ## Chat Mute Flag
         on proxy server mutechat command:
