@@ -2,13 +2,32 @@ Treasure_Command:
     type: command
     name: treasure
     description: Gives Treasure to Linked Player
-    usage: /treasure [player]
+    usage: /treasure [target]
     permission: poleis.console.treasure
     script:
-    - define player <server.match_offline_player[<context.args.first>].if_null[null]>
-    - stop if:<[player].equals[null]>
-    - ~fileread path:configs/BuriedTreasure.yml save:treasure
-    - define yaml <entry[treasure].data.utf8_decode.parse_yaml>
-    - define key <[yaml].keys.random>
-    - define item <[yaml].get[<[key]>].random>
-    - give to:<player.inventory> <[item]>
+    - define target <server.match_offline_player[<context.args.first>].if_null[null]>
+    - stop if:<[target].equals[null]>
+    - define yaml <server.flag[EcoSkills.treasure]>
+    - define number <util.random.int[1].to[75]>
+    - foreach <[yaml].keys> as:category:
+        - define min <[yaml].get[<[category]>].get[chancemin]>
+        - define max <[yaml].get[<[category]>].get[chancemax]>
+        - define range <util.list_numbers[from=<[min]>;to=<[max]>]>
+        - if <[number]> matches <[range]>:
+            - define item <[yaml].get[<[category]>].get[items].random>
+            - give to:<[target].inventory> <[item]>
+            - stop
+        - else:
+            - foreach next
+
+Treasure_Handler:
+    type: world
+    events:
+        after script reload:
+        - wait 1s
+        - ~fileread path:configs/BuriedTreasure.yml save:treasure
+        - flag server EcoSkills.treasure:<entry[treasure].data.utf8_decode.parse_yaml>
+        after server start:
+        - wait 1s
+        - ~fileread path:configs/BuriedTreasure.yml save:treasure
+        - flag server EcoSkills.treasure:<entry[treasure].data.utf8_decode.parse_yaml>
