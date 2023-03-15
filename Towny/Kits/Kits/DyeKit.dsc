@@ -1,8 +1,8 @@
 DyeKit:
     type: item
     debug: false
-    material: white_shulker_box
-    display name: <&6><&l>Dye Kit
+    material: yellow_shulker_box
+    display name: <&c><&l>Dye Kit
     contents:
     - white_dye[quantity=32]
     - light_gray_dye[quantity=32]
@@ -21,7 +21,7 @@ DyeKit:
     - magenta_dye[quantity=32]
     - pink_dye[quantity=32]
     lore:
-    - <&a>Left Click to Preview
-    - <&a>Right Click to Claim
+    - <&e>Left Click to Preview
+    - <&e>Right Click to Claim
     flags:
         Contents: <script.data_key[contents]>
