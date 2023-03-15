@@ -1,22 +1,20 @@
 AquaticKit:
     type: item
     debug: false
-    material: red_shulker_box
-    display name: <&c><&l>Nether Kit
+    material: light_blue_shulker_box
+    display name: <&c><&l>Aquatic Kit
     contents:
-    - Glowstone[Quantity=16]
-    - Netherrack[Quantity=64]
-    - Nether_Quartz[Quantity=32]
-    - Nether_Bricks[Quantity=32]
-    - Basalt[Quantity=64]
-    - Soul_Soil[Quantity=64]
-    - Soul_Sand[Quantity=64]
-    - Crimson_Nylium[Quantity=64]
-    - Crimson_Fungus[Quantity=16]
-    - Crimson_Stem[Quantity=32]
-    - Warped_Nylium[Quantity=64]
-    - Warped_Fungus[Quantity=16]
-    - Warped_Stem[Quantity=32]
+    - Ice[Quantity=64]
+    - Packed_Ice[Quantity=32]
+    - Blue_Ice[Quantity=32]
+    - Snow_Block[Quantity=64]
+    - Dark_Prismarine[Quantity=32]
+    - Prismarine[Quantity=32]
+    - Prismarine_Bricks[Quantity=32]
+    - Sea_Lantern[Quantity=16]
+    - Sea_Pickle[Quantity=32]
+    - Scute[Quantity=2]
+    - Nautilus_Shell[Quantity=2]
     lore:
     - <&e>Left Click to Preview
     - <&e>Right Click to Claim
