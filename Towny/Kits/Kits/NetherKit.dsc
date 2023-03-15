@@ -18,7 +18,7 @@ NetherKit:
     - Warped_Fungus[Quantity=16]
     - Warped_Stem[Quantity=32]
     lore:
-    - <&a>Left Click to Preview
-    - <&a>Right Click to Claim
+    - <&e>Left Click to Preview
+    - <&e>Right Click to Claim
     flags:
         Contents: <script.data_key[contents]>
