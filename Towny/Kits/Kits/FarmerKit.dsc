@@ -1,24 +1,26 @@
-NetherKit:
+FarmerKit:
     type: item
     debug: false
-    material: red_shulker_box
-    display name: <&c><&l>Nether Kit
+    material: lime_shulker_box
+    display name: <&c><&l>Farmer Kit
     contents:
-    - Glowstone[Quantity=16]
-    - Netherrack[Quantity=64]
-    - Nether_Quartz[Quantity=32]
-    - Nether_Bricks[Quantity=32]
-    - Basalt[Quantity=64]
-    - Soul_Soil[Quantity=64]
-    - Soul_Sand[Quantity=64]
-    - Crimson_Nylium[Quantity=64]
-    - Crimson_Fungus[Quantity=16]
-    - Crimson_Stem[Quantity=32]
-    - Warped_Nylium[Quantity=64]
-    - Warped_Fungus[Quantity=16]
-    - Warped_Stem[Quantity=32]
+    - kelp[Quantity=64]
+    - vine[Quantity=32]
+    - cactus[Quantity=32]
+    - sugar_cane[Quantity=64]
+    - cocoa_beans[Quantity=32]
+    - sweet_berries[Quantity=32]
+    - apple[Quantity=16]
+    - red_mushroom[Quantity=32]
+    - brown_mushroom[Quantity=32]
+    - wheat_seeds[Quantity=64]
+    - beetroot_seeds[Quantity=64]
+    - pumpkin[Quantity=16]
+    - melon_slice[Quantity=64]
+    - potato[Quantity=64]
+    - carrot[Quantity=64]
     lore:
-    - <&a>Left Click to Preview
-    - <&a>Right Click to Claim
+    - <&e>Left Click to Preview
+    - <&e>Right Click to Claim
     flags:
         Contents: <script.data_key[contents]>
