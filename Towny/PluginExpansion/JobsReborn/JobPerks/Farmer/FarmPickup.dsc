@@ -13,17 +13,17 @@ Farmer_FarmPickup_Command:
         - case seeds:
             - if <player.has_flag[giveseeds].not>:
                 - flag player giveseeds
-                - narrate "<&a>Farmer <&7>» <&f>Enabled Seeds in Farm Pickup"
+                - narrate "<&color[#07ab80]>Farmer <&7>» <&f>Enabled Seeds in Farm Pickup"
             - else:
                - flag player giveseeds:!
-               - narrate "<&a>Farmer <&7>» <&f>Disabled Seeds in Farm Pickup"
+               - narrate "<&color[#07ab80]>Farmer <&7>»  <&f>Disabled Seeds in Farm Pickup"
         - default:
             - if <player.has_flag[farmpickup].not>:
                 - flag player farmpickup
-                - narrate "<&a>Farmer <&7>» <&f>Enabled Farm Pickup"
+                - narrate "<&color[#07ab80]>Farmer <&7>» <&f>Enabled Farm Pickup"
             - else:
                 - flag player farmpickup:!
-                - narrate "<&a>Farmer <&7>» <&f>Disabled Farm Pickup"
+                - narrate "<&color[#07ab80]>Farmer <&7>» <&f>Disabled Farm Pickup"
 
 Farmer_FarmPickup_Handler:
     type: world
