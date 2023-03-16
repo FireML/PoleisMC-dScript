@@ -1,0 +1,46 @@
+Farmer_SeedCompressor_Command:
+    type: command
+    debug: false
+    name: seedcompressor
+    description: Compresses Seeds into various items
+    usage: /seedcompressor wheat/beetroot
+    tab completions:
+      1: wheat|beetroot
+    permission: poleis.jobperk.farmer.2
+    permission message: <&c>Sorry, you can't use this command until you are <&e>Farmer Level 75.
+    script:
+    - define seedtype <context.args.first.if_null[null]>
+    - if <[seedtype]> != wheat && <[seedtype]> != beetroot:
+        - narrate "<&c>Usage<&co> <&e>/seedcompressor wheat/beetroot"
+        - stop
+    - if <player.inventory.contains_item[<[seedtype]>_seeds].quantity[128]>:
+        - take item:<[seedtype]>_seeds quantity:128 from:<player.inventory>
+        - define yaml <server.flag[Jobs.seedcompressor]>
+        - define number <util.random.int[1].to[100]>
+        - foreach <[yaml].keys> as:item:
+            - define min <[yaml].get[<[item]>].get[chancemin]>
+            - define max <[yaml].get[<[item]>].get[chancemax]>
+            - define range <util.list_numbers[from=<[min]>;to=<[max]>]>
+            - if <[number]> matches <[range]>:
+                - if <[yaml].get[<[item]>].keys.contains[command]>:
+                    - execute as_server <[yaml].get[<[item]>].get[command]>
+                - else:
+                    - give to:<player.inventory> <[item]>
+                - narrate "<&color[#07ab80]>Farmer <&7>» <&a>Seed Compression Successful"
+                - stop
+    - else:
+        - narrate "<&c>You need 128 <material[<[seedtype]>].name> seeds to use this command."
+        - stop
+
+Farmer_SeedCompressor_Handler:
+    type: world
+    debug: false
+    events:
+        after script reload:
+        - wait 1s
+        - ~fileread path:configs/SeedCompressor.yml save:loot
+        - flag server Jobs.seedcompressor:<entry[loot].data.utf8_decode.parse_yaml>
+        after server start:
+        - wait 1s
+        - ~fileread path:configs/SeedCompressor.yml save:loot
+        - flag server Jobs.seedcompressor:<entry[loot].data.utf8_decode.parse_yaml>
