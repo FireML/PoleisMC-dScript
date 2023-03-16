@@ -15,7 +15,7 @@ JobPerks_GUI:
     gui: true
     title: <&color[#000fff]><&l>Job Perks: /jobs perks
     slots:
-    - [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane]
+    - [JobPerks_GUI_Information] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane]
     - [blue_stained_glass_pane] [JobPerks_GUI_Agesander] [JobPerks_GUI_Archaeologist] [JobPerks_GUI_Aristos] [JobPerks_GUI_Blacksmith] [JobPerks_GUI_Carpenter] [JobPerks_GUI_Chef] [JobPerks_GUI_Chemist] [blue_stained_glass_pane]
     - [blue_stained_glass_pane] [JobPerks_GUI_Explorer] [JobPerks_GUI_Farmer] [JobPerks_GUI_Miner] [JobPerks_GUI_Seafarer] [JobPerks_GUI_Tekton] [JobPerks_GUI_VoidKhaos] [blue_stained_glass_pane] [blue_stained_glass_pane]
     - [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane]
@@ -47,6 +47,21 @@ JobPerks_GUI_Handler:
             - inventory open destination:<context.item.flag[open]>_GUI
         on player clicks JobPerks_GUI_ExitTo in inventory:
         - inventory open destination:JobPerks_GUI
+
+JobPerks_GUI_Information:
+    type: item
+    debug: false
+    material: book
+    display name: Information
+    lore:
+    - <empty>
+    - <&b>If you have every permission for
+    - <&b>a job, its icon will glow.
+    - <empty>
+    - <&b>This carries to the
+    - <&b>Job-Specific GUIs
+    - <&b>if you have the
+    - <&b>perk unlocked.
 
 JobPerks_GUI_Exit:
     type: item
