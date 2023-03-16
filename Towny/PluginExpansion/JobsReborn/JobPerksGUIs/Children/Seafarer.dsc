@@ -5,10 +5,27 @@ Seafarer_GUI:
     gui: true
     title: <&color[#0cfafa]><&l>Seafarer Perks
     slots:
-    - [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane]
+    - [Seafarer_GUI_Information] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane]
     - [blue_stained_glass_pane] [Seafarer_GUI_Recipe] [blue_stained_glass_pane] [Seafarer_GUI_Perk1] [blue_stained_glass_pane] [Seafarer_GUI_Perk2] [blue_stained_glass_pane] [Seafarer_GUI_Perk3] [blue_stained_glass_pane]
     - [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane]
     - [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [JobPerks_GUI_ExitTo] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane]
+
+Seafarer_GUI_Information:
+    type: item
+    debug: false
+    material: book
+    display name: <&color[#0cfafa]>Job Perk Information
+    lore:
+    -    <&f><&n>Level ## Detail
+    - <&b>╾⊰ Description of what
+    - <&b>╾⊰ the perk does
+    - <empty>
+    - <&b>╾⊰ Any restrictions if
+    - <&b>╾⊰ applicable
+    - <empty>
+    - <&b>╾⊰ How to use the perk
+    - <&b>╾⊰ if applicable
+    - <empty>
 
 Seafarer_GUI_Handler:
     type: world
@@ -29,11 +46,14 @@ Seafarer_GUI_Recipe:
     material: lectern
     display name: <&color[#0cfafa]>Seafarer Level 25
     lore:
-    - <&b>╾⊰ Level 25 Recipe: {name}
-    -     <&f><&n>Use in Crafting Table
+    -    <&f><&n>Level 25 Perk: Double drops from coral
+    - <&b>╾⊰ A 33% chance for double
+    - <&b>╾⊰ drops from coral
+    - <empty>
+    - <&b>╾⊰ This is a passive perk
     - <empty>
     flags:
-      permission: example.permission
+      permission: poleis.jobperk.Seafarer.0
     mechanisms:
       hides:
       - enchants
@@ -44,11 +64,19 @@ Seafarer_GUI_Perk1:
     material: map
     display name: <&color[#0cfafa]>Seafarer Level 50
     lore:
-    - <&b>╾⊰ Level 50 Perk: {name}
-    -     <&f><&n>Use with: {command}
+    -    <&f><&n>Level 50 Perk: Dry & Undry
+    - <&b>╾⊰ Dries wet sponges or
+    - <&b>╾⊰ makes dry sponges wet
+    - <empty>
+    - <&b>╾⊰ Valid Blocks<&co>
+    - <&b>╾⊰ Sponge
+    - <empty>
+    - <&b>╾⊰ With sponge(s) in your inventory
+    - <&b>╾⊰ To dry them: /dry
+    - <&b>╾⊰ To make them wet: /undry
     - <empty>
     flags:
-      permission: example.permission
+      permission: poleis.jobperk.Seafarer.1
     mechanisms:
       hides:
       - enchants
@@ -59,11 +87,18 @@ Seafarer_GUI_Perk2:
     material: book
     display name: <&color[#0cfafa]>Seafarer Level 75
     lore:
-    - <&b>╾⊰ Level 75 Perk: {name}
-    -     <&f><&n>Use with: {command}
+    -    <&f><&n>Level 75 Perk: Rain
+    - <&b>╾⊰ Makes it rain for 1 hour
+    - <&b>╾⊰ in the world the command
+    - <&b>╾⊰ is sent in
+    - <empty>
+    - <&b>╾⊰ Cooldown<&co>
+    - <&b>╾⊰ The cooldown for this is 3 hours
+    - <empty>
+    - <&b>╾⊰ Use with: /rain
     - <empty>
     flags:
-      permission: example.permission
+      permission: cmi.command.weather.rain
     mechanisms:
       hides:
       - enchants
@@ -74,11 +109,15 @@ Seafarer_GUI_Perk3:
     material: writable_book
     display name: <&color[#0cfafa]>Seafarer Level 100
     lore:
-    - <&b>╾⊰ Level 100 Perk: {name}
-    -     <&f><&n>Use with: {command}
+    -    <&f><&n>Level 100 Perk: Breathe
+    - <&b>╾⊰ Allows you to breathe
+    - <&b>╾⊰ underwater
+    - <empty>
+    - <&b>╾⊰ This is toggleable with the command<&co>
+    - <&b>╾⊰ Use with: /breathe
     - <empty>
     flags:
-      permission: example.permission
+      permission: poleis.jobperk.Seafarer.3
     mechanisms:
       hides:
       - enchants
