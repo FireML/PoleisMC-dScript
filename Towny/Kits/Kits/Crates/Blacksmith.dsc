@@ -4,9 +4,12 @@ BlacksmithKit:
     material: black_shulker_box
     display name: <&c><&l>Blacksmith Kit
     contents:
-    - raw_iron[Quantity=128]
-    - raw_copper[Quantity=128]
-    - raw_gold[Quantity=128]
+    - raw_iron[Quantity=64]
+    - raw_iron[Quantity=64]
+    - raw_copper[Quantity=64]
+    - raw_copper[Quantity=64]
+    - raw_gold[Quantity=64]
+    - raw_gold[Quantity=64]
     - blast_furnace[Quantity=4]
     - coal[Quantity=64]
     lore:
