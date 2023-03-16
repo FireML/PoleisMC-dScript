@@ -62,11 +62,11 @@ SpecializationGUI:
     title: <&1>Job Specializations
     gui: true
     slots:
-    - [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty]
+    - [SpecializationGUI_Info] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty]
     - [SpecializationGUI_Empty] [SpecializationGUI_Agesander] [SpecializationGUI_Archaeologist] [SpecializationGUI_Aristos] [SpecializationGUI_Blacksmith] [SpecializationGUI_Carpenter] [SpecializationGUI_Chef] [SpecializationGUI_Chemist] [SpecializationGUI_Empty]
-    - [SpecializationGUI_Empty] [SpecializationGUI_Explorer] [SpecializationGUI_Farmer] [SpecializationGUI_Miner] [SpecializationGUI_Empty] [SpecializationGUI_Seafarer] [SpecializationGUI_Tekton] [SpecializationGUI_VoidKhaos] [SpecializationGUI_Empty]
+    - [SpecializationGUI_Empty] [SpecializationGUI_Explorer] [SpecializationGUI_Farmer] [SpecializationGUI_Miner] [SpecializationGUI_Seafarer] [SpecializationGUI_Tekton] [SpecializationGUI_VoidKhaos] [SpecializationGUI_Empty] [SpecializationGUI_Empty]
     - [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty]
-    - [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Info] [SpecializationGUI_Empty] [SpecializationGUI_Exit] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty]
+    - [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Exit] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty]
 
 SpecializationAdd_Task:
     type: task
@@ -394,7 +394,7 @@ SpecializationGUI_Exit:
 SpecializationGUI_Info:
     type: item
     debug: false
-    material: paper
+    material: book
     display name: <&e>Specialization Information
     lore:
     - <empty>
