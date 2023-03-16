@@ -3,7 +3,7 @@ Seafarer_GUI:
     debug: false
     inventory: chest
     gui: true
-    title: <&color[#0cd6fa]><&l>Seafarer Perks
+    title: <&color[#0aa1a1]><&l>Seafarer Perks
     slots:
     - [Seafarer_GUI_Information] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane]
     - [blue_stained_glass_pane] [Seafarer_GUI_Recipe] [blue_stained_glass_pane] [Seafarer_GUI_Perk1] [blue_stained_glass_pane] [Seafarer_GUI_Perk2] [blue_stained_glass_pane] [Seafarer_GUI_Perk3] [blue_stained_glass_pane]
