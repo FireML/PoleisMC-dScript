@@ -46,7 +46,7 @@ Seafarer_GUI_Recipe:
     material: lectern
     display name: <&color[#0cfafa]>Seafarer Level 25
     lore:
-    -    <&f><&n>Level 25 Perk: Double drops from coral
+    -    <&f><&n>Level 25 Perk: Double Coral
     - <&b>╾⊰ A 33% chance for double
     - <&b>╾⊰ drops from coral
     - <empty>
@@ -71,7 +71,8 @@ Seafarer_GUI_Perk1:
     - <&b>╾⊰ Valid Blocks<&co>
     - <&b>╾⊰ Sponge
     - <empty>
-    - <&b>╾⊰ With sponge(s) in your inventory
+    - <&b>╾⊰ With sponge(s) in your
+    - <&b>╾⊰ inventory
     - <&b>╾⊰ To dry them: /dry
     - <&b>╾⊰ To make them wet: /undry
     - <empty>
@@ -93,7 +94,8 @@ Seafarer_GUI_Perk2:
     - <&b>╾⊰ is sent in
     - <empty>
     - <&b>╾⊰ Cooldown<&co>
-    - <&b>╾⊰ The cooldown for this is 3 hours
+    - <&b>╾⊰ The cooldown for this
+    - <&b>╾⊰ is 3 hours
     - <empty>
     - <&b>╾⊰ Use with: /rain
     - <empty>
@@ -113,7 +115,7 @@ Seafarer_GUI_Perk3:
     - <&b>╾⊰ Allows you to breathe
     - <&b>╾⊰ underwater
     - <empty>
-    - <&b>╾⊰ This is toggleable with the command<&co>
+    - <&b>╾⊰ This is toggleable<&co>
     - <&b>╾⊰ Use with: /breathe
     - <empty>
     flags:
