@@ -5,10 +5,26 @@ Explorer_GUI:
     gui: true
     title: <&color[#1e8005]><&l>Explorer Perks
     slots:
-    - [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane]
+    - [book] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane]
     - [blue_stained_glass_pane] [Explorer_GUI_Recipe] [blue_stained_glass_pane] [Explorer_GUI_Perk1] [blue_stained_glass_pane] [Explorer_GUI_Perk2] [blue_stained_glass_pane] [Explorer_GUI_Perk3] [blue_stained_glass_pane]
     - [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane]
     - [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [JobPerks_GUI_ExitTo] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane]
+
+my_item:
+    type: item
+    material: book
+    display name: Job Perk Information
+    lore:
+    -    <&f><&n>Level ## Detail
+    - <&b>╾⊰ Description of what
+    - <&b>╾⊰ the perk does
+    - <empty>
+    - <&b>╾⊰ Any restrictions if
+    - <&b>╾⊰ applicable
+    - <empty>
+    - <&b>╾⊰ How to use the perk
+    - <&b>╾⊰ if applicable
+    - <empty>
 
 Explorer_GUI_Handler:
     type: world
@@ -29,11 +45,15 @@ Explorer_GUI_Recipe:
     material: lectern
     display name: <&color[#1e8005]>Explorer Level 25
     lore:
-    - <&b>╾⊰ Level 25 Recipe: {name}
-    -     <&f><&n>Use in Crafting Table
+    -    <&f><&n>Level 25 Recipe: Fast Boots
+    - <&b>╾⊰ Boots that will increase
+    - <&b>╾⊰ movement speed 50%
+    - <empty>
+    - <&b>╾⊰ Use a Crafting Table to craft
+    - <&b>╾⊰ /recipe goldenboots
     - <empty>
     flags:
-      permission: example.permission
+      permission: poleis.jobperk.Explorer.0
     mechanisms:
       hides:
       - enchants
@@ -44,11 +64,21 @@ Explorer_GUI_Perk1:
     material: map
     display name: <&color[#1e8005]>Explorer Level 50
     lore:
-    - <&b>╾⊰ Level 50 Perk: {name}
-    -     <&f><&n>Use with: {command}
+    -    <&f><&n>Level 50 Perk: Dump
+    - <&b>╾⊰ Dumps your inventory into
+    - <&b>╾⊰ a container that you are
+    - <&b>╾⊰ looking at
+    - <empty>
+    - <&b>╾⊰ Valid Containers:
+    - <&b>╾⊰ Chest, Shulker, Barrel,
+    - <&b>╾⊰ Trapped Chest, and
+    - <&b>╾⊰ EnderChest
+    - <empty>
+    - <&b>╾⊰ While looking at a container
+    - <&b>╾⊰ Use with: /dump
     - <empty>
     flags:
-      permission: example.permission
+      permission: poleis.jobperk.Explorer.1
     mechanisms:
       hides:
       - enchants
@@ -59,11 +89,12 @@ Explorer_GUI_Perk2:
     material: book
     display name: <&color[#1e8005]>Explorer Level 75
     lore:
-    - <&b>╾⊰ Level 75 Perk: {name}
-    -     <&f><&n>Use with: {command}
+    -    <&f><&n>Level 75 Perk: Keep Inventory
+    - <&b>╾⊰ You keep your inventory
+    - <&b>╾⊰ upon death!
     - <empty>
     flags:
-      permission: example.permission
+      permission: poleis.jobperk.Explorer.2
     mechanisms:
       hides:
       - enchants
@@ -74,11 +105,19 @@ Explorer_GUI_Perk3:
     material: writable_book
     display name: <&color[#1e8005]>Explorer Level 100
     lore:
-    - <&b>╾⊰ Level 100 Perk: {name}
-    -     <&f><&n>Use with: {command}
+    -    <&f><&n>Level 100 Perk: Walkspeed 2
+    - <&b>╾⊰ Increases the speed at
+    - <&b>╾⊰ which you can walk
+    - <empty>
+    - <&b>╾⊰ Valid numbers:
+    - <&b>╾⊰ ANY number between 0 & 2
+    - <empty>
+    - <&b>╾⊰ replace {number} with the
+    - <&b>╾⊰ valid number you'd like
+    - <&b>╾⊰ Use with: /walkspeed {number}
     - <empty>
     flags:
-      permission: example.permission
+      permission: poleis.jobperk.Explorer.3
     mechanisms:
       hides:
       - enchants
