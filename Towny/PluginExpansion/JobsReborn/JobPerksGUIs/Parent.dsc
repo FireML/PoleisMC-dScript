@@ -52,16 +52,18 @@ JobPerks_GUI_Information:
     type: item
     debug: false
     material: book
-    display name: Information
+    display name: <&color[#000fff]>Information
     lore:
     - <empty>
-    - <&b>If you have every permission for
-    - <&b>a job, its icon will glow.
+    -    <&f><&n>If the job icon glows
+    - <&b>╾⊰ You have unlocked all the perks
+    - <&b>╾⊰ within the job the block is for.
     - <empty>
-    - <&b>This carries to the
-    - <&b>Job-Specific GUIs
-    - <&b>if you have the
-    - <&b>perk unlocked.
+    -    <&f><&n>If the perk icon glows
+    - <&b>╾⊰ You have unlocked the perk
+    - <&b>╾⊰ for the icon shown
+    - <empty>
+    - <&f>╾⊰ Click to open job specific perks
 
 JobPerks_GUI_Exit:
     type: item
@@ -93,10 +95,10 @@ JobPerks_GUI_Agesander:
     - <empty>
     flags:
       open: Agesander
-      permission1: permission.1.example
-      permission2: permission.2.example
-      permission3: permission.3.example
-      permission4: permission.4.example
+      permission1: poleis.jobperk.Agesander.0
+      permission2: poleis.jobperk.Agesander.1
+      permission3: poleis.jobperk.Agesander.2
+      permission4: poleis.jobperk.Agesander.3
     mechanisms:
       hides:
       - enchants
@@ -116,10 +118,10 @@ JobPerks_GUI_Archaeologist:
     - <empty>
     flags:
       open: archaeologist
-      permission1: permission.1.example
-      permission2: permission.2.example
-      permission3: permission.3.example
-      permission4: permission.4.example
+      permission1: poleis.jobperk.Archaeologist.0
+      permission2: poleis.jobperk.Archaeologist.1
+      permission3: poleis.jobperk.Archaeologist.2
+      permission4: poleis.jobperk.Archaeologist.3
     mechanisms:
       hides:
       - enchants
@@ -139,10 +141,10 @@ JobPerks_GUI_Aristos:
     - <empty>
     flags:
       open: aristos
-      permission1: permission.1.example
-      permission2: permission.2.example
-      permission3: permission.3.example
-      permission4: permission.4.example
+      permission1: poleis.jobperk.Aristos.0
+      permission2: poleis.jobperk.Aristos.1
+      permission3: poleis.jobperk.Aristos.2
+      permission4: poleis.jobperk.Aristos.3
     mechanisms:
       hides:
       - enchants
@@ -162,10 +164,10 @@ JobPerks_GUI_Blacksmith:
     - <empty>
     flags:
       open: blacksmith
-      permission1: permission.1.example
-      permission2: permission.2.example
-      permission3: permission.3.example
-      permission4: permission.4.example
+      permission1: poleis.jobperk.blacksmith.0
+      permission2: poleis.jobperk.blacksmith.1
+      permission3: poleis.jobperk.blacksmith.2
+      permission4: poleis.jobperk.blacksmith.3
     mechanisms:
       hides:
       - enchants
@@ -185,10 +187,10 @@ JobPerks_GUI_Carpenter:
     - <empty>
     flags:
       open: carpenter
-      permission1: permission.1.example
-      permission2: permission.2.example
-      permission3: permission.3.example
-      permission4: permission.4.example
+      permission1: poleis.jobperk.Carpenter.0
+      permission2: poleis.jobperk.Carpenter.1
+      permission3: poleis.jobperk.Carpenter.2
+      permission4: poleis.jobperk.Carpenter.3
     mechanisms:
       hides:
       - enchants
@@ -208,10 +210,10 @@ JobPerks_GUI_Chef:
     - <empty>
     flags:
       open: chef
-      permission1: permission.1.example
-      permission2: permission.2.example
-      permission3: permission.3.example
-      permission4: permission.4.example
+      permission1: poleis.jobperk.chef.0
+      permission2: poleis.jobperk.chef.1
+      permission3: poleis.jobperk.chef.2
+      permission4: poleis.jobperk.chef.3
     mechanisms:
       hides:
       - enchants
@@ -231,10 +233,10 @@ JobPerks_GUI_Chemist:
     - <empty>
     flags:
       open: chemist
-      permission1: permission.1.example
-      permission2: permission.2.example
-      permission3: permission.3.example
-      permission4: permission.4.example
+      permission1: poleis.jobperk.Chemist.0
+      permission2: poleis.jobperk.Chemist.1
+      permission3: poleis.jobperk.Chemist.2
+      permission4: poleis.jobperk.Chemist.3
     mechanisms:
       hides:
       - enchants
@@ -254,10 +256,10 @@ JobPerks_GUI_Explorer:
     - <empty>
     flags:
       open: explorer
-      permission1: permission.1.example
-      permission2: permission.2.example
-      permission3: permission.3.example
-      permission4: permission.4.example
+      permission1: poleis.jobperk.Explorer.0
+      permission2: poleis.jobperk.Explorer.1
+      permission3: poleis.jobperk.Explorer.2
+      permission4: poleis.jobperk.Explorer.3
     mechanisms:
       hides:
       - enchants
@@ -277,10 +279,10 @@ JobPerks_GUI_Farmer:
     - <empty>
     flags:
       open: farmer
-      permission1: permission.1.example
-      permission2: permission.2.example
-      permission3: permission.3.example
-      permission4: permission.4.example
+      permission1: poleis.jobperk.farmer.0
+      permission2: poleis.jobperk.farmer.1
+      permission3: poleis.jobperk.farmer.2
+      permission4: poleis.jobperk.farmer.3
     mechanisms:
       hides:
       - enchants
@@ -300,10 +302,10 @@ JobPerks_GUI_Miner:
     - <empty>
     flags:
       open: miner
-      permission1: permission.1.example
-      permission2: permission.2.example
-      permission3: permission.3.example
-      permission4: permission.4.example
+      permission1: poleis.jobperk.miner.0
+      permission2: poleis.jobperk.miner.1
+      permission3: poleis.jobperk.miner.2
+      permission4: poleis.jobperk.miner.3
     mechanisms:
       hides:
       - enchants
@@ -323,10 +325,10 @@ JobPerks_GUI_Seafarer:
     - <empty>
     flags:
       open: seafarer
-      permission1: permission.1.example
-      permission2: permission.2.example
-      permission3: permission.3.example
-      permission4: permission.4.example
+      permission1: poleis.jobperk.Seafarer.0
+      permission2: poleis.jobperk.Seafarer.1
+      permission3: cmi.command.weather.rain
+      permission4: poleis.jobperk.Seafarer.3
     mechanisms:
       hides:
       - enchants
@@ -346,10 +348,10 @@ JobPerks_GUI_Tekton:
     - <empty>
     flags:
       open: tekton
-      permission1: permission.1.example
-      permission2: permission.2.example
-      permission3: permission.3.example
-      permission4: permission.4.example
+      permission1: poleis.jobperk.Tekton.0
+      permission2: poleis.jobperk.Tekton.1
+      permission3: cmi.command.jump
+      permission4: poleis.jobperk.Tekton.3
     mechanisms:
       hides:
       - enchants
@@ -369,10 +371,10 @@ JobPerks_GUI_VoidKhaos:
     - <empty>
     flags:
       open: voidkhaos
-      permission1: permission.1.example
-      permission2: permission.2.example
-      permission3: permission.3.example
-      permission4: permission.4.example
+      permission1: poleis.jobperk.VoidKhaos.0
+      permission2: poleis.jobperk.VoidKhaos.0
+      permission3: poleis.jobperk.VoidKhaos.0
+      permission4: poleis.jobperk.VoidKhaos.0
     mechanisms:
       hides:
       - enchants
