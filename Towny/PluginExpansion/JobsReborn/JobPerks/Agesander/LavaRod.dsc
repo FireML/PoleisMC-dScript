@@ -1,4 +1,4 @@
-LavaRod_Item:
+Agesander_LavaRod_Item:
     type: item
     debug: false
     material: stone_shovel
@@ -22,7 +22,7 @@ LavaRod_Item:
             - glowstone|blaze_rod|glowstone
             - lava_bucket|blaze_rod|lava_bucket
 
-LavaRod_Handler:
+Agesander_LavaRod_Handler:
     type: world
     debug: false
     events:
