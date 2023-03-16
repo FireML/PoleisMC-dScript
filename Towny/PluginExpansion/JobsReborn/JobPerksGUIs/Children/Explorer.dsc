@@ -5,13 +5,14 @@ Explorer_GUI:
     gui: true
     title: <&color[#1e8005]><&l>Explorer Perks
     slots:
-    - [book] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane]
+    - [Explorer_GUI_Information] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane]
     - [blue_stained_glass_pane] [Explorer_GUI_Recipe] [blue_stained_glass_pane] [Explorer_GUI_Perk1] [blue_stained_glass_pane] [Explorer_GUI_Perk2] [blue_stained_glass_pane] [Explorer_GUI_Perk3] [blue_stained_glass_pane]
     - [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane]
     - [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [JobPerks_GUI_ExitTo] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane]
 
-my_item:
+Explorer_GUI_Information:
     type: item
+    debug: false
     material: book
     display name: Job Perk Information
     lore:
@@ -69,7 +70,7 @@ Explorer_GUI_Perk1:
     - <&b>╾⊰ a container that you are
     - <&b>╾⊰ looking at
     - <empty>
-    - <&b>╾⊰ Valid Containers:
+    - <&b>╾⊰ Valid Containers<&co>
     - <&b>╾⊰ Chest, Shulker, Barrel,
     - <&b>╾⊰ Trapped Chest, and
     - <&b>╾⊰ EnderChest
@@ -109,7 +110,7 @@ Explorer_GUI_Perk3:
     - <&b>╾⊰ Increases the speed at
     - <&b>╾⊰ which you can walk
     - <empty>
-    - <&b>╾⊰ Valid numbers:
+    - <&b>╾⊰ Valid numbers<&co>
     - <&b>╾⊰ ANY number between 0 & 2
     - <empty>
     - <&b>╾⊰ replace {number} with the
