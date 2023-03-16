@@ -3,7 +3,7 @@ Seafarer_GUI:
     debug: false
     inventory: chest
     gui: true
-    title: <&color[#0cfafa]><&l>Seafarer Perks
+    title: <&color[#0cd6fa]><&l>Seafarer Perks
     slots:
     - [Seafarer_GUI_Information] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane]
     - [blue_stained_glass_pane] [Seafarer_GUI_Recipe] [blue_stained_glass_pane] [Seafarer_GUI_Perk1] [blue_stained_glass_pane] [Seafarer_GUI_Perk2] [blue_stained_glass_pane] [Seafarer_GUI_Perk3] [blue_stained_glass_pane]
@@ -91,7 +91,7 @@ Seafarer_GUI_Perk2:
     -    <&f><&n>Level 75 Perk: Rain
     - <&b>╾⊰ Makes it rain for 1 hour
     - <&b>╾⊰ in the world the command
-    - <&b>╾⊰ is sent in
+    - <&b>╾⊰ is ran in
     - <empty>
     - <&b>╾⊰ Cooldown<&co>
     - <&b>╾⊰ The cooldown for this
