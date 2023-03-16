@@ -52,7 +52,7 @@ JobPerks_GUI_Information:
     type: item
     debug: false
     material: book
-    display name: <&color[#000fff]>Information
+    display name: <&color[#0c6bfa]>Information
     lore:
     - <empty>
     -    <&f><&n>If the job icon glows
