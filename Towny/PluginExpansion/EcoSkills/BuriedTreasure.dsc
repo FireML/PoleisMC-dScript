@@ -1,5 +1,6 @@
 Treasure_Command:
     type: command
+    debug: false
     name: treasure
     description: Gives Treasure to Linked Player
     usage: /treasure [target]
@@ -23,6 +24,7 @@ Treasure_Command:
 
 ToggleTreasure_Command:
     type: command
+    debug: false
     name: toggletreasure
     description: Toggles EcoSkills Treasure
     usage: /toggletreasure
@@ -36,6 +38,7 @@ ToggleTreasure_Command:
 
 Treasure_Handler:
     type: world
+    debug: false
     events:
         after script reload:
         - wait 1s
