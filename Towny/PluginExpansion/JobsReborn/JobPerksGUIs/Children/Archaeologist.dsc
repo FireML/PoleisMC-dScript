@@ -47,18 +47,18 @@ Archaeologist_GUI_Recipe:
     display name: <&color[#b56e28]>Archaeologist Level 25
     lore:
     -    <&f><&n>Level 25 Recipe: {name}
-    - <&b>╾⊰ Dumps your inventory into
-    - <&b>╾⊰ a container that you are
-    - <&b>╾⊰ looking at
+    - <&b>╾⊰ description
+    - <&b>╾⊰ of perk
+    - <&b>╾⊰ for player
     - <empty>
-    - <&b>╾⊰ Valid Items<&co>
-    - <&b>╾⊰ any items that can
-    - <&b>╾⊰ be smelted into glass
-    - <&b>╾⊰ when smelting it
+    - <&b>╾⊰ Valid<&co>
+    - <&b>╾⊰ things that
+    - <&b>╾⊰ are valid
+    - <&b>╾⊰ for perk
     - <empty>
-    - <&b>╾⊰ with valid items in your
-    - <&b>╾⊰ inventory
-    - <&b>╾⊰ Use with: /glass
+    - <&b>╾⊰ how to use
+    - <&b>╾⊰ the command
+    - <&b>╾⊰ Use with: /
     - <empty>
     flags:
       permission: poleis.jobperk.Archaeologist.0
