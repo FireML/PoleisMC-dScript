@@ -72,13 +72,13 @@ Archaeologist_GUI_Perk1:
     - <&b>╾⊰ Add item
     - <&b>╾⊰ Use with: /inventoryfilter add {item}
     - <empty>
-      - <&b>╾⊰ Add item
+    - <&b>╾⊰ Add item
     - <&b>╾⊰ Use with: /inventoryfilter add {item}
     - <empty>
-      - <&b>╾⊰ Remove item
+    - <&b>╾⊰ Remove item
     - <&b>╾⊰ Use with: /inventoryfilter remove {item}
     - <empty>
-      - <&b>╾⊰ Toggle feature
+    - <&b>╾⊰ Toggle feature
     - <&b>╾⊰ Use with: /inventoryfilter toggle
     - <empty>
     flags:
