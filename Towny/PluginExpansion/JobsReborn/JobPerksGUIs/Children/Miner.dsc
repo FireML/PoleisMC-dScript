@@ -5,10 +5,27 @@ Miner_GUI:
     gui: true
     title: <&color[#858177]><&l>Miner Perks
     slots:
-    - [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane]
+    - [Miner_GUI_Information] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane]
     - [blue_stained_glass_pane] [Miner_GUI_Recipe] [blue_stained_glass_pane] [Miner_GUI_Perk1] [blue_stained_glass_pane] [Miner_GUI_Perk2] [blue_stained_glass_pane] [Miner_GUI_Perk3] [blue_stained_glass_pane]
     - [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane]
     - [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [JobPerks_GUI_ExitTo] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane]
+
+Miner_GUI_Information:
+    type: item
+    debug: false
+    material: book
+    display name: <&color[#1e8005]>Job Perk Information
+    lore:
+    -    <&f><&n>Level ## Detail
+    - <&b>╾⊰ Description of what
+    - <&b>╾⊰ the perk does
+    - <empty>
+    - <&b>╾⊰ Any restrictions if
+    - <&b>╾⊰ applicable
+    - <empty>
+    - <&b>╾⊰ How to use the perk
+    - <&b>╾⊰ if applicable
+    - <empty>
 
 Miner_GUI_Handler:
     type: world
@@ -29,11 +46,15 @@ Miner_GUI_Recipe:
     material: lectern
     display name: <&color[#858177]>Miner Level 25
     lore:
-    - <&b>╾⊰ Level 25 Recipe: {name}
-    -     <&f><&n>Use in Crafting Table
+    -    <&f><&n>Level 25 Recipe: Budding Amethyst
+    - <&b>╾⊰ Craft your own blocks
+    - <&b>╾⊰ for a custom farm!
+    - <empty>
+    - <&b>╾⊰ Use a Crafting Table to craft
+    - <&b>╾⊰ /recipe buddingamethyst
     - <empty>
     flags:
-      permission: example.permission
+      permission: poleis.jobperk.miner.0
     mechanisms:
       hides:
       - enchants
@@ -44,11 +65,22 @@ Miner_GUI_Perk1:
     material: map
     display name: <&color[#858177]>Miner Level 50
     lore:
-    - <&b>╾⊰ Level 50 Perk: {name}
-    -     <&f><&n>Use with: {command}
+    -    <&f><&n>Level 50 Perk: Polish & Unpolish
+    - <&b>╾⊰ Turns blocks into their
+    - <&b>╾⊰ polished version, and reverts
+    - <&b>╾⊰ polished blocks
+    - <empty>
+    - <&b>╾⊰ Valid Blocks<&co>
+    - <&b>╾⊰ Any blocks that can
+    - <&b>╾⊰ be polished
+    - <empty>
+    - <&b>╾⊰ To polish
+    - <&b>╾⊰ Use with<&co> /polish
+    - <&b>╾⊰ To unpolish
+    - <&b>╾⊰ Use with<&co> /unpolish
     - <empty>
     flags:
-      permission: example.permission
+      permission: poleis.jobperk.miner.1
     mechanisms:
       hides:
       - enchants
@@ -59,11 +91,17 @@ Miner_GUI_Perk2:
     material: book
     display name: <&color[#858177]>Miner Level 75
     lore:
-    - <&b>╾⊰ Level 75 Perk: {name}
-    -     <&f><&n>Use with: {command}
+    -    <&f><&n>Level 75 Recipe: Reinforced Deepslate
+    - <&b>╾⊰ Craft your own reinforced
+    - <&b>╾⊰ deepslate
+    - <&b>╾⊰ But beware as you don't get
+    - <&b>╾⊰ the block when you mine it!
+    - <empty>
+    - <&b>╾⊰ Use a Crafting Table to craft
+    - <&b>╾⊰ /recipe reinforceddeepslate
     - <empty>
     flags:
-      permission: example.permission
+      permission: poleis.jobperk.miner.2
     mechanisms:
       hides:
       - enchants
@@ -74,11 +112,18 @@ Miner_GUI_Perk3:
     material: writable_book
     display name: <&color[#858177]>Miner Level 100
     lore:
-    - <&b>╾⊰ Level 100 Perk: {name}
-    -     <&f><&n>Use with: {command}
+    -    <&f><&n>Level 100 Perk: {name}
+    - <&b>╾⊰ describe the perk
+    - <&b>╾⊰ for the player
+    - <empty>
+    - <&b>╾⊰ Valid<&co>
+    - <&b>╾⊰ things that are valid
+    - <empty>
+    - <&b>╾⊰ how to use the command
+    - <&b>╾⊰ Use with<&co>
     - <empty>
     flags:
-      permission: example.permission
+      permission: poleis.jobperk.miner.3
     mechanisms:
       hides:
       - enchants
