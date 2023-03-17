@@ -5,10 +5,27 @@ Agesander_GUI:
     gui: true
     title: <&color[#f0551a]><&l>Agesander Perks
     slots:
-    - [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane]
+    - [Agesander_GUI_Information] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane]
     - [blue_stained_glass_pane] [Agesander_GUI_Recipe] [blue_stained_glass_pane] [Agesander_GUI_Perk1] [blue_stained_glass_pane] [Agesander_GUI_Perk2] [blue_stained_glass_pane] [Agesander_GUI_Perk3] [blue_stained_glass_pane]
     - [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane]
     - [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [JobPerks_GUI_ExitTo] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane]
+
+Agesander_GUI_Information:
+    type: item
+    debug: false
+    material: book
+    display name: <&color[#1e8005]>Job Perk Information
+    lore:
+    -    <&f><&n>Level ## Detail
+    - <&b>╾⊰ Description of what
+    - <&b>╾⊰ the perk does
+    - <empty>
+    - <&b>╾⊰ Any restrictions if
+    - <&b>╾⊰ applicable
+    - <empty>
+    - <&b>╾⊰ How to use the perk
+    - <&b>╾⊰ if applicable
+    - <empty>
 
 Agesander_GUI_Handler:
     type: world
@@ -33,7 +50,7 @@ Agesander_GUI_Recipe:
     -     <&f><&n>Use in Crafting Table
     - <empty>
     flags:
-      permission: example.permission
+      permission: poleis.jobperk.Agesander.0
     mechanisms:
       hides:
       - enchants
@@ -44,11 +61,21 @@ Agesander_GUI_Perk1:
     material: map
     display name: <&color[#f0551a]>Agesander Level 50
     lore:
-    - <&b>╾⊰ Level 50 Perk: {name}
-    -     <&f><&n>Use with: {command}
+    -    <&f><&n>Level 50 Perk: {name}
+    - <&b>╾⊰ description of
+    - <&b>╾⊰ what the perk does
+    - <&b>╾⊰ for the player
+    - <empty>
+    - <&b>╾⊰ Valid<&co>
+    - <&b>╾⊰ things that are
+    - <&b>╾⊰ valid for this
+    - <&b>╾⊰ perk
+    - <empty>
+    - <&b>╾⊰ how to use command
+    - <&b>╾⊰ Use with:
     - <empty>
     flags:
-      permission: example.permission
+      permission: poleis.jobperk.Agesander.1
     mechanisms:
       hides:
       - enchants
@@ -59,11 +86,15 @@ Agesander_GUI_Perk2:
     material: book
     display name: <&color[#f0551a]>Agesander Level 75
     lore:
-    - <&b>╾⊰ Level 75 Perk: {name}
-    -     <&f><&n>Use with: {command}
+    -    <&f><&n>Level 75 Perk: Iron Skin
+    - <&b>╾⊰ Ignores damage from
+    - <&b>╾⊰ fire
+    - <empty>
+    - <&b>╾⊰ This is toggleable
+    - <&b>╾⊰ Use with: /ironskin
     - <empty>
     flags:
-      permission: example.permission
+      permission: poleis.jobperk.Agesander.2
     mechanisms:
       hides:
       - enchants
@@ -74,11 +105,21 @@ Agesander_GUI_Perk3:
     material: writable_book
     display name: <&color[#f0551a]>Agesander Level 100
     lore:
-    - <&b>╾⊰ Level 100 Perk: {name}
-    -     <&f><&n>Use with: {command}
+    -    <&f><&n>Level 100 Perk: {name}
+    - <&b>╾⊰ description of
+    - <&b>╾⊰ what the perk does
+    - <&b>╾⊰ for the player
+    - <empty>
+    - <&b>╾⊰ Valid<&co>
+    - <&b>╾⊰ things that are
+    - <&b>╾⊰ valid for this
+    - <&b>╾⊰ perk
+    - <empty>
+    - <&b>╾⊰ how to use command
+    - <&b>╾⊰ Use with:
     - <empty>
     flags:
-      permission: example.permission
+      permission: poleis.jobperk.Agesander.3
     mechanisms:
       hides:
       - enchants
