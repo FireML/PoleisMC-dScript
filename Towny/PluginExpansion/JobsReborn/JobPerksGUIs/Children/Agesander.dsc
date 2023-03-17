@@ -88,7 +88,8 @@ Agesander_GUI_Perk2:
     lore:
     -    <&f><&n>Level 75 Perk: Iron Skin
     - <&b>╾⊰ Ignores damage from
-    - <&b>╾⊰ fire
+    - <&b>╾⊰ magma blocks, standing
+    - <&b>╾⊰ in fire, and fire ticks
     - <empty>
     - <&b>╾⊰ This is toggleable
     - <&b>╾⊰ Use with: /ironskin
