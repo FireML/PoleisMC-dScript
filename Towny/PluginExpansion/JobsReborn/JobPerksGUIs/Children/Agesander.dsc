@@ -46,8 +46,13 @@ Agesander_GUI_Recipe:
     material: lectern
     display name: <&color[#f0551a]>Agesander Level 25
     lore:
-    - <&b>╾⊰ Level 25 Recipe: {name}
-    -     <&f><&n>Use in Crafting Table
+    -    <&f><&n>Level 25 Recipe: Lava Rod
+    - <&b>╾⊰ An item that will place
+    - <&b>╾⊰ lava when you break
+    - <&b>╾⊰ a block. Has 20 uses
+    - <empty>
+    - <&b>╾⊰ Use a Crafting Table to craft
+    - <&b>╾⊰ /recipe stoneshovel
     - <empty>
     flags:
       permission: poleis.jobperk.Agesander.0
@@ -117,7 +122,7 @@ Agesander_GUI_Perk3:
     - <&b>╾⊰ perk
     - <empty>
     - <&b>╾⊰ how to use command
-    - <&b>╾⊰ Use with:
+    - <&b>╾⊰ Use with<&co>
     - <empty>
     flags:
       permission: poleis.jobperk.Agesander.3
