@@ -99,7 +99,7 @@ Farmer_GUI_Perk2:
     - <&b>╾⊰ <&l>OR
     - <&b>╾⊰ 4 stacks of Beetroot Seeds
     - <empty>
-    - <&b>╾⊰ To use<&co> /seedcompressor {seed type}
+    - <&b>╾⊰ To use<&co> /compress {seed type}
     - <empty>
     flags:
       permission: poleis.jobperk.farmer.2
