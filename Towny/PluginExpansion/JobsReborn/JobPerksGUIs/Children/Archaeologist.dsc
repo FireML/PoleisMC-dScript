@@ -69,9 +69,7 @@ Archaeologist_GUI_Perk1:
     - <&b>╾⊰ that are allowed to go
     - <&b>╾⊰ into your inventory
     - <empty>
-    - <&b>╾⊰ Add item
-    - <&b>╾⊰ Use with: /inventoryfilter add {item}
-    - <empty>
+    -    <&f><&n>Using the filter
     - <&b>╾⊰ Add item
     - <&b>╾⊰ Use with: /inventoryfilter add {item}
     - <empty>
