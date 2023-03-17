@@ -46,11 +46,19 @@ Archaeologist_GUI_Recipe:
     material: lectern
     display name: <&color[#b56e28]>Archaeologist Level 25
     lore:
-    -    <&f><&n>Level 25 Enchant: Efficiency 6
-    - <&b>╾⊰ An enchant that will give
-    - <&b>╾⊰ you dig speed 3
+    -    <&f><&n>Level 25 Recipe: {name}
+    - <&b>╾⊰ Dumps your inventory into
+    - <&b>╾⊰ a container that you are
+    - <&b>╾⊰ looking at
     - <empty>
-    - <&b>╾⊰ Get & use like other enchants
+    - <&b>╾⊰ Valid Items<&co>
+    - <&b>╾⊰ any items that can
+    - <&b>╾⊰ be smelted into glass
+    - <&b>╾⊰ when smelting it
+    - <empty>
+    - <&b>╾⊰ with valid items in your
+    - <&b>╾⊰ inventory
+    - <&b>╾⊰ Use with: /glass
     - <empty>
     flags:
       permission: poleis.jobperk.Archaeologist.0
