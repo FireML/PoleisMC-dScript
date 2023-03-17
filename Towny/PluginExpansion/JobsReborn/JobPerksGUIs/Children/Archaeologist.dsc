@@ -69,9 +69,17 @@ Archaeologist_GUI_Perk1:
     - <&b>╾⊰ that are allowed to go
     - <&b>╾⊰ into your inventory
     - <empty>
-    - <&b>╾⊰ Without the item added
-    - <&b>╾⊰ it's a toggle
-    - <&b>╾⊰ Use with: /inventoryfilter {item}
+    - <&b>╾⊰ Add item
+    - <&b>╾⊰ Use with: /inventoryfilter add {item}
+    - <empty>
+      - <&b>╾⊰ Add item
+    - <&b>╾⊰ Use with: /inventoryfilter add {item}
+    - <empty>
+      - <&b>╾⊰ Remove item
+    - <&b>╾⊰ Use with: /inventoryfilter remove {item}
+    - <empty>
+      - <&b>╾⊰ Toggle feature
+    - <&b>╾⊰ Use with: /inventoryfilter toggle
     - <empty>
     flags:
       permission: poleis.jobperk.Archaeologist.1
