@@ -5,20 +5,22 @@ XPBottle_Command:
     description: Does something
     usage: /xpbottle
     aliases:
+    - expbottle
     - bottle
     - xpb
+    - expb
     permission: poleis.user.xpbottle
     script:
     - define arg <context.args.get[1].if_null[null]>
     - if <[arg]> == null:
-        - narrate "<server.flag[ServerName]> <&7>» <&2>You have <player.calculate_xp.round_down> XP <&e>(Use /xpbottle <&lt>amount<&gt>)"
+        - narrate "<server.flag[ServerName]> <&7>» <&2>You have <player.calculate_xp.round_down> EXP <&e>(Use /<context.alias> <&lt>amount<&gt>)"
         - stop
     - if <[arg].is_integer.not>:
         - narrate "<server.flag[ServerName]> <&7>» <&c><[arg]> is not a number!"
         - stop
     - if <[arg].is_integer>:
         - if <[arg]> > 20000:
-            - narrate "<server.flag[ServerName]> <&7>» <&c>You can't bottle this much XP! <&e>(Max: 20000)"
+            - narrate "<server.flag[ServerName]> <&7>» <&c>You can't bottle this much EXP! <&e>(Max: 20000)"
             - stop
         - if <[arg]> <= 0:
             - narrate "<server.flag[ServerName]> <&7>» <&c>Value must be over 0"
@@ -29,8 +31,14 @@ XPBottle_Command:
             - give XPBottle_Item
             - flag <player> XPBottle:!
             - narrate "<&c>- <[arg]> XP"
+        - else if <player.flag[bankexp.total].if_null[0]> >= <[arg]>:
+            - flag <player> bankexp.total:-:<[arg]>
+            - flag <player> XPBottle:<[arg]>
+            - give XPBottle_Item
+            - flag <player> XPBottle:!
+            - narrate "<&c>- <[arg]> XP"
         - else:
-            - narrate "<server.flag[ServerName]> <&7>» <&c>You don't have enough XP!"
+            - narrate "<server.flag[ServerName]> <&7>» <&c>You don't have enough EXP!"
 
 XPBottle_Item:
     type: item
