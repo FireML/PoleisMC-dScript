@@ -7,7 +7,7 @@ Archaeologist_Glass_Command:
     name: glass
     description: Turns all sand in your inventory into glass
     usage: /glass
-    permission: poleis.jobperk.archaeologist.glass
+    permission: poleis.jobperk.archaeologist.2
     permission message: <&c>Sorry, you can't use this command until you are <&e>Archaeologist Level x.
     script:
     # Add a ratelimit to prevent spam

@@ -10,7 +10,7 @@ Chemist_Sleep_Command:
     aliases: asleep
     tab completions:
       1: auto
-    permission: poleis.jobperk.chemist.sleep
+    permission: poleis.jobperk.chemist.2
     permission message: <&c>Sorry, you can't use this command until you are <&e>Chemist Level 75.
     script:
     - if <context.args.is_empty> || <context.args.get[1]> != auto:
@@ -39,7 +39,7 @@ Chemist_Wake_Command:
     usage: /wake
     aliases:
     - awake
-    permission: poleis.jobperk.chemist.wake
+    permission: poleis.jobperk.chemist.2
     permission message: <&c>Sorry, you can't use this command until you are <&e>Chemist Level 75.
     script:
     # Check if the player has phantoms spawning

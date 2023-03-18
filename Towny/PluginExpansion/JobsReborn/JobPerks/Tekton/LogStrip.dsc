@@ -6,7 +6,7 @@ Tekton_LogStrip_Command:
     name: logstrip
     description: Strips all logs inside your inventory
     usage: /logstrip
-    permission: poleis.jobperk.tekton.logstrip
+    permission: poleis.jobperk.tekton.1
     permission message: <&c>Sorry, you can't use this command until you are <&e>Tekton Level x.
     script:
     # Add a ratelimit to prevent spam
