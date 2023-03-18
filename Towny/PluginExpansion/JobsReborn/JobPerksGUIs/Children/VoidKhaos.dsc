@@ -87,7 +87,7 @@ VoidKhaos_GUI_Perk2:
     display name: <&color[#72017a]>VoidKhaos Level 75
     lore:
     -    <&f><&n>Level 75 Perk: Shulker Defense
-    - <&b>╾⊰ You are now immune to the
+    - <&b>╾⊰ A 50% chance to ignore
     - <&b>╾⊰ levitation effect from
     - <&b>╾⊰ shulkers
     - <empty>
