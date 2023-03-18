@@ -96,8 +96,8 @@ Archaeologist_GUI_Perk2:
     material: book
     display name: <&color[#b56e28]>Archaeologist Level 75
     lore:
-        -    <&f><&n>Level 75 Perk: More Mending
-    - <&b>╾⊰ Shovels will mend at a
+    -    <&f><&n>Level 75 Perk: More Mending
+    - <&b>╾⊰ Shovels will mend at
     - <&b>╾⊰ double the amount rate
     - <empty>
     - <&b>╾⊰ This is a passive perk
