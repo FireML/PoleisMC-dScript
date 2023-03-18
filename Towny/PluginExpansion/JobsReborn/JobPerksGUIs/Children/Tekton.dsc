@@ -5,10 +5,27 @@ Tekton_GUI:
     gui: true
     title: <&color[#69522c]><&l>Tekton Perks
     slots:
-    - [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane]
+    - [Tekton_GUI_Information] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane]
     - [blue_stained_glass_pane] [Tekton_GUI_Recipe] [blue_stained_glass_pane] [Tekton_GUI_Perk1] [blue_stained_glass_pane] [Tekton_GUI_Perk2] [blue_stained_glass_pane] [Tekton_GUI_Perk3] [blue_stained_glass_pane]
     - [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane]
     - [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [JobPerks_GUI_ExitTo] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane]
+
+Tekton_GUI_Information:
+    type: item
+    debug: false
+    material: book
+    display name: <&color[#69522c]>Job Perk Information
+    lore:
+    -    <&f><&n>Level ## Detail
+    - <&b>╾⊰ Description of what
+    - <&b>╾⊰ the perk does
+    - <empty>
+    - <&b>╾⊰ Any restrictions if
+    - <&b>╾⊰ applicable
+    - <empty>
+    - <&b>╾⊰ How to use the perk
+    - <&b>╾⊰ if applicable
+    - <empty>
 
 Tekton_GUI_Handler:
     type: world
@@ -29,11 +46,15 @@ Tekton_GUI_Recipe:
     material: lectern
     display name: <&color[#69522c]>Tekton Level 25
     lore:
-    - <&b>╾⊰ Level 25 Recipe: {name}
-    -     <&f><&n>Use in Crafting Table
+    -    <&f><&n>Level 25 Recipe: God Apple
+    - <&b>╾⊰ Be able to craft the famous
+    - <&b>╾⊰ enchanted apple in minecraft
+    - <empty>
+    - <&b>╾⊰ Use a Crafting Table to craft
+    - <&b>╾⊰ /recipe goldenapple
     - <empty>
     flags:
-      permission: example.permission
+      permission: poleis.jobperk.Tekton.0
     mechanisms:
       hides:
       - enchants
@@ -44,11 +65,20 @@ Tekton_GUI_Perk1:
     material: map
     display name: <&color[#69522c]>Tekton Level 50
     lore:
-    - <&b>╾⊰ Level 50 Perk: {name}
-    -     <&f><&n>Use with: {command}
+    -    <&f><&n>Level 50 Perk: Dump
+    - <&b>╾⊰ Turns all logs in your
+    - <&b>╾⊰ inventory to their
+    - <&b>╾⊰ stripped versions
+    - <empty>
+    - <&b>╾⊰ Valid Blocks<&co>
+    - <&b>╾⊰ All the wood types
+    - <empty>
+    - <&b>╾⊰ With the wood you want
+    - <&b>╾⊰ stripped in your inv
+    - <&b>╾⊰ Use with: /logstrip
     - <empty>
     flags:
-      permission: example.permission
+      permission: poleis.jobperk.Tekton.1
     mechanisms:
       hides:
       - enchants
@@ -59,11 +89,17 @@ Tekton_GUI_Perk2:
     material: book
     display name: <&color[#69522c]>Tekton Level 75
     lore:
-    - <&b>╾⊰ Level 75 Perk: {name}
-    -     <&f><&n>Use with: {command}
+    -    <&f><&n>Level 75 Perk: Jump
+    - <&b>╾⊰ Using this allows you to
+    - <&b>╾⊰ move your Y axis to the next
+    - <&b>╾⊰ spawnable block in the
+    - <&b>╾⊰ direction you are looking
+    - <empty>
+    - <&b>╾⊰ While looking somewhere
+    - <&b>╾⊰ Use with: /jump
     - <empty>
     flags:
-      permission: example.permission
+      permission: cmi.command.jump
     mechanisms:
       hides:
       - enchants
@@ -74,11 +110,17 @@ Tekton_GUI_Perk3:
     material: writable_book
     display name: <&color[#69522c]>Tekton Level 100
     lore:
-    - <&b>╾⊰ Level 100 Perk: {name}
-    -     <&f><&n>Use with: {command}
+    -    <&f><&n>Level 100 Perk: Top
+    - <&b>╾⊰ Using this allows you to
+    - <&b>╾⊰ move your Y axis to the
+    - <&b>╾⊰ highest spawnable block
+    - <empty>
+    - <&b>╾⊰ When you want to go all
+    - <&b>╾⊰ the way up!
+    - <&b>╾⊰ Use with: /top
     - <empty>
     flags:
-      permission: example.permission
+      permission: cmi.command.top
     mechanisms:
       hides:
       - enchants
