@@ -87,14 +87,10 @@ Aristos_GUI_Perk2:
     material: book
     display name: <&color[#eba937]>Aristos Level 75
     lore:
-    -    <&f><&n>Level 75 Perk: {name}
-    - <&b>╾⊰ Increase drops from
-    - <&b>╾⊰ bee nests and hives
-    - <empty>
-    - <&b>╾⊰ Valid blocks<&co>
-    - <&b>╾⊰ Beehive & Bee Nests
-    - <&b>╾⊰ for both honeycomb
-    - <&b>╾⊰ & honey bottles
+    -    <&f><&n>Level 75 Perk: Beesplosion
+    - <&b>╾⊰ Bee hives and nests
+    - <&b>╾⊰ that you place will
+    - <&b>╾⊰ now hold 10 bees each
     - <empty>
     - <&b>╾⊰ This is a passive perk
     - <empty>
