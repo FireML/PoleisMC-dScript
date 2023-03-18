@@ -7,8 +7,8 @@ Chef_Cook_Command:
     name: cook
     description: Cooks all food in your inventory
     usage: /cook
-    permission: poleis.jobperk.chef.cook
-    permission message: <&c>Sorry, you can't use this command until you are <&e>Chef Level x.
+    permission: poleis.jobperk.chef.3
+    permission message: <&c>Sorry, you can't use this command until you are <&e>Chef Level 100.
     script:
     # Add a ratelimit to prevent spam
     - ratelimit <player> 10s

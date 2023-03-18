@@ -7,8 +7,8 @@ Carpenter_Refill_Command:
     name: refill
     description: Replenishes the blocks in your hand if you run out
     usage: /refill
-    permission: poleis.jobperk.carpenter.refill
-    permission message: <&c>Sorry, you can't use this command until you are <&e>Carpenter Level x.
+    permission: poleis.jobperk.carpenter.3
+    permission message: <&c>Sorry, you can't use this command until you are <&e>Carpenter Level 100.
     script:
     - if <player.has_flag[refill]>:
         - flag <player> refill:!

@@ -7,8 +7,8 @@ Carpenter_Concrete_Command:
     name: concrete
     description: Turns all Concrete Powder in your inventory into Concrete
     usage: /concrete
-    permission: poleis.jobperk.carpenter.concrete
-    permission message: <&c>Sorry, you can't use this command until you are <&e>Carpenter Level x.
+    permission: poleis.jobperk.carpenter.2
+    permission message: <&c>Sorry, you can't use this command until you are <&e>Carpenter Level 75.
     script:
     # Add a ratelimit to prevent spam
     - ratelimit <player> 10s
@@ -34,8 +34,8 @@ Carpenter_Unconcrete_Command:
     name: unconcrete
     description: Turns all Concrete in your inventory into Concrete Powder
     usage: /unconcrete
-    permission: poleis.jobperk.carpenter.concrete
-    permission message: <&c>Sorry, you can't use this command until you are <&e>Carpenter Level x.
+    permission: poleis.jobperk.carpenter.2
+    permission message: <&c>Sorry, you can't use this command until you are <&e>Carpenter Level 75.
     script:
     # Add a ratelimit to prevent spam
     - ratelimit <player> 10s

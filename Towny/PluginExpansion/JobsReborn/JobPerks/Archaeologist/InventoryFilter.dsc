@@ -11,7 +11,7 @@ Archaeologist_InventoryFilter_Command:
       1: add|remove|toggle
       2: <context.args.get[1].equals[add].if_true[<server.material_types.parse[name]>].if_false[<context.args.get[1].equals[remove].if_true[<player.flag[InventoryFilter].if_null[<empty>]>].if_false[<empty>]>]>
     permission: poleis.jobperk.archaeologist.1
-    permission message: <&c>Sorry, you can't use this command until you are <&e>Archaeologist Level x.
+    permission message: <&c>Sorry, you can't use this command until you are <&e>Archaeologist Level 50.
     script:
     - if <context.args.size> == 0:
         - if <player.has_flag[InventoryFilterEnabled]>:

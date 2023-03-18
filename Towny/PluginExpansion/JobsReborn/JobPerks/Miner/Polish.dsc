@@ -8,7 +8,7 @@ Miner_Polish_Command:
     description: Turns all Andesite/Granite/Diorite Items into their polished versions
     usage: /polish
     permission: poleis.jobperk.miner.1
-    permission message: <&c>Sorry, you can't use this command until you are <&e>Miner Level x.
+    permission message: <&c>Sorry, you can't use this command until you are <&e>Miner Level 50.
     script:
     # Add a ratelimit to prevent spam
     - ratelimit <player> 10s
@@ -46,7 +46,7 @@ Miner_UnpolishCommand:
     description: Turns all Polished Andesite/Granite/Diorite Items into their unpolished versions
     usage: /unpolish
     permission: poleis.jobperk.miner.1
-    permission message: <&c>Sorry, you can't use this command until you are <&e>Miner Level x.
+    permission message: <&c>Sorry, you can't use this command until you are <&e>Miner Level 50.
     script:
     # Add a ratelimit to prevent spam
     - ratelimit <player> 10s

@@ -4,8 +4,8 @@ Blacksmith_Sturdy_Command:
     name: sturdy
     description: Reduces durability damage
     usage: /sturdy
-    permission: poleis.jobperk.blacksmith.sturdy
-    permission message: <&c>Sorry, you can't use this command until you are <&e>Blacksmith Level x.
+    permission: poleis.jobperk.blacksmith.3
+    permission message: <&c>Sorry, you can't use this command until you are <&e>Blacksmith Level 100.
     script:
     - if <player.has_flag[sturdy].not>:
         - flag player sturdy

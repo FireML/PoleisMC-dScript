@@ -4,8 +4,8 @@ Seafarer_Breathe_Command:
     name: breathe
     description: Grants Permanent Water Breathing
     usage: /breathe
-    permission: poleis.jobperk.seafarer.breathe
-    permission message: <&c>Sorry, you can't use this command until you are <&e>Seafarer Level x.
+    permission: poleis.jobperk.seafarer.3
+    permission message: <&c>Sorry, you can't use this command until you are <&e>Seafarer Level 100.
     script:
     - if <player.has_flag[breathe]>:
         - flag <player> breathe:!

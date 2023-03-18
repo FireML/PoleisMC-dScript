@@ -1,10 +1,11 @@
 Farmer_GreenThumb_Command:
     type: command
+    debug: false
     name: greenthumb
     description: Allows conversion of dirt on shift + right click
     usage: /greenthumb
     permission: poleis.jobperk.farmer.1
-    permission message: <&c>Sorry, you can't use this command until you are <&e>Farmer Level x.
+    permission message: <&c>Sorry, you can't use this command until you are <&e>Farmer Level 50.
     script:
     - if <player.has_flag[greenthumb].not>:
         - flag <player> greenthumb
@@ -15,6 +16,7 @@ Farmer_GreenThumb_Command:
 
 Farmer_GreenThumb_Handler:
     type: world
+    debug: false
     events:
         on player right clicks dirt flagged:greenthumb:
         - stop if:<player.is_sneaking.not>

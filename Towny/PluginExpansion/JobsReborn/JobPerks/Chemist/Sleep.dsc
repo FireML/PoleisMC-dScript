@@ -39,8 +39,8 @@ Chemist_Wake_Command:
     usage: /wake
     aliases:
     - awake
-    permission: poleis.jobperk.chemist.2
-    permission message: <&c>Sorry, you can't use this command until you are <&e>Chemist Level 75.
+    permission: poleis.jobperk.chemist.3
+    permission message: <&c>Sorry, you can't use this command until you are <&e>Chemist Level 100.
     script:
     # Check if the player has phantoms spawning
     - if <player.statistic[time_since_rest]> > 72000:

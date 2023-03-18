@@ -1,5 +1,5 @@
 ## Bee Command
-## Written by FireML (03/02/2023) <- dd/mm/yyyy
+## Written by FireML (03/02/2023)
 
 Aristos_Bee_Command:
     type: command
@@ -8,7 +8,7 @@ Aristos_Bee_Command:
     description: Summons a bee
     usage: /bee
     permission: poleis.jobperk.aristos.1
-    permission message: <&c>Sorry, you can't use this command until you are <&e>Aristos Level x.
+    permission message: <&c>Sorry, you can't use this command until you are <&e>Aristos Level 25.
     script:
     - if <context.source_type> == server:
         - ratelimit <script> 5t

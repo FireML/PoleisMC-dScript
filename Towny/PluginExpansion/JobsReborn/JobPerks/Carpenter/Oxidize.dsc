@@ -7,8 +7,8 @@ Carpenter_Oxidize_Command:
     name: oxidize
     description: Makes all copper inside your inventory oxidize one level
     usage: /oxidize
-    permission: poleis.jobperk.carpenter.oxidize
-    permission message: <&c>Sorry, you can't use this command until you are <&e>Carpenter Level x.
+    permission: poleis.jobperk.carpenter.2
+    permission message: <&c>Sorry, you can't use this command until you are <&e>Carpenter Level 50.
     script:
     # Add a ratelimit to prevent spam
     - ratelimit <player> 10s
@@ -59,8 +59,8 @@ Carpenter_Unoxidize_Command:
     name: unoxidize
     description: Makes all copper inside your inventory unoxidize one level
     usage: /unoxidize
-    permission: poleis.jobperk.carpenter.oxidize
-    permission message: <&c>Sorry, you can't use this command until you are <&e>Carpenter Level x.
+    permission: poleis.jobperk.carpenter.2
+    permission message: <&c>Sorry, you can't use this command until you are <&e>Carpenter Level 50.
     script:
     # Add a ratelimit to prevent spam
     - ratelimit <player> 10s

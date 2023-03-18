@@ -7,8 +7,8 @@ Seafarer_Dry_Command:
     name: dry
     description: Dries all sponge in your inventory
     usage: /dry
-    permission: poleis.jobperk.seafarer.dry
-    permission message: <&c>Sorry, you can't use this command until you are <&e>Seafarer Level x.
+    permission: poleis.jobperk.seafarer.1
+    permission message: <&c>Sorry, you can't use this command until you are <&e>Seafarer Level 50.
     script:
     # Add a ratelimit to prevent spam
     - ratelimit <player> 10s
@@ -34,8 +34,8 @@ Builder_Undry_Command:
     name: undry
     description: Wets all sponge in your inventory
     usage: /undry
-    permission: poleis.jobperk.seafarer.dry
-    permission message: <&c>Sorry, you can't use this command until you are <&e>Seafarer Level x.
+    permission: poleis.jobperk.seafarer.1
+    permission message: <&c>Sorry, you can't use this command until you are <&e>Seafarer Level 50.
     script:
     # Add a ratelimit to prevent spam
     - ratelimit <player> 10s

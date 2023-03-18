@@ -1,9 +1,11 @@
 Explorer_Dump_Command:
     type: command
+    debug: false
     name: dump
     description: Dumps your inventory into a container
     usage: /dump
-    permission: poleis.jobperk.explorer.dump
+    permission: poleis.jobperk.explorer.1
+    permission message: <&c>Sorry, you can't use this command until you are <&e>Explorer Level 50.
     script:
     - define block <player.cursor_on.material.name>
     - if <[block]> matches chest|*shulker_box|barrel|trapped_chest|ender_chest:

@@ -1,12 +1,13 @@
 Chemist_EXPBank_Command:
     type: command
+    debug: false
     name: expbank
     description: Does something
     usage: /expbank
     aliases:
     - xpbank
     tab completions:
-      1: check|withdraw
+      1: check|withdraw|deposit
       2: <context.args.first.if_null[null].equals[withdraw].if_true[<&lb>amount<&rb>].if_false[<empty>]>
     permission: poleis.jobperk.chemist.0
     script:
@@ -47,6 +48,7 @@ Chemist_EXPBank_Command:
 
 Chemist_EXPBank_Handler:
     type: world
+    debug: false
     events:
         on player changes xp flagged:bankexp.enabled:
         - flag <player> bankexp.total:+:<context.amount.round_down>
