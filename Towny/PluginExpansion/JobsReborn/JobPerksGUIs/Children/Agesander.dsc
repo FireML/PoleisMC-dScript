@@ -14,7 +14,7 @@ Agesander_GUI_Information:
     type: item
     debug: false
     material: book
-    display name: <&color[#1e8005]>Job Perk Information
+    display name: <&color[#f0551a]>Job Perk Information
     lore:
     -    <&f><&n>Level ## Detail
     - <&b>╾⊰ Description of what
@@ -66,21 +66,16 @@ Agesander_GUI_Perk1:
     material: map
     display name: <&color[#f0551a]>Agesander Level 50
     lore:
-    -    <&f><&n>Level 50 Perk: {name}
-    - <&b>╾⊰ description of
-    - <&b>╾⊰ what the perk does
-    - <&b>╾⊰ for the player
+    -    <&f><&n>Level 50 Perk: Extinguish
+    - <&b>╾⊰ When you are on fire and
+    - <&b>╾⊰ do not want to be, you can
+    - <&b>╾⊰ extinguish yourself
     - <empty>
-    - <&b>╾⊰ Valid<&co>
-    - <&b>╾⊰ things that are
-    - <&b>╾⊰ valid for this
-    - <&b>╾⊰ perk
-    - <empty>
-    - <&b>╾⊰ how to use command
-    - <&b>╾⊰ Use with:
+    - <&b>╾⊰ When on fire
+    - <&b>╾⊰ Use with<&co> /ext
     - <empty>
     flags:
-      permission: poleis.jobperk.Agesander.1
+      permission: cmi.command.ext
     mechanisms:
       hides:
       - enchants
@@ -91,13 +86,9 @@ Agesander_GUI_Perk2:
     material: book
     display name: <&color[#f0551a]>Agesander Level 75
     lore:
-    -    <&f><&n>Level 75 Perk: Iron Skin
-    - <&b>╾⊰ Ignores damage from
-    - <&b>╾⊰ magma blocks, standing
-    - <&b>╾⊰ in fire, and fire ticks
-    - <empty>
-    - <&b>╾⊰ This is toggleable
-    - <&b>╾⊰ Use with: /ironskin
+    -    <&f><&n>Level 75 Perk: Piglin Stealth
+    - <&b>╾⊰ No piglins can harm you
+    - <&b>╾⊰ .. anymore.
     - <empty>
     flags:
       permission: poleis.jobperk.Agesander.2
@@ -111,18 +102,13 @@ Agesander_GUI_Perk3:
     material: writable_book
     display name: <&color[#f0551a]>Agesander Level 100
     lore:
-    -    <&f><&n>Level 100 Perk: {name}
-    - <&b>╾⊰ description of
-    - <&b>╾⊰ what the perk does
-    - <&b>╾⊰ for the player
+    -    <&f><&n>Level 100 Perk: Iron Skin
+    - <&b>╾⊰ Ignores damage from
+    - <&b>╾⊰ magma blocks, standing
+    - <&b>╾⊰ in fire, and fire ticks
     - <empty>
-    - <&b>╾⊰ Valid<&co>
-    - <&b>╾⊰ things that are
-    - <&b>╾⊰ valid for this
-    - <&b>╾⊰ perk
-    - <empty>
-    - <&b>╾⊰ how to use command
-    - <&b>╾⊰ Use with<&co>
+    - <&b>╾⊰ This is toggleable
+    - <&b>╾⊰ Use with: /ironskin
     - <empty>
     flags:
       permission: poleis.jobperk.Agesander.3
