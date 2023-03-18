@@ -15,6 +15,8 @@ Chef_HungerApple_Item:
             - rotten_flesh|rotten_flesh|rotten_flesh
     mechanisms:
       custom_model_data: 1
+    flags:
+      permission: poleis.jobperk.chef.0
 
 Chef_HungerApple_Handler:
     type: world
@@ -29,8 +31,3 @@ Chef_HungerApple_Handler:
         - determine cancelled
         on player potion effects added effect:absorption flagged:NoGappleEffect:
         - determine cancelled
-        on player crafts Chef_HungerApple_Item:
-        - if <player.has_permission[poleis.jobperk.chef.hungerapple].not>:
-            - determine passively cancelled
-            - narrate "<&color[#b09f71]>Chef <&7>» <&c>Sorry, you can't use this recipe until you are <&e>Chef Level 25."
-            - inventory close
