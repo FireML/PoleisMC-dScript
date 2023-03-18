@@ -73,8 +73,8 @@ Chemist_GUI_Perk1:
     material: map
     display name: <&color[#de5273]>Chemist Level 50
     lore:
-    -    <&f><&n>Level 50 Perk: TP Cooldown Bypass
-    - <&b>╾⊰ No more waiting to teleport!
+    -    <&f><&n>Level 50 Perk: Witches /ignore
+    - <&b>╾⊰ Witches ignore your existance
     - <empty>
     flags:
       permission: poleis.jobperk.Chemist.1
@@ -88,15 +88,8 @@ Chemist_GUI_Perk2:
     material: book
     display name: <&color[#de5273]>Chemist Level 75
     lore:
-    -    <&f><&n>Level 75 Perk: Sleep & Wake
-    - <&b>╾⊰ Control whether Phantoms
-    - <&b>╾⊰ will spawn or not without
-    - <&b>╾⊰ taking the time to do so!
-    - <empty>
-    - <&b>╾⊰ To reset your tiredness level
-    - <&b>╾⊰ /sleep
-    - <&b>╾⊰ To make yourself tired
-    - <&b>╾⊰ /wake
+    -    <&f><&n>Level 75 Perk: TP Cooldown Bypass
+    - <&b>╾⊰ No more waiting to teleport!
     - <empty>
     flags:
       permission: poleis.jobperk.Chemist.2
@@ -110,18 +103,15 @@ Chemist_GUI_Perk3:
     material: writable_book
     display name: <&color[#de5273]>Chemist Level 100
     lore:
-    -    <&f><&n>Level 100 Perk: {name}
-    - <&b>╾⊰ description of perk
-    - <&b>╾⊰ that benefits the
-    - <&b>╾⊰ player
+    -    <&f><&n>Level 100 Perk: Sleep & Wake
+    - <&b>╾⊰ Control whether Phantoms
+    - <&b>╾⊰ will spawn or not without
+    - <&b>╾⊰ taking the time to do so!
     - <empty>
-    - <&b>╾⊰ Valid<&co>
-    - <&b>╾⊰ the thing that
-    - <&b>╾⊰ the perk will work
-    - <&b>╾⊰ on
-    - <empty>
-    - <&b>╾⊰ How to use the command
-    - <&b>╾⊰ Use with<&co> /
+    - <&b>╾⊰ To reset your tiredness level
+    - <&b>╾⊰ /sleep
+    - <&b>╾⊰ To make yourself tired
+    - <&b>╾⊰ /wake
     - <empty>
     flags:
       permission: poleis.jobperk.Chemist.3
