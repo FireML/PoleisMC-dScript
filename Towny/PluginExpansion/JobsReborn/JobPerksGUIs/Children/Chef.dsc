@@ -66,21 +66,14 @@ Chef_GUI_Perk1:
     material: map
     display name: <&color[#b09f71]>Chef Level 50
     lore:
-    -    <&f><&n>Level 50 Perk: {name}
-    - <&b>╾⊰ Description of what the
-    - <&b>╾⊰ perk is and/or what
-    - <&b>╾⊰ it does for the player
+    -    <&f><&n>Level 50 Perk: Boost
+    - <&b>╾⊰ A 5% increase to chef
+    - <&b>╾⊰ income and experience
     - <empty>
-    - <&b>╾⊰ Valid<&co>
-    - <&b>╾⊰ List the valid
-    - <&b>╾⊰ things in these lines not to
-    - <&b>╾⊰ exceed the prior line
-    - <empty>
-    - <&b>╾⊰ action needed for the command
-    - <&b>╾⊰ Use with: /command
+    - <&b>╾⊰ This is a passive perk
     - <empty>
     flags:
-      permission: poleis.jobperk.chef.1
+      permission: jobs.boost.Chef.all.0.05
     mechanisms:
       hides:
       - enchants
