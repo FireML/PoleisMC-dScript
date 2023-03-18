@@ -14,7 +14,7 @@ Blacksmith_GUI_Information:
     type: item
     debug: false
     material: book
-    display name: <&color[#1e8005]>Job Perk Information
+    display name: <&color[#c4a602]>Job Perk Information
     lore:
     -    <&f><&n>Level ## Detail
     - <&b>╾⊰ Description of what
@@ -66,21 +66,17 @@ Blacksmith_GUI_Perk1:
     material: map
     display name: <&color[#c4a602]>Blacksmith Level 50
     lore:
-    -    <&f><&n>Level 50 Perk: {name}
-    - <&b>╾⊰ description of what
-    - <&b>╾⊰ the perk does for
-    - <&b>╾⊰ the player
+    -    <&f><&n>Level 50 Perk: Salvage
+    - <&b>╾⊰ Allows you to gain
+    - <&b>╾⊰ source materials from
+    - <&b>╾⊰ tools and armor
     - <empty>
-    - <&b>╾⊰ Valid things<&co>
-    - <&b>╾⊰ list out the valid
-    - <&b>╾⊰ items/blocks required
-    - <&b>╾⊰ for the perk
-    - <empty>
-    - <&b>╾⊰ action to make command work
-    - <&b>╾⊰ Use with: /
+    - <&b>╾⊰ With the item in your
+    - <&b>╾⊰ inventory
+    - <&b>╾⊰ Use with<&co> /salvage
     - <empty>
     flags:
-      permission: poleis.jobperk.blacksmith.1
+      permission: cmi.command.scavenge
     mechanisms:
       hides:
       - enchants
