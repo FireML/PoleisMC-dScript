@@ -7,7 +7,7 @@ Aristos_Bee_Command:
     name: bee
     description: Summons a bee
     usage: /bee
-    permission: poleis.jobperk.aristos.2
+    permission: poleis.jobperk.aristos.1
     permission message: <&c>Sorry, you can't use this command until you are <&e>Aristos Level x.
     script:
     - if <context.source_type> == server:
