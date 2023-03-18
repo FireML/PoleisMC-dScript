@@ -9,6 +9,6 @@ GodApple_Recipe:
         1:
             type: shaped
             input:
-            - echo_shard|gold_block|echo_shard
-            - gold_block|dragon_egg|gold_block
-            - echo_shard|gold_block|echo_shard
+            - gold_block[quantity=2]|dragon_head|gold_block[quantity=2]
+            - echo_shard[quantity=4]|beacon|echo_shard[quantity=4]
+            - gold_block[quantity=2]|gold_block|gold_block[quantity=2]
