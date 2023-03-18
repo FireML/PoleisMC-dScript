@@ -4,6 +4,9 @@ Farmer_SeedCompressor_Command:
     name: seedcompressor
     description: Compresses Seeds into various items
     usage: /seedcompressor wheat/beetroot
+    aliases:
+    - compressor
+    - compress
     tab completions:
       1: wheat|beetroot
     permission: poleis.jobperk.farmer.2
@@ -11,10 +14,10 @@ Farmer_SeedCompressor_Command:
     script:
     - define seedtype <context.args.first.if_null[null]>
     - if <[seedtype]> != wheat && <[seedtype]> != beetroot:
-        - narrate "<&c>Usage<&co> <&e>/seedcompressor wheat/beetroot"
+        - narrate "<&c>Usage<&co> <&e>/<context.alias> wheat/beetroot"
         - stop
     - if <player.inventory.contains_item[<[seedtype]>_seeds].quantity[128]>:
-        - take item:<[seedtype]>_seeds quantity:128 from:<player.inventory>
+        - take item:<[seedtype]>_seeds quantity:256 from:<player.inventory>
         - define yaml <server.flag[Jobs.seedcompressor]>
         - define number <util.random.int[1].to[100]>
         - foreach <[yaml].keys> as:item:
@@ -29,7 +32,7 @@ Farmer_SeedCompressor_Command:
                 - narrate "<&color[#07ab80]>Farmer <&7>» <&a>Seed Compression Successful"
                 - stop
     - else:
-        - narrate "<&c>You need 128 <material[<[seedtype]>].name> seeds to use this command."
+        - narrate "<&c>You need 256 <material[<[seedtype]>].name> seeds to use this command."
         - stop
 
 Farmer_SeedCompressor_Handler:

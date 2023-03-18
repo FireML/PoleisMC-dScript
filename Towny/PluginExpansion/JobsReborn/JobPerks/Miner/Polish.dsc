@@ -32,9 +32,9 @@ Miner_Polish_Command:
             - inventory adjust slot:<[AndesitePolish]> material:Polished_<player.inventory.slot[<[AndesitePolish]>].material.name>
     # Success messages
     - if <[Polished]> == 0:
-        - narrate "<&a>Miner <&7>» <&c>You have no items to Polish!"
+        - narrate "<&color[#858177]>Miner <&7>» <&c>You have no items to Polish!"
     - else:
-        - narrate "<&a>Miner <&7>» <&a>Successfully polished all items in your inventory!"
+        - narrate "<&color[#858177]>Miner <&7>» <&a>Successfully polished all items in your inventory!"
 
 # Unpolish Command
 # Written by FireML (23/09/2022)
@@ -70,6 +70,6 @@ Miner_UnpolishCommand:
             - inventory adjust slot:<[AndesiteUnpolish]> material:<player.inventory.slot[<[AndesiteUnpolish]>].material.name.after[polished_]>
     # Success messages
     - if <[Unpolished]> == 0:
-        - narrate "<&a>Miner <&7>» <&c>You have no items to Unpolish!"
+        - narrate "<&color[#858177]>Miner <&7>» <&c>You have no items to Unpolish!"
     - else:
-        - narrate "<&a>Miner <&7>» <&a>Successfully unpolished all items in your inventory!"
+        - narrate "<&color[#858177]>Miner <&7>» <&a>Successfully unpolished all items in your inventory!"
