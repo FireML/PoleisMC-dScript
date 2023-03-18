@@ -14,7 +14,7 @@ Miner_GUI_Information:
     type: item
     debug: false
     material: book
-    display name: <&color[#1e8005]>Job Perk Information
+    display name: <&color[#858177]>Job Perk Information
     lore:
     -    <&f><&n>Level ## Detail
     - <&b>╾⊰ Description of what
