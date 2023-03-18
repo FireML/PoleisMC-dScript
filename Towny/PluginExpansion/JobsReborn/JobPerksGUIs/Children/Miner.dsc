@@ -112,15 +112,21 @@ Miner_GUI_Perk3:
     material: writable_book
     display name: <&color[#858177]>Miner Level 100
     lore:
-    -    <&f><&n>Level 100 Perk: {name}
-    - <&b>╾⊰ describe the perk
-    - <&b>╾⊰ for the player
+    -    <&f><&n>Level 100 Perk: Item Pickup
+    - <&b>╾⊰ Allows items not on your
+    - <&b>╾⊰ filter to go directly
+    - <&b>╾⊰ into your inventory when
+    - <&b>╾⊰ the block drops
     - <empty>
-    - <&b>╾⊰ Valid<&co>
-    - <&b>╾⊰ things that are valid
+    -    <&f><&n>Using the filter
+    - <&b>╾⊰ Add item
+    - <&b>╾⊰ Use with: /pickup add {item}
     - <empty>
-    - <&b>╾⊰ how to use the command
-    - <&b>╾⊰ Use with<&co>
+    - <&b>╾⊰ Remove item
+    - <&b>╾⊰ Use with: /pickup remove {item}
+    - <empty>
+    - <&b>╾⊰ Toggle feature
+    - <&b>╾⊰ Use with: /pickup toggle
     - <empty>
     flags:
       permission: poleis.jobperk.miner.3
