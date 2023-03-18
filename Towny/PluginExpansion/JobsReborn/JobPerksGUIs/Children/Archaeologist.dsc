@@ -46,19 +46,16 @@ Archaeologist_GUI_Recipe:
     material: lectern
     display name: <&color[#b56e28]>Archaeologist Level 25
     lore:
-    -    <&f><&n>Level 25 Recipe: {name}
-    - <&b>╾⊰ description
-    - <&b>╾⊰ of perk
-    - <&b>╾⊰ for player
+    -    <&f><&n>Level 25 Recipe: Digging Aura
+    - <&b>╾⊰ Using this item will increase
+    - <&b>╾⊰ your digging speed and
+    - <&b>╾⊰ each block has a 50% chance
+    - <&b>╾⊰ to lose durability insead of
+    - <&b>╾⊰ 100%
     - <empty>
-    - <&b>╾⊰ Valid<&co>
-    - <&b>╾⊰ things that
-    - <&b>╾⊰ are valid
-    - <&b>╾⊰ for perk
-    - <empty>
-    - <&b>╾⊰ how to use
-    - <&b>╾⊰ the command
-    - <&b>╾⊰ Use with: /
+    - <&b>╾⊰ Craftable item, right click
+    - <&b>╾⊰ to use the item, then dig!
+    - <&b>╾⊰ /craft potion
     - <empty>
     flags:
       permission: poleis.jobperk.Archaeologist.0
@@ -99,19 +96,11 @@ Archaeologist_GUI_Perk2:
     material: book
     display name: <&color[#b56e28]>Archaeologist Level 75
     lore:
-    -    <&f><&n>Level 75 Perk: Glass
-    - <&b>╾⊰ Dumps your inventory into
-    - <&b>╾⊰ a container that you are
-    - <&b>╾⊰ looking at
+        -    <&f><&n>Level 75 Perk: More Mending
+    - <&b>╾⊰ Shovels will mend at a
+    - <&b>╾⊰ double the amount rate
     - <empty>
-    - <&b>╾⊰ Valid Items<&co>
-    - <&b>╾⊰ any items that can
-    - <&b>╾⊰ be smelted into glass
-    - <&b>╾⊰ when smelting it
-    - <empty>
-    - <&b>╾⊰ with valid items in your
-    - <&b>╾⊰ inventory
-    - <&b>╾⊰ Use with: /glass
+    - <&b>╾⊰ This is a passive perk
     - <empty>
     flags:
       permission: poleis.jobperk.Archaeologist.2
@@ -125,16 +114,19 @@ Archaeologist_GUI_Perk3:
     material: writable_book
     display name: <&color[#b56e28]>Archaeologist Level 100
     lore:
-    -    <&f><&n>Level 100 Perk: {name}
-    - <&b>╾⊰ description of what the
-    - <&b>╾⊰ perk does for player
+    -    <&f><&n>Level 100 Perk: Glass
+    - <&b>╾⊰ Dumps your inventory into
+    - <&b>╾⊰ a container that you are
+    - <&b>╾⊰ looking at
     - <empty>
-    - <&b>╾⊰ Valid<&co>
-    - <&b>╾⊰ describe the valid stuffs
+    - <&b>╾⊰ Valid Items<&co>
+    - <&b>╾⊰ any items that can
+    - <&b>╾⊰ be smelted into glass
+    - <&b>╾⊰ when smelting it
     - <empty>
-    - <&b>╾⊰ how to use the command
-    - <&b>╾⊰ for the perk
-    - <&b>╾⊰ Use with: /
+    - <&b>╾⊰ with valid items in your
+    - <&b>╾⊰ inventory
+    - <&b>╾⊰ Use with: /glass
     - <empty>
     flags:
       permission: poleis.jobperk.Archaeologist.3
