@@ -106,6 +106,7 @@ VoidKhaos_GUI_Perk3:
     -    <&f><&n>Level 100 Perk: Dragon Egg Drops
     - <&b>╾⊰ A dragon egg drop from
     - <&b>╾⊰ killing the ender dragon
+    - <&b>╾⊰ at a 10% chance
     - <empty>
     flags:
       permission: poleis.jobperk.VoidKhaos.3
