@@ -14,7 +14,7 @@ VoidKhaos_GUI_Information:
     type: item
     debug: false
     material: book
-    display name: <&color[#1e8005]>Job Perk Information
+    display name: <&color[#72017a]>Job Perk Information
     lore:
     -    <&f><&n>Level ## Detail
     - <&b>╾⊰ Description of what
@@ -105,8 +105,7 @@ VoidKhaos_GUI_Perk3:
     lore:
     -    <&f><&n>Level 100 Perk: Dragon Egg Drops
     - <&b>╾⊰ A dragon egg drop from
-    - <&b>╾⊰ killing the ender
-    - <&b>╾⊰ dragon
+    - <&b>╾⊰ killing the ender dragon
     - <empty>
     flags:
       permission: poleis.jobperk.VoidKhaos.3
