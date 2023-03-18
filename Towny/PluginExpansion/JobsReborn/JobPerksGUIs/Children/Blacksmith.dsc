@@ -66,7 +66,28 @@ Blacksmith_GUI_Perk1:
     material: map
     display name: <&color[#c4a602]>Blacksmith Level 50
     lore:
-    -    <&f><&n>Level 50 Perk: Salvage
+        -    <&f><&n>Level 50 Perk: Ablazed Opponent
+    - <&b>╾⊰ A 25% chance to set
+    - <&b>╾⊰ an opponent that has
+    - <&b>╾⊰ armor equipped on fire
+    - <&b>╾⊰ when they attack you
+    - <empty>
+    - <&b>╾⊰ This is toggleable with<&co>
+    - <&b>╾⊰ /ablaze
+    - <empty>
+    flags:
+      permission: poleis.jobperk.blacksmith.1
+    mechanisms:
+      hides:
+      - enchants
+
+Blacksmith_GUI_Perk2:
+    type: item
+    debug: false
+    material: book
+    display name: <&color[#c4a602]>Blacksmith Level 75
+    lore:
+    -    <&f><&n>Level 75 Perk: Salvage
     - <&b>╾⊰ Allows you to gain
     - <&b>╾⊰ source materials from
     - <&b>╾⊰ tools and armor
@@ -81,40 +102,16 @@ Blacksmith_GUI_Perk1:
       hides:
       - enchants
 
-Blacksmith_GUI_Perk2:
-    type: item
-    debug: false
-    material: book
-    display name: <&color[#c4a602]>Blacksmith Level 75
-    lore:
-    -    <&f><&n>Level 75 Perk: Sturdy
-    - <&b>╾⊰ Armor and tools have
-    - <&b>╾⊰ slightly more durability
-    - <empty>
-    flags:
-      permission: poleis.jobperk.blacksmith.2
-    mechanisms:
-      hides:
-      - enchants
-
 Blacksmith_GUI_Perk3:
     type: item
     debug: false
     material: writable_book
     display name: <&color[#c4a602]>Blacksmith Level 100
     lore:
-    -    <&f><&n>Level 100 Perk: {name}
-    - <&b>╾⊰ description of what
-    - <&b>╾⊰ the perk does for
-    - <&b>╾⊰ the player
-    - <empty>
-    - <&b>╾⊰ Valid things<&co>
-    - <&b>╾⊰ list out the valid
-    - <&b>╾⊰ items/blocks required
-    - <&b>╾⊰ for the perk
-    - <empty>
-    - <&b>╾⊰ action to make command work
-    - <&b>╾⊰ Use with: /
+    -    <&f><&n>Level 100 Perk: Sturdy
+    - <&b>╾⊰ Armor and tools take
+    - <&b>╾⊰ less durability
+    - <&b>╾⊰ damage
     - <empty>
     flags:
       permission: poleis.jobperk.blacksmith.3
