@@ -87,7 +87,7 @@ Aristos_GUI_Perk2:
     material: book
     display name: <&color[#eba937]>Aristos Level 75
     lore:
-    -    <&f><&n>Level 75 Perk: Increased Drops
+    -    <&f><&n>Level 75 Perk: {name}
     - <&b>╾⊰ Increase drops from
     - <&b>╾⊰ bee nests and hives
     - <empty>
@@ -111,17 +111,16 @@ Aristos_GUI_Perk3:
     display name: <&color[#eba937]>Aristos Level 100
     lore:
     -    <&f><&n>Level 100 Perk: Florist
-    - <&b>╾⊰ description of
-    - <&b>╾⊰ the perk and what
-    - <&b>╾⊰ it does
+    - <&b>╾⊰ Take a flower and
+    - <&b>╾⊰ a bonemeal to double
+    - <&b>╾⊰ your flower amount!
     - <empty>
-    - <&b>╾⊰ Valid<&co>
-    - <&b>╾⊰ things needed
-    - <&b>╾⊰ for this perk to
-    - <&b>╾⊰ work properly
+    - <&b>╾⊰ Valid items<&co>
+    - <&b>╾⊰ A flower <&l>and
+    - <&b>╾⊰ a bonemeal
     - <empty>
-    - <&b>╾⊰ how to use a command
-    - <&b>╾⊰ Use with: /
+    - <&b>╾⊰ Use a Crafting Table to craft
+    - <&b>╾⊰ /recipe {flowername}
     - <empty>
     flags:
       permission: poleis.jobperk.Aristos.3
