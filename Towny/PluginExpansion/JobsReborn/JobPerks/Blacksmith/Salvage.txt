@@ -1,0 +1,1 @@
+Salvage is the /cmi scavenge command.
