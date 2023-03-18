@@ -16,20 +16,20 @@ Chemist_Sleep_Command:
     - if <context.args.is_empty> || <context.args.get[1]> != auto:
         # Check if the player doesn't have phantoms spawning
         - if <player.statistic[time_since_rest]> < 72000:
-            - narrate "<server.flag[ServerName]> <&7>» <&b>You don't feel tired"
+            - narrate "<&color[#de5273]>Chemist <&7>» <&b>You don't feel tired"
             - stop
         # If they do, stop it
         - else:
             - statistic time_since_rest set 0
-            - narrate "<server.flag[ServerName]> <&7>» <&b>You suddenly feel refreshed"
+            - narrate "<&color[#de5273]>Chemist <&7>» <&b>You suddenly feel refreshed"
             - stop
     - else:
         - if <player.has_flag[AutoSleep]>:
             - flag <player> AutoSleep:!
-            - narrate "<server.flag[ServerName]> <&7>» <&b>Disabled Auto Sleep"
+            - narrate "<&color[#de5273]>Chemist <&7>» <&b>Disabled Auto Sleep"
         - else:
             - flag <player> AutoSleep
-            - narrate "<server.flag[ServerName]> <&7>» <&b>Enabled Auto Sleep"
+            - narrate "<&color[#de5273]>Chemist <&7>» <&b>Enabled Auto Sleep"
 
 Chemist_Wake_Command:
     type: command
@@ -44,12 +44,12 @@ Chemist_Wake_Command:
     script:
     # Check if the player has phantoms spawning
     - if <player.statistic[time_since_rest]> > 72000:
-        - narrate "<server.flag[ServerName]> <&7>» <&b>You already feel tired...."
+        - narrate "<&color[#de5273]>Chemist <&7>» <&b>You already feel tired...."
         - stop
     # If they don't, make them
     - else:
         - statistic time_since_rest set 72000
-        - narrate "<server.flag[ServerName]> <&7>» <&b>You suddenly feel tired"
+        - narrate "<&color[#de5273]>Chemist <&7>» <&b>You suddenly feel tired"
         - stop
 
 Chemist_AutoSleep_Handler:
@@ -63,4 +63,4 @@ Chemist_AutoSleep_Handler:
         - if <player.has_flag[AutoSleep]>:
             - statistic time_since_rest set 0
             - wait 5s
-            - narrate "<server.flag[ServerName]> <&7>» <&b>Automatic Sleeping is enabled"
+            - narrate "<&color[#de5273]>Chemist <&7>» <&b>Automatic Sleeping is enabled"
