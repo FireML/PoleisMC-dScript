@@ -87,18 +87,16 @@ Aristos_GUI_Perk2:
     material: book
     display name: <&color[#eba937]>Aristos Level 75
     lore:
-    -    <&f><&n>Level 75 Perk: {nane}
-    - <&b>╾⊰ description of
-    - <&b>╾⊰ the perk and what
-    - <&b>╾⊰ it does
+    -    <&f><&n>Level 75 Perk: Increased Drops
+    - <&b>╾⊰ Increase drops from
+    - <&b>╾⊰ bee nests and hives
     - <empty>
-    - <&b>╾⊰ Valid<&co>
-    - <&b>╾⊰ things needed
-    - <&b>╾⊰ for this perk to
-    - <&b>╾⊰ work properly
+    - <&b>╾⊰ Valid blocks<&co>
+    - <&b>╾⊰ Beehive & Bee Nests
+    - <&b>╾⊰ for both honeycomb
+    - <&b>╾⊰ & honey bottles
     - <empty>
-    - <&b>╾⊰ how to use a command
-    - <&b>╾⊰ Use with: /
+    - <&b>╾⊰ This is a passive perk
     - <empty>
     flags:
       permission: poleis.jobperk.Aristos.2
@@ -112,7 +110,7 @@ Aristos_GUI_Perk3:
     material: writable_book
     display name: <&color[#eba937]>Aristos Level 100
     lore:
-    -    <&f><&n>Level 100 Perk: {nane}
+    -    <&f><&n>Level 100 Perk: Florist
     - <&b>╾⊰ description of
     - <&b>╾⊰ the perk and what
     - <&b>╾⊰ it does
