@@ -73,8 +73,11 @@ Chemist_GUI_Perk1:
     material: map
     display name: <&color[#de5273]>Chemist Level 50
     lore:
-    -    <&f><&n>Level 50 Perk: Witches /ignore
+    -    <&f><&n>Level 50 Perk: Witches Ignore
     - <&b>╾⊰ Witches ignore your existance
+    - <empty>
+    - <&b>╾⊰ This is toggleable
+    - <&b>╾⊰ /witch
     - <empty>
     flags:
       permission: poleis.jobperk.Chemist.1
