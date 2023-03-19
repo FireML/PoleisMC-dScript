@@ -2,13 +2,13 @@ PT_SpawnerShard_4:
   debug: false
   type: item
   material: prismarine_shard
-  display name: <&e>Spawner Shard (<&d>Tier 4<&e>)
+  display name: <&e>Spawner Shard (<&6>Tier 4<&e>)
   lore:
-  - <&f>A <&d>Tier 4<&f> spawner shard
+  - <&f>A <&6>Tier 4<&f> spawner shard
   - <empty>
   - <&7>Used to craft and upgrade
-  - <&7>rare mob spawners
-  - <&f>[<&d>Epic<&f>]
+  - <&7>legendary mob spawners
+  - <&f>[<&6>Legendary<&f>]
   enchantments:
   - luck_of_the_sea:2
   flags:
@@ -21,6 +21,7 @@ PT_SpawnerShard_4:
     1:
       type: shapeless
       input: PT_SpawnerShard_3|PT_SpawnerShard_3
+
 PT_SpawnerShard_4_Register:
   type: world
   debug: false

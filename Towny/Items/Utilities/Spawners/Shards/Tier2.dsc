@@ -2,13 +2,13 @@ PT_SpawnerShard_2:
   debug: false
   type: item
   material: prismarine_shard
-  display name: <&e>Spawner Shard (<&a>Tier 2<&e>)
+  display name: <&e>Spawner Shard (<&9>Tier 2<&e>)
   lore:
-  - <&f>A <&a>Tier 2<&f> spawner shard
+  - <&f>A <&9>Tier 2<&f> spawner shard
   - <empty>
   - <&7>Used to craft and upgrade
-  - <&7>uncommon mob spawners
-  - <&f>[<&a>Uncommon<&f>]
+  - <&7>rare mob spawners
+  - <&f>[<&9>Rare<&f>]
   enchantments:
   - luck_of_the_sea:2
   flags:
@@ -25,6 +25,7 @@ PT_SpawnerShard_2:
     2:
       type: shapeless
       input: PT_SpawnerShard_1|PT_SpawnerShard_1
+
 PT_SpawnerShard_2_Register:
   type: world
   debug: false
