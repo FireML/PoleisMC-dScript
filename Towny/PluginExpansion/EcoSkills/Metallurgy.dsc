@@ -19,5 +19,4 @@ EcoSkills_Metallurgy:
             - define value <script.data_key[materials].get[<context.item.material.name>]>
             - if <[value].is_integer>:
                 - define finalvalue <[value].mul[<context.item.quantity>]>
-                - narrate "ecoskills give <player.name> metallurgy <[finalvalue]>"
                 - execute as_server "ecoskills give <player.name> metallurgy <[finalvalue]>"
