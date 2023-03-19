@@ -10,114 +10,178 @@ PT_Spawner_Salmon:
       - PT_SpawnerShard_2
       CostDuration: 1d
     BaseStats:
+      # How many entities can be in range before spawner stops spawning
       spawner_max_nearby_entities: 2
+      # initial spawn delay|minimum spawn delay|maximum spawn delay in ticks
       spawner_delay_data: 300|300|300
+      # Player must be within this distance in blocks to spawn mobs
       spawner_player_range: 8
-      spawner_count: 2
+      # The number of mobs spawned by this spawner
+      spawner_count: 1
+      # The distance away that the spawner will attempt to spawn mobs
+      # Also the distance away it looks for mobs for spawner_max_nearby_entities
       spawner_range: 12
     Upgrades:
+      # Speed decreases maximum and minimum spawn time by 10 ticks
       Speed:
         MaxLevel: 15
         Cost:
           1:
-          - PT_SpawnerShard_1[quantity=2]
+          - wheat_seeds[quantity=5]
+          - string[quantity=6]
+          - potato[quanitiy=8]
           2:
-          - PT_SpawnerShard_1[quantity=2]
+          - wheat_seeds[quantity=8]
+          - string[quantity=8]
+          - potato[quanitiy=13]
           3:
-          - PT_SpawnerShard_1[quantity=3]
+          - wheat_seeds[quantity=11]
+          - string[quantity=10]
+          - potato[quanitiy=19]
           4:
-          - PT_SpawnerShard_1[quantity=3]
+          - wheat_seeds[quantity=15]
+          - string[quantity=13]
+          - potato[quanitiy=26]
           5:
-          - PT_SpawnerShard_1[quantity=4]
+          - wheat_seeds[quantity=21]
+          - string[quantity=16]
+          - potato[quanitiy=37]
           6:
-          - PT_SpawnerShard_1[quantity=4]
+          - wheat_seeds[quantity=30]
+          - string[quantity=19]
+          - potato[quanitiy=50]
           7:
-          - PT_SpawnerShard_1[quantity=4]
+          - wheat_seeds[quantity=42]
+          - string[quantity=23]
+          - potato[quanitiy=67]
           8:
-          - PT_SpawnerShard_1[quantity=5]
+          - wheat_seeds[quantity=59]
+          - string[quantity=27]
+          - potato[quanitiy=89]
           9:
-          - PT_SpawnerShard_1[quantity=5]
+          - wheat_seeds[quantity=83]
+          - string[quantity=32]
+          - potato[quanitiy=118]
           10:
-          - PT_SpawnerShard_1[quantity=5]
+          - wheat_seeds[quantity=116]
+          - string[quantity=38]
+          - potato[quanitiy=156]
           11:
-          - PT_SpawnerShard_1[quantity=6]
+          - wheat_seeds[quantity=162]
+          - string[quantity=45]
+          - potato[quanitiy=207]
           12:
-          - PT_SpawnerShard_2[quantity=6]
+          - wheat_seeds[quantity=227]
+          - string[quantity=53]
+          - potato[quanitiy=274]
           13:
-          - PT_SpawnerShard_2[quantity=6]
+          - wheat_seeds[quantity=318]
+          - string[quantity=62]
+          - potato[quanitiy=361]
           14:
-          - PT_SpawnerShard_2[quantity=7]
+          - wheat_seeds[quantity=445]
+          - string[quantity=72]
+          - potato[quanitiy=475]
           15:
-          - PT_SpawnerShard_2[quantity=8]
-          16:
-          - PT_SpawnerShard_2[quantity=3]
-          17:
-          - PT_SpawnerShard_2[quantity=4]
-          18:
-          - PT_SpawnerShard_2[quantity=4]
-          19:
-          - PT_SpawnerShard_2[quantity=4]
-          20:
-          - PT_SpawnerShard_2[quantity=4]
+          - wheat_seeds[quantity=623]
+          - string[quantity=83]
+          - potato[quanitiy=624]
+      # Activation range increases required player distance by one block
       ActivationRange:
-        MaxLevel: 7
+        MaxLevel: 14
         Cost:
           1:
-          - PT_SpawnerShard_1[quantity=3]
+          - PT_SpawnerShard_2[quantity=1]
+          - money: 1840
           2:
-          - PT_SpawnerShard_1[quantity=3]
+          - PT_SpawnerShard_2[quantity=2]
+          - PT_SpawnerShard_1[quantity=1]
+          - money: 2760
           3:
-          - PT_SpawnerShard_1[quantity=4]
+          - PT_SpawnerShard_2[quantity=3]
+          - PT_SpawnerShard_1[quantity=2]
+          - money: 4600
           4:
-          - PT_SpawnerShard_1[quantity=4]
+          - PT_SpawnerShard_2[quantity=5]
+          - PT_SpawnerShard_1[quantity=3]
+          - money: 7360
           5:
-          - PT_SpawnerShard_1[quantity=6]
+          - PT_SpawnerShard_2[quantity=8]
+          - PT_SpawnerShard_1[quantity=5]
+          - money: 11960
           6:
+          - PT_SpawnerShard_2[quantity=12]
           - PT_SpawnerShard_1[quantity=6]
+          - money: 19320
           7:
-          - PT_SpawnerShard_1[quantity=8]
+          - PT_SpawnerShard_2[quantity=16]
+          - PT_SpawnerShard_1[quantity=9]
+          - money: 31280
+          8:
+          - PT_SpawnerShard_2[quantity=22]
+          - PT_SpawnerShard_1[quantity=14]
+          - money: 50600
+          9:
+          - PT_SpawnerShard_2[quantity=31]
+          - PT_SpawnerShard_1[quantity=21]
+          - money: 81860
+          10:
+          - PT_SpawnerShard_2[quantity=45]
+          - PT_SpawnerShard_1[quantity=32]
+          - money: 132480
+          11:
+          - PT_SpawnerShard_2[quantity=66]
+          - PT_SpawnerShard_1[quantity=48]
+          - money: 214360
+          12:
+          - PT_SpawnerShard_2[quantity=97]
+          - PT_SpawnerShard_1[quantity=72]
+          - money: 346840
+          13:
+          - PT_SpawnerShard_2[quantity=144]
+          - PT_SpawnerShard_1[quantity=108]
+          - money: 561200
+          14:
+          - PT_SpawnerShard_2[quantity=214]
+          - PT_SpawnerShard_1[quantity=162]
+          - money: 908040
+      # Allows one additional mob to be within range of the spawner before it stops
       EntityCap:
-        MaxLevel: 3
+        MaxLevel: 4
         Cost:
           1:
-          - PT_SpawnerShard_2[quantity=4]
+          - PT_SpawnerCore_Salmon[quantity=1]
           2:
-          - PT_SpawnerShard_2[quantity=4]
+          - PT_SpawnerCore_Salmon[quantity=3]
           3:
-          - PT_SpawnerShard_2[quantity=4]
+          - PT_SpawnerCore_Salmon[quantity=6]
           4:
-          - PT_SpawnerShard_3[quantity=1]
+          - PT_SpawnerCore_Salmon[quantity=9]
+      # Multiply loot drops from entities spawned from this spawner - each level
+      #  adds 1 to the multiplier
       LootMultiplier:
         MaxLevel: 4
         Cost:
           1:
-          - PT_SpawnerShard_4[quantity=1]
-          - PT_SpawnerCore_Salmon
-          - salmon[quantity=64]
+          - salmon[quantity=48]
           2:
-          - PT_SpawnerShard_4[quantity=1]
-          - PT_SpawnerCore_Salmon
-          - salmon[quantity=128]
+          - salmon[quantity=149]
           3:
-          - PT_SpawnerShard_4[quantity=2]
-          - PT_SpawnerCore_Salmon
-          - salmon[quantity=256]
+          - salmon[quantity=305]
           4:
-          - PT_SpawnerShard_4[quantity=2]
-          - PT_SpawnerCore_Salmon
-          - salmon[quantity=512]
-  display name: <&e>Salmon <&a>Spawner
+          - salmon[quantity=547]
+  display name: <&9>Salmon <&2>Spawner
   lore:
-  - <&f>Mob Type: <&6>Salmon
+  - <&f>Mob Type: <&9>Salmon
   mechanisms:
-    spawner_type: salmon
+    spawner_type: SALMON
   recipes:
     1:
       type: shaped
       input:
-      - PT_SpawnerShard_2|air|PT_SpawnerShard_2
+      - PT_SpawnerShard_2|PT_SpawnerShard_2|PT_SpawnerShard_2
       - PT_SpawnerShard_2|PT_SpawnerCore_Salmon|PT_SpawnerShard_2
-      - PT_SpawnerShard_2|air|PT_SpawnerShard_2
+      - PT_SpawnerShard_2|PT_SpawnerShard_2|PT_SpawnerShard_2
 PT_Spawner_Salmon_Register:
   type: world
   debug: false
