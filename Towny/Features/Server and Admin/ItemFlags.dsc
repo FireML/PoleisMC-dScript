@@ -3,7 +3,7 @@ ItemFlag_Handler:
   debug: false
   events:
     ## Stop the player eating things that can't be eaten
-    on player consumes item_flagged:PreventEat priority:-1:
+    on player consumes item_flagged:PreventConsume priority:-1:
     - determine cancelled
     ## Stop the player placing things that can't be placed
     on player places item_flagged:PreventPlace priority:-1:
