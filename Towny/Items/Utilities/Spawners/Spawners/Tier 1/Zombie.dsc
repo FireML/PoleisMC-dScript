@@ -92,46 +92,46 @@ PT_Spawner_Zombie:
         Cost:
           1:
           - PT_SpawnerShard_1[quantity=1]
-          - money: 1470
+          - money:1470
           2:
           - PT_SpawnerShard_1[quantity=2]
-          - money: 2205
+          - money:2205
           3:
           - PT_SpawnerShard_1[quantity=3]
-          - money: 3675
+          - money:3675
           4:
           - PT_SpawnerShard_1[quantity=5]
-          - money: 5880
+          - money:5880
           5:
           - PT_SpawnerShard_1[quantity=8]
-          - money: 9555
+          - money:9555
           6:
           - PT_SpawnerShard_1[quantity=12]
-          - money: 15435
+          - money:15435
           7:
           - PT_SpawnerShard_1[quantity=18]
-          - money: 24990
+          - money:24990
           8:
           - PT_SpawnerShard_1[quantity=27]
-          - money: 40425
+          - money:40425
           9:
           - PT_SpawnerShard_1[quantity=41]
-          - money: 65415
+          - money:65415
           10:
           - PT_SpawnerShard_1[quantity=62]
-          - money: 105840
+          - money:105840
           11:
           - PT_SpawnerShard_1[quantity=93]
-          - money: 171255
+          - money:171255
           12:
           - PT_SpawnerShard_1[quantity=140]
-          - money: 277095
+          - money:277095
           13:
           - PT_SpawnerShard_1[quantity=210]
-          - money: 448350
+          - money:448350
           14:
           - PT_SpawnerShard_1[quantity=315]
-          - money: 725445
+          - money:725445
       # Allows one additional mob to be within range of the spawner before it stops
       EntityCap:
         MaxLevel: 4

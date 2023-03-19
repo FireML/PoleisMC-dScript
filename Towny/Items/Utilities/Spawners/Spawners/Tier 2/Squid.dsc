@@ -92,59 +92,59 @@ PT_Spawner_Squid:
         Cost:
           1:
           - PT_SpawnerShard_2[quantity=1]
-          - money: 1840
+          - money:1840
           2:
           - PT_SpawnerShard_2[quantity=2]
           - PT_SpawnerShard_1[quantity=1]
-          - money: 2760
+          - money:2760
           3:
           - PT_SpawnerShard_2[quantity=3]
           - PT_SpawnerShard_1[quantity=2]
-          - money: 4600
+          - money:4600
           4:
           - PT_SpawnerShard_2[quantity=5]
           - PT_SpawnerShard_1[quantity=3]
-          - money: 7360
+          - money:7360
           5:
           - PT_SpawnerShard_2[quantity=8]
           - PT_SpawnerShard_1[quantity=5]
-          - money: 11960
+          - money:11960
           6:
           - PT_SpawnerShard_2[quantity=12]
           - PT_SpawnerShard_1[quantity=6]
-          - money: 19320
+          - money:19320
           7:
           - PT_SpawnerShard_2[quantity=16]
           - PT_SpawnerShard_1[quantity=9]
-          - money: 31280
+          - money:31280
           8:
           - PT_SpawnerShard_2[quantity=22]
           - PT_SpawnerShard_1[quantity=14]
-          - money: 50600
+          - money:50600
           9:
           - PT_SpawnerShard_2[quantity=31]
           - PT_SpawnerShard_1[quantity=21]
-          - money: 81860
+          - money:81860
           10:
           - PT_SpawnerShard_2[quantity=45]
           - PT_SpawnerShard_1[quantity=32]
-          - money: 132480
+          - money:132480
           11:
           - PT_SpawnerShard_2[quantity=66]
           - PT_SpawnerShard_1[quantity=48]
-          - money: 214360
+          - money:214360
           12:
           - PT_SpawnerShard_2[quantity=97]
           - PT_SpawnerShard_1[quantity=72]
-          - money: 346840
+          - money:346840
           13:
           - PT_SpawnerShard_2[quantity=144]
           - PT_SpawnerShard_1[quantity=108]
-          - money: 561200
+          - money:561200
           14:
           - PT_SpawnerShard_2[quantity=214]
           - PT_SpawnerShard_1[quantity=162]
-          - money: 908040
+          - money:908040
       # Allows one additional mob to be within range of the spawner before it stops
       EntityCap:
         MaxLevel: 4
