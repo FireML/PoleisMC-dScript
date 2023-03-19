@@ -14,7 +14,7 @@ PT_SpawnerCore_Guardian:
   - <&f>Mob Type: <&6>Guardian
   - <&f>Shard Tier: <&6>3
   - <empty>
-  - Used to craft a Guardian spawner
+  - <&f>Used to craft a Guardian spawner
   - <&f>[<&d>Epic<&f>]
 
 PT_SpawnerCore_Guardian_Register:

@@ -15,7 +15,7 @@ PT_SpawnerCore_Blaze:
   - <&f>Mob Type: <&6>Blaze
   - <&f>Shard Tier: <&6>3
   - <empty>
-  - Used to craft a Blaze spawner
+  - <&f>Used to craft a Blaze spawner
   - <&f>[<&d>Epic<&f>]
 
 PT_SpawnerCore_Blaze_Register:

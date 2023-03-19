@@ -17,7 +17,7 @@ PT_SpawnerCore_Llama:
   - <&f>Mob Type: <&6>Llama
   - <&f>Shard Tier: <&6>1
   - <empty>
-  - Used to craft a Llama spawner
+  - <&f>Used to craft a Llama spawner
   - <&f>[<&a>Uncommon<&f>]
 
 PT_SpawnerCore_Llama_Register:

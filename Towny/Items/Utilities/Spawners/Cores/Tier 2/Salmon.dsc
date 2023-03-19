@@ -15,7 +15,7 @@ PT_SpawnerCore_Salmon:
   - <&f>Mob Type: <&6>Salmon
   - <&f>Shard Tier: <&6>2
   - <empty>
-  - Used to craft a Salmon spawner
+  - <&f>Used to craft a Salmon spawner
   - <&f>[<&9>Rare<&f>]
 
 PT_SpawnerCore_Salmon_Register:

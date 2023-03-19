@@ -16,7 +16,7 @@ PT_SpawnerCore_Piglin:
   - <&f>Mob Type: <&6>Piglin
   - <&f>Shard Tier: <&6>3
   - <empty>
-  - Used to craft a Piglin spawner
+  - <&f>Used to craft a Piglin spawner
   - <&f>[<&d>Epic<&f>]
 
 PT_SpawnerCore_Piglin_Register:

@@ -13,7 +13,7 @@ PT_SpawnerCore_Creeper:
   - <&f>Mob Type: <&6>Creeper
   - <&f>Shard Tier: <&6>3
   - <empty>
-  - Used to craft a Creeper spawner
+  - <&f>Used to craft a Creeper spawner
   - <&f>[<&d>Epic<&f>]
 
 PT_SpawnerCore_Creeper_Register:

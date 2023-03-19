@@ -13,7 +13,7 @@ PT_SpawnerCore_Rabbit:
   - <&f>Mob Type: <&6>Rabbit
   - <&f>Shard Tier: <&6>2
   - <empty>
-  - Used to craft a Rabbit spawner
+  - <&f>Used to craft a Rabbit spawner
   - <&f>[<&9>Rare<&f>]
 
 PT_SpawnerCore_Rabbit_Register:

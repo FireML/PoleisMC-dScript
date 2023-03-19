@@ -13,7 +13,7 @@ PT_SpawnerCore_Chicken:
   - <&f>Mob Type: <&6>Chicken
   - <&f>Shard Tier: <&6>2
   - <empty>
-  - Used to craft a Chicken spawner
+  - <&f>Used to craft a Chicken spawner
   - <&f>[<&9>Rare<&f>]
 
 PT_SpawnerCore_Chicken_Register:

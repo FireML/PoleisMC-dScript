@@ -13,7 +13,7 @@ PT_SpawnerCore_Stray:
   - <&f>Mob Type: <&6>Stray
   - <&f>Shard Tier: <&6>3
   - <empty>
-  - Used to craft a Stray spawner
+  - <&f>Used to craft a Stray spawner
   - <&f>[<&d>Epic<&f>]
 
 PT_SpawnerCore_Stray_Register:

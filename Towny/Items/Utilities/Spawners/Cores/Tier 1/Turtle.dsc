@@ -15,7 +15,7 @@ PT_SpawnerCore_Turtle:
   - <&f>Mob Type: <&6>Turtle
   - <&f>Shard Tier: <&6>1
   - <empty>
-  - Used to craft a Turtle spawner
+  - <&f>Used to craft a Turtle spawner
   - <&f>[<&a>Uncommon<&f>]
 PT_SpawnerCore_Turtle_Register:
   type: world

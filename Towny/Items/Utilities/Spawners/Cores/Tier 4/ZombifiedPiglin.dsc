@@ -16,7 +16,7 @@ PT_SpawnerCore_ZombifiedPiglin:
   - <&f>Mob Type: <&6>Zombified Piglin
   - <&f>Shard Tier: <&6>4
   - <empty>
-  - Used to craft a Zombified Piglin spawner
+  - <&f>Used to craft a Zombified Piglin spawner
   - <&f>[<&6>Legendary<&f>]
 
 PT_SpawnerCore_ZombifiedPiglin_Register:

@@ -17,7 +17,7 @@ PT_SpawnerCore_Parrot:
   - <&f>Mob Type: <&6>Parrot
   - <&f>Shard Tier: <&6>1
   - <empty>
-  - Used to craft a Parrot spawner
+  - <&f>Used to craft a Parrot spawner
   - <&f>[<&a>Uncommon<&f>]
 
 PT_SpawnerCore_Parrot_Register:

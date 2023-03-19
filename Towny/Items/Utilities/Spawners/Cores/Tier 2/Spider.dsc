@@ -17,7 +17,7 @@ PT_SpawnerCore_Spider:
   - <&f>Mob Type: <&6>Spider
   - <&f>Shard Tier: <&6>2
   - <empty>
-  - Used to craft a Spider spawner
+  - <&f>Used to craft a Spider spawner
   - <&f>[<&9>Rare<&f>]
 
 PT_SpawnerCore_Spider_Register:

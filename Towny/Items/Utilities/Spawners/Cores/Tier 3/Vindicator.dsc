@@ -16,7 +16,7 @@ PT_SpawnerCore_Vindicator:
   - <&f>Mob Type: <&6>Vindicator
   - <&f>Shard Tier: <&6>3
   - <empty>
-  - Used to craft a Vindicator spawner
+  - <&f>Used to craft a Vindicator spawner
   - <&f>[<&d>Epic<&f>]
 
 PT_SpawnerCore_Vindicator_Register:

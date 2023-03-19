@@ -13,7 +13,7 @@ PT_SpawnerCore_Drowned:
   - <&f>Mob Type: <&6>Drowned
   - <&f>Shard Tier: <&6>2
   - <empty>
-  - Used to craft a Drowned spawner
+  - <&f>Used to craft a Drowned spawner
   - <&f>[<&9>Rare<&f>]
 
 PT_SpawnerCore_Drowned_Register:

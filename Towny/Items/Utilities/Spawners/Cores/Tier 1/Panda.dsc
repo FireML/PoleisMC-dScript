@@ -18,7 +18,7 @@ PT_SpawnerCore_Panda:
   - <&f>Mob Type: <&6>Panda
   - <&f>Shard Tier: <&6>1
   - <empty>
-  - Used to craft a Panda spawner
+  - <&f>Used to craft a Panda spawner
   - <&f>[<&a>Uncommon<&f>]
 
 PT_SpawnerCore_Panda_Register:

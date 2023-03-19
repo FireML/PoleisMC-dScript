@@ -17,7 +17,7 @@ PT_SpawnerCore_Zombie:
   - <&f>Mob Type: <&6>Zombie
   - <&f>Shard Tier: <&6>1
   - <empty>
-  - Used to craft a Zombie spawner
+  - <&f>Used to craft a Zombie spawner
   - <&f>[<&a>Uncommon<&f>]
 
 PT_SpawnerCore_Zombie_Register:

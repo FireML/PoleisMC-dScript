@@ -14,7 +14,7 @@ PT_SpawnerCore_MagmaCube:
   - <&f>Mob Type: <&6>Magma Cube
   - <&f>Shard Tier: <&6>2
   - <empty>
-  - Used to craft a Magma Cube spawner
+  - <&f>Used to craft a Magma Cube spawner
   - <&f>[<&9>Rare<&f>]
 
 PT_SpawnerCore_MagmaCube_Register:

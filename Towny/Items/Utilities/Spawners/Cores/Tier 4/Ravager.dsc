@@ -13,7 +13,7 @@ PT_SpawnerCore_Ravager:
   - <&f>Mob Type: <&6>Ravager
   - <&f>Shard Tier: <&6>4
   - <empty>
-  - Used to craft an Ravager spawner
+  - <&f>Used to craft an Ravager spawner
   - <&f>[<&6>Legendary<&f>]
 
 PT_SpawnerCore_Ravager_Register:

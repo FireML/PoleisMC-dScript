@@ -15,7 +15,7 @@ PT_SpawnerCore_Pillager:
   - <&f>Mob Type: <&6>Pillager
   - <&f>Shard Tier: <&6>2
   - <empty>
-  - Used to craft a Pillager spawner
+  - <&f>Used to craft a Pillager spawner
   - <&f>[<&9>Rare<&f>]
 
 PT_SpawnerCore_Pillager_Register:

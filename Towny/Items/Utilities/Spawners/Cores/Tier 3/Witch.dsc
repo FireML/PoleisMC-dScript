@@ -17,7 +17,7 @@ PT_SpawnerCore_Witch:
   - <&f>Mob Type: <&6>Witch
   - <&f>Shard Tier: <&6>3
   - <empty>
-  - Used to craft a Witch spawner
+  - <&f>Used to craft a Witch spawner
   - <&f>[<&d>Epic<&f>]
 
 PT_SpawnerCore_Witch_Register:

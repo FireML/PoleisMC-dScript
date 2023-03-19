@@ -16,7 +16,7 @@ PT_SpawnerCore_Pig:
   - <&f>Mob Type: <&6>Pig
   - <&f>Shard Tier: <&6>1
   - <empty>
-  - Used to craft a Pig spawner
+  - <&f>Used to craft a Pig spawner
   - <&f>[<&a>Uncommon<&f>]
 
 PT_SpawnerCore_Pig_Register:

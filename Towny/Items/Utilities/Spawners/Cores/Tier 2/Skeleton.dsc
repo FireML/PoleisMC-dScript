@@ -13,7 +13,7 @@ PT_SpawnerCore_Skeleton:
   - <&f>Mob Type: <&6>Skeleton
   - <&f>Shard Tier: <&6>2
   - <empty>
-  - Used to craft a Skeleton spawner
+  - <&f>Used to craft a Skeleton spawner
   - <&f>[<&9>Rare<&f>]
 
 PT_SpawnerCore_Skeleton_Register:

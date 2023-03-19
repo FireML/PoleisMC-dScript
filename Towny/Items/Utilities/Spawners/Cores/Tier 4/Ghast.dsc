@@ -14,7 +14,7 @@ PT_SpawnerCore_Ghast:
   - <&f>Mob Type: <&6>Ghast
   - <&f>Shard Tier: <&6>4
   - <empty>
-  - Used to craft a Ghast spawner
+  - <&f>Used to craft a Ghast spawner
   - <&f>[<&6>Legendary<&f>]
 
 PT_SpawnerCore_Ghast_Register:

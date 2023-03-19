@@ -17,7 +17,7 @@ PT_SpawnerCore_Cat:
   - <&f>Mob Type: <&6>Cat
   - <&f>Shard Tier: <&6>1
   - <empty>
-  - Used to craft a Cat spawner
+  - <&f>Used to craft a Cat spawner
   - <&f>[<&a>Uncommon<&f>]
 
 PT_SpawnerCore_Cat_Register:

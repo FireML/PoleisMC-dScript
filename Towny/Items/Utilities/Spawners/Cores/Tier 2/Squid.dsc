@@ -13,7 +13,7 @@ PT_SpawnerCore_Squid:
   - <&f>Mob Type: <&6>Squid
   - <&f>Shard Tier: <&6>2
   - <empty>
-  - Used to craft a Squid spawner
+  - <&f>Used to craft a Squid spawner
   - <&f>[<&9>Rare<&f>]
 
 PT_SpawnerCore_Squid_Register:

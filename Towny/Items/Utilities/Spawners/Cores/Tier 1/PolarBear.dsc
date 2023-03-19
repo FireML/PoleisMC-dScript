@@ -16,7 +16,7 @@ PT_SpawnerCore_PolarBear:
   - <&f>Mob Type: <&6>Polar Bear
   - <&f>Shard Tier: <&6>1
   - <empty>
-  - Used to craft a Polar Bear spawner
+  - <&f>Used to craft a Polar Bear spawner
   - <&f>[<&a>Uncommon<&f>]
 
 PT_SpawnerCore_PolarBear_Register:

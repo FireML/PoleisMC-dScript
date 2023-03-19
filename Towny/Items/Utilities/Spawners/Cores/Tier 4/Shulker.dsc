@@ -15,7 +15,7 @@ PT_SpawnerCore_Shulker:
   - <&f>Mob Type: <&6>Shulker
   - <&f>Shard Tier: <&6>4
   - <empty>
-  - Used to craft a Shulker spawner
+  - <&f>Used to craft a Shulker spawner
   - <&f>[<&6>Legendary<&f>]
 
 PT_SpawnerCore_Shulker_Register:

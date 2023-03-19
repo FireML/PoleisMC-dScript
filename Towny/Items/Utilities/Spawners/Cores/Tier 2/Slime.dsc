@@ -14,7 +14,7 @@ PT_SpawnerCore_Slime:
   - <&f>Mob Type: <&6>Slime
   - <&f>Shard Tier: <&6>3
   - <empty>
-  - Used to craft a Slime spawner
+  - <&f>Used to craft a Slime spawner
   - <&f>[<&d>Epic<&f>]
 
 PT_SpawnerCore_Slime_Register:

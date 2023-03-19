@@ -14,7 +14,7 @@ PT_SpawnerCore_Hoglin:
   - <&f>Mob Type: <&6>Hoglin
   - <&f>Shard Tier: <&6>3
   - <empty>
-  - Used to craft an Hoglin spawner
+  - <&f>Used to craft an Hoglin spawner
   - <&f>[<&d>Epic<&f>]
 
 PT_SpawnerCore_Hoglin_Register:

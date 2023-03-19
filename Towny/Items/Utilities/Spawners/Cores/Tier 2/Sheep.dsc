@@ -16,7 +16,7 @@ PT_SpawnerCore_Sheep:
   - <&f>Mob Type: <&6>Sheep
   - <&f>Shard Tier: <&6>2
   - <empty>
-  - Used to craft a Sheep spawner
+  - <&f>Used to craft a Sheep spawner
   - <&f>[<&9>Rare<&f>]
 
 PT_SpawnerCore_Sheep_Register:

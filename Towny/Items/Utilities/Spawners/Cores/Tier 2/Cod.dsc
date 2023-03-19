@@ -15,7 +15,7 @@ PT_SpawnerCore_Cod:
   - <&f>Mob Type: <&6>Cod
   - <&f>Shard Tier: <&6>2
   - <empty>
-  - Used to craft a Cod spawner
+  - <&f>Used to craft a Cod spawner
   - <&f>[<&9>Rare<&f>]
 
 PT_SpawnerCore_Cod_Register:

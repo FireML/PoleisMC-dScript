@@ -17,7 +17,7 @@ PT_SpawnerCore_MushroomCow:
   - <&f>Mob Type: <&6>Mooshroom
   - <&f>Shard Tier: <&6>2
   - <empty>
-  - Used to craft a Mooshroom spawner
+  - <&f>Used to craft a Mooshroom spawner
   - <&f>[<&9>Rare<&f>]
 
 PT_SpawnerCore_MushroomCow_Register:

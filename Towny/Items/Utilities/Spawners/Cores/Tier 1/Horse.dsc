@@ -17,7 +17,7 @@ PT_SpawnerCore_Horse:
   - <&f>Mob Type: <&6>Horse
   - <&f>Shard Tier: <&6>1
   - <empty>
-  - Used to craft a Horse spawner
+  - <&f>Used to craft a Horse spawner
   - <&f>[<&a>Uncommon<&f>]
 
 PT_SpawnerCore_Horse_Register:

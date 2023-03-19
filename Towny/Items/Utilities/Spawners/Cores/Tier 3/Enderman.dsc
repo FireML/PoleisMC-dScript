@@ -16,7 +16,7 @@ PT_SpawnerCore_Enderman:
   - <&f>Mob Type: <&6>Enderman
   - <&f>Shard Tier: <&6>3
   - <empty>
-  - Used to craft an Enderman spawner
+  - <&f>Used to craft an Enderman spawner
   - <&f>[<&d>Epic<&f>]
 
 PT_SpawnerCore_Enderman_Register:

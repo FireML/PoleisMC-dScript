@@ -15,7 +15,7 @@ PT_SpawnerCore_Bat:
   - <&f>Mob Type: <&6>Bat
   - <&f>Shard Tier: <&6>1
   - <empty>
-  - Used to craft a Bat spawner
+  - <&f>Used to craft a Bat spawner
   - <&f>[<&a>Uncommon<&f>]
 
 PT_SpawnerCore_Bat_Register:

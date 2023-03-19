@@ -15,7 +15,7 @@ PT_SpawnerCore_Cow:
   - <&f>Mob Type: <&6>Cow
   - <&f>Shard Tier: <&6>2
   - <empty>
-  - Used to craft a Cow spawner
+  - <&f>Used to craft a Cow spawner
   - <&f>[<&9>Rare<&f>]
 
 PT_SpawnerCore_Cow_Register:

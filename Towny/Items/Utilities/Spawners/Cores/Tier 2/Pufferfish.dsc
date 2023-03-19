@@ -15,7 +15,7 @@ PT_SpawnerCore_Pufferfish:
   - <&f>Mob Type: <&6>Pufferfish
   - <&f>Shard Tier: <&6>2
   - <empty>
-  - Used to craft a Pufferfish spawner
+  - <&f>Used to craft a Pufferfish spawner
   - <&f>[<&9>Rare<&f>]
 
 PT_SpawnerCore_Pufferfish_Register:

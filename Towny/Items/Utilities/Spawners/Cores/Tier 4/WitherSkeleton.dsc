@@ -16,7 +16,7 @@ PT_SpawnerCore_WitherSkeleton:
   - <&f>Mob Type: <&6>Wither Skeleton
   - <&f>Shard Tier: <&6>4
   - <empty>
-  - Used to craft a Wither Skeleton spawner
+  - <&f>Used to craft a Wither Skeleton spawner
   - <&f>[<&6>Legendary<&f>]
 
 PT_SpawnerCore_WitherSkeleton_Register:

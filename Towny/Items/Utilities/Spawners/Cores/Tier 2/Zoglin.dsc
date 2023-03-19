@@ -15,7 +15,7 @@ PT_SpawnerCore_Zoglin:
   - <&f>Mob Type: <&6>Zoglin
   - <&f>Shard Tier: <&6>2
   - <empty>
-  - Used to craft a Zoglin spawner
+  - <&f>Used to craft a Zoglin spawner
   - <&f>[<&9>Rare<&f>]
 
 PT_SpawnerCore_Zoglin_Register:

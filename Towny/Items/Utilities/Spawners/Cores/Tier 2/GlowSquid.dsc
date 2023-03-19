@@ -13,7 +13,7 @@ PT_SpawnerCore_GlowSquid:
   - <&f>Mob Type: <&6>Glow Squid
   - <&f>Shard Tier: <&6>2
   - <empty>
-  - Used to craft a Glow Squid spawner
+  - <&f>Used to craft a Glow Squid spawner
   - <&f>[<&9>Rare<&f>]
 
 PT_SpawnerCore_GlowSquid_Register:

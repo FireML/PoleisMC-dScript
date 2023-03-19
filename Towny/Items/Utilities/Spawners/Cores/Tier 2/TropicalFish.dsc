@@ -15,7 +15,7 @@ PT_SpawnerCore_TropicalFish:
   - <&f>Mob Type: <&6>Tropical Fish
   - <&f>Shard Tier: <&6>2
   - <empty>
-  - Used to craft a Tropical Fish spawner
+  - <&f>Used to craft a Tropical Fish spawner
   - <&f>[<&9>Rare<&f>]
 
 PT_SpawnerCore_TropicalFish_Register:

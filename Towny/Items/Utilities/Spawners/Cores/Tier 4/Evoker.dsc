@@ -13,7 +13,7 @@ PT_SpawnerCore_Evoker:
   - <&f>Mob Type: <&6>Evoker
   - <&f>Shard Tier: <&6>4
   - <empty>
-  - Used to craft an Evoker spawner
+  - <&f>Used to craft an Evoker spawner
   - <&f>[<&6>Legendary<&f>]
 
 PT_SpawnerCore_Evoker_Register:
