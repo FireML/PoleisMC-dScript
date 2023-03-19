@@ -34,7 +34,7 @@ PT_Spawners_Command:
         - case PLAYER:
           - foreach <script.parsed_key[data.Messages.Help]> as:msg:
             - narrate <[msg]>
-          - if <player.has_permission[ApeironSpawners.Admin]>:
+          - if <player.has_permission[PoleisSpawners.Admin]>:
             - foreach <script.parsed_key[data.Messages.HelpAdmin]> as:msg:
               - narrate <[msg]>
         - default:
@@ -53,41 +53,41 @@ PT_Spawners_Command:
     - choose "<tern[<context.raw_args.ends_with[ ]>].pass[<context.args.size.add[1]>].fail[<context.args.size.max[1]>]>":
       - case 1:
         - define result <[result].include[help|upgrade|boost|recipe|radiuscharge]>
-        - if <context.server> || <player.has_permission[ApeironSpawners.Admin]>:
+        - if <context.server> || <player.has_permission[PoleisSpawners.Admin]>:
           - define result <[result].include[give|giveshards]>
       - case 2:
         - choose <context.args.get[1]>:
           - case give giveshards:
-            - if <context.server> || <player.has_permission[ApeironSpawners.Admin]>:
+            - if <context.server> || <player.has_permission[PoleisSpawners.Admin]>:
               - define result <[result].include[<server.online_players.parse[name]>]>
           - case boost:
-            - if <context.server> || <player.has_permission[ApeironSpawners.Admin]>:
+            - if <context.server> || <player.has_permission[PoleisSpawners.Admin]>:
               - define result <[result].include[<server.online_players.parse[name]>].include[-global]>
           - case recipe:
             - define result <[result].include[<server.flag[Spawners.SubModules.Spawner].keys>]>
       - case 3:
         - choose <context.args.get[1]>:
           - case give:
-            - if <context.server> || <player.has_permission[ApeironSpawners.Admin]>:
+            - if <context.server> || <player.has_permission[PoleisSpawners.Admin]>:
               - define result <[result].include[<server.flag[Spawners.SubModules.Spawner].keys>]>
           - case giveshards:
-            - if <context.server> || <player.has_permission[ApeironSpawners.Admin]>:
+            - if <context.server> || <player.has_permission[PoleisSpawners.Admin]>:
               - define result <[result].include[<server.flag[Spawners.SubModules.Shards].keys>]>
           - case boost:
-            - if <context.server> || <player.has_permission[ApeironSpawners.Admin]>:
+            - if <context.server> || <player.has_permission[PoleisSpawners.Admin]>:
               - define result <[result].include[cores|shards|all]>
       - case 4:
         - choose <context.args.get[1]>:
           - case give giveshards:
-            - if <context.server> || <player.has_permission[ApeironSpawners.Admin]>:
+            - if <context.server> || <player.has_permission[PoleisSpawners.Admin]>:
               - define result <[result].include[[quantity]]>
           - case boost:
-            - if <context.server> || <player.has_permission[ApeironSpawners.Admin]>:
+            - if <context.server> || <player.has_permission[PoleisSpawners.Admin]>:
               - define result <[result].include[[multiplier]]>
       - case 5:
         - choose <context.args.get[1]>:
           - case boost:
-            - if <context.server> || <player.has_permission[ApeironSpawners.Admin]>:
+            - if <context.server> || <player.has_permission[PoleisSpawners.Admin]>:
               - define result <[result].include[[duration]]>
     - determine <[result].filter[contains[<context.args.last.if_null[]>]]>
   script:
@@ -104,7 +104,7 @@ PT_Spawners_Command:
       - inventory open d:<proc[PT_Spawners_getUpgradeGui].context[<[upgradeBlock]>|<player>]>
     ## /spawner give <player> <type> [quantity]
     - case give:
-      - if <context.source_type> == PLAYER && <player.has_permission[ApeironSpawners.Admin].not>:
+      - if <context.source_type> == PLAYER && <player.has_permission[PoleisSpawners.Admin].not>:
         - narrate "<&c>You do not have permission to perform this action"
         - stop
       # Validate arg count
@@ -135,7 +135,7 @@ PT_Spawners_Command:
         - announce to_console "<script[PT_SpawnerConfig].parsed_key[data.Prefix]>Gave <[targetPlayer].name> <[quantity]>x <[spawnerType].as[item].display.if_null[<[spawnerType]>]>"
     ## /spawner giveshards <player> [tier] [quantity]
     - case giveshards:
-      - if <context.source_type> == PLAYER && <player.has_permission[ApeironSpawners.Admin].not>:
+      - if <context.source_type> == PLAYER && <player.has_permission[PoleisSpawners.Admin].not>:
         - narrate "<&c>You do not have permission to perform this action"
         - stop
       # Validate arg count
@@ -205,7 +205,7 @@ PT_Spawners_Command:
           - narrate " Core Drops: Not Active"
         - stop
       # Perform a permissions check
-      - if <context.source_type> == player && <player.has_permission[ApeironSpawners.Admin].not>:
+      - if <context.source_type> == player && <player.has_permission[PoleisSpawners.Admin].not>:
         - narrate "<&c>You do not have permission to perform this action"
         - stop
       # All five arguments must be specified if not listing boosts
