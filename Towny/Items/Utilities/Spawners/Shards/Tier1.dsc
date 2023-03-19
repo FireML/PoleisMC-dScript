@@ -2,7 +2,7 @@ PT_SpawnerShard_1:
   debug: false
   type: item
   material: prismarine_shard
-  display name: <&e>Spawner Shard (<&a>Tier 1<&e>)
+  display name: <&2>Spawner Shard (<&a>Tier 1<&2>)
   lore:
   - <&f>A <&a>Tier 1<&f> spawner shard
   - <empty>
