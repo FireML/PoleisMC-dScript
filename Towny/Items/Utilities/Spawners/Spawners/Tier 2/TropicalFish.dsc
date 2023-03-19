@@ -1,4 +1,4 @@
-PT_Spawner_Tropical_Fish:
+PT_Spawner_TropicalFish:
   debug: false
   type: item
   material: spawner
@@ -150,13 +150,13 @@ PT_Spawner_Tropical_Fish:
         MaxLevel: 4
         Cost:
           1:
-          - PT_SpawnerCore_Tropical_Fish[quantity=1]
+          - PT_SpawnerCore_TropicalFish[quantity=1]
           2:
-          - PT_SpawnerCore_Tropical_Fish[quantity=3]
+          - PT_SpawnerCore_TropicalFish[quantity=3]
           3:
-          - PT_SpawnerCore_Tropical_Fish[quantity=6]
+          - PT_SpawnerCore_TropicalFish[quantity=6]
           4:
-          - PT_SpawnerCore_Tropical_Fish[quantity=9]
+          - PT_SpawnerCore_TropicalFish[quantity=9]
       # Multiply loot drops from entities spawned from this spawner - each level
       #  adds 1 to the multiplier
       LootMultiplier:
@@ -180,11 +180,11 @@ PT_Spawner_Tropical_Fish:
       type: shaped
       input:
       - PT_SpawnerShard_2|PT_SpawnerShard_2|PT_SpawnerShard_2
-      - PT_SpawnerShard_2|PT_SpawnerCore_Tropical_Fish|PT_SpawnerShard_2
+      - PT_SpawnerShard_2|PT_SpawnerCore_TropicalFish|PT_SpawnerShard_2
       - PT_SpawnerShard_2|PT_SpawnerShard_2|PT_SpawnerShard_2
-PT_Spawner_Tropical_Fish_Register:
+PT_Spawner_TropicalFish_Register:
   type: world
   debug: false
   events:
     on custom event id:PT_register_spawner_modules:
-      - run PT_Spawners_registerSpawner def:TROPICAL_FISH|PT_Spawner_Tropical_Fish
+      - run PT_Spawners_registerSpawner def:TROPICAL_FISH|PT_Spawner_TropicalFish

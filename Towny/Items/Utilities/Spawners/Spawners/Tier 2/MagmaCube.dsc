@@ -1,4 +1,4 @@
-PT_Spawner_Magma_Cube:
+PT_Spawner_MagmaCube:
   debug: false
   type: item
   material: spawner
@@ -150,13 +150,13 @@ PT_Spawner_Magma_Cube:
         MaxLevel: 4
         Cost:
           1:
-          - PT_SpawnerCore_Magma_Cube[quantity=1]
+          - PT_SpawnerCore_MagmaCube[quantity=1]
           2:
-          - PT_SpawnerCore_Magma_Cube[quantity=3]
+          - PT_SpawnerCore_MagmaCube[quantity=3]
           3:
-          - PT_SpawnerCore_Magma_Cube[quantity=6]
+          - PT_SpawnerCore_MagmaCube[quantity=6]
           4:
-          - PT_SpawnerCore_Magma_Cube[quantity=9]
+          - PT_SpawnerCore_MagmaCube[quantity=9]
       # Multiply loot drops from entities spawned from this spawner - each level
       #  adds 1 to the multiplier
       LootMultiplier:
@@ -180,11 +180,11 @@ PT_Spawner_Magma_Cube:
       type: shaped
       input:
       - PT_SpawnerShard_2|PT_SpawnerShard_2|PT_SpawnerShard_2
-      - PT_SpawnerShard_2|PT_SpawnerCore_Magma_Cube|PT_SpawnerShard_2
+      - PT_SpawnerShard_2|PT_SpawnerCore_MagmaCube|PT_SpawnerShard_2
       - PT_SpawnerShard_2|PT_SpawnerShard_2|PT_SpawnerShard_2
-PT_Spawner_Magma_Cube_Register:
+PT_Spawner_MagmaCube_Register:
   type: world
   debug: false
   events:
     on custom event id:PT_register_spawner_modules:
-      - run PT_Spawners_registerSpawner def:MAGMA_CUBE|PT_Spawner_Magma_Cube
+      - run PT_Spawners_registerSpawner def:MAGMA_CUBE|PT_Spawner_MagmaCube

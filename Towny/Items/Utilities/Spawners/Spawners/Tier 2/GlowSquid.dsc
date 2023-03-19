@@ -1,4 +1,4 @@
-PT_Spawner_Glow_Squid:
+PT_Spawner_GlowSquid:
   debug: false
   type: item
   material: spawner
@@ -150,13 +150,13 @@ PT_Spawner_Glow_Squid:
         MaxLevel: 4
         Cost:
           1:
-          - PT_SpawnerCore_Glow_Squid[quantity=1]
+          - PT_SpawnerCore_GlowSquid[quantity=1]
           2:
-          - PT_SpawnerCore_Glow_Squid[quantity=3]
+          - PT_SpawnerCore_GlowSquid[quantity=3]
           3:
-          - PT_SpawnerCore_Glow_Squid[quantity=6]
+          - PT_SpawnerCore_GlowSquid[quantity=6]
           4:
-          - PT_SpawnerCore_Glow_Squid[quantity=9]
+          - PT_SpawnerCore_GlowSquid[quantity=9]
       # Multiply loot drops from entities spawned from this spawner - each level
       #  adds 1 to the multiplier
       LootMultiplier:
@@ -180,11 +180,11 @@ PT_Spawner_Glow_Squid:
       type: shaped
       input:
       - PT_SpawnerShard_2|PT_SpawnerShard_2|PT_SpawnerShard_2
-      - PT_SpawnerShard_2|PT_SpawnerCore_Glow_Squid|PT_SpawnerShard_2
+      - PT_SpawnerShard_2|PT_SpawnerCore_GlowSquid|PT_SpawnerShard_2
       - PT_SpawnerShard_2|PT_SpawnerShard_2|PT_SpawnerShard_2
-PT_Spawner_Glow_Squid_Register:
+PT_Spawner_GlowSquid_Register:
   type: world
   debug: false
   events:
     on custom event id:PT_register_spawner_modules:
-      - run PT_Spawners_registerSpawner def:GLOW_SQUID|PT_Spawner_Glow_Squid
+      - run PT_Spawners_registerSpawner def:GLOW_SQUID|PT_Spawner_GlowSquid

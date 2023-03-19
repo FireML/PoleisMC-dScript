@@ -1,4 +1,4 @@
-PT_Spawner_Wither_Skeleton:
+PT_Spawner_WitherSkeleton:
   debug: false
   type: item
   material: spawner
@@ -150,13 +150,13 @@ PT_Spawner_Wither_Skeleton:
         MaxLevel: 4
         Cost:
           1:
-          - PT_SpawnerCore_Wither_Skeleton[quantity=1]
+          - PT_SpawnerCore_WitherSkeleton[quantity=1]
           2:
-          - PT_SpawnerCore_Wither_Skeleton[quantity=3]
+          - PT_SpawnerCore_WitherSkeleton[quantity=3]
           3:
-          - PT_SpawnerCore_Wither_Skeleton[quantity=7]
+          - PT_SpawnerCore_WitherSkeleton[quantity=7]
           4:
-          - PT_SpawnerCore_Wither_Skeleton[quantity=11]
+          - PT_SpawnerCore_WitherSkeleton[quantity=11]
       # Multiply loot drops from entities spawned from this spawner - each level
       #  adds 1 to the multiplier
       LootMultiplier:
@@ -180,11 +180,11 @@ PT_Spawner_Wither_Skeleton:
       type: shaped
       input:
       - PT_SpawnerShard_4|PT_SpawnerShard_4|PT_SpawnerShard_4
-      - PT_SpawnerShard_4|PT_SpawnerCore_Wither_Skeleton|PT_SpawnerShard_4
+      - PT_SpawnerShard_4|PT_SpawnerCore_WitherSkeleton|PT_SpawnerShard_4
       - PT_SpawnerShard_4|PT_SpawnerShard_4|PT_SpawnerShard_4
-PT_Spawner_Wither_Skeleton_Register:
+PT_Spawner_WitherSkeleton_Register:
   type: world
   debug: false
   events:
     on custom event id:PT_register_spawner_modules:
-      - run PT_Spawners_registerSpawner def:WITHER_SKELETON|PT_Spawner_Wither_Skeleton
+      - run PT_Spawners_registerSpawner def:WITHER_SKELETON|PT_Spawner_WitherSkeleton

@@ -1,4 +1,4 @@
-PT_Spawner_Piglin_Brute:
+PT_Spawner_PiglinBrute:
   debug: false
   type: item
   material: spawner
@@ -150,13 +150,13 @@ PT_Spawner_Piglin_Brute:
         MaxLevel: 4
         Cost:
           1:
-          - PT_SpawnerCore_Piglin_Brute[quantity=1]
+          - PT_SpawnerCore_PiglinBrute[quantity=1]
           2:
-          - PT_SpawnerCore_Piglin_Brute[quantity=3]
+          - PT_SpawnerCore_PiglinBrute[quantity=3]
           3:
-          - PT_SpawnerCore_Piglin_Brute[quantity=7]
+          - PT_SpawnerCore_PiglinBrute[quantity=7]
           4:
-          - PT_SpawnerCore_Piglin_Brute[quantity=11]
+          - PT_SpawnerCore_PiglinBrute[quantity=11]
       # Multiply loot drops from entities spawned from this spawner - each level
       #  adds 1 to the multiplier
       LootMultiplier:
@@ -180,11 +180,11 @@ PT_Spawner_Piglin_Brute:
       type: shaped
       input:
       - PT_SpawnerShard_3|PT_SpawnerShard_3|PT_SpawnerShard_3
-      - PT_SpawnerShard_3|PT_SpawnerCore_Piglin_Brute|PT_SpawnerShard_3
+      - PT_SpawnerShard_3|PT_SpawnerCore_PiglinBrute|PT_SpawnerShard_3
       - PT_SpawnerShard_3|PT_SpawnerShard_3|PT_SpawnerShard_3
-PT_Spawner_Piglin_Brute_Register:
+PT_Spawner_PiglinBrute_Register:
   type: world
   debug: false
   events:
     on custom event id:PT_register_spawner_modules:
-      - run PT_Spawners_registerSpawner def:PIGLIN_BRUTE|PT_Spawner_Piglin_Brute
+      - run PT_Spawners_registerSpawner def:PIGLIN_BRUTE|PT_Spawner_PiglinBrute

@@ -1,4 +1,4 @@
-PT_Spawner_Zombified_Piglin:
+PT_Spawner_ZombifiedPiglin:
   debug: false
   type: item
   material: spawner
@@ -150,13 +150,13 @@ PT_Spawner_Zombified_Piglin:
         MaxLevel: 4
         Cost:
           1:
-          - PT_SpawnerCore_Zombified_Piglin[quantity=1]
+          - PT_SpawnerCore_ZombifiedPiglin[quantity=1]
           2:
-          - PT_SpawnerCore_Zombified_Piglin[quantity=3]
+          - PT_SpawnerCore_ZombifiedPiglin[quantity=3]
           3:
-          - PT_SpawnerCore_Zombified_Piglin[quantity=7]
+          - PT_SpawnerCore_ZombifiedPiglin[quantity=7]
           4:
-          - PT_SpawnerCore_Zombified_Piglin[quantity=11]
+          - PT_SpawnerCore_ZombifiedPiglin[quantity=11]
       # Multiply loot drops from entities spawned from this spawner - each level
       #  adds 1 to the multiplier
       LootMultiplier:
@@ -180,11 +180,11 @@ PT_Spawner_Zombified_Piglin:
       type: shaped
       input:
       - PT_SpawnerShard_4|PT_SpawnerShard_4|PT_SpawnerShard_4
-      - PT_SpawnerShard_4|PT_SpawnerCore_Zombified_Piglin|PT_SpawnerShard_4
+      - PT_SpawnerShard_4|PT_SpawnerCore_ZombifiedPiglin|PT_SpawnerShard_4
       - PT_SpawnerShard_4|PT_SpawnerShard_4|PT_SpawnerShard_4
-PT_Spawner_Zombified_Piglin_Register:
+PT_Spawner_ZombifiedPiglin_Register:
   type: world
   debug: false
   events:
     on custom event id:PT_register_spawner_modules:
-      - run PT_Spawners_registerSpawner def:ZOMBIFIED_PIGLIN|PT_Spawner_Zombified_Piglin
+      - run PT_Spawners_registerSpawner def:ZOMBIFIED_PIGLIN|PT_Spawner_ZombifiedPiglin

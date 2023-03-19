@@ -1,4 +1,4 @@
-PT_Spawner_Mushroom_ Cow:
+PT_Spawner_MushroomCow:
   debug: false
   type: item
   material: spawner
@@ -150,13 +150,13 @@ PT_Spawner_Mushroom_ Cow:
         MaxLevel: 4
         Cost:
           1:
-          - PT_SpawnerCore_Mushroom_ Cow[quantity=1]
+          - PT_SpawnerCore_MushroomCow[quantity=1]
           2:
-          - PT_SpawnerCore_Mushroom_ Cow[quantity=3]
+          - PT_SpawnerCore_MushroomCow[quantity=3]
           3:
-          - PT_SpawnerCore_Mushroom_ Cow[quantity=6]
+          - PT_SpawnerCore_MushroomCow[quantity=6]
           4:
-          - PT_SpawnerCore_Mushroom_ Cow[quantity=9]
+          - PT_SpawnerCore_MushroomCow[quantity=9]
       # Multiply loot drops from entities spawned from this spawner - each level
       #  adds 1 to the multiplier
       LootMultiplier:
@@ -180,11 +180,11 @@ PT_Spawner_Mushroom_ Cow:
       type: shaped
       input:
       - PT_SpawnerShard_2|PT_SpawnerShard_2|PT_SpawnerShard_2
-      - PT_SpawnerShard_2|PT_SpawnerCore_Mushroom_ Cow|PT_SpawnerShard_2
+      - PT_SpawnerShard_2|PT_SpawnerCore_MushroomCow|PT_SpawnerShard_2
       - PT_SpawnerShard_2|PT_SpawnerShard_2|PT_SpawnerShard_2
-PT_Spawner_Mushroom_ Cow_Register:
+PT_Spawner_MushroomCow_Register:
   type: world
   debug: false
   events:
     on custom event id:PT_register_spawner_modules:
-      - run PT_Spawners_registerSpawner def:MUSHROOM_COW|PT_Spawner_Mushroom_ Cow
+      - run PT_Spawners_registerSpawner def:MUSHROOM_COW|PT_Spawner_MushroomCow
