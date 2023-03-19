@@ -15,7 +15,7 @@ PT_SpawnerCore_Ghast:
   - <&f>Shard Tier: <&6>4
   - <empty>
   - Used to craft a Ghast spawner
-  - <&f>[<&6><&l>Legendary<&f>]
+  - <&f>[<&6>Legendary<&f>]
 
 PT_SpawnerCore_Ghast_Register:
   type: world

@@ -16,7 +16,7 @@ PT_SpawnerCore_Shulker:
   - <&f>Shard Tier: <&6>4
   - <empty>
   - Used to craft a Shulker spawner
-  - <&f>[<&6><&l>Legendary<&f>]
+  - <&f>[<&6>Legendary<&f>]
 
 PT_SpawnerCore_Shulker_Register:
   type: world

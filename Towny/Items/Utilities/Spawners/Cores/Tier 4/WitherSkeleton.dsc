@@ -17,7 +17,7 @@ PT_SpawnerCore_WitherSkeleton:
   - <&f>Shard Tier: <&6>4
   - <empty>
   - Used to craft a Wither Skeleton spawner
-  - <&f>[<&6><&l>Legendary<&f>]
+  - <&f>[<&6>Legendary<&f>]
 
 PT_SpawnerCore_WitherSkeleton_Register:
   type: world

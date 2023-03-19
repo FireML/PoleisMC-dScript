@@ -314,7 +314,7 @@ PT_Spawners_getUpgradeItemSingle:
       - if <[cost].starts_with[money:]>:
         - define moneyamount <[cost].substring[<[cost].last_index_of[:].add[1]>]>
         - define has <[player].money.is_more_than_or_equal_to[<[moneyamount]>]>
-        - adjust def:item "lore:<[item].lore.include_single[<tern[<[has]>].pass[<&2><&l>✓].fail[<&4><&l>✗]> <&7><server.economy.format[<[moneyamount]>]>]>"
+        - adjust def:item "lore:<[item].lore.include_single[<tern[<[has]>].pass[<&2><&l>✓].fail[<&4><&l>✗]> <&7>☧ <[moneyamount].format_number>]>"
       - else:
         - define costitem <[cost].as[item]>
         - if <[costitem].script.exists>:

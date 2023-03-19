@@ -14,7 +14,7 @@ PT_SpawnerCore_Ravager:
   - <&f>Shard Tier: <&6>4
   - <empty>
   - Used to craft an Ravager spawner
-  - <&f>[<&6><&l>Legendary<&f>]
+  - <&f>[<&6>Legendary<&f>]
 
 PT_SpawnerCore_Ravager_Register:
   type: world
