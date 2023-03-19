@@ -11,10 +11,10 @@ PT_Spawner_Ghast:
       CostDuration: 1d
     BaseStats:
       # How many entities can be in range before spawner stops spawning
-      spawner_max_nearby_entities: 1
-      # initial spawn delay|minimum spawn delay|maximum spawn delay
-      spawner_delay_data: 600|600|600
-      # Player must be within this distance to spawn mobs
+      spawner_max_nearby_entities: 2
+      # initial spawn delay|minimum spawn delay|maximum spawn delay in ticks
+      spawner_delay_data: 300|300|300
+      # Player must be within this distance in blocks to spawn mobs
       spawner_player_range: 8
       # The number of mobs spawned by this spawner
       spawner_count: 1
@@ -24,121 +24,164 @@ PT_Spawner_Ghast:
     Upgrades:
       # Speed decreases maximum and minimum spawn time by 10 ticks
       Speed:
-        # 20 levels are defined, but only 10 are obtainable right now
         MaxLevel: 15
         Cost:
           1:
-          - PT_SpawnerShard_3[quantity=2]
+          - netherrack[quantity=9]
+          - ghast_tear[quantity=12]
+          - cooked_rabbit[quanitiy=16]
           2:
-          - PT_SpawnerShard_3[quantity=2]
+          - netherrack[quantity=14]
+          - ghast_tear[quantity=15]
+          - cooked_rabbit[quanitiy=22]
           3:
-          - PT_SpawnerShard_3[quantity=3]
+          - netherrack[quantity=20]
+          - ghast_tear[quantity=19]
+          - cooked_rabbit[quanitiy=30]
           4:
-          - PT_SpawnerShard_3[quantity=3]
+          - netherrack[quantity=28]
+          - ghast_tear[quantity=22]
+          - cooked_rabbit[quanitiy=40]
           5:
-          - PT_SpawnerShard_4[quantity=2]
+          - netherrack[quantity=39]
+          - ghast_tear[quantity=26]
+          - cooked_rabbit[quanitiy=53]
           6:
-          - PT_SpawnerShard_4[quantity=2]
+          - netherrack[quantity=56]
+          - ghast_tear[quantity=31]
+          - cooked_rabbit[quanitiy=68]
           7:
-          - PT_SpawnerShard_4[quantity=2]
-          - PT_SpawnerShard_3[quantity=1]
+          - netherrack[quantity=78]
+          - ghast_tear[quantity=37]
+          - cooked_rabbit[quanitiy=87]
           8:
-          - PT_SpawnerShard_4[quantity=2]
-          - PT_SpawnerShard_3[quantity=1]
+          - netherrack[quantity=109]
+          - ghast_tear[quantity=44]
+          - cooked_rabbit[quanitiy=110]
           9:
-          - PT_SpawnerShard_4[quantity=3]
+          - netherrack[quantity=153]
+          - ghast_tear[quantity=52]
+          - cooked_rabbit[quanitiy=139]
           10:
-          - PT_SpawnerShard_4[quantity=3]
+          - netherrack[quantity=214]
+          - ghast_tear[quantity=61]
+          - cooked_rabbit[quanitiy=175]
           11:
-          - PT_SpawnerShard_4[quantity=4]
+          - netherrack[quantity=300]
+          - ghast_tear[quantity=71]
+          - cooked_rabbit[quanitiy=220]
           12:
-          - PT_SpawnerShard_4[quantity=4]
+          - netherrack[quantity=420]
+          - ghast_tear[quantity=83]
+          - cooked_rabbit[quanitiy=275]
           13:
-          - PT_SpawnerShard_4[quantity=5]
+          - netherrack[quantity=588]
+          - ghast_tear[quantity=96]
+          - cooked_rabbit[quanitiy=344]
           14:
-          - PT_SpawnerShard_4[quantity=5]
+          - netherrack[quantity=823]
+          - ghast_tear[quantity=111]
+          - cooked_rabbit[quanitiy=430]
           15:
-          - PT_SpawnerShard_4[quantity=6]
-          16:
-          - PT_SpawnerShard_3[quantity=2]
-          17:
-          - PT_SpawnerShard_3[quantity=2]
-          - PT_SpawnerShard_1[quantity=2]
-          18:
-          - PT_SpawnerShard_3[quantity=2]
-          - PT_SpawnerShard_2[quantity=1]
-          19:
-          - PT_SpawnerShard_3[quantity=2]
-          - PT_SpawnerShard_2[quantity=1]
-          - PT_SpawnerShard_1[quantity=2]
-          20:
-          - PT_SpawnerShard_3[quantity=2]
-          - PT_SpawnerShard_2[quantity=2]
+          - netherrack[quantity=1152]
+          - ghast_tear[quantity=128]
+          - cooked_rabbit[quanitiy=536]
       # Activation range increases required player distance by one block
       ActivationRange:
-        MaxLevel: 7
+        MaxLevel: 14
         Cost:
           1:
-          - PT_SpawnerShard_2[quantity=2]
+          - PT_SpawnerShard_4[quantity=1]
+          - money: 3500
           2:
-          - PT_SpawnerShard_2[quantity=2]
+          - PT_SpawnerShard_4[quantity=2]
+          - PT_SpawnerShard_3[quantity=1]
+          - money: 5250
           3:
-          - PT_SpawnerShard_3[quantity=1]
-          4:
-          - PT_SpawnerShard_3[quantity=1]
-          5:
-          - PT_SpawnerShard_3[quantity=1]
-          - PT_SpawnerShard_2[quantity=2]
-          6:
-          - PT_SpawnerShard_3[quantity=1]
-          - PT_SpawnerShard_2[quantity=2]
-          7:
+          - PT_SpawnerShard_4[quantity=4]
           - PT_SpawnerShard_3[quantity=2]
+          - money: 8750
+          4:
+          - PT_SpawnerShard_4[quantity=7]
+          - PT_SpawnerShard_3[quantity=4]
+          - money: 14000
+          5:
+          - PT_SpawnerShard_4[quantity=11]
+          - PT_SpawnerShard_3[quantity=7]
+          - money: 22750
+          6:
+          - PT_SpawnerShard_4[quantity=18]
+          - PT_SpawnerShard_3[quantity=11]
+          - money: 36750
+          7:
+          - PT_SpawnerShard_4[quantity=28]
+          - PT_SpawnerShard_3[quantity=17]
+          - money: 59500
+          8:
+          - PT_SpawnerShard_4[quantity=44]
+          - PT_SpawnerShard_3[quantity=26]
+          - money: 96250
+          9:
+          - PT_SpawnerShard_4[quantity=69]
+          - PT_SpawnerShard_3[quantity=40]
+          - money: 155750
+          10:
+          - PT_SpawnerShard_4[quantity=107]
+          - PT_SpawnerShard_3[quantity=61]
+          - money: 252000
+          11:
+          - PT_SpawnerShard_4[quantity=166]
+          - PT_SpawnerShard_3[quantity=93]
+          - money: 407750
+          12:
+          - PT_SpawnerShard_4[quantity=258]
+          - PT_SpawnerShard_3[quantity=141]
+          - money: 659750
+          13:
+          - PT_SpawnerShard_4[quantity=400]
+          - PT_SpawnerShard_3[quantity=213]
+          - money: 1067500
+          14:
+          - PT_SpawnerShard_4[quantity=620]
+          - PT_SpawnerShard_3[quantity=320]
+          - money: 1727250
       # Allows one additional mob to be within range of the spawner before it stops
       EntityCap:
-        MaxLevel: 3
+        MaxLevel: 4
         Cost:
           1:
-          - PT_SpawnerShard_4[quantity=2]
+          - PT_SpawnerCore_Ghast[quantity=1]
           2:
-          - PT_SpawnerShard_4[quantity=3]
+          - PT_SpawnerCore_Ghast[quantity=3]
           3:
-          - PT_SpawnerShard_4[quantity=4]
+          - PT_SpawnerCore_Ghast[quantity=7]
           4:
-          - PT_SpawnerShard_4[quantity=4]
+          - PT_SpawnerCore_Ghast[quantity=11]
       # Multiply loot drops from entities spawned from this spawner - each level
       #  adds 1 to the multiplier
       LootMultiplier:
         MaxLevel: 4
         Cost:
           1:
-          - PT_SpawnerShard_4[quantity=15]
-          - PT_SpawnerCore_Ghast
-          - ghast_tear[quantity=64]
+          - gunpowder[quantity=64]
           2:
-          - PT_SpawnerShard_4[quantity=15]
-          - PT_SpawnerCore_Ghast
-          - ghast_tear[quantity=128]
+          - gunpowder[quantity=198]
           3:
-          - PT_SpawnerShard_4[quantity=30]
-          - PT_SpawnerCore_Ghast
-          - ghast_tear[quantity=256]
+          - gunpowder[quantity=406]
           4:
-          - PT_SpawnerShard_4[quantity=30]
-          - PT_SpawnerCore_Ghast
-          - ghast_tear[quantity=512]
-  display name: <&e>Ghast <&a>Spawner
+          - gunpowder[quantity=729]
+  display name: <&6>Ghast <&2>Spawner
   lore:
   - <&f>Mob Type: <&6>Ghast
   mechanisms:
-    spawner_type: Ghast
+    spawner_type: GHAST
   recipes:
     1:
       type: shaped
       input:
-      - air|air|air
+      - PT_SpawnerShard_4|PT_SpawnerShard_4|PT_SpawnerShard_4
       - PT_SpawnerShard_4|PT_SpawnerCore_Ghast|PT_SpawnerShard_4
-      - air|air|air
+      - PT_SpawnerShard_4|PT_SpawnerShard_4|PT_SpawnerShard_4
 PT_Spawner_Ghast_Register:
   type: world
   debug: false
