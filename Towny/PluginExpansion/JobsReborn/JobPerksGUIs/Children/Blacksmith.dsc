@@ -66,8 +66,8 @@ Blacksmith_GUI_Perk1:
     material: map
     display name: <&color[#c4a602]>Blacksmith Level 50
     lore:
-        -    <&f><&n>Level 50 Perk: Ablazed Opponent
-    - <&b>╾⊰ A 25% chance to set
+    -    <&f><&n>Level 50 Perk: Ablazed Opponent
+    - <&b>╾⊰ A 25<&pc> chance to set
     - <&b>╾⊰ an opponent that has
     - <&b>╾⊰ armor equipped on fire
     - <&b>╾⊰ when they attack you
