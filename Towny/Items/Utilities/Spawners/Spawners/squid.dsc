@@ -27,63 +27,63 @@ PT_Spawner_Squid:
         MaxLevel: 15
         Cost:
           1:
-          - cocoa[quantity=5]
+          - cocoa_beans[quantity=5]
           - dried_kelp[quantity=6]
           - cookie[quanitiy=8]
           2:
-          - cocoa[quantity=8]
+          - cocoa_beans[quantity=8]
           - dried_kelp[quantity=8]
           - cookie[quanitiy=13]
           3:
-          - cocoa[quantity=11]
+          - cocoa_beans[quantity=11]
           - dried_kelp[quantity=10]
           - cookie[quanitiy=19]
           4:
-          - cocoa[quantity=15]
+          - cocoa_beans[quantity=15]
           - dried_kelp[quantity=13]
           - cookie[quanitiy=26]
           5:
-          - cocoa[quantity=21]
+          - cocoa_beans[quantity=21]
           - dried_kelp[quantity=16]
           - cookie[quanitiy=37]
           6:
-          - cocoa[quantity=30]
+          - cocoa_beans[quantity=30]
           - dried_kelp[quantity=19]
           - cookie[quanitiy=50]
           7:
-          - cocoa[quantity=42]
+          - cocoa_beans[quantity=42]
           - dried_kelp[quantity=23]
           - cookie[quanitiy=67]
           8:
-          - cocoa[quantity=59]
+          - cocoa_beans[quantity=59]
           - dried_kelp[quantity=27]
           - cookie[quanitiy=89]
           9:
-          - cocoa[quantity=83]
+          - cocoa_beans[quantity=83]
           - dried_kelp[quantity=32]
           - cookie[quanitiy=118]
           10:
-          - cocoa[quantity=116]
+          - cocoa_beans[quantity=116]
           - dried_kelp[quantity=38]
           - cookie[quanitiy=156]
           11:
-          - cocoa[quantity=162]
+          - cocoa_beans[quantity=162]
           - dried_kelp[quantity=45]
           - cookie[quanitiy=207]
           12:
-          - cocoa[quantity=227]
+          - cocoa_beans[quantity=227]
           - dried_kelp[quantity=53]
           - cookie[quanitiy=274]
           13:
-          - cocoa[quantity=318]
+          - cocoa_beans[quantity=318]
           - dried_kelp[quantity=62]
           - cookie[quanitiy=361]
           14:
-          - cocoa[quantity=445]
+          - cocoa_beans[quantity=445]
           - dried_kelp[quantity=72]
           - cookie[quanitiy=475]
           15:
-          - cocoa[quantity=623]
+          - cocoa_beans[quantity=623]
           - dried_kelp[quantity=83]
           - cookie[quanitiy=624]
       # Activation range increases required player distance by one block
