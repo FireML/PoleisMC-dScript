@@ -1,4 +1,4 @@
-RottenFleshLeather:
+Rotten_Flesh_Leather_Item:
     type: item
     debug: false
     material: leather

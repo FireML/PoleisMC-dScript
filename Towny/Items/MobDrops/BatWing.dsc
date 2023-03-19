@@ -1,4 +1,4 @@
-BatWing:
+Bat_Wing_Item:
     type: item
     debug: false
     material: phantom_membrane
@@ -6,7 +6,7 @@ BatWing:
     mechanisms:
       custom_model_data: 1
       
-BatWing_Handler:
+Bat_Wing_Handler:
     type: world
     debug: false
     events:
