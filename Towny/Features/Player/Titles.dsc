@@ -28,7 +28,7 @@ Title_Menu:
     title: Title: <player.flag[target_player].as[player].name>
     size: 45
     procedural items:
-        - define items <list[Item_Builder_Title|Item_Content_Title|Item_Tester_Title]>
+        - define items <list[Item_Builder_Title|Item_CCEM_Title|Item_Tester_Title]>
         - determine <[items]>
     slots:
     - [Item_Title_Nothing] [Item_Title_Nothing] [Item_Title_Nothing] [Item_Title_Nothing] [Item_Title_Nametag] [Item_Title_Nothing] [Item_Title_Nothing] [Item_Title_Nothing] [Item_Title_Nothing]
@@ -91,21 +91,21 @@ Item_Builder_Title:
         title: <&a>Builder
         permission: poleis.title.builder
 
-Item_Content_Title:
+Item_CCEM_Title:
     type: item
     debug: false
     material: bell
-    display name: <&3>Content
+    display name: <&3>CCEM
     lore:
     - <empty>
-    - <&3>Content Title<&co>
+    - <&3>CCEM Title<&co>
     - <&f>Received by official PoleisMC
-    - <&f>Content Team Members
+    - <&f>CCEM Team Members
     - <empty>
-    - <proc[Prefix_Menu_ItemProc].context[poleis.title.content]>
+    - <proc[Prefix_Menu_ItemProc].context[poleis.title.ccem]>
     flags:
-        title: <&3>Content
-        permission: poleis.title.content
+        title: <&3>CCEM
+        permission: poleis.title.ccem
 
 Item_Tester_Title:
     type: item
