@@ -4,12 +4,12 @@ ChefKit:
     material: orange_shulker_box
     display name: <&c><&l>Chef Kit
     contents:
-    - raw_chicken[Quantity=64]
-    - raw_chicken[Quantity=64]
+    - chicken[Quantity=64]
+    - chicken[Quantity=64]
     - rabbit[Quantity=64]
     - rabbit[Quantity=64]
-    - raw_beef[Quantity=64]
-    - raw_beef[Quantity=64]
+    - beef[Quantity=64]
+    - beef[Quantity=64]
     - mutton[Quantity=64]
     - mutton[Quantity=64]
     - porkchop[Quantity=64]
