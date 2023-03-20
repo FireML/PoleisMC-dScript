@@ -115,14 +115,11 @@ Archaeologist_GUI_Perk3:
     display name: <&color[#b56e28]>Archaeologist Level 100
     lore:
     -    <&f><&n>Level 100 Perk: Glass
-    - <&b>╾⊰ Dumps your inventory into
-    - <&b>╾⊰ a container that you are
-    - <&b>╾⊰ looking at
+    - <&b>╾⊰ Turns all sand in your
+    - <&b>╾⊰ inventory into glass
     - <empty>
     - <&b>╾⊰ Valid Items<&co>
-    - <&b>╾⊰ any items that can
-    - <&b>╾⊰ be smelted into glass
-    - <&b>╾⊰ when smelting it
+    - <&b>╾⊰ sand and red sand
     - <empty>
     - <&b>╾⊰ with valid items in your
     - <&b>╾⊰ inventory
