@@ -15,10 +15,12 @@ PT_Spawners_Command:
       - <&3><&l>/spawner boost <&b>- <&f>Show the spawner related boosts
       -   <&f>currently applied to you
       HelpAdmin:
-      - <&3><&l>/spawner give <&b><&lt>player<&gt> <&lt>type<&gt> [quantity] - <&f>Give a
+      - <&3><&l>/spawner givespawner <&b><&lt>player<&gt> <&lt>type<&gt> [quantity] - <&f>Give a
       -   <&f>spawner to the player
-      - <&3><&l>/spawner giveshards <&b><&lt>player<&gt> [tier] [amount] - <&f>Give
+      - <&3><&l>/spawner giveshard <&b><&lt>player<&gt> [tier] [amount] - <&f>Give
       -   <&f>spawner shards to a player
+      - <&3><&l>/spawner givecore <&b><&lt>player<&gt> <&lt>type<&gt> [amount] - <&f>Give
+      -   <&f>spawner cores to a player
       - <&3><&l>/spawner boost <&b><&lt>player<&gt> <&lt>type<&gt> <&lt>amount<&gt> <&lt>duration<&gt>
       -   <&f>Give the specified player a greater drop chance to
       -   <&f>get the spawner drops specified by <&b><&lt>type<&gt><&f>. Using
@@ -54,10 +56,10 @@ PT_Spawners_Command:
       - case 1:
         - define result <[result].include[help|upgrade|boost|recipe|radiuscharge]>
         - if <context.server> || <player.has_permission[PoleisSpawners.Admin]>:
-          - define result <[result].include[give|giveshards]>
+          - define result <[result].include[givespawner|givecore|giveshard]>
       - case 2:
         - choose <context.args.get[1]>:
-          - case give giveshards:
+          - case givespawner giveshard givecore:
             - if <context.server> || <player.has_permission[PoleisSpawners.Admin]>:
               - define result <[result].include[<server.online_players.parse[name]>]>
           - case boost:
@@ -67,18 +69,21 @@ PT_Spawners_Command:
             - define result <[result].include[<server.flag[Spawners.SubModules.Spawner].keys>]>
       - case 3:
         - choose <context.args.get[1]>:
-          - case give:
+          - case givespawner:
             - if <context.server> || <player.has_permission[PoleisSpawners.Admin]>:
               - define result <[result].include[<server.flag[Spawners.SubModules.Spawner].keys>]>
-          - case giveshards:
+          - case giveshard:
             - if <context.server> || <player.has_permission[PoleisSpawners.Admin]>:
               - define result <[result].include[<server.flag[Spawners.SubModules.Shards].keys>]>
+          - case givecore:
+            - if <context.server> || <player.has_permission[PoleisSpawners.Admin]>:
+              - define result <[result].include[<server.flag[Spawners.SubModules.Core].keys>]>
           - case boost:
             - if <context.server> || <player.has_permission[PoleisSpawners.Admin]>:
               - define result <[result].include[cores|shards|all]>
       - case 4:
         - choose <context.args.get[1]>:
-          - case give giveshards:
+          - case givespawner giveshard givecore:
             - if <context.server> || <player.has_permission[PoleisSpawners.Admin]>:
               - define result <[result].include[[quantity]]>
           - case boost:
@@ -102,8 +107,8 @@ PT_Spawners_Command:
         - narrate "<&c>Natural spawners cannot be upgraded"
         - stop
       - inventory open d:<proc[PT_Spawners_getUpgradeGui].context[<[upgradeBlock]>|<player>]>
-    ## /spawner give <player> <type> [quantity]
-    - case give:
+    ## /spawner givespawner <player> <type> [quantity]
+    - case givespawner:
       - if <context.source_type> == PLAYER && <player.has_permission[PoleisSpawners.Admin].not>:
         - narrate "<&c>You do not have permission to perform this action"
         - stop
@@ -133,8 +138,8 @@ PT_Spawners_Command:
           - narrate "<script[PT_SpawnerConfig].parsed_key[data.Prefix]>Gave <[targetPlayer].name> <[quantity]>x <[spawnerType].as[item].display.if_null[<[spawnerType]>]>"
       - else:
         - announce to_console "<script[PT_SpawnerConfig].parsed_key[data.Prefix]>Gave <[targetPlayer].name> <[quantity]>x <[spawnerType].as[item].display.if_null[<[spawnerType]>]>"
-    ## /spawner giveshards <player> [tier] [quantity]
-    - case giveshards:
+    ## /spawner giveshard <player> [tier] [quantity]
+    - case giveshard:
       - if <context.source_type> == PLAYER && <player.has_permission[PoleisSpawners.Admin].not>:
         - narrate "<&c>You do not have permission to perform this action"
         - stop
@@ -163,6 +168,36 @@ PT_Spawners_Command:
           - narrate "<script[PT_SpawnerConfig].parsed_key[data.Prefix]>Gave <[targetPlayer].name> <[quantity]>x <[shardScript].as[item].display.if_null[<[shardScript]>]>"
       - else:
         - announce to_console "<script[PT_SpawnerConfig].parsed_key[data.Prefix]>Gave <[targetPlayer].name> <[quantity]>x <[shardScript].as[item].display.if_null[<[shardScript]>]>"
+    ## /spawner givecore <player> [type] [quantity]
+    - case givecore:
+      - if <context.source_type> == PLAYER && <player.has_permission[PoleisSpawners.Admin].not>:
+        - narrate "<&c>You do not have permission to perform this action"
+        - stop
+      # Validate arg count
+      - if <context.args.size> < 2:
+        - inject <script> path:data.Injects.Help
+        - stop
+      # Validate the player
+      - define targetPlayer <server.match_player[<context.args.get[2]>]||null>
+      - if <[targetPlayer]> == null:
+        - inject <script> path:data.Injects.InvalidPlayer
+        - stop
+      # Validate the shard type
+      - define coreScript <server.flag[Spawners.SubModules.Core.<context.args.get[3].if_null[1]>]||null>
+      - if <[coreScript]> == null:
+        - if <context.source_type> == PLAYER:
+          - narrate "<&c>The specified core is not valid or has not been configured correctly"
+        - else:
+          - announce to_console "<&c>The specified core is not valid or has not been configured correctly"
+      # Set the quantity
+      - define quantity <context.args.get[4].null_if_tag[<[null_if_value].is_integer.not>].if_null[1]>
+      - give <[coreScript]> to:<[targetPlayer].inventory> quantity:<[quantity]>
+      - narrate "<script[PT_SpawnerConfig].parsed_key[data.Prefix]><&a>Received <[quantity]>x <[coreScript].as[item].display.if_null[<[coreScript]>]><&a>!" targets:<[targetPlayer]>
+      - if <context.source_type> == PLAYER:
+        - if <player.equals[<[targetPlayer]>].not>:
+          - narrate "<script[PT_SpawnerConfig].parsed_key[data.Prefix]>Gave <[targetPlayer].name> <[quantity]>x <[coreScript].as[item].display.if_null[<[coreScript]>]>"
+      - else:
+        - announce to_console "<script[PT_SpawnerConfig].parsed_key[data.Prefix]>Gave <[targetPlayer].name> <[quantity]>x <[coreScript].as[item].display.if_null[<[coreScript]>]>"
     ## /spawner boost [<player|-global> <all|cores|shards> <multiplier> <duration>]
     - case boost:
       # The second argument is always either a player or -global
@@ -325,14 +360,14 @@ PT_Spawners_BoostWatcher:
         - define nextDuration <server.flag[Spawners.QueuedBoosts.Shards.<[nextMultiplier]>]>
         - flag server Spawners.QueuedBoosts.Shards.<[nextMultiplier]>:!
         - flag server Spawners.ActiveBoosts.Shards:<[nextMultiplier]> expire:<[nextDuration]>
-        - run PT_Spawners_BoostBar def.players:<server.online_players> "def.message:Spawner shard drop chances are increased by <[nextMultiplier]>x for the next <[nextDuration].formatted>"
+        - run PT_Spawners_BoostBar def.players:<server.online_players> "def.message:<&b><[nextMultiplier]>x <&f>Spawner Cores for the next <&b><[nextDuration].formatted>"
       # If there's no active core boost, check for a queued one
       - if <server.has_flag[Spawners.ActiveBoosts.Cores].not> && <server.flag[Spawners.QueuedBoosts.Cores].size.if_null[0]> > 0:
         - define nextMultiplier <server.flag[Spawners.QueuedBoosts.Cores].keys.first>
         - define nextDuration <server.flag[Spawners.QueuedBoosts.Cores.<[nextMultiplier]>]>
         - flag server Spawners.QueuedBoosts.Cores.<[nextMultiplier]>:!
         - flag server Spawners.ActiveBoosts.Cores:<[nextMultiplier]> expire:<[nextDuration]>
-        - run PT_Spawners_BoostBar def.players:<server.online_players> "def.message:Spawner core drop chances are increased by <[nextMultiplier]>x for the next <[nextDuration].formatted>"
+        - run PT_Spawners_BoostBar def.players:<server.online_players> "def.message:<&b><[nextMultiplier]>x <&f>Spawner Cores for the next <&b><[nextDuration].formatted>"
 PT_Spawners_BoostBar:
   type: task
   debug: false

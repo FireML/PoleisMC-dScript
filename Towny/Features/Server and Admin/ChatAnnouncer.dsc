@@ -2,10 +2,11 @@ AnnounceToggle:
     type: command
     debug: false
     name: announcement
-    description: Does something
+    description: Toggles Announcements
     usage: /announcement
     aliases:
     - announcements
+    - announce
     permission: poleis.user.announce
     script:
     - if <player.has_flag[NoAnnounce]>:
