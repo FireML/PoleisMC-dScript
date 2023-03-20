@@ -2,7 +2,7 @@ AnnounceToggle:
     type: command
     debug: false
     name: announcement
-    description: Does something
+    description: Toggles Announcements
     usage: /announcement
     aliases:
     - announcements
