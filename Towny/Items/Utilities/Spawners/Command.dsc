@@ -19,9 +19,9 @@ PT_Spawners_Command:
       -   <&f>spawner to the player
       - <&3><&l>/spawner giveshard <&b><&lt>player<&gt> [tier] [amount] - <&f>Give
       -   <&f>spawner shards to a player
-      - <&3><&l>/spawner givecore <&b><&lt>player<&gt> <&lt>type<&gt> [amount] - <&f>Give
+      - <&3><&l>/spawner givecore <&b><&lt>player<&gt> <&lt>type<&gt>/random [amount] - <&f>Give
       -   <&f>spawner cores to a player
-      - <&3><&l>/spawner boost <&b><&lt>player<&gt> <&lt>type<&gt> <&lt>amount<&gt> <&lt>duration<&gt>
+      - <&3><&l>/spawner boost <&b><&lt>player<&gt> <&lt>type<&gt>/random <&lt>amount<&gt> <&lt>duration<&gt>
       -   <&f>Give the specified player a greater drop chance to
       -   <&f>get the spawner drops specified by <&b><&lt>type<&gt><&f>. Using
       -   <&f>a boost of the same type overrides the existing one
@@ -72,12 +72,14 @@ PT_Spawners_Command:
           - case givespawner:
             - if <context.server> || <player.has_permission[PoleisSpawners.Admin]>:
               - define result <[result].include[<server.flag[Spawners.SubModules.Spawner].keys>]>
+              - define result <[result].include[random]>
           - case giveshard:
             - if <context.server> || <player.has_permission[PoleisSpawners.Admin]>:
               - define result <[result].include[<server.flag[Spawners.SubModules.Shards].keys>]>
           - case givecore:
             - if <context.server> || <player.has_permission[PoleisSpawners.Admin]>:
               - define result <[result].include[<server.flag[Spawners.SubModules.Core].keys>]>
+              - define result <[result].include[random]>
           - case boost:
             - if <context.server> || <player.has_permission[PoleisSpawners.Admin]>:
               - define result <[result].include[cores|shards|all]>
@@ -122,7 +124,11 @@ PT_Spawners_Command:
         - inject <script> path:data.Injects.InvalidPlayer
         - stop
       # Validate the spawner type
-      - define spawnerType <server.flag[Spawners.SubModules.Spawner.<context.args.get[3].to_uppercase>]||null>
+      - if <context.args.get[3]> != random:
+        - define spawnerType <server.flag[Spawners.SubModules.Spawner.<context.args.get[3].to_uppercase>]||null>
+      - else:
+        - define spawner <server.flag[Spawners.SubModules.Spawner].keys.random>
+        - define spawnerType <server.flag[Spawners.SubModules.Spawner.<[spawner].to_uppercase>]||null>
       - if <[spawnerType]> == null:
         - if <context.source_type> == PLAYER:
           - narrate "<&c>The specified spawner type is not valid or has not been configured correctly"
@@ -183,7 +189,11 @@ PT_Spawners_Command:
         - inject <script> path:data.Injects.InvalidPlayer
         - stop
       # Validate the shard type
-      - define coreScript <server.flag[Spawners.SubModules.Core.<context.args.get[3].if_null[1]>]||null>
+      - if <context.args.get[3]> != random:
+        - define coreScript <server.flag[Spawners.SubModules.Core.<context.args.get[3].if_null[1]>]||null>
+      - else:
+        - define core <server.flag[Spawners.SubModules.Core].keys.random>
+        - define coreScript <server.flag[Spawners.SubModules.Core.<[core].to_uppercase>]||null>
       - if <[coreScript]> == null:
         - if <context.source_type> == PLAYER:
           - narrate "<&c>The specified core is not valid or has not been configured correctly"
