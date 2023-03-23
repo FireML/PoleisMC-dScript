@@ -7,10 +7,8 @@ PT_SpawnerCore_Witch:
     custom_model_data: 1
     hides:
     - ENCHANTS
-    - ITEM_DATA
-    color: green
   flags:
-    PreventConsume: true
+    PreventUse: true
   enchantments:
   - unbreaking:10
   lore:
