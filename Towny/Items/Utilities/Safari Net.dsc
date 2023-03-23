@@ -3,6 +3,9 @@ SafariNet_Item:
     debug: false
     material: cobweb
     display name: <&color[#65e645]>Safari Net <&7>(Empty)
+    lore:
+    - <&a>Right Click to Capture
+    - <&a>Left Click to Release
     flags:
       entity: none
       PreventPlace: true
@@ -12,7 +15,7 @@ SafariNet_Handler:
     debug: false
     events:
         # Capture
-        on player right clicks entity_flagged:!PreventNetRepeat with:SafariNet_Item:
+        on player right clicks entity with:SafariNet_Item:
         - ratelimit <player> 5t
         - if <context.hand> == mainhand:
             - if <context.item.flag[entity].if_null[null]> matches !none|!null:
@@ -35,7 +38,7 @@ SafariNet_Handler:
         - wait 5t
         - flag <context.entity> PreventNetRepeat:!
         # Release
-        on player right clicks block with:SafariNet_Item using:hand type:!air:
+        on player left clicks block with:SafariNet_Item using:hand type:!air:
         - ratelimit <player> 5t
         - if <context.location.material> matches air:
             - stop
@@ -47,8 +50,5 @@ SafariNet_Handler:
         - inventory adjust slot:hand "display:<&color[#65e645]>Safari Net <&7>(Empty)"
         - inventory adjust slot:hand custom_model_data:1
         - narrate "<&color[#65e645]>Safari Net <&7>» <&a>Released the <context.item.flag[entity].translated_name>"
-        - define newflag <map[PreventNetRepeat=true]>
-        - if <context.item.has_flag[entityflags]>:
-            - spawn <context.item.flag[entity].with[flag_map=<context.item.flag[entityflags]>]> <context.relative>
-        - else:
-            - spawn <context.item.flag[entity]> <context.relative>
+        - spawn <context.item.flag[entity]> <player.cursor_on.up> save:ent
+        - adjust <entry>
