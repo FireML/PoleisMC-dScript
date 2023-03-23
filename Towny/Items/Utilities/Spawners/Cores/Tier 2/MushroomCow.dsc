@@ -26,8 +26,6 @@ PT_SpawnerCore_MushroomCow_Register:
   events:
     on custom event id:PT_register_spawner_modules:
       - run PT_Spawners_registerCore def:MUSHROOM_COW|PT_SpawnerCore_MushroomCow
-      - run PT_Spawners_registerCore def:MUSHROOMCOW|PT_SpawnerCore_MushroomCow
-      - run PT_Spawners_registerCore def:MOOSHROOM|PT_SpawnerCore_MushroomCow
     on player shears MUSHROOM_COW:
       - stop if:<context.entity.has_flag[from_spawner]>
       - if <util.random.int[1].to[256]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:

@@ -23,7 +23,6 @@ PT_SpawnerCore_MagmaCube_Register:
   events:
     on custom event id:PT_register_spawner_modules:
       - run PT_Spawners_registerCore def:MAGMA_CUBE|PT_SpawnerCore_MagmaCube
-      - run PT_Spawners_registerCore def:MAGMACUBE|PT_SpawnerCore_MagmaCube
     on MAGMA_CUBE spawns because SLIME_SPLIT:
       - flag <context.entity> from_spawner
     on player kills magma_cube:
