@@ -1,7 +1,7 @@
 PT_SpawnerCore_Witch:
   type: item
   debug: false
-  material: POTION
+  material: glass_bottle
   display name: <&e>Witch Core
   mechanisms:
     custom_model_data: 1
