@@ -42,7 +42,7 @@ PT_Spawners_Command:
         - default:
           - foreach <script.parsed_key[data.Messages.Help]> as:msg:
             - announce to_console <[msg]>
-          - foreach <script.parse_key[data.Messages.HelpAdmin]> as:msg:
+          - foreach <script.parsed_key[data.Messages.HelpAdmin]> as:msg:
             - announce to_console <[msg]>
       InvalidPlayer:
       - choose <context.source_type>:
@@ -50,53 +50,12 @@ PT_Spawners_Command:
           - narrate "<&c>The specified player is not online!"
         - default:
           - announce to_console "<&c>The specified player is not online!"
-  tab complete:
-    - define result <list>
-    - choose "<tern[<context.raw_args.ends_with[ ]>].pass[<context.args.size.add[1]>].fail[<context.args.size.max[1]>]>":
-      - case 1:
-        - define result <[result].include[help|upgrade|boost|recipe|radiuscharge]>
-        - if <context.server> || <player.has_permission[PoleisSpawners.Admin]>:
-          - define result <[result].include[givespawner|givecore|giveshard]>
-      - case 2:
-        - choose <context.args.get[1]>:
-          - case givespawner giveshard givecore:
-            - if <context.server> || <player.has_permission[PoleisSpawners.Admin]>:
-              - define result <[result].include[<server.online_players.parse[name]>]>
-          - case boost:
-            - if <context.server> || <player.has_permission[PoleisSpawners.Admin]>:
-              - define result <[result].include[<server.online_players.parse[name]>].include[-global]>
-          - case recipe:
-            - define result <[result].include[<server.flag[Spawners.SubModules.Spawner].keys>]>
-      - case 3:
-        - choose <context.args.get[1]>:
-          - case givespawner:
-            - if <context.server> || <player.has_permission[PoleisSpawners.Admin]>:
-              - define result <[result].include[<server.flag[Spawners.SubModules.Spawner].keys>]>
-              - define result <[result].include[random]>
-          - case giveshard:
-            - if <context.server> || <player.has_permission[PoleisSpawners.Admin]>:
-              - define result <[result].include[<server.flag[Spawners.SubModules.Shards].keys>]>
-          - case givecore:
-            - if <context.server> || <player.has_permission[PoleisSpawners.Admin]>:
-              - define result <[result].include[<server.flag[Spawners.SubModules.Core].keys>]>
-              - define result <[result].include[random]>
-          - case boost:
-            - if <context.server> || <player.has_permission[PoleisSpawners.Admin]>:
-              - define result <[result].include[cores|shards|all]>
-      - case 4:
-        - choose <context.args.get[1]>:
-          - case givespawner giveshard givecore:
-            - if <context.server> || <player.has_permission[PoleisSpawners.Admin]>:
-              - define result <[result].include[[quantity]]>
-          - case boost:
-            - if <context.server> || <player.has_permission[PoleisSpawners.Admin]>:
-              - define result <[result].include[[multiplier]]>
-      - case 5:
-        - choose <context.args.get[1]>:
-          - case boost:
-            - if <context.server> || <player.has_permission[PoleisSpawners.Admin]>:
-              - define result <[result].include[[duration]]>
-    - determine <[result].filter[contains[<context.args.last.if_null[]>]]>
+  tab completions:
+    1: <proc[PT_Spawners_Command_TabComplete].context[1|<player>|<context.server>|<context.args>]>
+    2: <proc[PT_Spawners_Command_TabComplete].context[2|<player>|<context.server>|<context.args>]>
+    3: <proc[PT_Spawners_Command_TabComplete].context[3|<player>|<context.server>|<context.args>]>
+    4: <proc[PT_Spawners_Command_TabComplete].context[4|<player>|<context.server>|<context.args>]>
+    5: <proc[PT_Spawners_Command_TabComplete].context[5|<player>|<context.server>|<context.args>]>
   script:
   - choose <context.args.get[1].if_null[help]>:
     ## /spawner upgrade
@@ -397,3 +356,55 @@ PT_Spawners_BoostThreshold:
   script:
     - define multiplier <[player].flag[Spawners.Boosts.<[type]>].get[1].if_null[0].add[<server.flag[Spawners.ActiveBoosts.<[type]>].if_null[0]>].max[1]>
     - determine <[inputChance].mul[<[multiplier]>]>
+  
+PT_Spawners_Command_TabComplete:
+  type: procedure
+  definitions: arg|player|server|args
+  script:
+  - define result <list>
+  - choose <[arg]>:
+    - case 1:
+      - define result:|:<list[help|upgrade|boost|recipe|radiuscharge]>
+      - if <[server]> || <[player].has_permission[PoleisSpawners.Admin]>:
+        - define result:|:<list[givespawner|givecore|giveshard]>
+    - case 2:
+      - choose <[args].get[1]>:
+        - case givespawner giveshard givecore:
+          - if <[server]> || <[player].has_permission[PoleisSpawners.Admin]>:
+            - define result:|:<server.online_players.parse[name]>
+        - case boost:
+          - if <[server]> || <[player].has_permission[PoleisSpawners.Admin]>:
+            - define result:|:<server.online_players.parse[name]>
+            - define result:->:<element[-global]>
+        - case recipe:
+          - define result:|:<server.flag[Spawners.SubModules.Spawner].keys>
+    - case 3:
+      - choose <[args].get[1]>:
+        - case givespawner:
+          - if <[server]> || <[player].has_permission[PoleisSpawners.Admin]>:
+            - define result:|:<server.flag[Spawners.SubModules.Spawner].keys>
+            - define result:->:<element[random]>
+        - case giveshard:
+          - if <[server]> || <[player].has_permission[PoleisSpawners.Admin]>:
+            - define result:|:<server.flag[Spawners.SubModules.Shards].keys>
+        - case givecore:
+          - if <[server]> || <[player].has_permission[PoleisSpawners.Admin]>:
+            - define result:|:<server.flag[Spawners.SubModules.Core].keys>
+            - define result:->:<element[random]>
+        - case boost:
+          - if <[server]> || <[player].has_permission[PoleisSpawners.Admin]>:
+            - define result:|:<list[cores|shards|all]>
+    - case 4:
+      - choose <[args].get[1]>:
+        - case givespawner giveshard givecore:
+          - if <[server]> || <[player].has_permission[PoleisSpawners.Admin]>:
+            - define result:->:<element[<&lb>quantity<&rb>]>
+        - case boost:
+          - if <[server]> || <[player].has_permission[PoleisSpawners.Admin]>:
+            - define result:->:<element[<&lb>multiplier<&rb>]>
+    - case 5:
+      - choose <[args].get[1]>:
+        - case boost:
+          - if <[server]> || <[player].has_permission[PoleisSpawners.Admin]>:
+            - define result:->:<element[<&lb>duration<&rb>]>
+  - determine <[result]>
