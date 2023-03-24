@@ -130,7 +130,7 @@ JobSpecializationHandler:
         ## Exit
         on player clicks SpecializationGUI_Exit in SpecializationGUI:
         - execute as_player "cp jobs"
-        ## Run the money event at top priority
+        ## Run the money event
         on jobs player earns money for job:
         - stop if:<context.action.exists.not>
         - define job <context.job.name>
@@ -145,7 +145,7 @@ JobSpecializationHandler:
                 - determine MONEY:<context.money.mul[1.04]>
             - if <player.job[<[job]>].level> >= 75:
                 - determine MONEY:<context.money.mul[1.05]>
-        ## Run the exp event at top priority
+        ## Run the exp event
         on jobs player earns exp for job:
         - stop if:<context.action.exists.not>
         - define job <context.job.name>
@@ -158,7 +158,7 @@ JobSpecializationHandler:
                 - determine EXP:<context.experience.mul[1.03]>
             - if <player.job[<[job]>].level> < 75:
                 - determine EXP:<context.experience.mul[1.04]>
-            - if <player.job[<[job]>].level> <= 75:
+            - if <player.job[<[job]>].level> >= 75:
                 - determine EXP:<context.experience.mul[1.05]>
 
 SpecializationChecker:
