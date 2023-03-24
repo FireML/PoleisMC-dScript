@@ -132,7 +132,6 @@ JobSpecializationHandler:
         - execute as_player "cp jobs"
         ## Run the money event
         on jobs player earns money for job:
-        - stop if:<context.action.exists.not>
         - define job <context.job.name>
         # Check if player is specialized in this job
         - if <player.flag[specializations].if_null[null].contains[<[job]>]>:
@@ -147,7 +146,6 @@ JobSpecializationHandler:
                 - determine MONEY:<context.money.mul[1.05]>
         ## Run the exp event
         on jobs player earns exp for job:
-        - stop if:<context.action.exists.not>
         - define job <context.job.name>
         # Check if player is specialized in this job
         - if <player.flag[specializations].if_null[null].contains[<[job]>]>:
