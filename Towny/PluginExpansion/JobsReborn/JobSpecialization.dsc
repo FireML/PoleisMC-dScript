@@ -82,6 +82,7 @@ SpecializationAdd_Task:
         - inventory close
         - stop
     # Add the job to the player's specializations
+    - inject specialization_permissiongiver
     - flag <player> Specializations:->:<[job]>
     - narrate "<&b>You are now specialized in <&6><[job]>"
 
@@ -95,6 +96,7 @@ SpecializationRemove_Task:
         - inventory close
         - stop
     # Remove the job from the player's specializations
+    - inject specialization_permissionremover
     - flag <player> Specializations:<-:<[job]>
     - narrate "<&b>You are no longer specialized in <&6><[job]>"
 
@@ -105,6 +107,7 @@ JobSpecializationHandler:
         ## Remove Specialization on Job Quit
         after jobs player leaves job:
         - if <player.flag[Specializations].if_null[null].contains[<context.job.name>]>:
+            - inject specialization_permissionremover
             - flag <player> Specializations:<-:<context.job.name>
             - narrate "<&b>You are no longer specialized in <&6><context.job.name>"
         ## Add Specialization for Job
@@ -130,34 +133,38 @@ JobSpecializationHandler:
         ## Exit
         on player clicks SpecializationGUI_Exit in SpecializationGUI:
         - execute as_player "cp jobs"
-        ## Run the money event
-        on jobs player earns money for job:
+        on jobs player levels up job:
         - define job <context.job.name>
-        # Check if player is specialized in this job
-        - if <player.flag[specializations].if_null[null].contains[<[job]>]>:
-            # Add a Multiplier if they are
-            - if <player.job[<[job]>].level> < 25:
-                - determine MONEY:<context.money.mul[1.02]>
-            - if <player.job[<[job]>].level> < 50:
-                - determine MONEY:<context.money.mul[1.03]>
-            - if <player.job[<[job]>].level> < 75:
-                - determine MONEY:<context.money.mul[1.04]>
-            - if <player.job[<[job]>].level> >= 75:
-                - determine MONEY:<context.money.mul[1.05]>
-        ## Run the exp event
-        on jobs player earns exp for job:
-        - define job <context.job.name>
-        # Check if player is specialized in this job
-        - if <player.flag[specializations].if_null[null].contains[<[job]>]>:
-            # Add a Multiplier if they are
-            - if <player.job[<[job]>].level> < 25:
-                - determine EXP:<context.experience.mul[1.02]>
-            - if <player.job[<[job]>].level> < 50:
-                - determine EXP:<context.experience.mul[1.03]>
-            - if <player.job[<[job]>].level> < 75:
-                - determine EXP:<context.experience.mul[1.04]>
-            - if <player.job[<[job]>].level> >= 75:
-                - determine EXP:<context.experience.mul[1.05]>
+        - inject specialization_permissiongiver
+
+Specialization_PermissionGiver:
+    type: task
+    debug: false
+    script:
+    - if <player.flag[specializations].if_null[null].contains[<[job]>]>:
+        - if <player.job[<[job]>].level> < 25:
+            - execute as_server "lp user <player.name> permission set jobs.boost.<[job]>.all.0.02 server=towny"
+        - if <player.job[<[job]>].level> < 50:
+            - execute as_server "lp user <player.name> permission unset jobs.boost.<[job]>.all.0.02 server=towny"
+            - execute as_server "lp user <player.name> permission set jobs.boost.<[job]>.all.0.03 server=towny"
+        - if <player.job[<[job]>].level> < 75:
+            - execute as_server "lp user <player.name> permission unset jobs.boost.<[job]>.all.0.02 server=towny"
+            - execute as_server "lp user <player.name> permission unset jobs.boost.<[job]>.all.0.03 server=towny"
+            - execute as_server "lp user <player.name> permission set jobs.boost.<[job]>.all.0.04 server=towny"
+        - if <player.job[<[job]>].level> >= 75:
+            - execute as_server "lp user <player.name> permission unset jobs.boost.<[job]>.all.0.02 server=towny"
+            - execute as_server "lp user <player.name> permission unset jobs.boost.<[job]>.all.0.03 server=towny"
+            - execute as_server "lp user <player.name> permission unset jobs.boost.<[job]>.all.0.04 server=towny"
+            - execute as_server "lp user <player.name> permission set jobs.boost.<[job]>.all.0.05 server=towny"
+
+Specialization_PermissionRemover:
+    type: task
+    debug: false
+    script:
+    - execute as_server "lp user <player.name> permission unset jobs.boost.<[job]>.all.0.02 server=towny"
+    - execute as_server "lp user <player.name> permission unset jobs.boost.<[job]>.all.0.03 server=towny"
+    - execute as_server "lp user <player.name> permission unset jobs.boost.<[job]>.all.0.04 server=towny"
+    - execute as_server "lp user <player.name> permission unset jobs.boost.<[job]>.all.0.05 server=towny"
 
 SpecializationChecker:
     type: procedure
