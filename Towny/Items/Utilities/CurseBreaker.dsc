@@ -25,7 +25,7 @@ CurseBreakHandler:
     type: world
     debug: false
     events:
-        on player left clicks item in inventory with:CurseBreakerItem:
+        on player left clicks item in inventory with:CurseBreaker_Item:
         - stop if:<context.clicked_inventory.slot[<context.slot>].material.name.equals[air]>
         - determine passively cancelled
         - if <context.item.enchantment_types.parse[name].contains[Vanishing_Curse]> || <context.item.enchantment_types.parse[name].contains[Binding_Curse]>:
