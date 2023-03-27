@@ -301,7 +301,7 @@ PT_Spawners_getUpgradeItemSingle:
   definitions: location|player|id
   script:
   - define item <script[PT_SpawnerConfig].data_key[data.Upgrades.<[id]>.Material].as[item]>
-  - adjust def:item display_name:<script[PT_SpawnerConfig].parsed_key[data.Upgrades.<[id]>.Name]>
+  - adjust def:item display:<script[PT_SpawnerConfig].parsed_key[data.Upgrades.<[id]>.Name]>
   - adjust def:item lore:<script[PT_SpawnerConfig].parsed_key[data.Upgrades.<[id]>.Description]>
   - define maxlevel <[location].flag[script].as[script].data_key[data.Upgrades.<[id]>.MaxLevel]>
   - define currentlevel <[location].flag[Upgrades.<[id]>].if_null[0]>
