@@ -35,11 +35,11 @@ SpecializationCommand:
         # If it is "add", run this
         - case add:
             # Check if player is at the maximum specializations
-            - if <player.flag[Specializations].size> == 3:
+            - if <player.flag[Specializations].if_null[<list>].size> == 3:
                 - narrate "<&c>You have reached the maximum Specializations (3)"
                 - stop
             # Check if the player is already specialized in this job
-            - if <player.flag[Specializations].if_null[null].contains[<[job]>]>:
+            - if <player.flag[Specializations].if_null[<list>].contains[<[job]>]>:
                 - narrate "<&c>You are already specialized in this job"
                 - stop
             # Add the job to the player's specializations
@@ -48,7 +48,7 @@ SpecializationCommand:
         # If it is "remove", run this
         - case remove:
             # Check if the player has the specialization, if they don't, tell them
-            - if <player.flag[Specializations].if_null[null].contains[<[job]>].not>:
+            - if <player.flag[Specializations].if_null[<list>].contains[<[job]>].not>:
                 - narrate "<&c>You are not specialized in this job"
                 - stop
             # Remove the job from the player's specializations
@@ -72,12 +72,12 @@ SpecializationAdd_Task:
     type: task
     debug: false
     script:
-    - if <player.flag[Specializations].size> == 3:
+    - if <player.flag[Specializations].if_null[<list>].size> == 3:
         - narrate "<&c>You have reached the maximum Specializations (3)"
         - inventory close
         - stop
     # Check if the player is already specialized in this job
-    - if <player.flag[Specializations].if_null[null].contains[<[job]>]>:
+    - if <player.flag[Specializations].if_null[<list>].contains[<[job]>]>:
         - narrate "<&c>You are already specialized in this job"
         - inventory close
         - stop
@@ -91,7 +91,7 @@ SpecializationRemove_Task:
     debug: false
     script:
     # Check if the player has the specialization, if they don't, tell them
-    - if <player.flag[Specializations].if_null[null].contains[<[job]>].not>:
+    - if <player.flag[Specializations].if_null[<list>].contains[<[job]>].not>:
         - narrate "<&c>You are not specialized in this job"
         - inventory close
         - stop
@@ -106,7 +106,7 @@ JobSpecializationHandler:
     events:
         ## Remove Specialization on Job Quit
         after jobs player leaves job:
-        - if <player.flag[Specializations].if_null[null].contains[<context.job.name>]>:
+        - if <player.flag[Specializations].if_null[<list>].contains[<context.job.name>]>:
             - inject specialization_permissionremover
             - flag <player> Specializations:<-:<context.job.name>
             - narrate "<&b>You are no longer specialized in <&6><context.job.name>"
@@ -141,7 +141,7 @@ Specialization_PermissionGiver:
     type: task
     debug: false
     script:
-    - if <player.flag[specializations].if_null[null].contains[<[job]>]>:
+    - if <player.flag[specializations].if_null[<list>].contains[<[job]>]>:
         - if <player.job[<[job]>].level> < 25:
             - execute as_server "lp user <player.name> permission set jobs.boost.<[job]>.all.0.02 server=towny"
         - if <player.job[<[job]>].level> < 50:
@@ -173,31 +173,31 @@ SpecializationChecker:
     script:
     - choose <[input]>:
         - case Explorer:
-            - determine <player.flag[Specializations].if_null[null].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
+            - determine <player.flag[Specializations].if_null[<list>].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
         - case Seafarer:
-            - determine <player.flag[Specializations].if_null[null].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
+            - determine <player.flag[Specializations].if_null[<list>].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
         - case Blacksmith:
-            - determine <player.flag[Specializations].if_null[null].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
+            - determine <player.flag[Specializations].if_null[<list>].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
         - case Carpenter:
-            - determine <player.flag[Specializations].if_null[null].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
+            - determine <player.flag[Specializations].if_null[<list>].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
         - case Chef:
-            - determine <player.flag[Specializations].if_null[null].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
+            - determine <player.flag[Specializations].if_null[<list>].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
         - case Archaeologist:
-            - determine <player.flag[Specializations].if_null[null].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
+            - determine <player.flag[Specializations].if_null[<list>].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
         - case Farmer:
-            - determine <player.flag[Specializations].if_null[null].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
+            - determine <player.flag[Specializations].if_null[<list>].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
         - case Agesander:
-            - determine <player.flag[Specializations].if_null[null].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
+            - determine <player.flag[Specializations].if_null[<list>].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
         - case Miner:
-            - determine <player.flag[Specializations].if_null[null].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
+            - determine <player.flag[Specializations].if_null[<list>].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
         - case VoidKhaos:
-            - determine <player.flag[Specializations].if_null[null].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
+            - determine <player.flag[Specializations].if_null[<list>].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
         - case Chemist:
-            - determine <player.flag[Specializations].if_null[null].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
+            - determine <player.flag[Specializations].if_null[<list>].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
         - case Tekton:
-            - determine <player.flag[Specializations].if_null[null].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
+            - determine <player.flag[Specializations].if_null[<list>].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
         - case Aristos:
-            - determine <player.flag[Specializations].if_null[null].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
+            - determine <player.flag[Specializations].if_null[<list>].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
 
 # GUI detail
 SpecializationGUI_Agesander:
