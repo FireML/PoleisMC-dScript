@@ -29,63 +29,63 @@ PT_Spawner_Chicken:
           1:
           - beetroot_seeds[quantity=5]
           - feather[quantity=6]
-          - carrot[quanitiy=8]
+          - carrot[quantity=8]
           2:
           - beetroot_seeds[quantity=8]
           - feather[quantity=8]
-          - carrot[quanitiy=13]
+          - carrot[quantity=13]
           3:
           - beetroot_seeds[quantity=11]
           - feather[quantity=10]
-          - carrot[quanitiy=19]
+          - carrot[quantity=19]
           4:
           - beetroot_seeds[quantity=15]
           - feather[quantity=13]
-          - carrot[quanitiy=26]
+          - carrot[quantity=26]
           5:
           - beetroot_seeds[quantity=21]
           - feather[quantity=16]
-          - carrot[quanitiy=37]
+          - carrot[quantity=37]
           6:
           - beetroot_seeds[quantity=30]
           - feather[quantity=19]
-          - carrot[quanitiy=50]
+          - carrot[quantity=50]
           7:
           - beetroot_seeds[quantity=42]
           - feather[quantity=23]
-          - carrot[quanitiy=67]
+          - carrot[quantity=67]
           8:
           - beetroot_seeds[quantity=59]
           - feather[quantity=27]
-          - carrot[quanitiy=89]
+          - carrot[quantity=89]
           9:
           - beetroot_seeds[quantity=83]
           - feather[quantity=32]
-          - carrot[quanitiy=118]
+          - carrot[quantity=118]
           10:
           - beetroot_seeds[quantity=116]
           - feather[quantity=38]
-          - carrot[quanitiy=156]
+          - carrot[quantity=156]
           11:
           - beetroot_seeds[quantity=162]
           - feather[quantity=45]
-          - carrot[quanitiy=207]
+          - carrot[quantity=207]
           12:
           - beetroot_seeds[quantity=227]
           - feather[quantity=53]
-          - carrot[quanitiy=274]
+          - carrot[quantity=274]
           13:
           - beetroot_seeds[quantity=318]
           - feather[quantity=62]
-          - carrot[quanitiy=361]
+          - carrot[quantity=361]
           14:
           - beetroot_seeds[quantity=445]
           - feather[quantity=72]
-          - carrot[quanitiy=475]
+          - carrot[quantity=475]
           15:
           - beetroot_seeds[quantity=623]
           - feather[quantity=83]
-          - carrot[quanitiy=624]
+          - carrot[quantity=624]
       # Activation range increases required player distance by one block
       ActivationRange:
         MaxLevel: 14

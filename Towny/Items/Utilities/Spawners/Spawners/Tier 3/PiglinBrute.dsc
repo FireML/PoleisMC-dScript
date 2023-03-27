@@ -29,63 +29,63 @@ PT_Spawner_PiglinBrute:
           1:
           - glowstone[quantity=7]
           - gold_ingot[quantity=9]
-          - cooked_rabbit[quanitiy=12]
+          - cooked_rabbit[quantity=12]
           2:
           - glowstone[quantity=11]
           - gold_ingot[quantity=11]
-          - cooked_rabbit[quanitiy=17]
+          - cooked_rabbit[quantity=17]
           3:
           - glowstone[quantity=15]
           - gold_ingot[quantity=14]
-          - cooked_rabbit[quanitiy=24]
+          - cooked_rabbit[quantity=24]
           4:
           - glowstone[quantity=21]
           - gold_ingot[quantity=17]
-          - cooked_rabbit[quanitiy=32]
+          - cooked_rabbit[quantity=32]
           5:
           - glowstone[quantity=29]
           - gold_ingot[quantity=21]
-          - cooked_rabbit[quanitiy=43]
+          - cooked_rabbit[quantity=43]
           6:
           - glowstone[quantity=42]
           - gold_ingot[quantity=25]
-          - cooked_rabbit[quanitiy=56]
+          - cooked_rabbit[quantity=56]
           7:
           - glowstone[quantity=59]
           - gold_ingot[quantity=30]
-          - cooked_rabbit[quanitiy=72]
+          - cooked_rabbit[quantity=72]
           8:
           - glowstone[quantity=83]
           - gold_ingot[quantity=38]
-          - cooked_rabbit[quanitiy=92]
+          - cooked_rabbit[quantity=92]
           9:
           - glowstone[quantity=116]
           - gold_ingot[quantity=42]
-          - cooked_rabbit[quanitiy=117]
+          - cooked_rabbit[quantity=117]
           10:
           - glowstone[quantity=162]
           - gold_ingot[quantity=49]
-          - cooked_rabbit[quanitiy=148]
+          - cooked_rabbit[quantity=148]
           11:
           - glowstone[quantity=227]
           - gold_ingot[quantity=57]
-          - cooked_rabbit[quanitiy=186]
+          - cooked_rabbit[quantity=186]
           12:
           - glowstone[quantity=318]
           - gold_ingot[quantity=67]
-          - cooked_rabbit[quanitiy=233]
+          - cooked_rabbit[quantity=233]
           13:
           - glowstone[quantity=445]
           - gold_ingot[quantity=78]
-          - cooked_rabbit[quanitiy=291]
+          - cooked_rabbit[quantity=291]
           14:
           - glowstone[quantity=623]
           - gold_ingot[quantity=91]
-          - cooked_rabbit[quanitiy=364]
+          - cooked_rabbit[quantity=364]
           15:
           - glowstone[quantity=872]
           - gold_ingot[quantity=105]
-          - cooked_rabbit[quanitiy=454]
+          - cooked_rabbit[quantity=454]
       # Activation range increases required player distance by one block
       ActivationRange:
         MaxLevel: 14

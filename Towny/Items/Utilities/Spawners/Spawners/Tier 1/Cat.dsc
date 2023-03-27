@@ -29,63 +29,63 @@ PT_Spawner_Cat:
           1:
           - cod[quantity=3]
           - string[quantity=3]
-          - baked_potato[quanitiy=4]
+          - baked_potato[quantity=4]
           2:
           - cod[quantity=5]
           - string[quantity=4]
-          - baked_potato[quanitiy=8]
+          - baked_potato[quantity=8]
           3:
           - cod[quantity=7]
           - string[quantity=6]
-          - baked_potato[quanitiy=12]
+          - baked_potato[quantity=12]
           4:
           - cod[quantity=10]
           - string[quantity=8]
-          - baked_potato[quanitiy=17]
+          - baked_potato[quantity=17]
           5:
           - cod[quantity=14]
           - string[quantity=10]
-          - baked_potato[quanitiy=25]
+          - baked_potato[quantity=25]
           6:
           - cod[quantity=21]
           - string[quantity=13]
-          - baked_potato[quanitiy=34]
+          - baked_potato[quantity=34]
           7:
           - cod[quantity=29]
           - string[quantity=16]
-          - baked_potato[quanitiy=46]
+          - baked_potato[quantity=46]
           8:
           - cod[quantity=41]
           - string[quantity=19]
-          - baked_potato[quanitiy=62]
+          - baked_potato[quantity=62]
           9:
           - cod[quantity=57]
           - string[quantity=23]
-          - baked_potato[quanitiy=83]
+          - baked_potato[quantity=83]
           10:
           - cod[quantity=80]
           - string[quantity=27]
-          - baked_potato[quanitiy=110]
+          - baked_potato[quantity=110]
           11:
           - cod[quantity=112]
           - string[quantity=32]
-          - baked_potato[quanitiy=147]
+          - baked_potato[quantity=147]
           12:
           - cod[quantity=157]
           - string[quantity=38]
-          - baked_potato[quanitiy=195]
+          - baked_potato[quantity=195]
           13:
           - cod[quantity=220]
           - string[quantity=45]
-          - baked_potato[quanitiy=258]
+          - baked_potato[quantity=258]
           14:
           - cod[quantity=308]
           - string[quantity=53]
-          - baked_potato[quanitiy=340]
+          - baked_potato[quantity=340]
           15:
           - cod[quantity=431]
           - string[quantity=61]
-          - baked_potato[quanitiy=447]
+          - baked_potato[quantity=447]
       # Activation range increases required player distance by one block
       ActivationRange:
         MaxLevel: 14

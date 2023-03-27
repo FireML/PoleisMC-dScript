@@ -29,63 +29,63 @@ PT_Spawner_WitherSkeleton:
           1:
           - arrow[quantity=9]
           - wither_skeleton_skull[quantity=12]
-          - tropical_fish[quanitiy=16]
+          - tropical_fish[quantity=16]
           2:
           - arrow[quantity=14]
           - wither_skeleton_skull[quantity=15]
-          - tropical_fish[quanitiy=22]
+          - tropical_fish[quantity=22]
           3:
           - arrow[quantity=20]
           - wither_skeleton_skull[quantity=19]
-          - tropical_fish[quanitiy=30]
+          - tropical_fish[quantity=30]
           4:
           - arrow[quantity=28]
           - wither_skeleton_skull[quantity=22]
-          - tropical_fish[quanitiy=40]
+          - tropical_fish[quantity=40]
           5:
           - arrow[quantity=39]
           - wither_skeleton_skull[quantity=26]
-          - tropical_fish[quanitiy=53]
+          - tropical_fish[quantity=53]
           6:
           - arrow[quantity=56]
           - wither_skeleton_skull[quantity=31]
-          - tropical_fish[quanitiy=68]
+          - tropical_fish[quantity=68]
           7:
           - arrow[quantity=78]
           - wither_skeleton_skull[quantity=37]
-          - tropical_fish[quanitiy=87]
+          - tropical_fish[quantity=87]
           8:
           - arrow[quantity=109]
           - wither_skeleton_skull[quantity=44]
-          - tropical_fish[quanitiy=110]
+          - tropical_fish[quantity=110]
           9:
           - arrow[quantity=153]
           - wither_skeleton_skull[quantity=52]
-          - tropical_fish[quanitiy=139]
+          - tropical_fish[quantity=139]
           10:
           - arrow[quantity=214]
           - wither_skeleton_skull[quantity=61]
-          - tropical_fish[quanitiy=175]
+          - tropical_fish[quantity=175]
           11:
           - arrow[quantity=300]
           - wither_skeleton_skull[quantity=71]
-          - tropical_fish[quanitiy=220]
+          - tropical_fish[quantity=220]
           12:
           - arrow[quantity=420]
           - wither_skeleton_skull[quantity=83]
-          - tropical_fish[quanitiy=275]
+          - tropical_fish[quantity=275]
           13:
           - arrow[quantity=588]
           - wither_skeleton_skull[quantity=96]
-          - tropical_fish[quanitiy=344]
+          - tropical_fish[quantity=344]
           14:
           - arrow[quantity=823]
           - wither_skeleton_skull[quantity=111]
-          - tropical_fish[quanitiy=430]
+          - tropical_fish[quantity=430]
           15:
           - arrow[quantity=1152]
           - wither_skeleton_skull[quantity=128]
-          - tropical_fish[quanitiy=536]
+          - tropical_fish[quantity=536]
       # Activation range increases required player distance by one block
       ActivationRange:
         MaxLevel: 14

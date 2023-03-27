@@ -29,63 +29,63 @@ PT_Spawner_Pufferfish:
           1:
           - beetroot_seeds[quantity=5]
           - kelp[quantity=6]
-          - baked_potato[quanitiy=8]
+          - baked_potato[quantity=8]
           2:
           - beetroot_seeds[quantity=8]
           - kelp[quantity=8]
-          - baked_potato[quanitiy=13]
+          - baked_potato[quantity=13]
           3:
           - beetroot_seeds[quantity=11]
           - kelp[quantity=10]
-          - baked_potato[quanitiy=19]
+          - baked_potato[quantity=19]
           4:
           - beetroot_seeds[quantity=15]
           - kelp[quantity=13]
-          - baked_potato[quanitiy=26]
+          - baked_potato[quantity=26]
           5:
           - beetroot_seeds[quantity=21]
           - kelp[quantity=16]
-          - baked_potato[quanitiy=37]
+          - baked_potato[quantity=37]
           6:
           - beetroot_seeds[quantity=30]
           - kelp[quantity=19]
-          - baked_potato[quanitiy=50]
+          - baked_potato[quantity=50]
           7:
           - beetroot_seeds[quantity=42]
           - kelp[quantity=23]
-          - baked_potato[quanitiy=67]
+          - baked_potato[quantity=67]
           8:
           - beetroot_seeds[quantity=59]
           - kelp[quantity=27]
-          - baked_potato[quanitiy=89]
+          - baked_potato[quantity=89]
           9:
           - beetroot_seeds[quantity=83]
           - kelp[quantity=32]
-          - baked_potato[quanitiy=118]
+          - baked_potato[quantity=118]
           10:
           - beetroot_seeds[quantity=116]
           - kelp[quantity=38]
-          - baked_potato[quanitiy=156]
+          - baked_potato[quantity=156]
           11:
           - beetroot_seeds[quantity=162]
           - kelp[quantity=45]
-          - baked_potato[quanitiy=207]
+          - baked_potato[quantity=207]
           12:
           - beetroot_seeds[quantity=227]
           - kelp[quantity=53]
-          - baked_potato[quanitiy=274]
+          - baked_potato[quantity=274]
           13:
           - beetroot_seeds[quantity=318]
           - kelp[quantity=62]
-          - baked_potato[quanitiy=361]
+          - baked_potato[quantity=361]
           14:
           - beetroot_seeds[quantity=445]
           - kelp[quantity=72]
-          - baked_potato[quanitiy=475]
+          - baked_potato[quantity=475]
           15:
           - beetroot_seeds[quantity=623]
           - kelp[quantity=83]
-          - baked_potato[quanitiy=624]
+          - baked_potato[quantity=624]
       # Activation range increases required player distance by one block
       ActivationRange:
         MaxLevel: 14

@@ -29,63 +29,63 @@ PT_Spawner_Turtle:
           1:
           - seagrass[quantity=3]
           - turtle_egg[quantity=3]
-          - beetroot[quanitiy=4]
+          - beetroot[quantity=4]
           2:
           - seagrass[quantity=5]
           - turtle_egg[quantity=4]
-          - beetroot[quanitiy=8]
+          - beetroot[quantity=8]
           3:
           - seagrass[quantity=7]
           - turtle_egg[quantity=6]
-          - beetroot[quanitiy=12]
+          - beetroot[quantity=12]
           4:
           - seagrass[quantity=10]
           - turtle_egg[quantity=8]
-          - beetroot[quanitiy=17]
+          - beetroot[quantity=17]
           5:
           - seagrass[quantity=14]
           - turtle_egg[quantity=10]
-          - beetroot[quanitiy=25]
+          - beetroot[quantity=25]
           6:
           - seagrass[quantity=21]
           - turtle_egg[quantity=13]
-          - beetroot[quanitiy=34]
+          - beetroot[quantity=34]
           7:
           - seagrass[quantity=29]
           - turtle_egg[quantity=16]
-          - beetroot[quanitiy=46]
+          - beetroot[quantity=46]
           8:
           - seagrass[quantity=41]
           - turtle_egg[quantity=19]
-          - beetroot[quanitiy=62]
+          - beetroot[quantity=62]
           9:
           - seagrass[quantity=57]
           - turtle_egg[quantity=23]
-          - beetroot[quanitiy=83]
+          - beetroot[quantity=83]
           10:
           - seagrass[quantity=80]
           - turtle_egg[quantity=27]
-          - beetroot[quanitiy=110]
+          - beetroot[quantity=110]
           11:
           - seagrass[quantity=112]
           - turtle_egg[quantity=32]
-          - beetroot[quanitiy=147]
+          - beetroot[quantity=147]
           12:
           - seagrass[quantity=157]
           - turtle_egg[quantity=38]
-          - beetroot[quanitiy=195]
+          - beetroot[quantity=195]
           13:
           - seagrass[quantity=220]
           - turtle_egg[quantity=45]
-          - beetroot[quanitiy=258]
+          - beetroot[quantity=258]
           14:
           - seagrass[quantity=308]
           - turtle_egg[quantity=53]
-          - beetroot[quanitiy=340]
+          - beetroot[quantity=340]
           15:
           - seagrass[quantity=431]
           - turtle_egg[quantity=61]
-          - beetroot[quanitiy=447]
+          - beetroot[quantity=447]
       # Activation range increases required player distance by one block
       ActivationRange:
         MaxLevel: 14

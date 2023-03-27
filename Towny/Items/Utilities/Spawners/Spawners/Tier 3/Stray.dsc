@@ -29,63 +29,63 @@ PT_Spawner_Stray:
           1:
           - arrow[quantity=7]
           - bone[quantity=9]
-          - cooked_chicken[quanitiy=12]
+          - cooked_chicken[quantity=12]
           2:
           - arrow[quantity=11]
           - bone[quantity=11]
-          - cooked_chicken[quanitiy=18]
+          - cooked_chicken[quantity=18]
           3:
           - arrow[quantity=15]
           - bone[quantity=14]
-          - cooked_chicken[quanitiy=25]
+          - cooked_chicken[quantity=25]
           4:
           - arrow[quantity=21]
           - bone[quantity=17]
-          - cooked_chicken[quanitiy=34]
+          - cooked_chicken[quantity=34]
           5:
           - arrow[quantity=29]
           - bone[quantity=21]
-          - cooked_chicken[quanitiy=47]
+          - cooked_chicken[quantity=47]
           6:
           - arrow[quantity=42]
           - bone[quantity=25]
-          - cooked_chicken[quanitiy=63]
+          - cooked_chicken[quantity=63]
           7:
           - arrow[quantity=59]
           - bone[quantity=30]
-          - cooked_chicken[quanitiy=84]
+          - cooked_chicken[quantity=84]
           8:
           - arrow[quantity=83]
           - bone[quantity=38]
-          - cooked_chicken[quanitiy=112]
+          - cooked_chicken[quantity=112]
           9:
           - arrow[quantity=116]
           - bone[quantity=42]
-          - cooked_chicken[quanitiy=148]
+          - cooked_chicken[quantity=148]
           10:
           - arrow[quantity=162]
           - bone[quantity=49]
-          - cooked_chicken[quanitiy=195]
+          - cooked_chicken[quantity=195]
           11:
           - arrow[quantity=227]
           - bone[quantity=57]
-          - cooked_chicken[quanitiy=258]
+          - cooked_chicken[quantity=258]
           12:
           - arrow[quantity=318]
           - bone[quantity=67]
-          - cooked_chicken[quanitiy=340]
+          - cooked_chicken[quantity=340]
           13:
           - arrow[quantity=445]
           - bone[quantity=78]
-          - cooked_chicken[quanitiy=448]
+          - cooked_chicken[quantity=448]
           14:
           - arrow[quantity=623]
           - bone[quantity=91]
-          - cooked_chicken[quanitiy=589]
+          - cooked_chicken[quantity=589]
           15:
           - arrow[quantity=872]
           - bone[quantity=105]
-          - cooked_chicken[quanitiy=773]
+          - cooked_chicken[quantity=773]
       # Activation range increases required player distance by one block
       ActivationRange:
         MaxLevel: 14

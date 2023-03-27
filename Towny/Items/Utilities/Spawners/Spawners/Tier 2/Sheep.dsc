@@ -29,63 +29,63 @@ PT_Spawner_Sheep:
           1:
           - wheat[quantity=5]
           - mutton[quantity=6]
-          - beetroot[quanitiy=8]
+          - beetroot[quantity=8]
           2:
           - wheat[quantity=8]
           - mutton[quantity=8]
-          - beetroot[quanitiy=13]
+          - beetroot[quantity=13]
           3:
           - wheat[quantity=11]
           - mutton[quantity=10]
-          - beetroot[quanitiy=19]
+          - beetroot[quantity=19]
           4:
           - wheat[quantity=15]
           - mutton[quantity=13]
-          - beetroot[quanitiy=26]
+          - beetroot[quantity=26]
           5:
           - wheat[quantity=21]
           - mutton[quantity=16]
-          - beetroot[quanitiy=37]
+          - beetroot[quantity=37]
           6:
           - wheat[quantity=30]
           - mutton[quantity=19]
-          - beetroot[quanitiy=50]
+          - beetroot[quantity=50]
           7:
           - wheat[quantity=42]
           - mutton[quantity=23]
-          - beetroot[quanitiy=67]
+          - beetroot[quantity=67]
           8:
           - wheat[quantity=59]
           - mutton[quantity=27]
-          - beetroot[quanitiy=89]
+          - beetroot[quantity=89]
           9:
           - wheat[quantity=83]
           - mutton[quantity=32]
-          - beetroot[quanitiy=118]
+          - beetroot[quantity=118]
           10:
           - wheat[quantity=116]
           - mutton[quantity=38]
-          - beetroot[quanitiy=156]
+          - beetroot[quantity=156]
           11:
           - wheat[quantity=162]
           - mutton[quantity=45]
-          - beetroot[quanitiy=207]
+          - beetroot[quantity=207]
           12:
           - wheat[quantity=227]
           - mutton[quantity=53]
-          - beetroot[quanitiy=274]
+          - beetroot[quantity=274]
           13:
           - wheat[quantity=318]
           - mutton[quantity=62]
-          - beetroot[quanitiy=361]
+          - beetroot[quantity=361]
           14:
           - wheat[quantity=445]
           - mutton[quantity=72]
-          - beetroot[quanitiy=475]
+          - beetroot[quantity=475]
           15:
           - wheat[quantity=623]
           - mutton[quantity=83]
-          - beetroot[quanitiy=624]
+          - beetroot[quantity=624]
       # Activation range increases required player distance by one block
       ActivationRange:
         MaxLevel: 14

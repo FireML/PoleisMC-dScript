@@ -29,63 +29,63 @@ PT_Spawner_Blaze:
           1:
           - nether_brick[quantity=7]
           - blaze_rod[quantity=9]
-          - glow_berries[quanitiy=12]
+          - glow_berries[quantity=12]
           2:
           - nether_brick[quantity=11]
           - blaze_rod[quantity=11]
-          - glow_berries[quanitiy=17]
+          - glow_berries[quantity=17]
           3:
           - nether_brick[quantity=15]
           - blaze_rod[quantity=14]
-          - glow_berries[quanitiy=23]
+          - glow_berries[quantity=23]
           4:
           - nether_brick[quantity=21]
           - blaze_rod[quantity=17]
-          - glow_berries[quanitiy=30]
+          - glow_berries[quantity=30]
           5:
           - nether_brick[quantity=29]
           - blaze_rod[quantity=21]
-          - glow_berries[quanitiy=40]
+          - glow_berries[quantity=40]
           6:
           - nether_brick[quantity=42]
           - blaze_rod[quantity=25]
-          - glow_berries[quanitiy=52]
+          - glow_berries[quantity=52]
           7:
           - nether_brick[quantity=59]
           - blaze_rod[quantity=30]
-          - glow_berries[quanitiy=67]
+          - glow_berries[quantity=67]
           8:
           - nether_brick[quantity=83]
           - blaze_rod[quantity=38]
-          - glow_berries[quanitiy=85]
+          - glow_berries[quantity=85]
           9:
           - nether_brick[quantity=116]
           - blaze_rod[quantity=42]
-          - glow_berries[quanitiy=108]
+          - glow_berries[quantity=108]
           10:
           - nether_brick[quantity=162]
           - blaze_rod[quantity=49]
-          - glow_berries[quanitiy=137]
+          - glow_berries[quantity=137]
           11:
           - nether_brick[quantity=227]
           - blaze_rod[quantity=57]
-          - glow_berries[quanitiy=173]
+          - glow_berries[quantity=173]
           12:
           - nether_brick[quantity=318]
           - blaze_rod[quantity=67]
-          - glow_berries[quanitiy=218]
+          - glow_berries[quantity=218]
           13:
           - nether_brick[quantity=445]
           - blaze_rod[quantity=78]
-          - glow_berries[quanitiy=274]
+          - glow_berries[quantity=274]
           14:
           - nether_brick[quantity=623]
           - blaze_rod[quantity=91]
-          - glow_berries[quanitiy=344]
+          - glow_berries[quantity=344]
           15:
           - nether_brick[quantity=872]
           - blaze_rod[quantity=105]
-          - glow_berries[quanitiy=433]
+          - glow_berries[quantity=433]
       # Activation range increases required player distance by one block
       ActivationRange:
         MaxLevel: 14

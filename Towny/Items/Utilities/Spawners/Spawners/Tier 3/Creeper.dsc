@@ -29,63 +29,63 @@ PT_Spawner_Creeper:
           1:
           - dirt[quantity=7]
           - gunpowder[quantity=9]
-          - baked_potato[quanitiy=12]
+          - baked_potato[quantity=12]
           2:
           - dirt[quantity=11]
           - gunpowder[quantity=11]
-          - baked_potato[quanitiy=18]
+          - baked_potato[quantity=18]
           3:
           - dirt[quantity=15]
           - gunpowder[quantity=14]
-          - baked_potato[quanitiy=25]
+          - baked_potato[quantity=25]
           4:
           - dirt[quantity=21]
           - gunpowder[quantity=17]
-          - baked_potato[quanitiy=34]
+          - baked_potato[quantity=34]
           5:
           - dirt[quantity=29]
           - gunpowder[quantity=21]
-          - baked_potato[quanitiy=47]
+          - baked_potato[quantity=47]
           6:
           - dirt[quantity=42]
           - gunpowder[quantity=25]
-          - baked_potato[quanitiy=63]
+          - baked_potato[quantity=63]
           7:
           - dirt[quantity=59]
           - gunpowder[quantity=30]
-          - baked_potato[quanitiy=84]
+          - baked_potato[quantity=84]
           8:
           - dirt[quantity=83]
           - gunpowder[quantity=38]
-          - baked_potato[quanitiy=112]
+          - baked_potato[quantity=112]
           9:
           - dirt[quantity=116]
           - gunpowder[quantity=42]
-          - baked_potato[quanitiy=148]
+          - baked_potato[quantity=148]
           10:
           - dirt[quantity=162]
           - gunpowder[quantity=49]
-          - baked_potato[quanitiy=195]
+          - baked_potato[quantity=195]
           11:
           - dirt[quantity=227]
           - gunpowder[quantity=57]
-          - baked_potato[quanitiy=258]
+          - baked_potato[quantity=258]
           12:
           - dirt[quantity=318]
           - gunpowder[quantity=67]
-          - baked_potato[quanitiy=340]
+          - baked_potato[quantity=340]
           13:
           - dirt[quantity=445]
           - gunpowder[quantity=78]
-          - baked_potato[quanitiy=448]
+          - baked_potato[quantity=448]
           14:
           - dirt[quantity=623]
           - gunpowder[quantity=91]
-          - baked_potato[quanitiy=589]
+          - baked_potato[quantity=589]
           15:
           - dirt[quantity=872]
           - gunpowder[quantity=105]
-          - baked_potato[quanitiy=773]
+          - baked_potato[quantity=773]
       # Activation range increases required player distance by one block
       ActivationRange:
         MaxLevel: 14

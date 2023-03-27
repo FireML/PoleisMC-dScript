@@ -29,63 +29,63 @@ PT_Spawner_GlowSquid:
           1:
           - kelp[quantity=5]
           - glow_ink_sac[quantity=6]
-          - cooked_mutton[quanitiy=8]
+          - cooked_mutton[quantity=8]
           2:
           - kelp[quantity=8]
           - glow_ink_sac[quantity=8]
-          - cooked_mutton[quanitiy=13]
+          - cooked_mutton[quantity=13]
           3:
           - kelp[quantity=11]
           - glow_ink_sac[quantity=10]
-          - cooked_mutton[quanitiy=19]
+          - cooked_mutton[quantity=19]
           4:
           - kelp[quantity=15]
           - glow_ink_sac[quantity=13]
-          - cooked_mutton[quanitiy=26]
+          - cooked_mutton[quantity=26]
           5:
           - kelp[quantity=21]
           - glow_ink_sac[quantity=16]
-          - cooked_mutton[quanitiy=37]
+          - cooked_mutton[quantity=37]
           6:
           - kelp[quantity=30]
           - glow_ink_sac[quantity=19]
-          - cooked_mutton[quanitiy=50]
+          - cooked_mutton[quantity=50]
           7:
           - kelp[quantity=42]
           - glow_ink_sac[quantity=23]
-          - cooked_mutton[quanitiy=67]
+          - cooked_mutton[quantity=67]
           8:
           - kelp[quantity=59]
           - glow_ink_sac[quantity=27]
-          - cooked_mutton[quanitiy=89]
+          - cooked_mutton[quantity=89]
           9:
           - kelp[quantity=83]
           - glow_ink_sac[quantity=32]
-          - cooked_mutton[quanitiy=118]
+          - cooked_mutton[quantity=118]
           10:
           - kelp[quantity=116]
           - glow_ink_sac[quantity=38]
-          - cooked_mutton[quanitiy=156]
+          - cooked_mutton[quantity=156]
           11:
           - kelp[quantity=162]
           - glow_ink_sac[quantity=45]
-          - cooked_mutton[quanitiy=207]
+          - cooked_mutton[quantity=207]
           12:
           - kelp[quantity=227]
           - glow_ink_sac[quantity=53]
-          - cooked_mutton[quanitiy=274]
+          - cooked_mutton[quantity=274]
           13:
           - kelp[quantity=318]
           - glow_ink_sac[quantity=62]
-          - cooked_mutton[quanitiy=361]
+          - cooked_mutton[quantity=361]
           14:
           - kelp[quantity=445]
           - glow_ink_sac[quantity=72]
-          - cooked_mutton[quanitiy=475]
+          - cooked_mutton[quantity=475]
           15:
           - kelp[quantity=623]
           - glow_ink_sac[quantity=83]
-          - cooked_mutton[quanitiy=624]
+          - cooked_mutton[quantity=624]
       # Activation range increases required player distance by one block
       ActivationRange:
         MaxLevel: 14

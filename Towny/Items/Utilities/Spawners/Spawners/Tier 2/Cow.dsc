@@ -29,63 +29,63 @@ PT_Spawner_Cow:
           1:
           - wheat[quantity=5]
           - beef[quantity=6]
-          - potato[quanitiy=8]
+          - potato[quantity=8]
           2:
           - wheat[quantity=8]
           - beef[quantity=8]
-          - potato[quanitiy=13]
+          - potato[quantity=13]
           3:
           - wheat[quantity=11]
           - beef[quantity=10]
-          - potato[quanitiy=19]
+          - potato[quantity=19]
           4:
           - wheat[quantity=15]
           - beef[quantity=13]
-          - potato[quanitiy=26]
+          - potato[quantity=26]
           5:
           - wheat[quantity=21]
           - beef[quantity=16]
-          - potato[quanitiy=37]
+          - potato[quantity=37]
           6:
           - wheat[quantity=30]
           - beef[quantity=19]
-          - potato[quanitiy=50]
+          - potato[quantity=50]
           7:
           - wheat[quantity=42]
           - beef[quantity=23]
-          - potato[quanitiy=67]
+          - potato[quantity=67]
           8:
           - wheat[quantity=59]
           - beef[quantity=27]
-          - potato[quanitiy=89]
+          - potato[quantity=89]
           9:
           - wheat[quantity=83]
           - beef[quantity=32]
-          - potato[quanitiy=118]
+          - potato[quantity=118]
           10:
           - wheat[quantity=116]
           - beef[quantity=38]
-          - potato[quanitiy=156]
+          - potato[quantity=156]
           11:
           - wheat[quantity=162]
           - beef[quantity=45]
-          - potato[quanitiy=207]
+          - potato[quantity=207]
           12:
           - wheat[quantity=227]
           - beef[quantity=53]
-          - potato[quanitiy=274]
+          - potato[quantity=274]
           13:
           - wheat[quantity=318]
           - beef[quantity=62]
-          - potato[quanitiy=361]
+          - potato[quantity=361]
           14:
           - wheat[quantity=445]
           - beef[quantity=72]
-          - potato[quanitiy=475]
+          - potato[quantity=475]
           15:
           - wheat[quantity=623]
           - beef[quantity=83]
-          - potato[quanitiy=624]
+          - potato[quantity=624]
       # Activation range increases required player distance by one block
       ActivationRange:
         MaxLevel: 14

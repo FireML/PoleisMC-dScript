@@ -29,63 +29,63 @@ PT_Spawner_Skeleton:
           1:
           - soul_sand[quantity=5]
           - arrow[quantity=6]
-          - cooked_beef[quanitiy=8]
+          - cooked_beef[quantity=8]
           2:
           - soul_sand[quantity=8]
           - arrow[quantity=8]
-          - cooked_beef[quanitiy=13]
+          - cooked_beef[quantity=13]
           3:
           - soul_sand[quantity=11]
           - arrow[quantity=10]
-          - cooked_beef[quanitiy=19]
+          - cooked_beef[quantity=19]
           4:
           - soul_sand[quantity=15]
           - arrow[quantity=13]
-          - cooked_beef[quanitiy=26]
+          - cooked_beef[quantity=26]
           5:
           - soul_sand[quantity=21]
           - arrow[quantity=16]
-          - cooked_beef[quanitiy=37]
+          - cooked_beef[quantity=37]
           6:
           - soul_sand[quantity=30]
           - arrow[quantity=19]
-          - cooked_beef[quanitiy=50]
+          - cooked_beef[quantity=50]
           7:
           - soul_sand[quantity=42]
           - arrow[quantity=23]
-          - cooked_beef[quanitiy=67]
+          - cooked_beef[quantity=67]
           8:
           - soul_sand[quantity=59]
           - arrow[quantity=27]
-          - cooked_beef[quanitiy=89]
+          - cooked_beef[quantity=89]
           9:
           - soul_sand[quantity=83]
           - arrow[quantity=32]
-          - cooked_beef[quanitiy=118]
+          - cooked_beef[quantity=118]
           10:
           - soul_sand[quantity=116]
           - arrow[quantity=38]
-          - cooked_beef[quanitiy=156]
+          - cooked_beef[quantity=156]
           11:
           - soul_sand[quantity=162]
           - arrow[quantity=45]
-          - cooked_beef[quanitiy=207]
+          - cooked_beef[quantity=207]
           12:
           - soul_sand[quantity=227]
           - arrow[quantity=53]
-          - cooked_beef[quanitiy=274]
+          - cooked_beef[quantity=274]
           13:
           - soul_sand[quantity=318]
           - arrow[quantity=62]
-          - cooked_beef[quanitiy=361]
+          - cooked_beef[quantity=361]
           14:
           - soul_sand[quantity=445]
           - arrow[quantity=72]
-          - cooked_beef[quanitiy=475]
+          - cooked_beef[quantity=475]
           15:
           - soul_sand[quantity=623]
           - arrow[quantity=83]
-          - cooked_beef[quanitiy=624]
+          - cooked_beef[quantity=624]
       # Activation range increases required player distance by one block
       ActivationRange:
         MaxLevel: 14

@@ -29,63 +29,63 @@ PT_Spawner_Slime:
           1:
           - oak_log[quantity=5]
           - string[quantity=6]
-          - tropical_fish[quanitiy=8]
+          - tropical_fish[quantity=8]
           2:
           - carrot[quantity=8]
           - string[quantity=8]
-          - tropical_fish[quanitiy=12]
+          - tropical_fish[quantity=12]
           3:
           - carrot[quantity=11]
           - string[quantity=10]
-          - tropical_fish[quanitiy=17]
+          - tropical_fish[quantity=17]
           4:
           - carrot[quantity=15]
           - string[quantity=13]
-          - tropical_fish[quanitiy=24]
+          - tropical_fish[quantity=24]
           5:
           - carrot[quantity=21]
           - string[quantity=16]
-          - tropical_fish[quanitiy=33]
+          - tropical_fish[quantity=33]
           6:
           - carrot[quantity=30]
           - string[quantity=19]
-          - tropical_fish[quanitiy=43]
+          - tropical_fish[quantity=43]
           7:
           - carrot[quantity=42]
           - string[quantity=23]
-          - tropical_fish[quanitiy=56]
+          - tropical_fish[quantity=56]
           8:
           - carrot[quantity=59]
           - string[quantity=27]
-          - tropical_fish[quanitiy=72]
+          - tropical_fish[quantity=72]
           9:
           - carrot[quantity=83]
           - string[quantity=32]
-          - tropical_fish[quanitiy=92]
+          - tropical_fish[quantity=92]
           10:
           - carrot[quantity=116]
           - string[quantity=38]
-          - tropical_fish[quanitiy=117]
+          - tropical_fish[quantity=117]
           11:
           - carrot[quantity=162]
           - string[quantity=45]
-          - tropical_fish[quanitiy=148]
+          - tropical_fish[quantity=148]
           12:
           - carrot[quantity=227]
           - string[quantity=53]
-          - tropical_fish[quanitiy=186]
+          - tropical_fish[quantity=186]
           13:
           - carrot[quantity=318]
           - string[quantity=62]
-          - tropical_fish[quanitiy=233]
+          - tropical_fish[quantity=233]
           14:
           - carrot[quantity=445]
           - string[quantity=72]
-          - tropical_fish[quanitiy=292]
+          - tropical_fish[quantity=292]
           15:
           - carrot[quantity=623]
           - string[quantity=83]
-          - tropical_fish[quanitiy=365]
+          - tropical_fish[quantity=365]
       # Activation range increases required player distance by one block
       ActivationRange:
         MaxLevel: 14

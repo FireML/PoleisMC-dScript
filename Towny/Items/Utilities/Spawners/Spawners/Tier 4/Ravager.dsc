@@ -29,63 +29,63 @@ PT_Spawner_Ravager:
           1:
           - beetroot_seeds[quantity=9]
           - beetroot[quantity=12]
-          - cooked_rabbit[quanitiy=16]
+          - cooked_rabbit[quantity=16]
           2:
           - beetroot_seeds[quantity=14]
           - beetroot[quantity=15]
-          - cooked_rabbit[quanitiy=22]
+          - cooked_rabbit[quantity=22]
           3:
           - beetroot_seeds[quantity=20]
           - beetroot[quantity=19]
-          - cooked_rabbit[quanitiy=30]
+          - cooked_rabbit[quantity=30]
           4:
           - beetroot_seeds[quantity=28]
           - beetroot[quantity=22]
-          - cooked_rabbit[quanitiy=40]
+          - cooked_rabbit[quantity=40]
           5:
           - beetroot_seeds[quantity=39]
           - beetroot[quantity=26]
-          - cooked_rabbit[quanitiy=53]
+          - cooked_rabbit[quantity=53]
           6:
           - beetroot_seeds[quantity=56]
           - beetroot[quantity=31]
-          - cooked_rabbit[quanitiy=68]
+          - cooked_rabbit[quantity=68]
           7:
           - beetroot_seeds[quantity=78]
           - beetroot[quantity=37]
-          - cooked_rabbit[quanitiy=87]
+          - cooked_rabbit[quantity=87]
           8:
           - beetroot_seeds[quantity=109]
           - beetroot[quantity=44]
-          - cooked_rabbit[quanitiy=110]
+          - cooked_rabbit[quantity=110]
           9:
           - beetroot_seeds[quantity=153]
           - beetroot[quantity=52]
-          - cooked_rabbit[quanitiy=139]
+          - cooked_rabbit[quantity=139]
           10:
           - beetroot_seeds[quantity=214]
           - beetroot[quantity=61]
-          - cooked_rabbit[quanitiy=175]
+          - cooked_rabbit[quantity=175]
           11:
           - beetroot_seeds[quantity=300]
           - beetroot[quantity=71]
-          - cooked_rabbit[quanitiy=220]
+          - cooked_rabbit[quantity=220]
           12:
           - beetroot_seeds[quantity=420]
           - beetroot[quantity=83]
-          - cooked_rabbit[quanitiy=275]
+          - cooked_rabbit[quantity=275]
           13:
           - beetroot_seeds[quantity=588]
           - beetroot[quantity=96]
-          - cooked_rabbit[quanitiy=344]
+          - cooked_rabbit[quantity=344]
           14:
           - beetroot_seeds[quantity=823]
           - beetroot[quantity=111]
-          - cooked_rabbit[quanitiy=430]
+          - cooked_rabbit[quantity=430]
           15:
           - beetroot_seeds[quantity=1152]
           - beetroot[quantity=128]
-          - cooked_rabbit[quanitiy=536]
+          - cooked_rabbit[quantity=536]
       # Activation range increases required player distance by one block
       ActivationRange:
         MaxLevel: 14

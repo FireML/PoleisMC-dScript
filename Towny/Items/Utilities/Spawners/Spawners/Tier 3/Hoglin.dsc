@@ -29,63 +29,63 @@ PT_Spawner_Hoglin:
           1:
           - leather[quantity=7]
           - porkchop[quantity=9]
-          - chorus_fruit[quanitiy=12]
+          - chorus_fruit[quantity=12]
           2:
           - leather[quantity=11]
           - porkchop[quantity=11]
-          - chorus_fruit[quanitiy=17]
+          - chorus_fruit[quantity=17]
           3:
           - leather[quantity=15]
           - porkchop[quantity=14]
-          - chorus_fruit[quanitiy=23]
+          - chorus_fruit[quantity=23]
           4:
           - leather[quantity=21]
           - porkchop[quantity=17]
-          - chorus_fruit[quanitiy=30]
+          - chorus_fruit[quantity=30]
           5:
           - leather[quantity=29]
           - porkchop[quantity=21]
-          - chorus_fruit[quanitiy=40]
+          - chorus_fruit[quantity=40]
           6:
           - leather[quantity=42]
           - porkchop[quantity=25]
-          - chorus_fruit[quanitiy=52]
+          - chorus_fruit[quantity=52]
           7:
           - leather[quantity=59]
           - porkchop[quantity=30]
-          - chorus_fruit[quanitiy=67]
+          - chorus_fruit[quantity=67]
           8:
           - leather[quantity=83]
           - porkchop[quantity=38]
-          - chorus_fruit[quanitiy=85]
+          - chorus_fruit[quantity=85]
           9:
           - leather[quantity=116]
           - porkchop[quantity=42]
-          - chorus_fruit[quanitiy=108]
+          - chorus_fruit[quantity=108]
           10:
           - leather[quantity=162]
           - porkchop[quantity=49]
-          - chorus_fruit[quanitiy=137]
+          - chorus_fruit[quantity=137]
           11:
           - leather[quantity=227]
           - porkchop[quantity=57]
-          - chorus_fruit[quanitiy=173]
+          - chorus_fruit[quantity=173]
           12:
           - leather[quantity=318]
           - porkchop[quantity=67]
-          - chorus_fruit[quanitiy=218]
+          - chorus_fruit[quantity=218]
           13:
           - leather[quantity=445]
           - porkchop[quantity=78]
-          - chorus_fruit[quanitiy=274]
+          - chorus_fruit[quantity=274]
           14:
           - leather[quantity=623]
           - porkchop[quantity=91]
-          - chorus_fruit[quanitiy=344]
+          - chorus_fruit[quantity=344]
           15:
           - leather[quantity=872]
           - porkchop[quantity=105]
-          - chorus_fruit[quanitiy=433]
+          - chorus_fruit[quantity=433]
       # Activation range increases required player distance by one block
       ActivationRange:
         MaxLevel: 14
