@@ -17,6 +17,7 @@ Treasure_Command:
         - define range <util.list_numbers[from=<[min]>;to=<[max]>]>
         - if <[number]> matches <[range]>:
             - define item <[yaml].get[<[category]>].get[items].random>
+            - playsound <[target> sound:ENTITY_ARROW_HIT_PLAYER
             - give to:<[target].inventory> <[item]>
             - stop
         - else:
