@@ -23,29 +23,28 @@ CrossChat:
         on player joins:
         - determine passively none
         - if <player.has_flag[FirstJoined].not>:
-            - ~discordmessage id:Assistant channel:1036364849195790357 "<player.name> joined the network for the first time"
-            - define player <player.name>
+            - define playername <player.name>
+            - ~discordmessage id:Assistant channel:1036364849195790357 "<[playername]> joined the network for the first time"
             - bungee <bungee.list_servers>:
-                - narrate "<&color[#8FCEEB]>Welcome <&6><[player]> <&color[#8FCEEB]>to <server.flag[ServerName]>" targets:<server.online_players_flagged[!NoJoinMSG].exclude[<player>]>
+                - narrate "<&color[#8FCEEB]>Welcome <&6><[playername]> <&color[#8FCEEB]>to <server.flag[ServerName]>" targets:<server.online_players_flagged[!NoJoinMSG].exclude[<player>]>
                 - wait 10t
-                - narrate "<&color[#8FCEEB]>Welcome <&6><[player]> <&color[#8FCEEB]>to <server.flag[ServerName]>" if:<player.exists.and[<player.is_online>]>
+                - if <player.exists> && <player.is_online>:
+                    - narrate "<&color[#8FCEEB]>Welcome <&6><[playername]> <&color[#8FCEEB]>to <server.flag[ServerName]>"
             - flag <player> FirstJoined
         on player quits:
         - determine none
         on bungee player joins network flagged:FirstJoined:
-        - ~discordmessage id:Assistant channel:1036364849195790357 "<player.name> joined the network"
-        - stop if:<player.has_flag[Vanished]>
-        - define player <player.name>
+        - define playername <context.name>
+        - ~discordmessage id:Assistant channel:1036364849195790357 "<[playername]> joined the network"
         - bungee <bungee.list_servers>:
-            - narrate "<&7><&lb><&a>+<&7><&rb> <[player]>" targets:<server.online_players_flagged[!NoJoinMSG].exclude[<player>]>
+            - narrate "<&7><&lb><&a>+<&7><&rb> <[playername]>" targets:<server.online_players_flagged[!NoLeaveMSG].exclude[<player.if_null[null]>]>
             - wait 10t
-            - narrate "<&7><&lb><&a>+<&7><&rb> <[player]>" if:<player.exists>
+            - narrate "<&7><&lb><&a>+<&7><&rb> <[playername]>" if:<player.exists>
         on bungee player leaves network:
-        - ~discordmessage id:Assistant channel:1036364849195790357 "<player.name> left the network"
-        - stop if:<player.has_flag[Vanished]>
-        - define player <player.name>
+        - define playername <context.name>
+        - ~discordmessage id:Assistant channel:1036364849195790357 "<[playername]> left the network"
         - bungee <bungee.list_servers>:
-            - narrate "<&7><&lb><&c>-<&7><&rb> <[player]>" targets:<server.online_players_flagged[!NoLeaveMSG].exclude[<player>]>
+            - narrate "<&7><&lb><&c>-<&7><&rb> <[playername]>" targets:<server.online_players_flagged[!NoLeaveMSG].exclude[<player.if_null[null]>]>
         after server start:
         - wait 10s
         - ~discordmessage id:Assistant channel:1036364849195790357 "> Hub Server Online"
