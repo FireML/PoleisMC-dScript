@@ -29,63 +29,63 @@ PT_Spawner_Guardian:
           1:
           - prismarine_shard[quantity=7]
           - cod[quantity=9]
-          - pufferfish[quanitiy=12]
+          - pufferfish[quantity=12]
           2:
           - prismarine_shard[quantity=11]
           - cod[quantity=11]
-          - pufferfish[quanitiy=17]
+          - pufferfish[quantity=17]
           3:
           - prismarine_shard[quantity=15]
           - cod[quantity=14]
-          - pufferfish[quanitiy=24]
+          - pufferfish[quantity=24]
           4:
           - prismarine_shard[quantity=21]
           - cod[quantity=17]
-          - pufferfish[quanitiy=32]
+          - pufferfish[quantity=32]
           5:
           - prismarine_shard[quantity=29]
           - cod[quantity=21]
-          - pufferfish[quanitiy=43]
+          - pufferfish[quantity=43]
           6:
           - prismarine_shard[quantity=42]
           - cod[quantity=25]
-          - pufferfish[quanitiy=56]
+          - pufferfish[quantity=56]
           7:
           - prismarine_shard[quantity=59]
           - cod[quantity=30]
-          - pufferfish[quanitiy=72]
+          - pufferfish[quantity=72]
           8:
           - prismarine_shard[quantity=83]
           - cod[quantity=38]
-          - pufferfish[quanitiy=92]
+          - pufferfish[quantity=92]
           9:
           - prismarine_shard[quantity=116]
           - cod[quantity=42]
-          - pufferfish[quanitiy=117]
+          - pufferfish[quantity=117]
           10:
           - prismarine_shard[quantity=162]
           - cod[quantity=49]
-          - pufferfish[quanitiy=148]
+          - pufferfish[quantity=148]
           11:
           - prismarine_shard[quantity=227]
           - cod[quantity=57]
-          - pufferfish[quanitiy=186]
+          - pufferfish[quantity=186]
           12:
           - prismarine_shard[quantity=318]
           - cod[quantity=67]
-          - pufferfish[quanitiy=233]
+          - pufferfish[quantity=233]
           13:
           - prismarine_shard[quantity=445]
           - cod[quantity=78]
-          - pufferfish[quanitiy=291]
+          - pufferfish[quantity=291]
           14:
           - prismarine_shard[quantity=623]
           - cod[quantity=91]
-          - pufferfish[quanitiy=364]
+          - pufferfish[quantity=364]
           15:
           - prismarine_shard[quantity=872]
           - cod[quantity=105]
-          - pufferfish[quanitiy=454]
+          - pufferfish[quantity=454]
       # Activation range increases required player distance by one block
       ActivationRange:
         MaxLevel: 14

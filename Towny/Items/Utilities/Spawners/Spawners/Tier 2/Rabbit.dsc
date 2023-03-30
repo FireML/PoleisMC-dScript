@@ -29,63 +29,63 @@ PT_Spawner_Rabbit:
           1:
           - rabbit[quantity=5]
           - rabbit_hide[quantity=6]
-          - carrot[quanitiy=8]
+          - carrot[quantity=8]
           2:
           - rabbit[quantity=8]
           - rabbit_hide[quantity=8]
-          - carrot[quanitiy=13]
+          - carrot[quantity=13]
           3:
           - rabbit[quantity=11]
           - rabbit_hide[quantity=10]
-          - carrot[quanitiy=19]
+          - carrot[quantity=19]
           4:
           - rabbit[quantity=15]
           - rabbit_hide[quantity=13]
-          - carrot[quanitiy=26]
+          - carrot[quantity=26]
           5:
           - rabbit[quantity=21]
           - rabbit_hide[quantity=16]
-          - carrot[quanitiy=37]
+          - carrot[quantity=37]
           6:
           - rabbit[quantity=30]
           - rabbit_hide[quantity=19]
-          - carrot[quanitiy=50]
+          - carrot[quantity=50]
           7:
           - rabbit[quantity=42]
           - rabbit_hide[quantity=23]
-          - carrot[quanitiy=67]
+          - carrot[quantity=67]
           8:
           - rabbit[quantity=59]
           - rabbit_hide[quantity=27]
-          - carrot[quanitiy=89]
+          - carrot[quantity=89]
           9:
           - rabbit[quantity=83]
           - rabbit_hide[quantity=32]
-          - carrot[quanitiy=118]
+          - carrot[quantity=118]
           10:
           - rabbit[quantity=116]
           - rabbit_hide[quantity=38]
-          - carrot[quanitiy=156]
+          - carrot[quantity=156]
           11:
           - rabbit[quantity=162]
           - rabbit_hide[quantity=45]
-          - carrot[quanitiy=207]
+          - carrot[quantity=207]
           12:
           - rabbit[quantity=227]
           - rabbit_hide[quantity=53]
-          - carrot[quanitiy=274]
+          - carrot[quantity=274]
           13:
           - rabbit[quantity=318]
           - rabbit_hide[quantity=62]
-          - carrot[quanitiy=361]
+          - carrot[quantity=361]
           14:
           - rabbit[quantity=445]
           - rabbit_hide[quantity=72]
-          - carrot[quanitiy=475]
+          - carrot[quantity=475]
           15:
           - rabbit[quantity=623]
           - rabbit_hide[quantity=83]
-          - carrot[quanitiy=624]
+          - carrot[quantity=624]
       # Activation range increases required player distance by one block
       ActivationRange:
         MaxLevel: 14

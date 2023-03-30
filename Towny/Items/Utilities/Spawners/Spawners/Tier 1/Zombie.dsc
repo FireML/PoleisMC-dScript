@@ -29,63 +29,63 @@ PT_Spawner_Zombie:
           1:
           - rotten_flesh[quantity=3]
           - oak_log[quantity=3]
-          - cooked_porkchop[quanitiy=4]
+          - cooked_porkchop[quantity=4]
           2:
           - rotten_flesh[quantity=5]
           - oak_log[quantity=4]
-          - cooked_porkchop[quanitiy=8]
+          - cooked_porkchop[quantity=8]
           3:
           - rotten_flesh[quantity=7]
           - oak_log[quantity=6]
-          - cooked_porkchop[quanitiy=12]
+          - cooked_porkchop[quantity=12]
           4:
           - rotten_flesh[quantity=10]
           - oak_log[quantity=8]
-          - cooked_porkchop[quanitiy=17]
+          - cooked_porkchop[quantity=17]
           5:
           - rotten_flesh[quantity=14]
           - oak_log[quantity=10]
-          - cooked_porkchop[quanitiy=25]
+          - cooked_porkchop[quantity=25]
           6:
           - rotten_flesh[quantity=21]
           - oak_log[quantity=13]
-          - cooked_porkchop[quanitiy=34]
+          - cooked_porkchop[quantity=34]
           7:
           - rotten_flesh[quantity=29]
           - oak_log[quantity=16]
-          - cooked_porkchop[quanitiy=46]
+          - cooked_porkchop[quantity=46]
           8:
           - rotten_flesh[quantity=41]
           - oak_log[quantity=19]
-          - cooked_porkchop[quanitiy=62]
+          - cooked_porkchop[quantity=62]
           9:
           - rotten_flesh[quantity=57]
           - oak_log[quantity=23]
-          - cooked_porkchop[quanitiy=83]
+          - cooked_porkchop[quantity=83]
           10:
           - rotten_flesh[quantity=80]
           - oak_log[quantity=27]
-          - cooked_porkchop[quanitiy=110]
+          - cooked_porkchop[quantity=110]
           11:
           - rotten_flesh[quantity=112]
           - oak_log[quantity=32]
-          - cooked_porkchop[quanitiy=147]
+          - cooked_porkchop[quantity=147]
           12:
           - rotten_flesh[quantity=157]
           - oak_log[quantity=38]
-          - cooked_porkchop[quanitiy=195]
+          - cooked_porkchop[quantity=195]
           13:
           - rotten_flesh[quantity=220]
           - oak_log[quantity=45]
-          - cooked_porkchop[quanitiy=258]
+          - cooked_porkchop[quantity=258]
           14:
           - rotten_flesh[quantity=308]
           - oak_log[quantity=53]
-          - cooked_porkchop[quanitiy=340]
+          - cooked_porkchop[quantity=340]
           15:
           - rotten_flesh[quantity=431]
           - oak_log[quantity=61]
-          - cooked_porkchop[quanitiy=447]
+          - cooked_porkchop[quantity=447]
       # Activation range increases required player distance by one block
       ActivationRange:
         MaxLevel: 14

@@ -29,63 +29,63 @@ PT_Spawner_Ghast:
           1:
           - netherrack[quantity=9]
           - ghast_tear[quantity=12]
-          - cooked_rabbit[quanitiy=16]
+          - cooked_rabbit[quantity=16]
           2:
           - netherrack[quantity=14]
           - ghast_tear[quantity=15]
-          - cooked_rabbit[quanitiy=22]
+          - cooked_rabbit[quantity=22]
           3:
           - netherrack[quantity=20]
           - ghast_tear[quantity=19]
-          - cooked_rabbit[quanitiy=30]
+          - cooked_rabbit[quantity=30]
           4:
           - netherrack[quantity=28]
           - ghast_tear[quantity=22]
-          - cooked_rabbit[quanitiy=40]
+          - cooked_rabbit[quantity=40]
           5:
           - netherrack[quantity=39]
           - ghast_tear[quantity=26]
-          - cooked_rabbit[quanitiy=53]
+          - cooked_rabbit[quantity=53]
           6:
           - netherrack[quantity=56]
           - ghast_tear[quantity=31]
-          - cooked_rabbit[quanitiy=68]
+          - cooked_rabbit[quantity=68]
           7:
           - netherrack[quantity=78]
           - ghast_tear[quantity=37]
-          - cooked_rabbit[quanitiy=87]
+          - cooked_rabbit[quantity=87]
           8:
           - netherrack[quantity=109]
           - ghast_tear[quantity=44]
-          - cooked_rabbit[quanitiy=110]
+          - cooked_rabbit[quantity=110]
           9:
           - netherrack[quantity=153]
           - ghast_tear[quantity=52]
-          - cooked_rabbit[quanitiy=139]
+          - cooked_rabbit[quantity=139]
           10:
           - netherrack[quantity=214]
           - ghast_tear[quantity=61]
-          - cooked_rabbit[quanitiy=175]
+          - cooked_rabbit[quantity=175]
           11:
           - netherrack[quantity=300]
           - ghast_tear[quantity=71]
-          - cooked_rabbit[quanitiy=220]
+          - cooked_rabbit[quantity=220]
           12:
           - netherrack[quantity=420]
           - ghast_tear[quantity=83]
-          - cooked_rabbit[quanitiy=275]
+          - cooked_rabbit[quantity=275]
           13:
           - netherrack[quantity=588]
           - ghast_tear[quantity=96]
-          - cooked_rabbit[quanitiy=344]
+          - cooked_rabbit[quantity=344]
           14:
           - netherrack[quantity=823]
           - ghast_tear[quantity=111]
-          - cooked_rabbit[quanitiy=430]
+          - cooked_rabbit[quantity=430]
           15:
           - netherrack[quantity=1152]
           - ghast_tear[quantity=128]
-          - cooked_rabbit[quanitiy=536]
+          - cooked_rabbit[quantity=536]
       # Activation range increases required player distance by one block
       ActivationRange:
         MaxLevel: 14

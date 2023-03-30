@@ -29,63 +29,63 @@ PT_Spawner_MagmaCube:
           1:
           - basalt[quantity=5]
           - magma_cream[quantity=6]
-          - pumpkin_pie[quanitiy=8]
+          - pumpkin_pie[quantity=8]
           2:
           - basalt[quantity=8]
           - magma_cream[quantity=8]
-          - pumpkin_pie[quanitiy=12]
+          - pumpkin_pie[quantity=12]
           3:
           - basalt[quantity=11]
           - magma_cream[quantity=10]
-          - pumpkin_pie[quanitiy=17]
+          - pumpkin_pie[quantity=17]
           4:
           - basalt[quantity=15]
           - magma_cream[quantity=13]
-          - pumpkin_pie[quanitiy=23]
+          - pumpkin_pie[quantity=23]
           5:
           - basalt[quantity=21]
           - magma_cream[quantity=16]
-          - pumpkin_pie[quanitiy=31]
+          - pumpkin_pie[quantity=31]
           6:
           - basalt[quantity=30]
           - magma_cream[quantity=19]
-          - pumpkin_pie[quanitiy=40]
+          - pumpkin_pie[quantity=40]
           7:
           - basalt[quantity=42]
           - magma_cream[quantity=23]
-          - pumpkin_pie[quanitiy=52]
+          - pumpkin_pie[quantity=52]
           8:
           - basalt[quantity=59]
           - magma_cream[quantity=27]
-          - pumpkin_pie[quanitiy=67]
+          - pumpkin_pie[quantity=67]
           9:
           - basalt[quantity=83]
           - magma_cream[quantity=32]
-          - pumpkin_pie[quanitiy=85]
+          - pumpkin_pie[quantity=85]
           10:
           - basalt[quantity=116]
           - magma_cream[quantity=38]
-          - pumpkin_pie[quanitiy=108]
+          - pumpkin_pie[quantity=108]
           11:
           - basalt[quantity=162]
           - magma_cream[quantity=45]
-          - pumpkin_pie[quanitiy=137]
+          - pumpkin_pie[quantity=137]
           12:
           - basalt[quantity=227]
           - magma_cream[quantity=53]
-          - pumpkin_pie[quanitiy=173]
+          - pumpkin_pie[quantity=173]
           13:
           - basalt[quantity=318]
           - magma_cream[quantity=62]
-          - pumpkin_pie[quanitiy=218]
+          - pumpkin_pie[quantity=218]
           14:
           - basalt[quantity=445]
           - magma_cream[quantity=72]
-          - pumpkin_pie[quanitiy=274]
+          - pumpkin_pie[quantity=274]
           15:
           - basalt[quantity=623]
           - magma_cream[quantity=83]
-          - pumpkin_pie[quanitiy=345]
+          - pumpkin_pie[quantity=345]
       # Activation range increases required player distance by one block
       ActivationRange:
         MaxLevel: 14

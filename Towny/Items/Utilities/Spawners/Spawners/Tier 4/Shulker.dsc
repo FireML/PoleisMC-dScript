@@ -29,63 +29,63 @@ PT_Spawner_Shulker:
           1:
           - stone_button[quantity=9]
           - wither_rose[quantity=12]
-          - chorus_fruit[quanitiy=16]
+          - chorus_fruit[quantity=16]
           2:
           - stone_button[quantity=14]
           - wither_rose[quantity=15]
-          - chorus_fruit[quanitiy=22]
+          - chorus_fruit[quantity=22]
           3:
           - stone_button[quantity=20]
           - wither_rose[quantity=19]
-          - chorus_fruit[quanitiy=29]
+          - chorus_fruit[quantity=29]
           4:
           - stone_button[quantity=28]
           - wither_rose[quantity=22]
-          - chorus_fruit[quanitiy=38]
+          - chorus_fruit[quantity=38]
           5:
           - stone_button[quantity=39]
           - wither_rose[quantity=26]
-          - chorus_fruit[quanitiy=50]
+          - chorus_fruit[quantity=50]
           6:
           - stone_button[quantity=56]
           - wither_rose[quantity=31]
-          - chorus_fruit[quanitiy=64]
+          - chorus_fruit[quantity=64]
           7:
           - stone_button[quantity=78]
           - wither_rose[quantity=37]
-          - chorus_fruit[quanitiy=82]
+          - chorus_fruit[quantity=82]
           8:
           - stone_button[quantity=109]
           - wither_rose[quantity=44]
-          - chorus_fruit[quanitiy=104]
+          - chorus_fruit[quantity=104]
           9:
           - stone_button[quantity=153]
           - wither_rose[quantity=52]
-          - chorus_fruit[quanitiy=132]
+          - chorus_fruit[quantity=132]
           10:
           - stone_button[quantity=214]
           - wither_rose[quantity=61]
-          - chorus_fruit[quanitiy=167]
+          - chorus_fruit[quantity=167]
           11:
           - stone_button[quantity=300]
           - wither_rose[quantity=71]
-          - chorus_fruit[quanitiy=210]
+          - chorus_fruit[quantity=210]
           12:
           - stone_button[quantity=420]
           - wither_rose[quantity=83]
-          - chorus_fruit[quanitiy=264]
+          - chorus_fruit[quantity=264]
           13:
           - stone_button[quantity=588]
           - wither_rose[quantity=96]
-          - chorus_fruit[quanitiy=332]
+          - chorus_fruit[quantity=332]
           14:
           - stone_button[quantity=823]
           - wither_rose[quantity=111]
-          - chorus_fruit[quanitiy=417]
+          - chorus_fruit[quantity=417]
           15:
           - stone_button[quantity=1152]
           - wither_rose[quantity=128]
-          - chorus_fruit[quanitiy=524]
+          - chorus_fruit[quantity=524]
       # Activation range increases required player distance by one block
       ActivationRange:
         MaxLevel: 14

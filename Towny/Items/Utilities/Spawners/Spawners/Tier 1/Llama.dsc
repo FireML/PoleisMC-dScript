@@ -29,63 +29,63 @@ PT_Spawner_Llama:
           1:
           - hay_bale[quantity=3]
           - leather[quantity=3]
-          - beetroot[quanitiy=4]
+          - beetroot[quantity=4]
           2:
           - hay_bale[quantity=5]
           - leather[quantity=4]
-          - beetroot[quanitiy=8]
+          - beetroot[quantity=8]
           3:
           - hay_bale[quantity=7]
           - leather[quantity=6]
-          - beetroot[quanitiy=12]
+          - beetroot[quantity=12]
           4:
           - hay_bale[quantity=10]
           - leather[quantity=8]
-          - beetroot[quanitiy=17]
+          - beetroot[quantity=17]
           5:
           - hay_bale[quantity=14]
           - leather[quantity=10]
-          - beetroot[quanitiy=25]
+          - beetroot[quantity=25]
           6:
           - hay_bale[quantity=21]
           - leather[quantity=13]
-          - beetroot[quanitiy=34]
+          - beetroot[quantity=34]
           7:
           - hay_bale[quantity=29]
           - leather[quantity=16]
-          - beetroot[quanitiy=46]
+          - beetroot[quantity=46]
           8:
           - hay_bale[quantity=41]
           - leather[quantity=19]
-          - beetroot[quanitiy=62]
+          - beetroot[quantity=62]
           9:
           - hay_bale[quantity=57]
           - leather[quantity=23]
-          - beetroot[quanitiy=83]
+          - beetroot[quantity=83]
           10:
           - hay_bale[quantity=80]
           - leather[quantity=27]
-          - beetroot[quanitiy=110]
+          - beetroot[quantity=110]
           11:
           - hay_bale[quantity=112]
           - leather[quantity=32]
-          - beetroot[quanitiy=147]
+          - beetroot[quantity=147]
           12:
           - hay_bale[quantity=157]
           - leather[quantity=38]
-          - beetroot[quanitiy=195]
+          - beetroot[quantity=195]
           13:
           - hay_bale[quantity=220]
           - leather[quantity=45]
-          - beetroot[quanitiy=258]
+          - beetroot[quantity=258]
           14:
           - hay_bale[quantity=308]
           - leather[quantity=53]
-          - beetroot[quanitiy=340]
+          - beetroot[quantity=340]
           15:
           - hay_bale[quantity=431]
           - leather[quantity=61]
-          - beetroot[quanitiy=447]
+          - beetroot[quantity=447]
       # Activation range increases required player distance by one block
       ActivationRange:
         MaxLevel: 14

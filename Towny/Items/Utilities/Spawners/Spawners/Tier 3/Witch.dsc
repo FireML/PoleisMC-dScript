@@ -29,63 +29,63 @@ PT_Spawner_Witch:
           1:
           - glowstone_dust[quantity=7]
           - spider_eye[quantity=9]
-          - pumpkin_pie[quanitiy=12]
+          - pumpkin_pie[quantity=12]
           2:
           - glowstone_dust[quantity=11]
           - spider_eye[quantity=11]
-          - pumpkin_pie[quanitiy=17]
+          - pumpkin_pie[quantity=17]
           3:
           - glowstone_dust[quantity=15]
           - spider_eye[quantity=14]
-          - pumpkin_pie[quanitiy=23]
+          - pumpkin_pie[quantity=23]
           4:
           - glowstone_dust[quantity=21]
           - spider_eye[quantity=17]
-          - pumpkin_pie[quanitiy=30]
+          - pumpkin_pie[quantity=30]
           5:
           - glowstone_dust[quantity=29]
           - spider_eye[quantity=21]
-          - pumpkin_pie[quanitiy=40]
+          - pumpkin_pie[quantity=40]
           6:
           - glowstone_dust[quantity=41]
           - spider_eye[quantity=25]
-          - pumpkin_pie[quanitiy=52]
+          - pumpkin_pie[quantity=52]
           7:
           - glowstone_dust[quantity=57]
           - spider_eye[quantity=30]
-          - pumpkin_pie[quanitiy=67]
+          - pumpkin_pie[quantity=67]
           8:
           - glowstone_dust[quantity=80]
           - spider_eye[quantity=38]
-          - pumpkin_pie[quanitiy=85]
+          - pumpkin_pie[quantity=85]
           9:
           - glowstone_dust[quantity=113]
           - spider_eye[quantity=42]
-          - pumpkin_pie[quanitiy=108]
+          - pumpkin_pie[quantity=108]
           10:
           - glowstone_dust[quantity=159]
           - spider_eye[quantity=49]
-          - pumpkin_pie[quanitiy=137]
+          - pumpkin_pie[quantity=137]
           11:
           - glowstone_dust[quantity=224]
           - spider_eye[quantity=57]
-          - pumpkin_pie[quanitiy=173]
+          - pumpkin_pie[quantity=173]
           12:
           - glowstone_dust[quantity=314]
           - spider_eye[quantity=67]
-          - pumpkin_pie[quanitiy=218]
+          - pumpkin_pie[quantity=218]
           13:
           - glowstone_dust[quantity=441]
           - spider_eye[quantity=78]
-          - pumpkin_pie[quanitiy=274]
+          - pumpkin_pie[quantity=274]
           14:
           - glowstone_dust[quantity=617]
           - spider_eye[quantity=91]
-          - pumpkin_pie[quanitiy=344]
+          - pumpkin_pie[quantity=344]
           15:
           - glowstone_dust[quantity=864]
           - spider_eye[quantity=105]
-          - pumpkin_pie[quanitiy=433]
+          - pumpkin_pie[quantity=433]
       # Activation range increases required player distance by one block
       ActivationRange:
         MaxLevel: 14

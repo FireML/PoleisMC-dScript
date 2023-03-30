@@ -29,63 +29,63 @@ PT_Spawner_Evoker:
           1:
           - dark_oak_log[quantity=9]
           - emerald[quantity=12]
-          - pufferfish[quanitiy=16]
+          - pufferfish[quantity=16]
           2:
           - dark_oak_log[quantity=14]
           - emerald[quantity=15]
-          - pufferfish[quanitiy=22]
+          - pufferfish[quantity=22]
           3:
           - dark_oak_log[quantity=20]
           - emerald[quantity=19]
-          - pufferfish[quanitiy=30]
+          - pufferfish[quantity=30]
           4:
           - dark_oak_log[quantity=28]
           - emerald[quantity=22]
-          - pufferfish[quanitiy=40]
+          - pufferfish[quantity=40]
           5:
           - dark_oak_log[quantity=39]
           - emerald[quantity=26]
-          - pufferfish[quanitiy=53]
+          - pufferfish[quantity=53]
           6:
           - dark_oak_log[quantity=56]
           - emerald[quantity=31]
-          - pufferfish[quanitiy=68]
+          - pufferfish[quantity=68]
           7:
           - dark_oak_log[quantity=78]
           - emerald[quantity=37]
-          - pufferfish[quanitiy=87]
+          - pufferfish[quantity=87]
           8:
           - dark_oak_log[quantity=109]
           - emerald[quantity=44]
-          - pufferfish[quanitiy=110]
+          - pufferfish[quantity=110]
           9:
           - dark_oak_log[quantity=153]
           - emerald[quantity=52]
-          - pufferfish[quanitiy=139]
+          - pufferfish[quantity=139]
           10:
           - dark_oak_log[quantity=214]
           - emerald[quantity=61]
-          - pufferfish[quanitiy=175]
+          - pufferfish[quantity=175]
           11:
           - dark_oak_log[quantity=300]
           - emerald[quantity=71]
-          - pufferfish[quanitiy=220]
+          - pufferfish[quantity=220]
           12:
           - dark_oak_log[quantity=420]
           - emerald[quantity=83]
-          - pufferfish[quanitiy=275]
+          - pufferfish[quantity=275]
           13:
           - dark_oak_log[quantity=588]
           - emerald[quantity=96]
-          - pufferfish[quanitiy=344]
+          - pufferfish[quantity=344]
           14:
           - dark_oak_log[quantity=823]
           - emerald[quantity=111]
-          - pufferfish[quanitiy=430]
+          - pufferfish[quantity=430]
           15:
           - dark_oak_log[quantity=1152]
           - emerald[quantity=128]
-          - pufferfish[quanitiy=536]
+          - pufferfish[quantity=536]
       # Activation range increases required player distance by one block
       ActivationRange:
         MaxLevel: 14

@@ -29,63 +29,63 @@ PT_Spawner_ZombifiedPiglin:
           1:
           - rotten_flesh[quantity=9]
           - gold_ingot[quantity=12]
-          - cooked_porkchop[quanitiy=16]
+          - cooked_porkchop[quantity=16]
           2:
           - rotten_flesh[quantity=14]
           - gold_ingot[quantity=15]
-          - cooked_porkchop[quanitiy=23]
+          - cooked_porkchop[quantity=23]
           3:
           - rotten_flesh[quantity=20]
           - gold_ingot[quantity=19]
-          - cooked_porkchop[quanitiy=32]
+          - cooked_porkchop[quantity=32]
           4:
           - rotten_flesh[quantity=28]
           - gold_ingot[quantity=22]
-          - cooked_porkchop[quanitiy=43]
+          - cooked_porkchop[quantity=43]
           5:
           - rotten_flesh[quantity=39]
           - gold_ingot[quantity=26]
-          - cooked_porkchop[quanitiy=59]
+          - cooked_porkchop[quantity=59]
           6:
           - rotten_flesh[quantity=56]
           - gold_ingot[quantity=31]
-          - cooked_porkchop[quanitiy=79]
+          - cooked_porkchop[quantity=79]
           7:
           - rotten_flesh[quantity=78]
           - gold_ingot[quantity=37]
-          - cooked_porkchop[quanitiy=105]
+          - cooked_porkchop[quantity=105]
           8:
           - rotten_flesh[quantity=109]
           - gold_ingot[quantity=44]
-          - cooked_porkchop[quanitiy=139]
+          - cooked_porkchop[quantity=139]
           9:
           - rotten_flesh[quantity=153]
           - gold_ingot[quantity=52]
-          - cooked_porkchop[quanitiy=184]
+          - cooked_porkchop[quantity=184]
           10:
           - rotten_flesh[quantity=214]
           - gold_ingot[quantity=61]
-          - cooked_porkchop[quanitiy=243]
+          - cooked_porkchop[quantity=243]
           11:
           - rotten_flesh[quantity=300]
           - gold_ingot[quantity=71]
-          - cooked_porkchop[quanitiy=321]
+          - cooked_porkchop[quantity=321]
           12:
           - rotten_flesh[quantity=420]
           - gold_ingot[quantity=83]
-          - cooked_porkchop[quanitiy=423]
+          - cooked_porkchop[quantity=423]
           13:
           - rotten_flesh[quantity=588]
           - gold_ingot[quantity=96]
-          - cooked_porkchop[quanitiy=557]
+          - cooked_porkchop[quantity=557]
           14:
           - rotten_flesh[quantity=823]
           - gold_ingot[quantity=111]
-          - cooked_porkchop[quanitiy=732]
+          - cooked_porkchop[quantity=732]
           15:
           - rotten_flesh[quantity=1152]
           - gold_ingot[quantity=128]
-          - cooked_porkchop[quanitiy=960]
+          - cooked_porkchop[quantity=960]
       # Activation range increases required player distance by one block
       ActivationRange:
         MaxLevel: 14

@@ -29,63 +29,63 @@ PT_Spawner_Pillager:
           1:
           - carrot[quantity=5]
           - emerald[quantity=6]
-          - pufferfish[quanitiy=8]
+          - pufferfish[quantity=8]
           2:
           - carrot[quantity=8]
           - emerald[quantity=8]
-          - pufferfish[quanitiy=12]
+          - pufferfish[quantity=12]
           3:
           - carrot[quantity=11]
           - emerald[quantity=10]
-          - pufferfish[quanitiy=17]
+          - pufferfish[quantity=17]
           4:
           - carrot[quantity=15]
           - emerald[quantity=13]
-          - pufferfish[quanitiy=24]
+          - pufferfish[quantity=24]
           5:
           - carrot[quantity=21]
           - emerald[quantity=16]
-          - pufferfish[quanitiy=33]
+          - pufferfish[quantity=33]
           6:
           - carrot[quantity=30]
           - emerald[quantity=19]
-          - pufferfish[quanitiy=43]
+          - pufferfish[quantity=43]
           7:
           - carrot[quantity=42]
           - emerald[quantity=23]
-          - pufferfish[quanitiy=56]
+          - pufferfish[quantity=56]
           8:
           - carrot[quantity=59]
           - emerald[quantity=27]
-          - pufferfish[quanitiy=72]
+          - pufferfish[quantity=72]
           9:
           - carrot[quantity=83]
           - emerald[quantity=32]
-          - pufferfish[quanitiy=92]
+          - pufferfish[quantity=92]
           10:
           - carrot[quantity=116]
           - emerald[quantity=38]
-          - pufferfish[quanitiy=117]
+          - pufferfish[quantity=117]
           11:
           - carrot[quantity=162]
           - emerald[quantity=45]
-          - pufferfish[quanitiy=148]
+          - pufferfish[quantity=148]
           12:
           - carrot[quantity=227]
           - emerald[quantity=53]
-          - pufferfish[quanitiy=186]
+          - pufferfish[quantity=186]
           13:
           - carrot[quantity=318]
           - emerald[quantity=62]
-          - pufferfish[quanitiy=233]
+          - pufferfish[quantity=233]
           14:
           - carrot[quantity=445]
           - emerald[quantity=72]
-          - pufferfish[quanitiy=292]
+          - pufferfish[quantity=292]
           15:
           - carrot[quantity=623]
           - emerald[quantity=83]
-          - pufferfish[quanitiy=365]
+          - pufferfish[quantity=365]
       # Activation range increases required player distance by one block
       ActivationRange:
         MaxLevel: 14

@@ -29,63 +29,63 @@ PT_Spawner_Piglin:
           1:
           - cooked_porkchop[quantity=7]
           - gold_nugget[quantity=9]
-          - cooked_mutton[quanitiy=12]
+          - cooked_mutton[quantity=12]
           2:
           - cooked_porkchop[quantity=11]
           - gold_nugget[quantity=11]
-          - cooked_mutton[quanitiy=18]
+          - cooked_mutton[quantity=18]
           3:
           - cooked_porkchop[quantity=15]
           - gold_nugget[quantity=14]
-          - cooked_mutton[quanitiy=25]
+          - cooked_mutton[quantity=25]
           4:
           - cooked_porkchop[quantity=21]
           - gold_nugget[quantity=17]
-          - cooked_mutton[quanitiy=34]
+          - cooked_mutton[quantity=34]
           5:
           - cooked_porkchop[quantity=29]
           - gold_nugget[quantity=21]
-          - cooked_mutton[quanitiy=47]
+          - cooked_mutton[quantity=47]
           6:
           - cooked_porkchop[quantity=42]
           - gold_nugget[quantity=25]
-          - cooked_mutton[quanitiy=63]
+          - cooked_mutton[quantity=63]
           7:
           - cooked_porkchop[quantity=59]
           - gold_nugget[quantity=30]
-          - cooked_mutton[quanitiy=84]
+          - cooked_mutton[quantity=84]
           8:
           - cooked_porkchop[quantity=83]
           - gold_nugget[quantity=38]
-          - cooked_mutton[quanitiy=112]
+          - cooked_mutton[quantity=112]
           9:
           - cooked_porkchop[quantity=116]
           - gold_nugget[quantity=42]
-          - cooked_mutton[quanitiy=148]
+          - cooked_mutton[quantity=148]
           10:
           - cooked_porkchop[quantity=162]
           - gold_nugget[quantity=49]
-          - cooked_mutton[quanitiy=195]
+          - cooked_mutton[quantity=195]
           11:
           - cooked_porkchop[quantity=227]
           - gold_nugget[quantity=57]
-          - cooked_mutton[quanitiy=258]
+          - cooked_mutton[quantity=258]
           12:
           - cooked_porkchop[quantity=318]
           - gold_nugget[quantity=67]
-          - cooked_mutton[quanitiy=340]
+          - cooked_mutton[quantity=340]
           13:
           - cooked_porkchop[quantity=445]
           - gold_nugget[quantity=78]
-          - cooked_mutton[quanitiy=448]
+          - cooked_mutton[quantity=448]
           14:
           - cooked_porkchop[quantity=623]
           - gold_nugget[quantity=91]
-          - cooked_mutton[quanitiy=589]
+          - cooked_mutton[quantity=589]
           15:
           - cooked_porkchop[quantity=872]
           - gold_nugget[quantity=105]
-          - cooked_mutton[quanitiy=773]
+          - cooked_mutton[quantity=773]
       # Activation range increases required player distance by one block
       ActivationRange:
         MaxLevel: 14

@@ -29,63 +29,63 @@ PT_Spawner_Horse:
           1:
           - golden_carrot[quantity=3]
           - leather[quantity=3]
-          - carrot[quanitiy=4]
+          - carrot[quantity=4]
           2:
           - golden_carrot[quantity=5]
           - leather[quantity=4]
-          - carrot[quanitiy=8]
+          - carrot[quantity=8]
           3:
           - golden_carrot[quantity=7]
           - leather[quantity=6]
-          - carrot[quanitiy=12]
+          - carrot[quantity=12]
           4:
           - golden_carrot[quantity=10]
           - leather[quantity=8]
-          - carrot[quanitiy=17]
+          - carrot[quantity=17]
           5:
           - golden_carrot[quantity=14]
           - leather[quantity=10]
-          - carrot[quanitiy=25]
+          - carrot[quantity=25]
           6:
           - golden_carrot[quantity=21]
           - leather[quantity=13]
-          - carrot[quanitiy=34]
+          - carrot[quantity=34]
           7:
           - golden_carrot[quantity=29]
           - leather[quantity=16]
-          - carrot[quanitiy=46]
+          - carrot[quantity=46]
           8:
           - golden_carrot[quantity=41]
           - leather[quantity=19]
-          - carrot[quanitiy=62]
+          - carrot[quantity=62]
           9:
           - golden_carrot[quantity=57]
           - leather[quantity=23]
-          - carrot[quanitiy=83]
+          - carrot[quantity=83]
           10:
           - golden_carrot[quantity=80]
           - leather[quantity=27]
-          - carrot[quanitiy=110]
+          - carrot[quantity=110]
           11:
           - golden_carrot[quantity=112]
           - leather[quantity=32]
-          - carrot[quanitiy=147]
+          - carrot[quantity=147]
           12:
           - golden_carrot[quantity=157]
           - leather[quantity=38]
-          - carrot[quanitiy=195]
+          - carrot[quantity=195]
           13:
           - golden_carrot[quantity=220]
           - leather[quantity=45]
-          - carrot[quanitiy=258]
+          - carrot[quantity=258]
           14:
           - golden_carrot[quantity=308]
           - leather[quantity=53]
-          - carrot[quanitiy=340]
+          - carrot[quantity=340]
           15:
           - golden_carrot[quantity=431]
           - leather[quantity=61]
-          - carrot[quanitiy=447]
+          - carrot[quantity=447]
       # Activation range increases required player distance by one block
       ActivationRange:
         MaxLevel: 14

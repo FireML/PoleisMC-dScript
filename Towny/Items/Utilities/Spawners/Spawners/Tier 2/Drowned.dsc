@@ -29,63 +29,63 @@ PT_Spawner_Drowned:
           1:
           - gold_ingot[quantity=5]
           - rotten_flesh[quantity=6]
-          - cooked_rotten_flesh[quanitiy=8]
+          - cooked_rotten_flesh[quantity=8]
           2:
           - gold_ingot[quantity=8]
           - rotten_flesh[quantity=8]
-          - cooked_rotten_flesh[quanitiy=13]
+          - cooked_rotten_flesh[quantity=13]
           3:
           - gold_ingot[quantity=11]
           - rotten_flesh[quantity=10]
-          - cooked_rotten_flesh[quanitiy=19]
+          - cooked_rotten_flesh[quantity=19]
           4:
           - gold_ingot[quantity=15]
           - rotten_flesh[quantity=13]
-          - cooked_rotten_flesh[quanitiy=26]
+          - cooked_rotten_flesh[quantity=26]
           5:
           - gold_ingot[quantity=21]
           - rotten_flesh[quantity=16]
-          - cooked_rotten_flesh[quanitiy=37]
+          - cooked_rotten_flesh[quantity=37]
           6:
           - gold_ingot[quantity=30]
           - rotten_flesh[quantity=19]
-          - cooked_rotten_flesh[quanitiy=50]
+          - cooked_rotten_flesh[quantity=50]
           7:
           - gold_ingot[quantity=42]
           - rotten_flesh[quantity=23]
-          - cooked_rotten_flesh[quanitiy=67]
+          - cooked_rotten_flesh[quantity=67]
           8:
           - gold_ingot[quantity=59]
           - rotten_flesh[quantity=27]
-          - cooked_rotten_flesh[quanitiy=89]
+          - cooked_rotten_flesh[quantity=89]
           9:
           - gold_ingot[quantity=83]
           - rotten_flesh[quantity=32]
-          - cooked_rotten_flesh[quanitiy=118]
+          - cooked_rotten_flesh[quantity=118]
           10:
           - gold_ingot[quantity=116]
           - rotten_flesh[quantity=38]
-          - cooked_rotten_flesh[quanitiy=156]
+          - cooked_rotten_flesh[quantity=156]
           11:
           - gold_ingot[quantity=162]
           - rotten_flesh[quantity=45]
-          - cooked_rotten_flesh[quanitiy=207]
+          - cooked_rotten_flesh[quantity=207]
           12:
           - gold_ingot[quantity=227]
           - rotten_flesh[quantity=53]
-          - cooked_rotten_flesh[quanitiy=274]
+          - cooked_rotten_flesh[quantity=274]
           13:
           - gold_ingot[quantity=318]
           - rotten_flesh[quantity=62]
-          - cooked_rotten_flesh[quanitiy=361]
+          - cooked_rotten_flesh[quantity=361]
           14:
           - gold_ingot[quantity=445]
           - rotten_flesh[quantity=72]
-          - cooked_rotten_flesh[quanitiy=475]
+          - cooked_rotten_flesh[quantity=475]
           15:
           - gold_ingot[quantity=623]
           - rotten_flesh[quantity=83]
-          - cooked_rotten_flesh[quanitiy=624]
+          - cooked_rotten_flesh[quantity=624]
       # Activation range increases required player distance by one block
       ActivationRange:
         MaxLevel: 14

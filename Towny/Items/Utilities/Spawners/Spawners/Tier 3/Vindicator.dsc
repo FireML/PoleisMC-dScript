@@ -29,63 +29,63 @@ PT_Spawner_Vindicator:
           1:
           - stone_bricks[quantity=7]
           - emerald[quantity=9]
-          - cooked_beef[quanitiy=12]
+          - cooked_beef[quantity=12]
           2:
           - stone_bricks[quantity=11]
           - emerald[quantity=11]
-          - cooked_beef[quanitiy=18]
+          - cooked_beef[quantity=18]
           3:
           - stone_bricks[quantity=15]
           - emerald[quantity=14]
-          - cooked_beef[quanitiy=25]
+          - cooked_beef[quantity=25]
           4:
           - stone_bricks[quantity=21]
           - emerald[quantity=17]
-          - cooked_beef[quanitiy=34]
+          - cooked_beef[quantity=34]
           5:
           - stone_bricks[quantity=29]
           - emerald[quantity=21]
-          - cooked_beef[quanitiy=47]
+          - cooked_beef[quantity=47]
           6:
           - stone_bricks[quantity=42]
           - emerald[quantity=25]
-          - cooked_beef[quanitiy=63]
+          - cooked_beef[quantity=63]
           7:
           - stone_bricks[quantity=59]
           - emerald[quantity=30]
-          - cooked_beef[quanitiy=84]
+          - cooked_beef[quantity=84]
           8:
           - stone_bricks[quantity=83]
           - emerald[quantity=38]
-          - cooked_beef[quanitiy=112]
+          - cooked_beef[quantity=112]
           9:
           - stone_bricks[quantity=116]
           - emerald[quantity=42]
-          - cooked_beef[quanitiy=148]
+          - cooked_beef[quantity=148]
           10:
           - stone_bricks[quantity=162]
           - emerald[quantity=49]
-          - cooked_beef[quanitiy=195]
+          - cooked_beef[quantity=195]
           11:
           - stone_bricks[quantity=227]
           - emerald[quantity=57]
-          - cooked_beef[quanitiy=258]
+          - cooked_beef[quantity=258]
           12:
           - stone_bricks[quantity=318]
           - emerald[quantity=67]
-          - cooked_beef[quanitiy=340]
+          - cooked_beef[quantity=340]
           13:
           - stone_bricks[quantity=445]
           - emerald[quantity=78]
-          - cooked_beef[quanitiy=448]
+          - cooked_beef[quantity=448]
           14:
           - stone_bricks[quantity=623]
           - emerald[quantity=91]
-          - cooked_beef[quanitiy=589]
+          - cooked_beef[quantity=589]
           15:
           - stone_bricks[quantity=872]
           - emerald[quantity=105]
-          - cooked_beef[quanitiy=773]
+          - cooked_beef[quantity=773]
       # Activation range increases required player distance by one block
       ActivationRange:
         MaxLevel: 14

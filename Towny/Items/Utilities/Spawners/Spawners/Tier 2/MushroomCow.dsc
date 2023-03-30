@@ -29,63 +29,63 @@ PT_Spawner_MushroomCow:
           1:
           - wheat[quantity=5]
           - leather[quantity=6]
-          - bread[quanitiy=8]
+          - bread[quantity=8]
           2:
           - wheat[quantity=8]
           - leather[quantity=8]
-          - bread[quanitiy=13]
+          - bread[quantity=13]
           3:
           - wheat[quantity=11]
           - leather[quantity=10]
-          - bread[quanitiy=19]
+          - bread[quantity=19]
           4:
           - wheat[quantity=15]
           - leather[quantity=13]
-          - bread[quanitiy=26]
+          - bread[quantity=26]
           5:
           - wheat[quantity=21]
           - leather[quantity=16]
-          - bread[quanitiy=37]
+          - bread[quantity=37]
           6:
           - wheat[quantity=30]
           - leather[quantity=19]
-          - bread[quanitiy=50]
+          - bread[quantity=50]
           7:
           - wheat[quantity=42]
           - leather[quantity=23]
-          - bread[quanitiy=67]
+          - bread[quantity=67]
           8:
           - wheat[quantity=59]
           - leather[quantity=27]
-          - bread[quanitiy=89]
+          - bread[quantity=89]
           9:
           - wheat[quantity=83]
           - leather[quantity=32]
-          - bread[quanitiy=118]
+          - bread[quantity=118]
           10:
           - wheat[quantity=116]
           - leather[quantity=38]
-          - bread[quanitiy=156]
+          - bread[quantity=156]
           11:
           - wheat[quantity=162]
           - leather[quantity=45]
-          - bread[quanitiy=207]
+          - bread[quantity=207]
           12:
           - wheat[quantity=227]
           - leather[quantity=53]
-          - bread[quanitiy=274]
+          - bread[quantity=274]
           13:
           - wheat[quantity=318]
           - leather[quantity=62]
-          - bread[quanitiy=361]
+          - bread[quantity=361]
           14:
           - wheat[quantity=445]
           - leather[quantity=72]
-          - bread[quanitiy=475]
+          - bread[quantity=475]
           15:
           - wheat[quantity=623]
           - leather[quantity=83]
-          - bread[quanitiy=624]
+          - bread[quantity=624]
       # Activation range increases required player distance by one block
       ActivationRange:
         MaxLevel: 14

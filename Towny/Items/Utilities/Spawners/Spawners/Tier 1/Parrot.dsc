@@ -29,63 +29,63 @@ PT_Spawner_Parrot:
           1:
           - wheat_seed[quantity=3]
           - feather[quantity=3]
-          - potato[quanitiy=4]
+          - potato[quantity=4]
           2:
           - wheat_seed[quantity=5]
           - feather[quantity=4]
-          - potato[quanitiy=8]
+          - potato[quantity=8]
           3:
           - wheat_seed[quantity=7]
           - feather[quantity=6]
-          - potato[quanitiy=12]
+          - potato[quantity=12]
           4:
           - wheat_seed[quantity=10]
           - feather[quantity=8]
-          - potato[quanitiy=17]
+          - potato[quantity=17]
           5:
           - wheat_seed[quantity=14]
           - feather[quantity=10]
-          - potato[quanitiy=25]
+          - potato[quantity=25]
           6:
           - wheat_seed[quantity=21]
           - feather[quantity=13]
-          - potato[quanitiy=34]
+          - potato[quantity=34]
           7:
           - wheat_seed[quantity=29]
           - feather[quantity=16]
-          - potato[quanitiy=46]
+          - potato[quantity=46]
           8:
           - wheat_seed[quantity=41]
           - feather[quantity=19]
-          - potato[quanitiy=62]
+          - potato[quantity=62]
           9:
           - wheat_seed[quantity=57]
           - feather[quantity=23]
-          - potato[quanitiy=83]
+          - potato[quantity=83]
           10:
           - wheat_seed[quantity=80]
           - feather[quantity=27]
-          - potato[quanitiy=110]
+          - potato[quantity=110]
           11:
           - wheat_seed[quantity=112]
           - feather[quantity=32]
-          - potato[quanitiy=147]
+          - potato[quantity=147]
           12:
           - wheat_seed[quantity=157]
           - feather[quantity=38]
-          - potato[quanitiy=195]
+          - potato[quantity=195]
           13:
           - wheat_seed[quantity=220]
           - feather[quantity=45]
-          - potato[quanitiy=258]
+          - potato[quantity=258]
           14:
           - wheat_seed[quantity=308]
           - feather[quantity=53]
-          - potato[quanitiy=340]
+          - potato[quantity=340]
           15:
           - wheat_seed[quantity=431]
           - feather[quantity=61]
-          - potato[quanitiy=447]
+          - potato[quantity=447]
       # Activation range increases required player distance by one block
       ActivationRange:
         MaxLevel: 14

@@ -29,63 +29,63 @@ PT_Spawner_Cod:
           1:
           - copper_ingot[quantity=5]
           - cod[quantity=6]
-          - glow_berries[quanitiy=8]
+          - glow_berries[quantity=8]
           2:
           - copper_ingot[quantity=8]
           - cod[quantity=8]
-          - glow_berries[quanitiy=12]
+          - glow_berries[quantity=12]
           3:
           - copper_ingot[quantity=11]
           - cod[quantity=10]
-          - glow_berries[quanitiy=17]
+          - glow_berries[quantity=17]
           4:
           - copper_ingot[quantity=15]
           - cod[quantity=13]
-          - glow_berries[quanitiy=23]
+          - glow_berries[quantity=23]
           5:
           - copper_ingot[quantity=21]
           - cod[quantity=16]
-          - glow_berries[quanitiy=31]
+          - glow_berries[quantity=31]
           6:
           - copper_ingot[quantity=30]
           - cod[quantity=19]
-          - glow_berries[quanitiy=40]
+          - glow_berries[quantity=40]
           7:
           - copper_ingot[quantity=42]
           - cod[quantity=23]
-          - glow_berries[quanitiy=52]
+          - glow_berries[quantity=52]
           8:
           - copper_ingot[quantity=59]
           - cod[quantity=27]
-          - glow_berries[quanitiy=67]
+          - glow_berries[quantity=67]
           9:
           - copper_ingot[quantity=83]
           - cod[quantity=32]
-          - glow_berries[quanitiy=85]
+          - glow_berries[quantity=85]
           10:
           - copper_ingot[quantity=116]
           - cod[quantity=38]
-          - glow_berries[quanitiy=108]
+          - glow_berries[quantity=108]
           11:
           - copper_ingot[quantity=162]
           - cod[quantity=45]
-          - glow_berries[quanitiy=137]
+          - glow_berries[quantity=137]
           12:
           - copper_ingot[quantity=227]
           - cod[quantity=53]
-          - glow_berries[quanitiy=173]
+          - glow_berries[quantity=173]
           13:
           - copper_ingot[quantity=318]
           - cod[quantity=62]
-          - glow_berries[quanitiy=218]
+          - glow_berries[quantity=218]
           14:
           - copper_ingot[quantity=445]
           - cod[quantity=72]
-          - glow_berries[quanitiy=274]
+          - glow_berries[quantity=274]
           15:
           - copper_ingot[quantity=623]
           - cod[quantity=83]
-          - glow_berries[quanitiy=345]
+          - glow_berries[quantity=345]
       # Activation range increases required player distance by one block
       ActivationRange:
         MaxLevel: 14

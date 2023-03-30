@@ -29,63 +29,63 @@ PT_Spawner_Enderman:
           1:
           - end_stone[quantity=7]
           - ender_pearl[quantity=9]
-          - chorus_fruit[quanitiy=12]
+          - chorus_fruit[quantity=12]
           2:
           - end_stone[quantity=11]
           - ender_pearl[quantity=11]
-          - chorus_fruit[quanitiy=17]
+          - chorus_fruit[quantity=17]
           3:
           - end_stone[quantity=15]
           - ender_pearl[quantity=14]
-          - chorus_fruit[quanitiy=23]
+          - chorus_fruit[quantity=23]
           4:
           - end_stone[quantity=21]
           - ender_pearl[quantity=17]
-          - chorus_fruit[quanitiy=30]
+          - chorus_fruit[quantity=30]
           5:
           - end_stone[quantity=29]
           - ender_pearl[quantity=21]
-          - chorus_fruit[quanitiy=40]
+          - chorus_fruit[quantity=40]
           6:
           - end_stone[quantity=42]
           - ender_pearl[quantity=25]
-          - chorus_fruit[quanitiy=52]
+          - chorus_fruit[quantity=52]
           7:
           - end_stone[quantity=59]
           - ender_pearl[quantity=30]
-          - chorus_fruit[quanitiy=67]
+          - chorus_fruit[quantity=67]
           8:
           - end_stone[quantity=83]
           - ender_pearl[quantity=38]
-          - chorus_fruit[quanitiy=85]
+          - chorus_fruit[quantity=85]
           9:
           - end_stone[quantity=116]
           - ender_pearl[quantity=42]
-          - chorus_fruit[quanitiy=108]
+          - chorus_fruit[quantity=108]
           10:
           - end_stone[quantity=162]
           - ender_pearl[quantity=49]
-          - chorus_fruit[quanitiy=137]
+          - chorus_fruit[quantity=137]
           11:
           - end_stone[quantity=227]
           - ender_pearl[quantity=57]
-          - chorus_fruit[quanitiy=173]
+          - chorus_fruit[quantity=173]
           12:
           - end_stone[quantity=318]
           - ender_pearl[quantity=67]
-          - chorus_fruit[quanitiy=218]
+          - chorus_fruit[quantity=218]
           13:
           - end_stone[quantity=445]
           - ender_pearl[quantity=78]
-          - chorus_fruit[quanitiy=274]
+          - chorus_fruit[quantity=274]
           14:
           - end_stone[quantity=623]
           - ender_pearl[quantity=91]
-          - chorus_fruit[quanitiy=344]
+          - chorus_fruit[quantity=344]
           15:
           - end_stone[quantity=872]
           - ender_pearl[quantity=105]
-          - chorus_fruit[quanitiy=433]
+          - chorus_fruit[quantity=433]
       # Activation range increases required player distance by one block
       ActivationRange:
         MaxLevel: 14

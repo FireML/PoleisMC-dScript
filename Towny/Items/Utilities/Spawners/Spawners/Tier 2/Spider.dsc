@@ -29,63 +29,63 @@ PT_Spawner_Spider:
           1:
           - birch_log[quantity=5]
           - spider_eye[quantity=6]
-          - cooked_chicken[quanitiy=8]
+          - cooked_chicken[quantity=8]
           2:
           - birch_log[quantity=8]
           - spider_eye[quantity=8]
-          - cooked_chicken[quanitiy=13]
+          - cooked_chicken[quantity=13]
           3:
           - birch_log[quantity=11]
           - spider_eye[quantity=10]
-          - cooked_chicken[quanitiy=19]
+          - cooked_chicken[quantity=19]
           4:
           - birch_log[quantity=15]
           - spider_eye[quantity=13]
-          - cooked_chicken[quanitiy=26]
+          - cooked_chicken[quantity=26]
           5:
           - birch_log[quantity=21]
           - spider_eye[quantity=16]
-          - cooked_chicken[quanitiy=37]
+          - cooked_chicken[quantity=37]
           6:
           - birch_log[quantity=30]
           - spider_eye[quantity=19]
-          - cooked_chicken[quanitiy=50]
+          - cooked_chicken[quantity=50]
           7:
           - birch_log[quantity=42]
           - spider_eye[quantity=23]
-          - cooked_chicken[quanitiy=67]
+          - cooked_chicken[quantity=67]
           8:
           - birch_log[quantity=59]
           - spider_eye[quantity=27]
-          - cooked_chicken[quanitiy=89]
+          - cooked_chicken[quantity=89]
           9:
           - birch_log[quantity=83]
           - spider_eye[quantity=32]
-          - cooked_chicken[quanitiy=118]
+          - cooked_chicken[quantity=118]
           10:
           - birch_log[quantity=116]
           - spider_eye[quantity=38]
-          - cooked_chicken[quanitiy=156]
+          - cooked_chicken[quantity=156]
           11:
           - birch_log[quantity=162]
           - spider_eye[quantity=45]
-          - cooked_chicken[quanitiy=207]
+          - cooked_chicken[quantity=207]
           12:
           - birch_log[quantity=227]
           - spider_eye[quantity=53]
-          - cooked_chicken[quanitiy=274]
+          - cooked_chicken[quantity=274]
           13:
           - birch_log[quantity=318]
           - spider_eye[quantity=62]
-          - cooked_chicken[quanitiy=361]
+          - cooked_chicken[quantity=361]
           14:
           - birch_log[quantity=445]
           - spider_eye[quantity=72]
-          - cooked_chicken[quanitiy=475]
+          - cooked_chicken[quantity=475]
           15:
           - birch_log[quantity=623]
           - spider_eye[quantity=83]
-          - cooked_chicken[quanitiy=624]
+          - cooked_chicken[quantity=624]
       # Activation range increases required player distance by one block
       ActivationRange:
         MaxLevel: 14
