@@ -12,7 +12,7 @@ PT_SpawnerCore_Slime:
   - unbreaking:10
   lore:
   - <&f>Mob Type: <&6>Slime
-  - <&f>Shard Tier: <&6>3
+  - <&f>Shard Tier: <&6>2
   - <empty>
   - <&f>Used to craft a Slime spawner
   - <&f>[<&d>Epic<&f>]

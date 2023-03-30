@@ -1,7 +1,7 @@
 PT_SpawnerCore_WitherSkeleton:
   type: item
   debug: false
-  material: wither_skeleton_skull
+  material: stone_sword
   display name: <&e>Wither Skeleton Core
   mechanisms:
     custom_model_data: 1
