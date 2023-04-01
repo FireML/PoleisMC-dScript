@@ -23,6 +23,8 @@ Miner_ItemPickup_Handler:
         on block drops item from breaking flagged:itempickup:
         - stop if:<player.gamemode.equals[survival].not>
         - define drops <context.drop_entities.parse[item]>
+        - if <[drops].exists.not> || <[drops].is_empty>:
+            - stop
         - if <player.inventory.can_fit[<[drops]>]>:
             - determine passively cancelled
             - foreach <[drops]> as:item:
