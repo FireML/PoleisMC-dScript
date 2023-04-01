@@ -28,7 +28,7 @@ Title_Menu:
     title: Title: <player.flag[target_player].as[player].name>
     size: 45
     procedural items:
-        - define items <list[Item_Builder_Title|Item_CCEM_Title|Item_Tester_Title]>
+        - define items <list[Item_Builder_Title|Item_CCEM_Title|Item_Tester_Title|Item_Daily1_Title]>
         - determine <[items]>
     slots:
     - [Item_Title_Nothing] [Item_Title_Nothing] [Item_Title_Nothing] [Item_Title_Nothing] [Item_Title_Nametag] [Item_Title_Nothing] [Item_Title_Nothing] [Item_Title_Nothing] [Item_Title_Nothing]
@@ -122,6 +122,19 @@ Item_Tester_Title:
     flags:
         title: <&color[#e67e22]>Tester
         permission: poleis.title.tester
+
+Item_Daily1_Title:
+    type: item
+    material: cyan_dye
+    display name: <&3>Sisyphus
+    lore:
+    - <&6>This title is
+    - <&6>rewarded by
+    - <&6>reaching day 30
+    - <&6>during the launch
+    flags:
+        title: <&3>Sisyphus
+        permission: poleis.title.daily1
 
 # Event Handling
 Title_Menu_Handler:
