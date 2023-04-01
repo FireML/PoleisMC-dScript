@@ -5,6 +5,7 @@ Tekton_GodApple_Recipe:
     no_id: true
     flags:
       permission: poleis.jobperk.tekton.0
+      QuantityRecipe: true
     recipes:
         1:
             type: shaped
@@ -15,7 +16,13 @@ Tekton_GodApple_Recipe:
 
 Tekton_GodApple_Handler:
   type: world
-  debug: false
+  debug: true
   events:
-      after player crafts Tekton_GodApple_Recipe:
-      - inventory clear destination:<context.inventory>
+      after player crafts enchanted_golden_apple:
+      - define recipe <server.recipe_items[<context.recipe_id>]>
+      - define newrecipe <list>
+      - repeat 9:
+        - take slot:<[loop_index]> quantity:<[recipe].get[<[loop_index]>].quantity.sub[1]> from:<context.inventory>
+      on enchanted_golden_apple recipe formed:
+      - if <context.inventory.find_all_items> != <context.recipe>:
+        - determine cancelled
