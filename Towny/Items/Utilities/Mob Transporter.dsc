@@ -20,6 +20,7 @@ MobTransporter_Handler:
         on player right clicks entity with:MobTransporter_Item:
         - ratelimit <player> 5t
         - stop if:<context.hand.equals[offhand]>
+        - determine passively cancelled
         - if <context.entity.is_mob.not> || <script[MobTransporter_Blacklist].data_key[blocked]> matches <context.entity.name>:
             - narrate "<&color[#65e645]>Mob Transporter <&7>» <&c>This entity cannot be saved"
             - stop
@@ -36,6 +37,7 @@ MobTransporter_Handler:
         - stop if:<player.is_sneaking.not>
         - stop if:<context.location.material.advanced_matches[air]>
         - stop if:<player.target.exists>
+        - determine passively cancelled
         - if <player.item_in_hand.flag[entity].if_null[null]> matches none|null:
             - narrate "<&color[#65e645]>Mob Transporter <&7>» <&c>Your Mob Transporter has no saved entity"
             - stop
