@@ -1,6 +1,12 @@
 SidebarFormat:
   type: data
   debug: false
+  ## Placeholder Info
+  # <[empire]> - Returns the name of the player's empire
+  # <[settlement]> - Returns the name of the player's settlement
+  # <[shortValue]> - Returns a short version of the player's balance
+  # <[player]> - Returns the player's PlayerTag, which can be used to parse PlaceholderAPI placeholders for the player.
+
   empire:
   - <&a><&l>Empire
   - <&color[#81e600]>(<&e><[empire]><&color[#81e600].if_null[error]>)
