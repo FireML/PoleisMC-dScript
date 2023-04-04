@@ -14,12 +14,12 @@ FishBait_Command:
             - if <player.flag[fishbaits].if_null[0]> <= 0:
                 - narrate "<&c>You don't have any Fish Baits"
                 - stop
-            - if <placeholder[emf_competition_time_left]> != "There is a competition running right now.":
-                - execute as_server "emf admin competition start 600"
-                - flag <player> fishbaits:--
-            - else:
+            - if <placeholder[emf_competition_active]>:
                 - narrate "<&c>There is already an EMF Competition active."
                 - stop
+            - else:
+                - execute as_server "emf admin competition start 600"
+                - flag <player> fishbaits:--
         - case add:
             - if <player.exists> && <player.has_permission[poleis.admin.fishbait].not>:
                 - stop
