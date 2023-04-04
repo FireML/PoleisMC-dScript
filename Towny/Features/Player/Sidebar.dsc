@@ -58,7 +58,7 @@ SidebarControl_Events:
     - sidebar title:<server.flag[ServerName]> values:<proc[SidebarControl].context[<player>]> players:<server.online_players.filter[has_flag[DisableScoreboard].not]> per_player
     on jobs command:
     - stop if:<player.has_flag[DisableScoreboard]>
-    - if <context.args.get[1].if_null[].to_lowercase> == top:
+    - if <context.args.get[1].if_null[null].to_lowercase> == top:
       - flag <player> DisableScoreboard expire:10s
 
 SidebarControl_Command:
