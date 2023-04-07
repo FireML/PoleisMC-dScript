@@ -1,7 +1,7 @@
 PT_SpawnerCore_Piglin:
   debug: false
   type: item
-  material: golden_sword
+  material: piglin_spawn_egg
   display name: <&e>Piglin Core
   mechanisms:
     custom_model_data: 1
@@ -11,7 +11,6 @@ PT_SpawnerCore_Piglin:
   - unbreaking:10
   flags:
     PreventUse: true
-    PreventAttack: true
   lore:
   - <&f>Mob Type: <&6>Piglin
   - <&f>Shard Tier: <&6>3

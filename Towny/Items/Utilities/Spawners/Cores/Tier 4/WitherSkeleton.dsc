@@ -1,7 +1,7 @@
 PT_SpawnerCore_WitherSkeleton:
   type: item
   debug: false
-  material: stone_sword
+  material: coal
   display name: <&e>Wither Skeleton Core
   mechanisms:
     custom_model_data: 1
@@ -10,8 +10,7 @@ PT_SpawnerCore_WitherSkeleton:
   enchantments:
   - unbreaking:10
   flags:
-    PreventPlace: true
-    PreventEquip: true
+    PreventFuel: true
   lore:
   - <&f>Mob Type: <&6>Wither Skeleton
   - <&f>Shard Tier: <&6>4

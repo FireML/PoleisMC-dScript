@@ -1,12 +1,14 @@
 PT_SpawnerCore_Stray:
   debug: false
   type: item
-  material: bone
+  material: stray_spawn_egg
   display name: <&e>Stray Core
   mechanisms:
     custom_model_data: 1
     hides:
     - ENCHANTS
+  flags:
+    PreventUse: true
   enchantments:
   - unbreaking:10
   lore:

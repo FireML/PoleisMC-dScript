@@ -1,7 +1,7 @@
 PT_SpawnerCore_ZombifiedPiglin:
   debug: false
   type: item
-  material: golden_sword
+  material: gold_nugget
   display name: <&e>Zombified Piglin Core
   mechanisms:
     custom_model_data: 3
@@ -9,9 +9,6 @@ PT_SpawnerCore_ZombifiedPiglin:
     - ENCHANTS
   enchantments:
   - unbreaking:10
-  flags:
-    PreventUse: true
-    PreventAttack: true
   lore:
   - <&f>Mob Type: <&6>Zombified Piglin
   - <&f>Shard Tier: <&6>4

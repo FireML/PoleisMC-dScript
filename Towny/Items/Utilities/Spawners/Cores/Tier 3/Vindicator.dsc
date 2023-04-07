@@ -1,7 +1,7 @@
 PT_SpawnerCore_Vindicator:
   type: item
   debug: false
-  material: iron_axe
+  material: emerald
   display name: <&e>Vindicator Core
   mechanisms:
     custom_model_data: 1
@@ -9,9 +9,6 @@ PT_SpawnerCore_Vindicator:
     - ENCHANTS
   enchantments:
   - unbreaking:10
-  flags:
-    PreventUse: true
-    PreventAttack: true
   lore:
   - <&f>Mob Type: <&6>Vindicator
   - <&f>Shard Tier: <&6>3

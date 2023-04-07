@@ -1,12 +1,14 @@
 PT_SpawnerCore_Ravager:
   debug: false
   type: item
-  material: emerald
+  material: ravager_spawn_egg
   display name: <&e>Ravager Core
   mechanisms:
     custom_model_data: 1
     hides:
     - ENCHANTS
+  flags:
+    PreventUse: true  
   enchantments:
   - unbreaking:10
   lore:

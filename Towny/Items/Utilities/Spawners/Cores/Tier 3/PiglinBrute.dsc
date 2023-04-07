@@ -1,7 +1,7 @@
 PT_SpawnerCore_PiglinBrute:
   debug: false
   type: item
-  material: golden_sword
+  material: gold_ingot
   display name: <&e>Piglin Brute Core
   mechanisms:
     custom_model_data: 2
@@ -9,9 +9,6 @@ PT_SpawnerCore_PiglinBrute:
     - ENCHANTS
   enchantments:
   - unbreaking:10
-  flags:
-    PreventUse: true
-    PreventAttack: true
   lore:
   - <&f>Mob Type: <&6>Piglin Brute
   - <&f>Shard Tier: <&6>3
