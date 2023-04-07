@@ -278,6 +278,10 @@ Elevator_Command:
             # Drop an elevator block at the location
             - modifyblock <[location]> air
             - drop dElevators_Item <[location]>
+        - case purgechunk:
+            - flag <player.location.chunk> dElevators:!
+            - flag <player.location.chunk.blocks_flagged[dElevator]> dElevator:!
+            - narrate "<&a>Purged all elevators inside of this chunk"
         - case giveblock:
             - give dElevators_Item to:<player.inventory>
             - narrate "<&a>You have been given an elevator block"
