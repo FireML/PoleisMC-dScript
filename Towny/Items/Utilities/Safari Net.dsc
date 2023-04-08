@@ -1,0 +1,61 @@
+SafariNet_Item:
+    type: item
+    debug: false
+    material: magma_cream
+    display name: <&color[#65e645]>Safari Net <&7>(Empty)
+    lore:
+    - <&a>Right Click to Save
+    - <&a>Shift + Right Click to Release
+    flags:
+      entity: none
+      PreventPlace: true
+    mechanisms:
+      custom_model_data: 1
+
+SafariNet_Handler:
+    type: world
+    debug: false
+    events:
+        # Save
+        on player right clicks entity with:SafariNet_Item:
+        - ratelimit <player> 5t
+        - stop if:<context.hand.equals[offhand]>
+        - determine passively cancelled
+        - flag <player> safarinet.norepeats expire:5t
+        - if <context.entity.is_mob.not> || <context.entity.has_flag[from_spawner]> || <context.entity.is_aware.not> || <context.entity.has_ai.not> || <script[SafariNet_Blacklist].data_key[blocked]> matches <context.entity.name>:
+            - narrate "<&color[#65e645]>Safari Net <&7>» <&c>This entity cannot be captured"
+            - stop
+        - if <player.item_in_hand.flag[entity].if_null[null]> matches !none|!null:
+            - narrate "<&color[#65e645]>Safari Net <&7>» <&c>You already have a captured entity"
+            - stop
+        - inventory flag slot:hand entity:<context.entity.name>
+        - inventory adjust slot:hand custom_model_data:2
+        - inventory adjust slot:hand "display:<&color[#65e645]>Safari Net <&7>(<context.entity.translated_name>)"
+        - narrate "<&color[#65e645]>Safari Net <&7>» <&a>Captured a <context.entity.translated_name>."
+        - remove <context.entity>
+        # Teleport
+        on player right clicks block with:SafariNet_Item using:hand flagged:!safarinet.norepeats:
+        - ratelimit <player> 5t
+        - stop if:<player.is_sneaking.not>
+        - stop if:<context.location.material.advanced_matches[air]>
+        - stop if:<player.target.exists>
+        - determine passively cancelled
+        - if <player.item_in_hand.flag[entity].if_null[null]> matches none|null:
+            - narrate "<&color[#65e645]>Safari Net <&7>» <&c>Your Safari Net has no captured entity"
+            - stop
+        - spawn <player.item_in_hand.flag[entity]> <context.relative>
+        - inventory flag slot:hand entity:none
+        - inventory adjust slot:hand custom_model_data:1
+        - inventory adjust slot:hand "display:<&color[#65e645]>Safari Net <&7>(Empty)"
+        - narrate "<&color[#65e645]>Safari Net <&7>» <&a>Released the <entity[<context.item.flag[entity]>].translated_name>"
+
+SafariNet_Blacklist:
+    type: data
+    debug: false
+    blocked:
+    - ender_dragon
+    - wither
+    - wither_skeleton
+    - warden
+    - elder_guardian
+    - shulker
