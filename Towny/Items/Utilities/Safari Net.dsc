@@ -1,10 +1,10 @@
 SafariNet_Item:
     type: item
     debug: false
-    material: magma_cream
+    material: cobweb
     display name: <&color[#65e645]>Safari Net <&7>(Empty)
     lore:
-    - <&a>Right Click to Save
+    - <&a>Right Click to Capture
     - <&a>Shift + Right Click to Release
     flags:
       entity: none
