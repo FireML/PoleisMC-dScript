@@ -10,6 +10,7 @@ SafariNet_Item:
       entity: none
       PreventPlace: true
       permission: poleis.jobperk.chemist.0
+      uuid: <util.random.duuid>
     mechanisms:
       custom_model_data: 1
       hides:
