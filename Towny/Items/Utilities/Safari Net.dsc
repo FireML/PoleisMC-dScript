@@ -9,6 +9,7 @@ SafariNet_Item:
     flags:
       entity: none
       PreventPlace: true
+      permission: poleis.jobperk.chemist.0
     mechanisms:
       custom_model_data: 1
       hides:
