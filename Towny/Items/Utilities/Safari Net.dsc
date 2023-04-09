@@ -22,7 +22,7 @@ SafariNet_Handler:
         - stop if:<context.hand.equals[offhand]>
         - determine passively cancelled
         - flag <player> safarinet.norepeats expire:5t
-        - if <context.entity.is_mob.not> || <context.entity.has_flag[from_spawner]> || <context.entity.is_aware.not> || <context.entity.has_ai.not> || <script[SafariNet_Blacklist].data_key[blocked]> matches <context.entity.name>:
+        - if <context.entity.is_mob.not> || <context.entity.has_flag[from_spawner]> || <context.entity.is_aware.not> || <context.entity.has_ai.not> || <script[SafariNet_Blacklist].data_key[blocked].contains[<context.entity.name.to_lowercase>]>:
             - narrate "<&color[#65e645]>Safari Net <&7>» <&c>This entity cannot be captured"
             - stop
         - if <player.item_in_hand.flag[entity].if_null[null]> matches !none|!null:
