@@ -46,20 +46,16 @@ Chemist_GUI_Recipe:
     material: lectern
     display name: <&color[#de5273]>Chemist Level 25
     lore:
-    -    <&f><&n>Level 25 Perk: XP Bank
-    - <&b>╾⊰ A virtual bank for your
-    - <&b>╾⊰ Minecraft EXP!
+    -    <&f><&n>Level 25 Perk: Safari Net
+    - <&b>╾⊰ A tool that will help
+    - <&b>╾⊰ you transport mobs!
     - <empty>
-    - <&b>╾⊰ To enable autodeposit
-    - <&b>╾⊰ /xpbank
-    - <&b>╾⊰ To withdraw from bank
-    - <&b>╾⊰ /xpwithdraw
-    - <&b>╾⊰ To create XP Bottle
-    - <&b>╾⊰ Will pull from your XP
-    - <&b>╾⊰ balance, then your bank
-    - <&b>╾⊰ /xpbottle {amount}
-    - <&b>╾⊰ To check both XP balances
-    - <&b>╾⊰ /xpbank check
+    - <&b>╾⊰ This will work only
+    - <&b>╾⊰ on naturally spawning
+    - <&b>╾⊰ mobs.
+    - <empty>
+    - <&b>╾⊰ Use a Crafting Table to craft
+    - <&b>╾⊰ /recipe string
     - <empty>
     flags:
       permission: poleis.jobperk.Chemist.0
@@ -73,11 +69,20 @@ Chemist_GUI_Perk1:
     material: map
     display name: <&color[#de5273]>Chemist Level 50
     lore:
-    -    <&f><&n>Level 50 Perk: Witches Ignore
-    - <&b>╾⊰ Witches ignore your existance
+    -    <&f><&n>Level 50 Perk: XP Bank
+    - <&b>╾⊰ A virtual bank for your
+    - <&b>╾⊰ Minecraft EXP!
     - <empty>
-    - <&b>╾⊰ This is toggleable
-    - <&b>╾⊰ /witch
+    - <&b>╾⊰ To enable autodeposit
+    - <&b>╾⊰ /xpbank
+    - <&b>╾⊰ To withdraw from bank
+    - <&b>╾⊰ /xpwithdraw
+    - <&b>╾⊰ To create XP Bottle
+    - <&b>╾⊰ Will pull from your XP
+    - <&b>╾⊰ balance, then your bank
+    - <&b>╾⊰ /xpbottle {amount}
+    - <&b>╾⊰ To check both XP balances
+    - <&b>╾⊰ /xpbank check
     - <empty>
     flags:
       permission: poleis.jobperk.Chemist.1

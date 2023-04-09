@@ -9,7 +9,7 @@ Chemist_EXPBank_Command:
     tab completions:
       1: check|withdraw|deposit
       2: <context.args.first.if_null[null].equals[withdraw].if_true[<&lb>amount<&rb>].if_false[<empty>]>
-    permission: poleis.jobperk.chemist.0
+    permission: poleis.jobperk.chemist.1
     script:
     - choose <context.args.first.if_null[null]>:
         - case check:
