@@ -65,15 +65,15 @@ Tekton_GUI_Perk1:
     material: map
     display name: <&color[#69522c]>Tekton Level 50
     lore:
-    -    <&f><&n>Level 50 Perk: Dump
+    -    <&f><&n>Level 50 Perk: Log Strip
     - <&b>╾⊰ Turns all logs in your
     - <&b>╾⊰ inventory to their
     - <&b>╾⊰ stripped versions
     - <empty>
     - <&b>╾⊰ Valid Blocks<&co>
-    - <&b>╾⊰ All the wood types
+    - <&b>╾⊰ All the wood log types
     - <empty>
-    - <&b>╾⊰ With the wood you want
+    - <&b>╾⊰ With the logs you want
     - <&b>╾⊰ stripped in your inv
     - <&b>╾⊰ Use with: /logstrip
     - <empty>
