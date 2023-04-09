@@ -1,7 +1,7 @@
 SafariNet_Item:
     type: item
     debug: false
-    material: cobweb
+    material: string
     display name: <&color[#65e645]>Safari Net <&7>(Empty)
     lore:
     - <&a>Right Click to Capture
@@ -11,6 +11,10 @@ SafariNet_Item:
       PreventPlace: true
     mechanisms:
       custom_model_data: 1
+      hides:
+      - ENCHANTS
+    enchantments:
+    - unbreaking:10
 
 SafariNet_Handler:
     type: world
@@ -29,7 +33,7 @@ SafariNet_Handler:
             - narrate "<&color[#65e645]>Safari Net <&7>» <&c>You already have a captured entity"
             - stop
         - inventory flag slot:hand entity:<context.entity.name>
-        - inventory adjust slot:hand custom_model_data:2
+        - inventory adjust slot:hand custom_model_data:1
         - inventory adjust slot:hand "display:<&color[#65e645]>Safari Net <&7>(<context.entity.translated_name>)"
         - narrate "<&color[#65e645]>Safari Net <&7>» <&a>Captured a <context.entity.translated_name>."
         - remove <context.entity>
@@ -37,7 +41,8 @@ SafariNet_Handler:
         on player right clicks block with:SafariNet_Item using:hand flagged:!safarinet.norepeats:
         - ratelimit <player> 5t
         - stop if:<player.is_sneaking.not>
-        - stop if:<context.location.material.advanced_matches[air]>
+        - stop if:<context.location.exists.not>
+        - stop if:<context.location.material.name.equals[air]>
         - stop if:<player.target.exists>
         - determine passively cancelled
         - if <player.item_in_hand.flag[entity].if_null[null]> matches none|null:
