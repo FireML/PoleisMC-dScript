@@ -26,7 +26,7 @@ Prefix_Menu:
     title: Prefix: <player.flag[target_player].name>
     size: 45
     procedural items:
-        - define items <list[Item_Mortal_Prefix|Item_Scholar_Prefix|Item_Philosopher_Prefix|Item_Shaman_Prefix|Item_Muze_Prefix|Item_Seer_Prefix|Item_Oracle_Prefix|Item_DemiDeity_Prefix|Item_Deity_Prefix]>
+        - define items <list[Item_Mortal_Prefix|Item_Scholar_Prefix|Item_Philosopher_Prefix|Item_Shaman_Prefix|Item_Muse_Prefix|Item_Seer_Prefix|Item_Oracle_Prefix|Item_DemiDeity_Prefix|Item_Deity_Prefix]>
         - determine <[items]>
     slots:
     - [Item_Prefix_Nothing] [Item_Prefix_Nothing] [Item_Prefix_Nothing] [Item_Prefix_Nothing] [Item_Prefix_Nametag] [Item_Prefix_Nothing] [Item_Prefix_Nothing] [Item_Prefix_Nothing] [Item_Prefix_Nothing]
@@ -141,19 +141,19 @@ Item_Shaman_Prefix:
         prefix: §x§f§f§d§7§0§0Sh§x§c§a§b§e§1§aa§x§9§d§a§3§2§7m§x§7§5§8§7§2§da§x§5§5§6§b§2§fn
         permission: poleis.prefix.shaman
 
-Item_Muze_Prefix:
+Item_Muse_Prefix:
     type: item
     debug: false
     material: name_tag
-    display name: <&gradient[from=#556b2f;to=#32cd32]>Muze
+    display name: <&gradient[from=#556b2f;to=#32cd32]>Muse
     lore:
     - <empty>
-    - <&f>Prefix for the Muze Rank
+    - <&f>Prefix for the Muse Rank
     - <empty>
-    - <proc[Prefix_Menu_ItemProc].context[poleis.prefix.muze]>
+    - <proc[Prefix_Menu_ItemProc].context[poleis.prefix.muse]>
     flags:
         prefix: §x§5§5§6§b§2§fMu§x§5§8§9§a§2§bz§x§3§2§c§d§3§2e
-        permission: poleis.prefix.muze
+        permission: poleis.prefix.muse
 
 Item_Seer_Prefix:
     type: item
