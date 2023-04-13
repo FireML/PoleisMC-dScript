@@ -152,7 +152,7 @@ Item_Muse_Prefix:
     - <empty>
     - <proc[Prefix_Menu_ItemProc].context[poleis.prefix.muse]>
     flags:
-        prefix: §x§5§5§6§b§2§fMu§x§5§8§9§a§2§bz§x§3§2§c§d§3§2e
+        prefix: §x§5§5§6§b§2§fMu§x§5§8§9§a§2§bs§x§3§2§c§d§3§2e
         permission: poleis.prefix.muse
 
 Item_Seer_Prefix:
