@@ -90,7 +90,7 @@ dElevators_world:
             - define targetLocation <player.location.with_y[<[sorted].get[<[currentIndex].add[1]>].add[1]>]>
             - define matchFlag false
             - if <[targetLocation].material.name> matches air|void_air|moss_carpet|snow|twisting_vines|weeping_vines|vine || <[targetLocation].material.advanced_matches[vanilla_tagged:wool_carpets|signs]>:
-                - teleport <player> <[targetLocation]>
+                - teleport <player> <[targetLocation].center.with_pose[<player>].with_y[<[targetlocation].y>]>
             - else:
                 - narrate "<&c>The next elevator destination is unsafe!"
 
@@ -116,7 +116,7 @@ dElevators_world:
             - define targetLocation <player.location.with_y[<[sorted].get[<[currentIndex].sub[1]>].add[1]>]>
             - define matchFlag false
             - if <[targetLocation].material.name> matches air|void_air|moss_carpet|snow|twisting_vines|weeping_vines|vine || <[targetLocation].material.advanced_matches[vanilla_tagged:wool_carpets|signs]>:
-                - teleport <[targetLocation]>
+                - teleport <[targetLocation].center.with_pose[<player>].with_y[<[targetlocation].y>]>
             - else:
                 - narrate "<&c>The previous elevator destination is unsafe!"
 
