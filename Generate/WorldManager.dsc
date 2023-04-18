@@ -16,6 +16,7 @@ ResourceAdmin_Command:
     tab completions:
         1: delete|setup
     script:
+    - stop if:<context.source_type.equals[server].not>
     - if <context.args.get[1].if_null[null]> == null:
         - announce to_console "<&c>Correct Usage:"
         - announce to_console "<&b>/resourceadmin delete"
@@ -23,11 +24,7 @@ ResourceAdmin_Command:
         - stop
     - choose <context.args.first>:
         - case delete:
-            - if <world[Resource].exists.not>:
-                - announce to_console "<&c>Resource doesn't exist! Did you mean <&b>/resourceadmin setup<&c>?"
-                - stop
-            - else:
-                - inject ResourceDeletion
+            - inject ResourceDeletion
         - case setup:
             - if <world[Resource].exists.not>:
                 - announce to_console "<&a>Resource Setup Starting..."
@@ -37,7 +34,9 @@ ResourceAdmin_Command:
                 - worldborder Resource size:16000
                 - adjust <world[Resource]> difficulty:HARD
                 - announce to_console "<&b>Resource has been set up!"
-                - execute as_server "fcp fillvanilla 25 Resource"
+                - execute as_server "chunky world Resource"
+                - execute as_server "chunky worldborder"
+                - execute as_server "chunky start"
             - else:
                 - announce to_console "<&c>Resource already exists!"
             - if <world[Resource_nether].exists.not>:
@@ -47,7 +46,9 @@ ResourceAdmin_Command:
                 - adjust <world[Resource_nether]> difficulty:HARD
                 - worldborder Resource_nether size:16000
                 - announce to_console "<&b>Resource_nether has been set up!"
-                - execute as_server "fcp fillvanilla 25 Resource_nether"
+                - execute as_server "chunky world Resource_nether"
+                - execute as_server "chunky worldborder"
+                - execute as_server "chunky start"
             - else:
                 - announce to_console "<&c>Resource Nether already exists!"
             - if <world[Resource_the_end].exists.not>:
@@ -57,7 +58,9 @@ ResourceAdmin_Command:
                 - worldborder Resource_the_end size:16000
                 - adjust <world[Resource_the_end]> difficulty:HARD
                 - announce to_console "<&b>Resource_the_end has been set up!"
-                - execute as_server "fcp fillvanilla 25 Resource_the_end"
+                - execute as_server "chunky world Resource_the_end"
+                - execute as_server "chunky worldborder"
+                - execute as_server "chunky start"
             - else:
                 - announce to_console "<&c>Resource End already exists!"
             - wait 1s
@@ -69,16 +72,25 @@ ResourceDeletion:
     script:
     - announce to_console "<&b>Resource Deletion Starting..."
     # Delete Resource
-    - adjust <world[Resource]> destroy
-    - waituntil <world[Resource].exists.not>
-    - announce to_console "<&c>Removed Resource"
+    - if <world[Resource].exists>:
+        - adjust <world[Resource]> destroy
+        - waituntil <world[Resource].exists.not>
+        - announce to_console "<&c>Removed Resource"
+    - else:
+        - announce to_console "<&c>Resource does not exist! Skipping..."
     # Delete Resource_nether
-    - adjust <world[Resource_nether]> destroy
-    - waituntil <world[Resource_nether].exists.not>
-    - announce to_console "<&c>Removed Resource_nether"
+    - if <world[Resource_nether].exists>:
+        - adjust <world[Resource_nether]> destroy
+        - waituntil <world[Resource_nether].exists.not>
+        - announce to_console "<&c>Removed Resource_nether"
+    - else:
+        - announce to_console "<&c>Resource_nether does not exist! Skipping..."
     # Delete Resource_the_end
-    - adjust <world[Resource_the_end]> destroy
-    - waituntil <world[Resource_the_end].exists.not>
-    - announce to_console "<&c>Removed Resource_the_end"
+    - if <world[Resource_the_end].exists>:
+        - adjust <world[Resource_the_end]> destroy
+        - waituntil <world[Resource_the_end].exists.not>
+        - announce to_console "<&c>Removed Resource_the_end"
+    - else:
+        - announce to_console "<&c>Resource_nether does not exist! Skipping..."
     - wait 1s
     - announce to_console "<&a>Resource Deletion Complete!"
