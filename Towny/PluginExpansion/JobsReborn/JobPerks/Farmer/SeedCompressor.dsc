@@ -48,7 +48,7 @@ Farmer_SeedCompressor_Handler:
             - if <[number]> matches <[range]>:
                 - take iteminhand
                 - if <[yaml].get[<[item]>].keys.contains[command]>:
-                    - execute as_server <[yaml].get[<[item]>].get[command]>
+                    - execute as_server <[yaml].get[<[item]>].get[command].replace[<&lb>player<&rb>].with[<player.name>]>
                 - else:
                     - give to:<player.inventory> <[item]>
 
