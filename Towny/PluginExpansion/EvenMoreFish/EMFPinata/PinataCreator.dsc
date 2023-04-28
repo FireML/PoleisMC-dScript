@@ -11,6 +11,7 @@ EMFPinata_PinataCreator:
         - define health <[rarities].deep_get[<[rarity]>.health].if_null[20]>
         - define teamname <[rarity]>pinata
         - team name:<[teamname]> add:<entry[entity].spawned_entity>
+        - team name:<[teamname]> color:<[rarities].deep_get[<[rarity]>.glow_color].if_null[WHITE]>
         - adjust <entry[entity].spawned_entity> glowing:true
         - adjust <entry[entity].spawned_entity> can_breed:false
         - adjust <entry[entity].spawned_entity> tame:true
@@ -20,3 +21,6 @@ EMFPinata_PinataCreator:
         - rename <[name]> t:<entry[entity].spawned_entity>
         - flag <entry[entity].spawned_entity> PreventPickup
         - flag <entry[entity].spawned_entity> EMFPinata.rarity:<[rarity]>
+        - narrate "<[rarity]> Pinata Created at <[location].x> <[location].y> <[location].z> in <[location].world>"
+        - if <context.source_type> == player:
+            - announce to_console "<[rarity]> Pinata Created at <[location].x> <[location].y> <[location].z> in <[location].world>"
