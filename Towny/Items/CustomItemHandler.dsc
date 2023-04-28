@@ -9,5 +9,5 @@ CustomItemHandler:
             - inventory close
 
         on player prepares anvil craft item:
-        - if <context.inventory.slot[2].enchantments.contains[mending]> && <context.item.script.exists>:
+        - if <context.inventory.slot[2].enchantments.contains[mending]> && <context.inventory.slot[1].script.exists> || <context.item.script.exists>:
             - determine air
