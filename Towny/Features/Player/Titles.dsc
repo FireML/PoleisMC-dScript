@@ -28,8 +28,12 @@ Title_Menu:
     title: Title: <player.flag[target_player].as[player].name>
     size: 45
     procedural items:
-        - define items <list[Item_Builder_Title|Item_CCEM_Title|Item_Tester_Title|Item_Daily1_Title]>
-        - determine <[items]>
+    - define items <list[Item_Builder_Title|Item_CCEM_Title|Item_Tester_Title|Item_Daily1_Title]>
+    - define hiddenitems <list[Item_Trader_Title]>
+    - foreach <[hiddenitems]>:
+        - if <player.flag[target_player].as[player].has_permission[<[value].as[item].flag[permission]>]>:
+            - define items:->:<[value]>
+    - determine <[items]>
     slots:
     - [Item_Title_Nothing] [Item_Title_Nothing] [Item_Title_Nothing] [Item_Title_Nothing] [Item_Title_Nametag] [Item_Title_Nothing] [Item_Title_Nothing] [Item_Title_Nothing] [Item_Title_Nothing]
     - [Item_Title_Nothing] [] [] [] [] [] [] [] [Item_Title_Nothing]
@@ -128,13 +132,30 @@ Item_Daily1_Title:
     material: cyan_dye
     display name: <&3>Sisyphus
     lore:
+    - <empty>
     - <&6>This title is
     - <&6>rewarded by
     - <&6>reaching day 30
     - <&6>during the launch
+    - <empty>
+    - <proc[Prefix_Menu_ItemProc].context[poleis.title.daily1]>
     flags:
         title: <&3>Sisyphus
         permission: poleis.title.daily1
+
+Item_Trader_Title:
+    type: item
+    material: emerald_block
+    display name: <&gradient[from=#55FF55;to=#00AA00]>Trader
+    lore:
+    - <empty>
+    - <&a>Secret Title
+    - <&b>Obtained by Trading with Villagers
+    - <empty>
+    - <proc[Prefix_Menu_ItemProc].context[poleis.title.trader]>
+    flags:
+        title: §x§5§5§f§f§5§5T§x§4§4§e§e§4§4r§x§3§3§d§d§3§3a§x§2§2§c§c§2§2d§x§1§1§b§b§1§1e§x§0§0§a§a§0§0r
+        permission: poleis.title.trader
 
 # Event Handling
 Title_Menu_Handler:
@@ -146,8 +167,12 @@ Title_Menu_Handler:
         - define player <player.flag[target_player]>
         - define playername <[player].name>
         - if <context.item.has_flag[title]> && <[player].has_permission[<context.item.flag[permission]>]>:
-            - execute as_server "lp user <[playername]> meta setprefix <context.item.flag[title]>" silent
-            - narrate "Set <[playername]>'s title to <context.item.flag[title]>"
+            - if <player.in_group[helper]>:
+                - execute as_server "lp user <[playername]> meta setprefix <&b>*<context.item.flag[title]>" silent
+                - narrate "Set <[playername]>'s title to <&b>*<context.item.flag[title]>"
+            - else:
+                - execute as_server "lp user <[playername]> meta setprefix <context.item.flag[title]>" silent
+                - narrate "Set <[playername]>'s title to <context.item.flag[title]>"
             - inventory close destination:Title_Menu
             - flag <player> target_player:!
         - else if <context.item.has_flag[clear]>:
