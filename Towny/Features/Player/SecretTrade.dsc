@@ -6,7 +6,7 @@ SecretTrade:
         - stop if:<context.entity.has_flag[noSecretTrade]>
         - flag <context.entity> noSecretTrade
         - stop if:<context.entity.has_flag[replacedTrade]>
-        - if <util.random_chance[0.001]>:
+        - if <util.random_chance[0.01]>:
             - flag <context.entity> replacedTrade:<context.trade>
             - determine trade[max_uses=1;inputs=<context.trade.inputs>;result=SecretTitle_Voucher_Item]
         after player trades with merchant result:SecretTitle_Voucher_Item:
