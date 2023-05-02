@@ -1,4 +1,4 @@
-SecretTrade:
+SecretTrade_Handler:
     type: world
     debug: false
     events:
