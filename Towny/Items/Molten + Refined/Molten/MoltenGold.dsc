@@ -1,0 +1,17 @@
+MoltenGold_Item:
+    type: item
+    debug: false
+    material: lava_bucket
+    display name: <&color[#FFD700]>Molten Gold
+    lore:
+    - <empty>
+    - <&7><&o>It's hot!
+    - <&7><&o>Maybe there's a way to cool it down...
+    enchantments:
+    - unbreaking:10
+    mechanisms:
+        hides: ENCHANTS
+        custom_model_data: 2
+    flags:
+      PreventUse: true
+      PreventFuel: true
