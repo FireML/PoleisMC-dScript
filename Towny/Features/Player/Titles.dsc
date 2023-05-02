@@ -129,6 +129,7 @@ Item_Tester_Title:
 
 Item_Daily1_Title:
     type: item
+    debug: false
     material: cyan_dye
     display name: <&3>Sisyphus
     lore:
@@ -145,6 +146,7 @@ Item_Daily1_Title:
 
 Item_Trader_Title:
     type: item
+    debug: false
     material: emerald_block
     display name: <&gradient[from=#55FF55;to=#00AA00]>Trader
     lore:

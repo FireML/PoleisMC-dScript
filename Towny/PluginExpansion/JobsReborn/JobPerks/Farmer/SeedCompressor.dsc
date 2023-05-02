@@ -54,6 +54,7 @@ Farmer_SeedCompressor_Handler:
 
 Farmer_SeedCompressor_Item:
     type: item
+    debug: false
     material: player_head
     display name: <&a>Compressed Seeds
     lore:

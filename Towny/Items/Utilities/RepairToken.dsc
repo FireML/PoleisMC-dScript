@@ -31,7 +31,7 @@ RepairToken_Item:
 
 RepairToken_Handler:
     type: world
-    debug: true
+    debug: false
     events:
         on player clicks item in inventory with:RepairToken_Item:
         - ratelimit <player> 10t
