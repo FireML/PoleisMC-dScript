@@ -2,13 +2,12 @@ SecretTrade:
     type: world
     debug: false
     events:
-        on villager acquires trade:
+        on villager acquires trade chance:0.01:
         - stop if:<context.entity.has_flag[noSecretTrade]>
         - flag <context.entity> noSecretTrade
         - stop if:<context.entity.has_flag[replacedTrade]>
-        - if <util.random_chance[0.01]>:
-            - flag <context.entity> replacedTrade:<context.trade>
-            - determine trade[max_uses=1;inputs=<context.trade.inputs>;result=SecretTitle_Voucher_Item]
+        - flag <context.entity> replacedTrade:<context.trade>
+        - determine trade[max_uses=1;inputs=<context.trade.inputs>;result=SecretTitle_Voucher_Item]
         after player trades with merchant result:SecretTitle_Voucher_Item:
         - adjust <context.merchant> trades:<context.merchant.trades.replace[<context.trade>].with[<context.merchant.flag[replacedTrade]>]>
         - flag <context.merchant> replacedtrade:!

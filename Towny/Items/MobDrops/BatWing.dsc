@@ -1,4 +1,4 @@
-Bat_Wing_Item:
+BatWing_Item:
     type: item
     debug: false
     material: phantom_membrane
@@ -6,10 +6,9 @@ Bat_Wing_Item:
     mechanisms:
       custom_model_data: 1
       
-Bat_Wing_Handler:
+BatWing_Handler:
     type: world
     debug: false
     events:
-        on player kills bat:
-        - if <util.random.int[1].to[14]> == 1:
-            - drop BatWing <context.entity.location>
+        on player kills bat chance:7.143:
+        - drop BatWing_Item <context.entity.location>
