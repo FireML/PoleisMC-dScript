@@ -18,6 +18,5 @@ Blacksmith_Sturdy_Handler:
     type: world
     debug: false
     events:
-        on player item takes damage flagged:sturdy:
-        - if <util.random.int[1].to[10]> == 1:
-            - determine cancelled
+        on player item takes damage flagged:sturdy chance:10:
+        - determine cancelled
