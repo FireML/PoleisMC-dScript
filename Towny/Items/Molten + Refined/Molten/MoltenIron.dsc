@@ -15,3 +15,12 @@ MoltenIron_Item:
     flags:
       PreventUse: true
       PreventFuel: true
+    recipes:
+        1:
+            type: furnace
+            cook_time: 180s
+            input: Iron_Block
+        2:
+            type: blast
+            cook_time: 90s
+            input: Iron_Block
