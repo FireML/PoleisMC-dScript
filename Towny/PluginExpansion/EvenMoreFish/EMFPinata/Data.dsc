@@ -10,7 +10,18 @@ EMFPinata_Data:
         glow_color: GRAY
         health: 20
         rewards:
-        - stone:10
+        - tube_coral_block:16
+        - brain_coral_block:16
+        - bubble_coral_block:16
+        - fire_coral_block:16
+        - horn_coral_block:16
+        - ink_sac:32
+        - sea_pickle:8
+        - tube_coral_fan:4
+        - brain_coral_fan:4
+        - bubble_coral_fan:4
+        - fire_coral_fan:4
+        - horn_coral_fan:4
 
       uncommon:
         entity: Llama
@@ -19,7 +30,14 @@ EMFPinata_Data:
         glow_color: GREEN
         health: 40
         rewards:
-        - stone:10
+        - prismarine_shard:16
+        - kelp:32
+        - nautilus_shell:2
+        - tube_coral:4
+        - brain_coral:4
+        - bubble_coral:4
+        - fire_coral:4
+        - horn_coral:4
 
       rare:
         entity: Llama
@@ -28,7 +46,12 @@ EMFPinata_Data:
         glow_color: AQUA
         health: 80
         rewards:
-        - stone:10
+        - tube_coral:4
+        - brain_coral:4
+        - bubble_coral:4
+        - fire_coral:4
+        - horn_coral:4
+        - nautilus_shell:2
 
       epic:
         entity: Llama
@@ -37,7 +60,12 @@ EMFPinata_Data:
         glow_color: LIGHT_PURPLE
         health: 200
         rewards:
-        - stone:10
+        - sponge:2
+        - lily_pad:2
+        - glow_ink_sac:2
+        - conduit:1
+        - heart_of_the_sea:1
+        - turtle_helmet:1
 
       legendary:
         entity: Llama
@@ -46,7 +74,21 @@ EMFPinata_Data:
         glow_color: GOLD
         health: 500
         rewards:
-        - stone:10
+        - conduit:1
+        - trident:1
+        - sponge:16
+        - heart_of_the_sea:1
+        - turtle_helmet:1
+        - tube_coral_block:32
+        - brain_coral_block:32
+        - bubble_coral_block:32
+        - fire_coral_block:32
+        - horn_coral_block:32
+        - tube_coral_fan:8
+        - brain_coral_fan:8
+        - bubble_coral_fan:8
+        - fire_coral_fan:8
+        - horn_coral_fan:8
 
       ## More Rarities can be added
       #mythical:
