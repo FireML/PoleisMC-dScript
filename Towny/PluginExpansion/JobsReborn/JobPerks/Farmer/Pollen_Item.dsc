@@ -10,6 +10,7 @@ Pollen_Item:
     recipes:
         1:
             type: shaped
+            output_quantity: 3
             input:
             - bone_block|bone_meal|bone_block
             - bone_meal|bone_block|bone_meal
