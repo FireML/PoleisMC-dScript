@@ -1155,24 +1155,24 @@ CarvedPumpkin:
   material: carved_pumpkin
   no_id: true
   recipes:
-        1:
-            type: shapeless
-            input: pumpkin|iron_nugget
+    1:
+      type: shapeless
+      input: pumpkin|iron_nugget
 SandToRedSand:
   type: item
   debug: false
   material: red_sand
   no_id: true
   recipes:
-        1:
-            type: shapeless
-            input: sand|red_dye
+    1:
+      type: shapeless
+      input: sand|red_dye
 SandstoneToRedSandstone:
   type: item
   debug: false
   material: red_sandstone
   no_id: true
   recipes:
-        1:
-            type: shapeless
-            input: sandstone|red_dye
+    1:
+      type: shapeless
+      input: sandstone|red_dye
