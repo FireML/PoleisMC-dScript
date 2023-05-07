@@ -1151,10 +1151,10 @@ WoolToString:
       output_quantity: 4
       input: *_wool
 CarvedPumpkin:
-    type: item
-    material: carved_pumpkin
-    no_id: true
-    recipes:
+  type: item
+  material: carved_pumpkin
+  no_id: true
+  recipes:
         1:
             type: shapeless
             input: pumpkin|iron_nugget
