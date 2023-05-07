@@ -1,5 +1,6 @@
 RegenCommand:
     type: command
+    debug: false
     name: regenchunk
     description: Does something
     usage: /regenchunk
