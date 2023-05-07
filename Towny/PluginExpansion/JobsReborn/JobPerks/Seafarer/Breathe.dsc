@@ -14,16 +14,13 @@ Seafarer_Breathe_Command:
         - narrate "<&color[#0cfafa]>Seafarer <&7>» <&c>Disabled Water Breathing"
     - else:
         - flag <player> breathe
-        - cast WATER_BREATHING duration:999999 hide_particles <player>
+        - cast WATER_BREATHING duration:infinite hide_particles <player>
         - narrate "<&color[#0cfafa]>Seafarer <&7>» <&a>Enabled Water Breathing"
 
 Seafarer_Breathe_Handler:
     type: world
     debug: false
     events:
-        after player potion effects removed effect:WATER_BREATHING flagged:breathe:
+        after player joins flagged:breathe:
         - wait 5t
-        - cast WATER_BREATHING duration:999999 hide_particles <player>
-        after player potion effects cleared effect:WATER_BREATHING flagged:breathe:
-        - wait 5t
-        - cast WATER_BREATHING duration:999999 hide_particles <player>
+        - cast WATER_BREATHING duration:infinite hide_particles <player>

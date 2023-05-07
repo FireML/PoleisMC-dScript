@@ -15,16 +15,13 @@ NightVision_Command:
         - narrate "<&c>Disabled Night Vision!"
     - else:
         - flag <player> nightvision
-        - cast NIGHT_VISION amplifier:1 duration:999999 hide_particles
+        - cast NIGHT_VISION amplifier:1 duration:infinite hide_particles
         - narrate "<&a>Enabled Night Vision!"
 
 NightVision_Handler:
     type: world
     debug: false
     events:
-        after player potion effects removed effect:NIGHT_VISION flagged:nightvision:
+        after player join flagged:nightvision:
         - wait 5t
-        - cast NIGHT_VISION duration:999999 hide_particles <player>
-        after player potion effects cleared effect:NIGHT_VISION flagged:nightvision:
-        - wait 5t
-        - cast NIGHT_VISION duration:999999 hide_particles <player>
+        - cast NIGHT_VISION duration:infinite hide_particles <player>
