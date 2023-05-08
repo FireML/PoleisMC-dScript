@@ -16,7 +16,11 @@ MusicDisc_Cache_Handler:
         on player right clicks block with:MusicDisc_Cache using:hand:
         - determine passively cancelled
         - take iteminhand quantity:1
-        - give <script[MusicDisc_Cache_Items].data_key[items].random>
+        - define reward <script[MusicDisc_Cache_Items].data_key[items].random>
+        - if <[reward].starts_with[command<&co>]>:
+            - execute as_server "<[reward].after[command<&co>].after[<&dq>].before[<&dq>].replace[{player}].with[<player.name>]>"
+        - else:
+            - give <[reward]>
 
 MusicDisc_Cache_Items:
     type: data
