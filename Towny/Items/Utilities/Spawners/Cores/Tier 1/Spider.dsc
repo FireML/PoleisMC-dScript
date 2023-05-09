@@ -15,10 +15,10 @@ PT_SpawnerCore_Spider:
     PreventConsume: true
   lore:
   - <&f>Mob Type: <&6>Spider
-  - <&f>Shard Tier: <&6>2
+  - <&f>Shard Tier: <&6>1
   - <empty>
   - <&f>Used to craft a Spider spawner
-  - <&f>[<&9>Rare<&f>]
+  - <&f>[<&a>Uncommon<&f>]
 
 PT_SpawnerCore_Spider_Register:
   type: world
@@ -28,12 +28,12 @@ PT_SpawnerCore_Spider_Register:
       - run PT_Spawners_registerCore def:SPIDER|PT_SpawnerCore_Spider
     on player kills SPIDER:
       - stop if:<context.entity.has_flag[from_spawner]>
-      - if <util.random.int[1].to[256]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
+      - if <util.random.int[1].to[128]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
         - flag server SpawnerDrops.Cores.Spider:++
         - drop PT_SpawnerCore_Spider <context.entity.location>
     on player breaks spawner:
       - stop if:<context.location.has_flag[spawner]>
       - stop if:<context.location.spawner_type.advanced_matches[SPIDER|CAVE_SPIDER].not>
-      - if <util.random.int[1].to[256]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
+      - if <util.random.int[1].to[128]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
         - flag server SpawnerDrops.Cores.Spider:++
         - drop PT_SpawnerCore_Spider <context.location>

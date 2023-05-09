@@ -7,7 +7,7 @@ PT_Spawner_Spider:
     Recharge:
       MaxDuration: 7d
       Cost:
-      - PT_SpawnerShard_2
+      - PT_SpawnerShard_1
       CostDuration: 1d
     BaseStats:
       # How many entities can be in range before spawner stops spawning
@@ -170,18 +170,18 @@ PT_Spawner_Spider:
           - string[quantity=305]
           4:
           - string[quantity=547]
-  display name: <&9>Spider <&2>Spawner
+  display name: <&a>Spider <&2>Spawner
   lore:
-  - <&f>Mob Type: <&9>Spider
+  - <&f>Mob Type: <&a>Spider
   mechanisms:
     spawner_type: SPIDER
   recipes:
     1:
       type: shaped
       input:
-      - PT_SpawnerShard_2|PT_SpawnerShard_2|PT_SpawnerShard_2
-      - PT_SpawnerShard_2|PT_SpawnerCore_Spider|PT_SpawnerShard_2
-      - PT_SpawnerShard_2|PT_SpawnerShard_2|PT_SpawnerShard_2
+      - PT_SpawnerShard_1|PT_SpawnerShard_1|PT_SpawnerShard_1
+      - PT_SpawnerShard_1|PT_SpawnerCore_Spider|PT_SpawnerShard_1
+      - PT_SpawnerShard_1|PT_SpawnerShard_1|PT_SpawnerShard_1
 PT_Spawner_Spider_Register:
   type: world
   debug: false
