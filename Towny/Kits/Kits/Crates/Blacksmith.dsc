@@ -1,4 +1,4 @@
-BlacksmithKit:
+Blacksmith_Kit:
     type: item
     debug: false
     material: black_shulker_box

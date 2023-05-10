@@ -1,4 +1,4 @@
-ChefKit:
+Chef_Kit:
     type: item
     debug: false
     material: orange_shulker_box

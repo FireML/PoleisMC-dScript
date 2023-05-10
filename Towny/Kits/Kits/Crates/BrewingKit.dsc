@@ -1,4 +1,4 @@
-BrewingKit:
+Brewing_Kit:
     type: item
     debug: false
     material: magenta_shulker_box

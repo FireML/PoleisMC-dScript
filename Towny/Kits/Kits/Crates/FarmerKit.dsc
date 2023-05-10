@@ -1,4 +1,4 @@
-FarmerKit:
+Farmer_Kit:
     type: item
     debug: false
     material: lime_shulker_box

@@ -1,4 +1,4 @@
-AquaticKit:
+Aquatic_Kit:
     type: item
     debug: false
     material: light_blue_shulker_box

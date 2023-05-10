@@ -1,4 +1,4 @@
-DyeKit:
+Dye_Kit:
     type: item
     debug: false
     material: yellow_shulker_box
