@@ -89,7 +89,7 @@ dElevators_world:
             # Store the next location so we can check that it's clear
             - define targetLocation <player.location.with_y[<[sorted].get[<[currentIndex].add[1]>].add[1]>]>
             - define matchFlag false
-            - if <[targetLocation].material.name> matches air|void_air|moss_carpet|snow|twisting_vines|weeping_vines|vine || <[targetLocation].material.advanced_matches[vanilla_tagged:wool_carpets|signs]>:
+            - if <[targetLocation].is_spawnable>:
                 - teleport <player> <[targetLocation].center.with_pose[<player>].with_y[<[targetlocation].y>]>
             - else:
                 - narrate "<&c>The next elevator destination is unsafe!"
@@ -115,7 +115,7 @@ dElevators_world:
             # Store the previous location so we can check that it's clear
             - define targetLocation <player.location.with_y[<[sorted].get[<[currentIndex].sub[1]>].add[1]>]>
             - define matchFlag false
-            - if <[targetLocation].material.name> matches air|void_air|moss_carpet|snow|twisting_vines|weeping_vines|vine || <[targetLocation].material.advanced_matches[vanilla_tagged:wool_carpets|signs]>:
+            - if <[targetLocation].is_spawnable>:
                 - teleport <[targetLocation].center.with_pose[<player>].with_y[<[targetlocation].y>]>
             - else:
                 - narrate "<&c>The previous elevator destination is unsafe!"
@@ -216,6 +216,8 @@ dElevators_item:
     debug: false
     material: bone_block
     display name: <&b>Elevator Block
+    enchantments:
+    - unbreaking:10
     recipes:
         1:
             type: shaped
@@ -227,6 +229,7 @@ dElevators_item:
             - air|bone_block|air
     mechanisms:
       custom_model_data: 1
+      hides: enchants
 
 Elevator_Command:
     type: command
