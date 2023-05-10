@@ -34,7 +34,7 @@ MoneyNoteCommand:
             - flag server MoneyNoteCreators.<player.name>:++ expire:30m
             - flag <player> MoneyNote_dUUID:!
             - flag <player> MoneyNote:!
-            - narrate "<&b>Money Note Created! <&e>Value<&co> $<[arg]>"
+            - narrate "<&b>Money Note Created! <&e>Value<&co> ☧ <[arg]>"
 
 MoneyNoteItem:
     type: item
@@ -48,7 +48,7 @@ MoneyNoteItem:
     enchantments:
     - unbreaking:10
     lore:
-    - <&d>Value<&co> <&5>$<player.flag[MoneyNote].if_null[0]>
+    - <&d>Value<&co> <&5>☧ <player.flag[MoneyNote].if_null[0]>
     flags:
       MoneyContained: <player.flag[MoneyNote].if_null[0]>
       dUUID: <player.flag[MoneyNote_dUUID].if_null[<empty>]>
