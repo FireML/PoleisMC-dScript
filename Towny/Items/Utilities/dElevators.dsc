@@ -10,9 +10,6 @@
 dElevators_world:
     type: world
     debug: false
-    data:
-        MaxDistance: -1
-        MaxPerChunk: -1
     events:
         ## Bossbar display - player steps on an elevator
         on player steps on block location_flagged:dElevator:
@@ -122,10 +119,6 @@ dElevators_world:
 
         ## Player creates an elevator
         on player places dElevators_item:
-        # Test whether the elevator chunk cap has been reached/exceeded
-        - if <script.data_key[data.MaxPerChunk].equals[-1].not> && <context.location.chunk.flag[dElevators.count].if_null[0].is_more_than_or_equal_to[<script.data_key[data.MaxPerChunk]>]>:
-            - narrate "<&c>This chunk cannot contain any more elevators"
-            - determine cancelled
         # Increment the chunk's elevator count
         - flag <context.location.chunk> dElevators.count:++
         # Mark this specific block as an elevator
