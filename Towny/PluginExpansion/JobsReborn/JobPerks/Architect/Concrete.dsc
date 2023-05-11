@@ -1,14 +1,14 @@
 # Concrete Command
 # Written by FireML (26/10/2022)
 
-Carpenter_Concrete_Command:
+Architect_Concrete_Command:
     type: command
     debug: false
     name: concrete
     description: Turns all Concrete Powder in your inventory into Concrete
     usage: /concrete
-    permission: poleis.jobperk.carpenter.2
-    permission message: <&c>Sorry, you can't use this command until you are <&e>Carpenter Level 75.
+    permission: poleis.jobperk.architect.2
+    permission message: <&c>Sorry, you can't use this command until you are <&e>Architect Level 75.
     script:
     # Add a ratelimit to prevent spam
     - ratelimit <player> 10s
@@ -21,21 +21,21 @@ Carpenter_Concrete_Command:
         - inventory adjust slot:<[ConcretePowder]> material:<player.inventory.slot[<[ConcretePowder]>].material.name.replace_text[_powder].with[<empty>]>
     # Success messages
     - if <[Concreted]> == 0:
-        - narrate "<&a>Carpenter <&7>» <&c>You have no items to convert!"
+        - narrate "<&a>Architect <&7>» <&c>You have no items to convert!"
     - else:
-        - narrate "<&a>Carpenter <&7>» <&a>Converted all concrete powder in your inventory to concrete"
+        - narrate "<&a>Architect <&7>» <&a>Converted all concrete powder in your inventory to concrete"
 
 # Unconcrete Command
 # Written by FireML (26/10/2022)
 
-Carpenter_Unconcrete_Command:
+Architect_Unconcrete_Command:
     type: command
     debug: false
     name: unconcrete
     description: Turns all Concrete in your inventory into Concrete Powder
     usage: /unconcrete
-    permission: poleis.jobperk.carpenter.2
-    permission message: <&c>Sorry, you can't use this command until you are <&e>Carpenter Level 75.
+    permission: poleis.jobperk.architect.2
+    permission message: <&c>Sorry, you can't use this command until you are <&e>Architect Level 75.
     script:
     # Add a ratelimit to prevent spam
     - ratelimit <player> 10s
@@ -48,6 +48,6 @@ Carpenter_Unconcrete_Command:
         - inventory adjust slot:<[Concrete]> material:<player.inventory.slot[<[Concrete]>].material.name>_powder
     # Success messages
     - if <[Unconcreted]> == 0:
-        - narrate "<&a>Carpenter <&7>» <&c>You have no items to convert!"
+        - narrate "<&a>Architect <&7>» <&c>You have no items to convert!"
     - else:
-        - narrate "<&a>Carpenter <&7>» <&a>Converted all concrete in your inventory to concrete powder"
+        - narrate "<&a>Architect <&7>» <&a>Converted all concrete in your inventory to concrete powder"

@@ -16,7 +16,7 @@ JobPerks_GUI:
     title: <&color[#000fff]><&l>Job Perks: /jobs perks
     slots:
     - [JobPerks_GUI_Information] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane]
-    - [blue_stained_glass_pane] [JobPerks_GUI_Agesander] [JobPerks_GUI_Archaeologist] [JobPerks_GUI_Aristos] [JobPerks_GUI_Blacksmith] [JobPerks_GUI_Carpenter] [JobPerks_GUI_Chef] [JobPerks_GUI_Chemist] [blue_stained_glass_pane]
+    - [blue_stained_glass_pane] [JobPerks_GUI_Agesander] [JobPerks_GUI_Archaeologist] [JobPerks_GUI_Architect] [JobPerks_GUI_Aristos] [JobPerks_GUI_Blacksmith] [JobPerks_GUI_Chef] [JobPerks_GUI_Chemist] [blue_stained_glass_pane]
     - [blue_stained_glass_pane] [JobPerks_GUI_Explorer] [JobPerks_GUI_Farmer] [JobPerks_GUI_Miner] [JobPerks_GUI_Seafarer] [JobPerks_GUI_Tekton] [JobPerks_GUI_VoidKhaos] [blue_stained_glass_pane] [blue_stained_glass_pane]
     - [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane]
     - [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [JobPerks_GUI_Exit] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane] [blue_stained_glass_pane]
@@ -172,25 +172,25 @@ JobPerks_GUI_Blacksmith:
       hides:
       - enchants
   
-JobPerks_GUI_Carpenter:
+JobPerks_GUI_Architect:
     type: item
     debug: false
     material: Brick_Stairs
-    display name: <&color[#9c17a6]><&l>Carpenter Perks
+    display name: <&color[#9c17a6]><&l>Architect Perks
     lore:
     -      <&b>╾⊰  Recipe: Unlocks at Level 25
     -      <&b>╾⊰  Perk 1: Unlocks at Level 50
     -      <&b>╾⊰  Perk 2: Unlocks at Level 75
     -      <&b>╾⊰  Perk 3: Unlocks at Level 100
     - <empty>
-    - <&f>╾⊰ Click to open Carpenter perks
+    - <&f>╾⊰ Click to open Architect perks
     - <empty>
     flags:
-      open: carpenter
-      permission1: poleis.jobperk.Carpenter.0
-      permission2: poleis.jobperk.Carpenter.1
-      permission3: poleis.jobperk.Carpenter.2
-      permission4: poleis.jobperk.Carpenter.3
+      open: architect
+      permission1: poleis.jobperk.Architect.0
+      permission2: poleis.jobperk.Architect.1
+      permission3: poleis.jobperk.Architect.2
+      permission4: poleis.jobperk.Architect.3
     mechanisms:
       hides:
       - enchants

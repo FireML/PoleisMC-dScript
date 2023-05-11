@@ -1,14 +1,14 @@
 # Oxidize Command
 # Written by FireML (18/10/2022)
 
-Carpenter_Oxidize_Command:
+Architect_Oxidize_Command:
     type: command
     debug: false
     name: oxidize
     description: Makes all copper inside your inventory oxidize one level
     usage: /oxidize
-    permission: poleis.jobperk.carpenter.2
-    permission message: <&c>Sorry, you can't use this command until you are <&e>Carpenter Level 50.
+    permission: poleis.jobperk.architect.2
+    permission message: <&c>Sorry, you can't use this command until you are <&e>Architect Level 50.
     script:
     # Add a ratelimit to prevent spam
     - ratelimit <player> 10s
@@ -46,21 +46,21 @@ Carpenter_Oxidize_Command:
         - define Oxidized:++
     # Success messages
     - if <[Oxidized]> == 0:
-        - narrate "<&a>Carpenter <&7>» <&c>You have no items to Oxidize!"
+        - narrate "<&a>Architect <&7>» <&c>You have no items to Oxidize!"
     - else:
-        - narrate "<&a>Carpenter <&7>» <&a>Oxidized all copper inside your inventory!"
+        - narrate "<&a>Architect <&7>» <&a>Oxidized all copper inside your inventory!"
 
 # Unoxidize Command
 # Written by FireML (18/10/2022)
 
-Carpenter_Unoxidize_Command:
+Architect_Unoxidize_Command:
     type: command
     debug: false
     name: unoxidize
     description: Makes all copper inside your inventory unoxidize one level
     usage: /unoxidize
-    permission: poleis.jobperk.carpenter.2
-    permission message: <&c>Sorry, you can't use this command until you are <&e>Carpenter Level 50.
+    permission: poleis.jobperk.architect.2
+    permission message: <&c>Sorry, you can't use this command until you are <&e>Architect Level 50.
     script:
     # Add a ratelimit to prevent spam
     - ratelimit <player> 10s
@@ -98,6 +98,6 @@ Carpenter_Unoxidize_Command:
         - define Unoxidized:++
     # Success messages
     - if <[Unoxidized]> == 0:
-        - narrate "<&a>Carpenter <&7>» <&c>You have no items to Deoxidize!"
+        - narrate "<&a>Architect <&7>» <&c>You have no items to Deoxidize!"
     - else:
-        - narrate "<&a>Carpenter <&7>» <&a>Deoxidized all copper in your inventory!"
+        - narrate "<&a>Architect <&7>» <&a>Deoxidized all copper in your inventory!"

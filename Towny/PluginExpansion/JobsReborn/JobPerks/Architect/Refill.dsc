@@ -1,23 +1,23 @@
 ## Refill
 ## Written by FireML (03/02/2023) <- dd/mm/yyyy
 
-Carpenter_Refill_Command:
+Architect_Refill_Command:
     type: command
     debug: false
     name: refill
     description: Replenishes the blocks in your hand if you run out
     usage: /refill
-    permission: poleis.jobperk.carpenter.3
-    permission message: <&c>Sorry, you can't use this command until you are <&e>Carpenter Level 100.
+    permission: poleis.jobperk.architect.3
+    permission message: <&c>Sorry, you can't use this command until you are <&e>Architect Level 100.
     script:
     - if <player.has_flag[refill]>:
         - flag <player> refill:!
-        - narrate "<&color[#9c17a6]>Carpenter <&7>» <&c>Disabled Refill"
+        - narrate "<&color[#9c17a6]>Architect <&7>» <&c>Disabled Refill"
     - else:
         - flag <player> refill
-        - narrate "<&color[#9c17a6]>Carpenter <&7>» <&a>Enabled Refill"
+        - narrate "<&color[#9c17a6]>Architect <&7>» <&a>Enabled Refill"
 
-Carpenter_Refill_Handler:
+Architect_Refill_Handler:
     type: world
     debug: false
     events:
