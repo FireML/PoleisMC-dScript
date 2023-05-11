@@ -46,7 +46,7 @@ Tekton_GUI_Recipe:
     material: lectern
     display name: <&color[#69522c]>Tekton Level 25
     lore:
-    -    <&f><&n>Level 25 Recipe: God Apple
+    -    <&f><&n>Level 25 Recipe: Enchanted Apple
     - <&b>╾⊰ Be able to craft the famous
     - <&b>╾⊰ enchanted apple in minecraft
     - <empty>
