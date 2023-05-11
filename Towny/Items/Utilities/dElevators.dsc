@@ -74,7 +74,7 @@ dElevators_world:
         - stop if:<player.is_flying>
         - if <player.standing_on.has_flag[dElevator].if_null[false]>:
             - define sourceElevator <player.standing_on>
-        - else if <player.standing_on.material.advanced_matches[vanilla_tagged:wool_carpets].if_null[false]> || <player.standing_on.material.name> matches moss_carpet|snow && <player.standing_on.below[1].has_flag[dElevator].if_null[false]>:
+        - else if <player.standing_on.is_spawnable>:
             - define sourceElevator <player.standing_on.below[1]>
         - else:
             - stop
@@ -100,7 +100,7 @@ dElevators_world:
         - stop if:<player.is_flying>
         - if <player.standing_on.has_flag[dElevator].if_null[false]>:
             - define sourceElevator <player.standing_on>
-        - else if <player.standing_on.material.advanced_matches[vanilla_tagged:wool_carpets].if_null[false]> || <player.standing_on.material.name.if_null[false]> matches moss_carpet|snow && <player.standing_on.below[1].has_flag[dElevator].if_null[false]>:
+        - else if <player.standing_on.is_spawnable>:
             - define sourceElevator <player.standing_on.below[1]>
         - else:
             - stop
