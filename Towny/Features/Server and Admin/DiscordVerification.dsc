@@ -5,7 +5,7 @@ DiscordVerifyHandler:
         # Check for any new messages in the verify channel
         on discord message received channel:1031901318501122058 for:Assistant:
         # Stop if the message was sent by the bot
-        - stop if:<context.new_message.author.id.equals[942418085179166721]>
+        - stop if:<context.new_message.author.id.equals[<discord[Assistant].self_user.id>]>
         # Define the player for easy reference
         - define player <server.match_offline_player[<context.new_message.text_stripped>].if_null[null]>
         # Delete the original discord message
@@ -19,7 +19,7 @@ DiscordVerifyHandler:
             - flag <[player]> VerificationUsername:<context.new_message.author.name> expire:30s
             # Tell the player and link to the command
             - narrate "<&d>Verification <&7>» <&6><context.new_message.author.name> <&b>is trying to verify with your username." targets:<[player]>
-            - narrate "<&a>Confirm this is you by clicking <&a><element[<&n>here].on_click[/discordverify confirm]>" targets:<[player]>
+            - narrate "<&a><element[Confirm this is you by clicking <&n>here].on_click[/discordverify confirm]>" targets:<[player]>
         # If the player doesn't exist
         - else:
             # Message the discord user

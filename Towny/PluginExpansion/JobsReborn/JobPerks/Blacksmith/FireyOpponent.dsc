@@ -23,6 +23,6 @@ Blacksmith_FireyOpponent_Handler:
     type: world
     debug: false
     events:
-        on player damaged by entity flagged:fireyopponent:
-        - if <context.damager.armor_bonus> > 0 && <util.random.int[1].to[4]> == 1:
+        on player damaged by entity flagged:fireyopponent chance:25:
+        - if <context.damager.armor_bonus> > 0:
             - burn <context.damager>

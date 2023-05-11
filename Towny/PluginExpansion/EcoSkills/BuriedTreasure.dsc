@@ -56,6 +56,7 @@ Treasure_Handler:
 
 TreasureChest_Item:
     type: item
+    debug: false
     material: player_head
     display name: <&6>Treasure Chest
     lore:

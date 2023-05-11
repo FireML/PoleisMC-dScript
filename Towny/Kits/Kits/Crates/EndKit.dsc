@@ -1,4 +1,4 @@
-EndKit:
+End_Kit:
     type: item
     debug: false
     material: white_shulker_box

@@ -10,9 +10,6 @@
 dElevators_world:
     type: world
     debug: false
-    data:
-        MaxDistance: -1
-        MaxPerChunk: -1
     events:
         ## Bossbar display - player steps on an elevator
         on player steps on block location_flagged:dElevator:
@@ -74,7 +71,7 @@ dElevators_world:
         - stop if:<player.is_flying>
         - if <player.standing_on.has_flag[dElevator].if_null[false]>:
             - define sourceElevator <player.standing_on>
-        - else if <player.standing_on.material.advanced_matches[vanilla_tagged:wool_carpets].if_null[false]> || <player.standing_on.material.name> matches moss_carpet|snow && <player.standing_on.below[1].has_flag[dElevator].if_null[false]>:
+        - else if <player.standing_on.is_spawnable>:
             - define sourceElevator <player.standing_on.below[1]>
         - else:
             - stop
@@ -89,8 +86,8 @@ dElevators_world:
             # Store the next location so we can check that it's clear
             - define targetLocation <player.location.with_y[<[sorted].get[<[currentIndex].add[1]>].add[1]>]>
             - define matchFlag false
-            - if <[targetLocation].material.name> matches air|void_air|moss_carpet|snow|twisting_vines|weeping_vines|vine || <[targetLocation].material.advanced_matches[vanilla_tagged:wool_carpets|signs]>:
-                - teleport <player> <[targetLocation]>
+            - if <[targetLocation].is_spawnable>:
+                - teleport <player> <[targetLocation].center.with_pose[<player>].with_y[<[targetlocation].y>]>
             - else:
                 - narrate "<&c>The next elevator destination is unsafe!"
 
@@ -100,7 +97,7 @@ dElevators_world:
         - stop if:<player.is_flying>
         - if <player.standing_on.has_flag[dElevator].if_null[false]>:
             - define sourceElevator <player.standing_on>
-        - else if <player.standing_on.material.advanced_matches[vanilla_tagged:wool_carpets].if_null[false]> || <player.standing_on.material.name.if_null[false]> matches moss_carpet|snow && <player.standing_on.below[1].has_flag[dElevator].if_null[false]>:
+        - else if <player.standing_on.is_spawnable>:
             - define sourceElevator <player.standing_on.below[1]>
         - else:
             - stop
@@ -115,17 +112,13 @@ dElevators_world:
             # Store the previous location so we can check that it's clear
             - define targetLocation <player.location.with_y[<[sorted].get[<[currentIndex].sub[1]>].add[1]>]>
             - define matchFlag false
-            - if <[targetLocation].material.name> matches air|void_air|moss_carpet|snow|twisting_vines|weeping_vines|vine || <[targetLocation].material.advanced_matches[vanilla_tagged:wool_carpets|signs]>:
-                - teleport <[targetLocation]>
+            - if <[targetLocation].is_spawnable>:
+                - teleport <[targetLocation].center.with_pose[<player>].with_y[<[targetlocation].y>]>
             - else:
                 - narrate "<&c>The previous elevator destination is unsafe!"
 
         ## Player creates an elevator
         on player places dElevators_item:
-        # Test whether the elevator chunk cap has been reached/exceeded
-        - if <script.data_key[data.MaxPerChunk].equals[-1].not> && <context.location.chunk.flag[dElevators.count].if_null[0].is_more_than_or_equal_to[<script.data_key[data.MaxPerChunk]>]>:
-            - narrate "<&c>This chunk cannot contain any more elevators"
-            - determine cancelled
         # Increment the chunk's elevator count
         - flag <context.location.chunk> dElevators.count:++
         # Mark this specific block as an elevator
@@ -216,6 +209,8 @@ dElevators_item:
     debug: false
     material: bone_block
     display name: <&b>Elevator Block
+    enchantments:
+    - unbreaking:10
     recipes:
         1:
             type: shaped
@@ -227,6 +222,7 @@ dElevators_item:
             - air|bone_block|air
     mechanisms:
       custom_model_data: 1
+      hides: enchants
 
 Elevator_Command:
     type: command

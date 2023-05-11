@@ -19,6 +19,5 @@ VoidKhaos_ShulkerDefense_Command:
 VoidKhaos_ShulkerDefense_Handler:
     type: world
     events:
-        on player potion effects added flagged:shulkerdefense effect:levitation cause:attack:
-        - if <util.random.int[1].to[2]> == 1:
-            - determine cancelled
+        on player potion effects added flagged:shulkerdefense effect:levitation cause:attack chance:50:
+        - determine cancelled

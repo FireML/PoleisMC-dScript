@@ -28,8 +28,7 @@ Archaeologist_DiggingAura_Handler:
         - narrate "<&7>» <&6>Mining Speed Increased"
         - narrate "<&7>» <&3>Durability Usage Decreased"
         - playeffect effect:fireworks_spark <player.location.up>
-        on player item takes damage flagged:digaura.lessdura priority:-1:
-        - if <util.random.int[1].to[2]> == 1:
-            - determine cancelled
+        on player item takes damage flagged:digaura.lessdura priority:-1 chance:50:
+        - determine cancelled
         after player crafts Archaeologist_DiggingAura_Item:
         - inventory clear destination:<context.inventory>

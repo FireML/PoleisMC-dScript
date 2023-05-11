@@ -1,4 +1,4 @@
-NetherKit:
+Nether_Kit:
     type: item
     debug: false
     material: red_shulker_box

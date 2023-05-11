@@ -12,6 +12,3 @@ GlobalChat-Discord:
             - ~discordmessage id:Assistant channel:1036364849195790357 <discord[Assistant].group[Poleis Staff Team].role[Admin].mention>
         - if <[cleanmessage].contains[@Staff]> && <player.has_permission[poleis.staff]>:
             - ~discordmessage id:Assistant channel:1036364849195790357 <discord[Assistant].group[Poleis Staff Team].role[Staff].mention>
-        after server start:
-        - wait 10s
-        - ~discordmessage id:Assistant channel:1036364849195790357 "> Towny Server Online"

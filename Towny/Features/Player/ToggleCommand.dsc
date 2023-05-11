@@ -15,7 +15,7 @@ Toggle_Data:
             permission: poleis.jobperk.archaeologist.1
         refill:
             command: refill
-            permission: poleis.jobperk.carpenter.3
+            permission: poleis.jobperk.architect.3
         greenthumb:
             command: greenthumb
             permission: poleis.jobperk.farmer.1

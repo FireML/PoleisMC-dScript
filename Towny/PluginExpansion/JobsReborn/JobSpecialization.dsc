@@ -63,7 +63,7 @@ SpecializationGUI:
     gui: true
     slots:
     - [SpecializationGUI_Info] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty]
-    - [SpecializationGUI_Empty] [SpecializationGUI_Agesander] [SpecializationGUI_Archaeologist] [SpecializationGUI_Aristos] [SpecializationGUI_Blacksmith] [SpecializationGUI_Carpenter] [SpecializationGUI_Chef] [SpecializationGUI_Chemist] [SpecializationGUI_Empty]
+    - [SpecializationGUI_Empty] [SpecializationGUI_Agesander] [SpecializationGUI_Archaeologist] [SpecializationGUI_Architect] [SpecializationGUI_Aristos] [SpecializationGUI_Blacksmith] [SpecializationGUI_Chef] [SpecializationGUI_Chemist] [SpecializationGUI_Empty]
     - [SpecializationGUI_Empty] [SpecializationGUI_Explorer] [SpecializationGUI_Farmer] [SpecializationGUI_Miner] [SpecializationGUI_Seafarer] [SpecializationGUI_Tekton] [SpecializationGUI_VoidKhaos] [SpecializationGUI_Empty] [SpecializationGUI_Empty]
     - [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty]
     - [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Exit] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty]
@@ -178,7 +178,7 @@ SpecializationChecker:
             - determine <player.flag[Specializations].if_null[<list>].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
         - case Blacksmith:
             - determine <player.flag[Specializations].if_null[<list>].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
-        - case Carpenter:
+        - case Architect:
             - determine <player.flag[Specializations].if_null[<list>].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
         - case Chef:
             - determine <player.flag[Specializations].if_null[<list>].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
@@ -256,19 +256,19 @@ SpecializationGUI_Blacksmith:
     flags:
       Job: Blacksmith
 
-SpecializationGUI_Carpenter:
+SpecializationGUI_Architect:
     type: item
     debug: false
     material: brick_stairs
-    display name: <&color[#9c17a6]>Carpenter
+    display name: <&color[#9c17a6]>Architect
     lore:
     - <empty>
-    - <proc[SpecializationChecker].context[Carpenter]>
+    - <proc[SpecializationChecker].context[Architect]>
     - <empty>
     - <&e>Left Click to Specialize
     - <&e>Right Click to Unspecialize
     flags:
-      Job: Carpenter
+      Job: Architect
 
 SpecializationGUI_Chef:
     type: item

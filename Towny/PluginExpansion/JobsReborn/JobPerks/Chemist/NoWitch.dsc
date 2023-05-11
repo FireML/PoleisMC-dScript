@@ -1,7 +1,7 @@
 ## No Witch
 ## Written by FireML (18/03/2023)
 
-Carpenter_Witch_Command:
+Architect_Witch_Command:
     type: command
     debug: false
     name: witch

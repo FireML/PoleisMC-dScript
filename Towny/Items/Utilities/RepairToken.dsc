@@ -33,17 +33,19 @@ RepairToken_Handler:
     type: world
     debug: false
     events:
-        on player clicks item in inventory with:RepairToken:
+        on player clicks item in inventory with:RepairToken_Item:
+        - ratelimit <player> 10t
         - stop if:<context.item.material.name.equals[air]>
-        - determine passively cancelled
-        - if <context.item.flag[Repairs].if_null[0]> == <context.item.flag[MaxRepairs].if_null[1]>:
-            - narrate "<&c>This item has reached its repair limit. (<context.item.flag[MaxRepairs]>)"
-            - narrate "<&b>Use a <&6>Reset Token <&b>on it to Reset the limit."
-            - stop
-        - if <context.item.durability> > 0:
-            - inventory adjust slot:<context.slot> durability:0
-            - inventory flag slot:<context.slot> Repairs:+:1
-            - take cursoritem quantity:1
-            - narrate "<server.flag[ServerName]> <&7>» <&b>Successfully repaired your item!"
-        - else:
-            - narrate "<server.flag[ServerName]> <&7>» <&c>This item cannot be repaired."
+        - if <context.item.script.exists> || <context.item.all_raw_nbt.get[PublicBukkitValues].if_null[<map>].keys.parse[starts_with[eco]].contains[true]>:
+            - determine passively cancelled
+            - if <context.item.flag[Repairs].if_null[0]> == <context.item.flag[MaxRepairs].if_null[1]>:
+                - narrate "<&c>This item has reached its repair limit. (<context.item.flag[MaxRepairs]>)"
+                - narrate "<&b>Use a <&6>Reset Token <&b>on it to Reset the limit."
+                - stop
+            - if <context.item.durability> > 0:
+                - inventory adjust slot:<context.slot> durability:0
+                - inventory flag slot:<context.slot> Repairs:++
+                - take cursoritem quantity:1
+                - narrate "<server.flag[ServerName]> <&7>» <&b>Successfully repaired your item!"
+            - else:
+                - narrate "<server.flag[ServerName]> <&7>» <&c>This item cannot be repaired."
