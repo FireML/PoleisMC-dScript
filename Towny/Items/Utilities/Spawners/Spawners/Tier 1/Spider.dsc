@@ -27,124 +27,111 @@ PT_Spawner_Spider:
         MaxLevel: 15
         Cost:
           1:
-          - birch_log[quantity=5]
-          - spider_eye[quantity=6]
-          - cooked_chicken[quantity=8]
+          - birch_log[quantity=3]
+          - spider_eye[quantity=3]
+          - cooked_chicken[quantity=4]
           2:
-          - birch_log[quantity=8]
-          - spider_eye[quantity=8]
-          - cooked_chicken[quantity=13]
+          - birch_log[quantity=5]
+          - spider_eye[quantity=4]
+          - cooked_chicken[quantity=8]
           3:
-          - birch_log[quantity=11]
-          - spider_eye[quantity=10]
-          - cooked_chicken[quantity=19]
+          - birch_log[quantity=7]
+          - spider_eye[quantity=6]
+          - cooked_chicken[quantity=12]
           4:
-          - birch_log[quantity=15]
-          - spider_eye[quantity=13]
-          - cooked_chicken[quantity=26]
+          - birch_log[quantity=10]
+          - spider_eye[quantity=8]
+          - cooked_chicken[quantity=17]
           5:
-          - birch_log[quantity=21]
-          - spider_eye[quantity=16]
-          - cooked_chicken[quantity=37]
+          - birch_log[quantity=14]
+          - spider_eye[quantity=10]
+          - cooked_chicken[quantity=25]
           6:
-          - birch_log[quantity=30]
-          - spider_eye[quantity=19]
-          - cooked_chicken[quantity=50]
+          - birch_log[quantity=21]
+          - spider_eye[quantity=13]
+          - cooked_chicken[quantity=34]
           7:
-          - birch_log[quantity=42]
-          - spider_eye[quantity=23]
-          - cooked_chicken[quantity=67]
+          - birch_log[quantity=29]
+          - spider_eye[quantity=16]
+          - cooked_chicken[quantity=46]
           8:
-          - birch_log[quantity=59]
-          - spider_eye[quantity=27]
-          - cooked_chicken[quantity=89]
+          - birch_log[quantity=41]
+          - spider_eye[quantity=19]
+          - cooked_chicken[quantity=62]
           9:
-          - birch_log[quantity=83]
-          - spider_eye[quantity=32]
-          - cooked_chicken[quantity=118]
+          - birch_log[quantity=57]
+          - spider_eye[quantity=23]
+          - cooked_chicken[quantity=83]
           10:
-          - birch_log[quantity=116]
-          - spider_eye[quantity=38]
-          - cooked_chicken[quantity=156]
+          - birch_log[quantity=80]
+          - spider_eye[quantity=27]
+          - cooked_chicken[quantity=110]
           11:
-          - birch_log[quantity=162]
-          - spider_eye[quantity=45]
-          - cooked_chicken[quantity=207]
+          - birch_log[quantity=112]
+          - spider_eye[quantity=32]
+          - cooked_chicken[quantity=147]
           12:
-          - birch_log[quantity=227]
-          - spider_eye[quantity=53]
-          - cooked_chicken[quantity=274]
+          - birch_log[quantity=157]
+          - spider_eye[quantity=39]
+          - cooked_chicken[quantity=195]
           13:
-          - birch_log[quantity=318]
-          - spider_eye[quantity=62]
-          - cooked_chicken[quantity=361]
+          - birch_log[quantity=220]
+          - spider_eye[quantity=45]
+          - cooked_chicken[quantity=258]
           14:
-          - birch_log[quantity=445]
-          - spider_eye[quantity=72]
-          - cooked_chicken[quantity=475]
+          - birch_log[quantity=308]
+          - spider_eye[quantity=53]
+          - cooked_chicken[quantity=340]
           15:
-          - birch_log[quantity=623]
-          - spider_eye[quantity=83]
-          - cooked_chicken[quantity=624]
+          - birch_log[quantity=431]
+          - spider_eye[quantity=61]
+          - cooked_chicken[quantity=447]
       # Activation range increases required player distance by one block
       ActivationRange:
         MaxLevel: 14
         Cost:
           1:
           - PT_SpawnerShard_2[quantity=1]
-          - money:1840
+          - money:1470
           2:
-          - PT_SpawnerShard_2[quantity=2]
-          - PT_SpawnerShard_1[quantity=1]
-          - money:2760
-          3:
-          - PT_SpawnerShard_2[quantity=3]
           - PT_SpawnerShard_1[quantity=2]
-          - money:4600
-          4:
-          - PT_SpawnerShard_2[quantity=5]
+          - money:2205
+          3:
           - PT_SpawnerShard_1[quantity=3]
-          - money:7360
-          5:
-          - PT_SpawnerShard_2[quantity=8]
+          - money:3675
+          4:
           - PT_SpawnerShard_1[quantity=5]
-          - money:11960
+          - money:5880
+          5:
+          - PT_SpawnerShard_1[quantity=8]
+          - money:9555
           6:
-          - PT_SpawnerShard_2[quantity=12]
-          - PT_SpawnerShard_1[quantity=6]
-          - money:19320
+          - PT_SpawnerShard_1[quantity=12]
+          - money:15435
           7:
-          - PT_SpawnerShard_2[quantity=16]
-          - PT_SpawnerShard_1[quantity=9]
-          - money:31280
+          - PT_SpawnerShard_1[quantity=18]
+          - money:24990
           8:
-          - PT_SpawnerShard_2[quantity=22]
-          - PT_SpawnerShard_1[quantity=14]
-          - money:50600
+          - PT_SpawnerShard_1[quantity=27]
+          - money:40425
           9:
-          - PT_SpawnerShard_2[quantity=31]
-          - PT_SpawnerShard_1[quantity=21]
-          - money:81860
+          - PT_SpawnerShard_1[quantity=41]
+          - money:65415
           10:
-          - PT_SpawnerShard_2[quantity=45]
-          - PT_SpawnerShard_1[quantity=32]
-          - money:132480
+          - PT_SpawnerShard_1[quantity=62]
+          - money:105840
           11:
-          - PT_SpawnerShard_2[quantity=66]
-          - PT_SpawnerShard_1[quantity=48]
-          - money:214360
+          - PT_SpawnerShard_1[quantity=93]
+          - money:171255
           12:
-          - PT_SpawnerShard_2[quantity=97]
-          - PT_SpawnerShard_1[quantity=72]
-          - money:346840
+          - PT_SpawnerShard_1[quantity=140]
+          - money:277095
           13:
-          - PT_SpawnerShard_2[quantity=144]
-          - PT_SpawnerShard_1[quantity=108]
-          - money:561200
+          - PT_SpawnerShard_1[quantity=210]
+          - money:448350
           14:
-          - PT_SpawnerShard_2[quantity=214]
-          - PT_SpawnerShard_1[quantity=162]
-          - money:908040
+          - PT_SpawnerShard_1[quantity=315]
+          - money:725445
       # Allows one additional mob to be within range of the spawner before it stops
       EntityCap:
         MaxLevel: 4
@@ -152,24 +139,24 @@ PT_Spawner_Spider:
           1:
           - PT_SpawnerCore_Spider[quantity=1]
           2:
-          - PT_SpawnerCore_Spider[quantity=3]
+          - PT_SpawnerCore_Spider[quantity=2]
           3:
-          - PT_SpawnerCore_Spider[quantity=6]
+          - PT_SpawnerCore_Spider[quantity=4]
           4:
-          - PT_SpawnerCore_Spider[quantity=9]
+          - PT_SpawnerCore_Spider[quantity=7]
       # Multiply loot drops from entities spawned from this spawner - each level
       #  adds 1 to the multiplier
       LootMultiplier:
         MaxLevel: 4
         Cost:
           1:
-          - string[quantity=48]
+          - string[quantity=43]
           2:
-          - string[quantity=149]
+          - string[quantity=133]
           3:
-          - string[quantity=305]
+          - string[quantity=273]
           4:
-          - string[quantity=547]
+          - string[quantity=490]
   display name: <&a>Spider <&2>Spawner
   lore:
   - <&f>Mob Type: <&a>Spider
