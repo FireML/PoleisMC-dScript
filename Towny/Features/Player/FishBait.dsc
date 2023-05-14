@@ -23,7 +23,7 @@ FishBait_Command:
         - case add:
             - if <player.exists> && <player.has_permission[poleis.admin.fishbait].not>:
                 - stop
-            - define target <server.match_player[<context.args.get[2]>].if_null[<player>]>
+            - define target <server.match_player[<context.args.get[2].if_null[null]>].if_null[<player>]>
             - flag <[target]> fishbaits:++
             - narrate "<&a>Given <&b><[target].name> <&a>a fish bait. New total is <&b><[target].flag[fishbaits].if_null[0]>" if:<player.equals[<[target]>].not>
             - narrate "<&a>You have been given a fish bait. New total<&co> <&b><[target].flag[fishbaits].if_null[0]>" targets:<[target]>
@@ -31,7 +31,7 @@ FishBait_Command:
         - case remove:
             - if <player.exists> && <player.has_permission[poleis.admin.fishbait].not>:
                 - stop
-            - define target <server.match_player[<context.args.get[2]>].if_null[<player>]>
+            - define target <server.match_player[<context.args.get[2].if_null[null]>].if_null[<player>]>
             - flag <[target]> fishbaits:--
             - narrate "<&a>Taken a fish bait from <&b><[target].name> <&a>. New total is <&b><[target].flag[fishbaits].if_null[0]>" if:<player.equals[<[target]>].not>
             - narrate "<&a>You have had a fish bait taken away. New total<&co> <&b><[target].flag[fishbaits].if_null[0]>" targets:<[target]>
