@@ -25,11 +25,11 @@ CustomItemCommand:
     - if <[quantity]> > 64:
         - narrate "<server.flag[ServerName]> <&7>» <&c>Quantity must be 64 or less"
         - stop
-    - define target <server.match_offline_player[<context.args.get[3].if_null[<player>]>].if_null[<player>]>
-    - define target <server.match_offline_player[<context.args.get[3].if_null[null]>].if_null[null]> if:<player.if_null[null].equals[null]>
+    - define target <server.match_offline_player[<context.args.get[3].if_null[null]>].if_null[null]> if:<player.exists.not>
+    - define target <server.match_offline_player[<context.args.get[3].if_null[<player.name>]>]> if:<player.exists>
     - stop if:<[target].equals[null]>
     - give <[item]> quantity:<[quantity]> to:<[target].inventory>
     - if <context.args.get[4].if_null[null]> != -s:
         - define newitem <item[<[item]>]>
         - narrate "<server.flag[ServerName]> <&7>» <&a>Given <&6><[target].name> <&b><[quantity]>x <[newitem].display.if_null[<[newitem].material.name>].hover_item[<[newitem]>]>"
-        - narrate "<server.flag[ServerName]> <&7>» <&a>You have been given <&b><[quantity]>x <[newitem].display.if_null[<[newitem].material.name>].hover_item[<[newitem]>]>" targets:<[target]> if:<[target].equals[<player>].not>
+        - narrate "<server.flag[ServerName]> <&7>» <&a>You have been given <&b><[quantity]>x <[newitem].display.if_null[<[newitem].material.name>].hover_item[<[newitem]>]>" targets:<[target]> if:<[target].equals[<player.if_null[null]>].not>
