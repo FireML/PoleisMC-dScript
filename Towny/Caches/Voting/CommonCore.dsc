@@ -10,7 +10,7 @@ CommonCore_Cache:
       PreventPlace: true
       PreventEquip: true
     mechanisms:
-      skull_skin: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGU0NDk1ZjliOTJkODlmNTUzNDI4YmNhMzU0Y2VkYjlmYWM1YjgxOWM5NDIxNDgzZWU0OGNiZTg3YTk2OTNkOSJ9fX0=
+      skull_skin: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjE2NzdkOTkzZDliMDQ1YzBkOTU5MTFmYmM3MWVhYWZlMTQxMGI0OGMwNGM4NDk5YzU0OTEwNWRjY2FmNjgwNSJ9fX0=
 
 CommonCore_Cache_Handler:
     type: world
