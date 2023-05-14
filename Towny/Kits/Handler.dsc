@@ -3,7 +3,7 @@ KitHandler:
     debug: false
     events:
         ## Claim
-        on player right clicks block with:*Kit using:hand:
+        on player right clicks !air with:*Kit using:hand:
         - determine passively cancelled
         - ratelimit <player> 1t
         - define block <context.location.material.name>
@@ -33,6 +33,10 @@ KitHandler:
             - take item:<context.item>
             - give <[items]>
 
+        ## Prevent Place
+        on player places *Kit:
+        - determine cancelled
+        
         ## Prevent Offhand
         on player right clicks block with:*Kit using:off_hand:
         - determine cancelled
