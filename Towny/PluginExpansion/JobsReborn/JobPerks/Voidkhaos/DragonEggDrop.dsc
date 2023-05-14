@@ -1,4 +1,4 @@
-DragonEggDrop_Handler:
+VoidKhaos_DragonEggDrop_Handler:
     type: world
     debug: false
     events:

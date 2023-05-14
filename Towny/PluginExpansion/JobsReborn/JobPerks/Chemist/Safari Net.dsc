@@ -1,4 +1,4 @@
-SafariNet_Item:
+Chemist_SafariNet_Item:
     type: item
     debug: false
     material: string
@@ -18,12 +18,12 @@ SafariNet_Item:
     enchantments:
     - unbreaking:10
 
-SafariNet_Handler:
+Chemist_SafariNet_Handler:
     type: world
     debug: false
     events:
         # Save
-        on player right clicks entity with:SafariNet_Item:
+        on player right clicks entity with:Chemist_SafariNet_Item:
         - ratelimit <player> 5t
         - stop if:<context.hand.equals[offhand]>
         - determine passively cancelled
@@ -40,7 +40,7 @@ SafariNet_Handler:
         - narrate "<&color[#65e645]>Safari Net <&7>» <&a>Captured a <context.entity.translated_name>."
         - remove <context.entity>
         # Teleport
-        on player right clicks block with:SafariNet_Item using:hand flagged:!safarinet.norepeats:
+        on player right clicks block with:Chemist_SafariNet_Item using:hand flagged:!safarinet.norepeats:
         - ratelimit <player> 5t
         - stop if:<player.is_sneaking.not>
         - stop if:<context.location.exists.not>
@@ -56,7 +56,7 @@ SafariNet_Handler:
         - inventory adjust slot:hand "display:<&color[#65e645]>Safari Net <&7>(Empty)"
         - narrate "<&color[#65e645]>Safari Net <&7>» <&a>Released the <entity[<context.item.flag[entity]>].translated_name>"
 
-SafariNet_Blacklist:
+Chemist_SafariNet_Blacklist:
     type: data
     debug: false
     blocked:

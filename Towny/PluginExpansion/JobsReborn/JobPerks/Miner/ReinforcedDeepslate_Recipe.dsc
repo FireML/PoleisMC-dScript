@@ -1,4 +1,4 @@
-ReinforcedDeepslate_Recipe:
+Miner_ReinforcedDeepslate_Recipe:
     type: item
     debug: false
     material: reinforced_deepslate
