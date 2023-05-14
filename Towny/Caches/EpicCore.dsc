@@ -5,12 +5,12 @@ EpicCore_Cache:
     display name: <&d>Epic Core Cache
     lore:
     - <empty>
-    - <&a>Right Click to Open
+    - <&d>Right Click to Open
     flags:
       PreventPlace: true
       PreventEquip: true
     mechanisms:
-      skull_skin: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGU0NDk1ZjliOTJkODlmNTUzNDI4YmNhMzU0Y2VkYjlmYWM1YjgxOWM5NDIxNDgzZWU0OGNiZTg3YTk2OTNkOSJ9fX0=
+      skull_skin: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDUyNmMxOGFlODY0YWNlYzFmYTkwOWFmOGE5YTc0Nzg2OGVmMzU3MTJjZGE3MzExNmY5ZmJjMTY5ZjJjZTU5NSJ9fX0=
 
 EpicCore_Cache_Handler:
     type: world
