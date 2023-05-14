@@ -2,7 +2,7 @@ Aristos_Florist_Dandelion:
     type: item
     debug: false
     material: dandelion
-    no_id: true 
+    no_id: true
     recipes:
         1:
             type: shapeless
@@ -13,7 +13,7 @@ Aristos_Florist_Poppy:
     type: item
     debug: false
     material: poppy
-    no_id: true 
+    no_id: true
     recipes:
         1:
             type: shapeless
@@ -24,7 +24,7 @@ Aristos_Florist_Blue_Orchid:
     type: item
     debug: false
     material: blue_orchid
-    no_id: true 
+    no_id: true
     recipes:
         1:
             type: shapeless
@@ -35,7 +35,7 @@ Aristos_Florist_Allium:
     type: item
     debug: false
     material: allium
-    no_id: true 
+    no_id: true
     recipes:
         1:
             type: shapeless
@@ -46,7 +46,7 @@ Aristos_Florist_Azure_Bluet:
     type: item
     debug: false
     material: azure_bluet
-    no_id: true 
+    no_id: true
     recipes:
         1:
             type: shapeless
@@ -57,7 +57,7 @@ Aristos_Florist_Red_Tulip:
     type: item
     debug: false
     material: red_tulip
-    no_id: true 
+    no_id: true
     recipes:
         1:
             type: shapeless
@@ -68,7 +68,7 @@ Aristos_Florist_Orange_Tulip:
     type: item
     debug: false
     material: orange_tulip
-    no_id: true 
+    no_id: true
     recipes:
         1:
             type: shapeless
@@ -79,7 +79,7 @@ Aristos_Florist_White_Tulip:
     type: item
     debug: false
     material: white_tulip
-    no_id: true 
+    no_id: true
     recipes:
         1:
             type: shapeless
@@ -90,7 +90,7 @@ Aristos_Florist_Pink_Tulip:
     type: item
     debug: false
     material: pink_tulip
-    no_id: true 
+    no_id: true
     recipes:
         1:
             type: shapeless
@@ -101,7 +101,7 @@ Aristos_Florist_Oxeye_Daisy:
     type: item
     debug: false
     material: oxeye_daisy
-    no_id: true 
+    no_id: true
     recipes:
         1:
             type: shapeless
@@ -112,7 +112,7 @@ Aristos_Florist_Cornflower:
     type: item
     debug: false
     material: cornflower
-    no_id: true 
+    no_id: true
     recipes:
         1:
             type: shapeless
@@ -123,7 +123,7 @@ Aristos_Florist_Lily_of_the_Valley:
     type: item
     debug: false
     material: lily_of_the_valley
-    no_id: true 
+    no_id: true
     recipes:
         1:
             type: shapeless
@@ -134,7 +134,7 @@ Aristos_Florist_Sunflower:
     type: item
     debug: false
     material: sunflower
-    no_id: true 
+    no_id: true
     recipes:
         1:
             type: shapeless
@@ -145,7 +145,7 @@ Aristos_Florist_Lilac:
     type: item
     debug: false
     material: lilac
-    no_id: true 
+    no_id: true
     recipes:
         1:
             type: shapeless
@@ -156,7 +156,7 @@ Aristos_Florist_Rose_Bush:
     type: item
     debug: false
     material: rose_bush
-    no_id: true 
+    no_id: true
     recipes:
         1:
             type: shapeless
@@ -167,7 +167,7 @@ Aristos_Florist_Peony:
     type: item
     debug: false
     material: peony
-    no_id: true 
+    no_id: true
     recipes:
         1:
             type: shapeless

@@ -28,7 +28,7 @@ Seafarer_Dry_Command:
 # Undry Command
 # Written by FireML (01/11/2022)
 
-Builder_Undry_Command:
+Seafarer_Undry_Command:
     type: command
     debug: false
     name: undry
