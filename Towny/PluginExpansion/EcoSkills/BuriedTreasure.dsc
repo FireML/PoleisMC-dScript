@@ -10,7 +10,10 @@ Treasure_Command:
     - stop if:<[target].equals[null]>
     - stop if:<[target].has_flag[NoTreasure]>
     - playsound <[target]> sound:ENTITY_ARROW_HIT_PLAYER
-    - give TreasureChest_Item to:<[target].inventory>
+    - if <[target].inventory.can_fit[treasurechest_item]>:
+        - give TreasureChest_Item to:<[target].inventory>
+    - else:
+        - drop TreasureChest_Item <player.location>
 
 ToggleTreasure_Command:
     type: command
@@ -49,7 +52,10 @@ Treasure_Handler:
             - if <[number]> matches <[range]>:
                 - define item <[yaml].get[<[category]>].get[items].random>
                 - take iteminhand
-                - give to:<player.inventory> <[item]>
+                - if <[item].starts_with[command<&co>]>:
+                    - execute as_server <[item].after[command<&co>].after[<&dq>].before[<&dq>].replace[{player}].with[<player.name>]>
+                - else:
+                    - give to:<player.inventory> <[item]>
                 - stop
             - else:
                 - foreach next
