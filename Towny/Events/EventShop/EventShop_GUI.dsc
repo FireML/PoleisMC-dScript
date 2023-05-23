@@ -9,49 +9,6 @@ EventShop_GUI:
 
 EventShop_GUI_Handler:
     type: world
-    slots:
-      1:
-        material: stone
-        display_name: <&f>filleritem
-        # Use one or the other. Item is checked first if both are filled.
-        item: stone
-        command: give <player.name> stone 1
-      2:
-        material: stone
-        display_name: <&f>filleritem
-        # Use one or the other. Item is checked first if both are filled.
-        item: stone
-        command: give <player.name> stone 1
-      3:
-        material: stone
-        display_name: <&f>filleritem
-        # Use one or the other. Item is checked first if both are filled.
-        item: stone
-        command: give <player.name> stone 1
-      4:
-        material: stone
-        display_name: <&f>filleritem
-        # Use one or the other. Item is checked first if both are filled.
-        item: stone
-        command: give <player.name> stone 1
-      5:
-        material: stone
-        display_name: <&f>filleritem
-        # Use one or the other. Item is checked first if both are filled.
-        item: stone
-        command: give <player.name> stone 1
-      6:
-        material: stone
-        display_name: <&f>filleritem
-        # Use one or the other. Item is checked first if both are filled.
-        item: stone
-        command: give <player.name> stone 1
-      7:
-        material: stone
-        display_name: <&f>filleritem
-        # Use one or the other. Item is checked first if both are filled.
-        item: stone
-        command: give <player.name> stone 1
     events:
         on player opens EventShop_GUI:
         - define slot 9
