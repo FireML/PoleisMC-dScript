@@ -7,27 +7,25 @@ RepairToken_Item:
     material: player_head
     display name: <&d>Repair Token
     lore:
-    - <&b>Click an item with this to repair it!
+    - <&b>Click a Custom Item
+    - <&b>to Repair it!
     mechanisms:
         custom_model_data: 1
         hides:
         - ENCHANTS
-        skull_skin: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTY5ZDY4MTAxZGY2MjkzM2IyM2QxYzgyMzQwYTc2MGVhNzdmMjBhZGExNGFmZjdiODBiNDdhNTdlYzI5MGMzOCJ9fX0=
+        skull_skin: ewogICJ0aW1lc3RhbXAiIDogMTY4NDYwNjkwMjg4MSwKICAicHJvZmlsZUlkIiA6ICI4Yzk3ZTliY2VjNzQ0ZTAyYmY5ZTM3ZDE4NTJlN2VhNiIsCiAgInByb2ZpbGVOYW1lIiA6ICJGaXJlTUwiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmRkZDM5MDA5Yjc3MGFhZTRiMDM5OWUwODg1OTI5MWMxNDAxOWQyYmI3MTFiMDI5ZWRlYjQ4ZjNiY2IzNThmYiIKICAgIH0sCiAgICAiQ0FQRSIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjM0MGMwZTAzZGQyNGExMWIxNWE4YjMzYzJhN2U5ZTMyYWJiMjA1MWIyNDgxZDBiYTdkZWZkNjM1Y2E3YTkzMyIKICAgIH0KICB9Cn0=
     enchantments:
     - Unbreaking:10
     flags:
-      JobType: Blacksmith
-      LevelUnlocked: 30
       PreventPlace: true
       PreventEquip: true
     recipes:
         1:
             type: shaped
-            recipe_id: repairtoken
             input:
-            - Diamond|Diamond|Diamond
-            - Diamond|Emerald|Diamond
-            - Diamond|Diamond|Diamond
+            - Diamond|Netherite_Ingot|Diamond
+            - Netherite_Ingot|enchanted_book[enchantments=[mending=1]]|Netherite_Ingot
+            - Diamond|Netherite_Ingot|Diamond
 
 RepairToken_Handler:
     type: world
@@ -38,8 +36,8 @@ RepairToken_Handler:
         - stop if:<context.item.material.name.equals[air]>
         - if <context.item.script.exists> || <context.item.all_raw_nbt.get[PublicBukkitValues].if_null[<map>].keys.parse[starts_with[eco]].contains[true]>:
             - determine passively cancelled
-            - if <context.item.flag[Repairs].if_null[0]> == <context.item.flag[MaxRepairs].if_null[1]>:
-                - narrate "<&c>This item has reached its repair limit. (<context.item.flag[MaxRepairs]>)"
+            - if <context.item.flag[Repairs].if_null[0]> == 3:
+                - narrate "<&c>This item has reached its repair limit. (3)"
                 - narrate "<&b>Use a <&6>Reset Token <&b>on it to Reset the limit."
                 - stop
             - if <context.item.durability> > 0:
