@@ -14,7 +14,7 @@ Dispose_Handler:
     type: world
     debug: false
     events:
-        on player closes DisposeGUI flagged:DisposeFilter.enabled:
+        on player closes Dispose_GUI flagged:DisposeFilter.enabled:
         - define contents <context.inventory.list_contents>
         - foreach <[contents]> as:FilterCheck:
             - if <player.flag[DisposeFilter.items].contains[<[FilterCheck].material.name>]>:
