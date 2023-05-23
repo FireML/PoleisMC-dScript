@@ -65,7 +65,7 @@ Toggle_Data:
             command: cmi options chatspy toggle
             permission: cmi.command.options.signspy
         announcements:
-            command: announce
+            command: announcement
             permission: poleis.user.announce
 
 Toggle_Command:

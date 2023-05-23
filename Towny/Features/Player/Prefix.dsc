@@ -14,9 +14,9 @@ Prefix_Command:
         - if <[target_player]> == null:
             - narrate "Specified player (<context.args.get[1]>) not found."
             - stop
-        - flag player target_player:<[target_player]>
+        - flag <player> target_player:<[target_player]>
     - else:
-        - flag player target_player:<player>
+        - flag <player> target_player:<player>
     - inventory open destination:Prefix_Menu
 
 Prefix_Menu:
@@ -228,16 +228,16 @@ Prefix_Menu_Handler:
                 - execute as_server "lp user <[playername]> meta setprefix <context.item.flag[prefix]>" silent
                 - narrate "Set <[playername]>'s prefix to <context.item.flag[prefix].parse_color>"
             - inventory close
-            - flag player target_player:!
+            - flag <player> target_player:!
         - else if <context.item.has_flag[clear]>:
             - execute as_server "lp user <[playername]> meta clear prefixes" silent
             - narrate "Reset <[playername]>'s prefix"
             - inventory close
-            - flag player target_player:!
+            - flag <player> target_player:!
         on player drags in Prefix_Menu:
         - determine passively cancelled
         on player closes Prefix_Menu:
-        - flag player target_player:!
+        - flag <player> target_player:!
 
 Prefix_Menu_ItemProc:
     type: procedure

@@ -14,9 +14,9 @@ Suffix_Command:
         - if <[target_player]> == null:
             - narrate "Specified player (<context.args.get[1]>) not found."
             - stop
-        - flag player target_player:<[target_player]>
+        - flag <player> target_player:<[target_player]>
     - else:
-        - flag player target_player:<player>
+        - flag <player> target_player:<player>
     - inventory open destination:Suffix_Menu
 
 Suffix_Menu:
@@ -113,16 +113,16 @@ Suffix_Menu_Handler:
             - execute as_server "lp user <[playername]> meta setsuffix <context.item.flag[suffix]>" silent
             - narrate "Set <[playername]>'s suffix to <context.item.flag[suffix].parse_color>"
             - inventory close
-            - flag player target_player:!
+            - flag <player> target_player:!
         - else if <context.item.has_flag[clear]>:
             - execute as_server "lp user <[playername]> meta clear suffixes" silent
             - narrate "Reset <[playername]>'s suffix"
             - inventory close
-            - flag player target_player:!
+            - flag <player> target_player:!
         on player drags in Suffix_Menu:
         - determine passively cancelled
         on player closes Suffix_Menu:
-        - flag player target_player:!
+        - flag <player> target_player:!
 
 Suffix_Menu_ItemProc:
     type: procedure

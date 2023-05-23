@@ -5,7 +5,7 @@ ChunkLoad_Command:
     description: Keeps a single chunk loaded
     usage: /chunkload [remove]
     tab completions:
-        1: remove
+      1: remove
     permission: poleis.user.chunkload
     script:
     - define chunk <player.location.chunk>

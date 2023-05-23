@@ -1,12 +1,12 @@
-Content_Command:
+CCEM_Command:
     type: command
     debug: false
-    name: content
-    description: Handles the content team
-    usage: /content [add/remove/list]
+    name: ccem
+    description: Handles the ccem team
+    usage: /ccem [add/remove/list]
     tab completions:
       1: add|remove|list
-      2: <context.args.get[1].equals[add].if_true[<server.online_players.parse[name]>].if_false[<context.args.get[1].equals[remove].if_true[<server.players.filter[in_group[content]].parse[name]>].if_false[<empty>]>]>
+      2: <proc[ccem_tabcomplete].context[<context.args>|<player.if_null[null]>]>
     permission: poleis.admin.content
     script:
     - if <context.args.size> == 0:
@@ -34,35 +34,21 @@ Content_Command:
         - default:
             - narrate "<&b>Usage<&co> <&e>/content add/remove|list"
 
-ContentMode_Command:
-    type: command
-    debug: false
-    name: contentmode
-    description: Gives you the content team permissions
-    usage: /contentmode
-    permission: poleis.staff.contentmode
+CCEM_TabComplete:
+    type: procedure
+    definitions: args|player
     script:
-    - if <player.world.name> !=  Events:
-        - narrate "<&c>This can only be used in the Event World"
-        - stop
-    - if <player.has_flag[ContentMode]>:
-        - flag <player> ContentMode:!
-        - adjust <player> gamemode:survival
-        - narrate "<&b>Left Content Mode"
+    - determine <empty> if:<[player].exists.not>
+    - determine <empty> if:<[player].equals[null]>
+    - determine <empty> if:<[args].exists.not>
+    - if <[args].get[1]> == add:
+        - determine <server.online_players.parse[name]>
+    - else if <[args].get[1]> == remove:
+        - determine <server.players.filter[in_group[ccem]].parse[name]>
     - else:
-        - flag <player> ContentMode
-        - adjust <player> gamemode:creative
-        - narrate "<&b>Entered Content Mode"
+        - determine <empty>
 
-ContentModeHandler:
-    type: world
-    debug: false
-    events:
-        on player changes world from Events:
-        - if <player.gamemode> != survival:
-            - adjust <player> gamemode:survival
-
-EventWorldCommand:
+EventWorld_Command:
     type: command
     debug: false
     name: eventworld

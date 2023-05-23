@@ -8,25 +8,16 @@ HideArmorCommand:
     script:
     - if <player.has_flag[HideArmor]>:
         - narrate "<server.flag[ServerName]> <&7>» <&a>Now showing the armor of all players"
-        - fakeequip <server.players> duration:reset
-        - flag <player> PlayersHidden:!
         - flag <player> HideArmor:!
+        - fakeequip <server.players> for:<player> duration:reset
     - else:
         - narrate "<server.flag[ServerName]> <&7>» <&a>Hidden the armor of all players"
-        - fakeequip <server.online_players> head:air chest:air legs:air boots:air
-        - flag <player> PlayersHidden:<server.online_players>
         - flag <player> HideArmor
+        - fakeequip <server.online_players> for:<player> head:air chest:air legs:air boots:air
 
 HideArmorHandler:
     type: world
     debug: false
     events:
-        on player quits flagged:HideArmor:
-        - fakeequip <player.flag[PlayersHidden]> duration:reset
-        - flag <player> PlayersHidden:!
-        - flag <player> HideArmor:!
-        on player joins:
-        - foreach <server.players_flagged[HideArmor]> as:player:
-            - stop if:<[player].flag[PlayersHidden].contains[<player>]>
-            - fakeequip <player> for:<[player]> head:air chest:air legs:air boots:air
-            - flag <[player]> PlayersHidden:->:<player>
+        on delta time secondly every:5:
+        - fakeequip <server.online_players> for:<server.online_players_flagged[HideArmor]> head:air chest:air legs:air boots:air
