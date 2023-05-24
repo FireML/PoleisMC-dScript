@@ -14,7 +14,7 @@ RainbowBeacon_Command:
     - choose <context.args.first>:
         - case set:
             - if <player.cursor_on[6].exists.not>:
-                - narrate "<&c>You must be looking at something within 6 blocks"
+                - narrate "<&c>You must be looking at a valid block"
                 - stop
             - else:
                 - define rainbow <player.cursor_on[6]>
@@ -27,7 +27,7 @@ RainbowBeacon_Command:
                     - stop
         - case remove:
             - if <player.cursor_on[6].exists.not>:
-                - narrate "<&c>You must be looking at something within 6 blocks"
+                - narrate "<&c>You must be looking at a valid block"
                 - stop
             - else:
                 - define rainbow <player.cursor_on[6]>

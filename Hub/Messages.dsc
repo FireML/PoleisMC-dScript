@@ -10,7 +10,7 @@ Messages_Command:
     script:
     - choose <context.args.first.if_null[null]>:
         - case pm:
-            - execute as_player msgtoggle
+            - execute as_player "cmi options acceptingpm toggle"
         - case join:
             - if <player.has_flag[NoJoinMSG]>:
                 - bungee <bungee.list_servers>:

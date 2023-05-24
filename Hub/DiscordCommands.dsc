@@ -7,7 +7,8 @@ DiscordPunishCommands:
         - inject DefineUser
         - define reason <context.options.get[reason]>
         - define silent <context.options.get[silent]>
-        - bungeeexecute "litebans:ban <proc[IsSilent].context[<[silent]>]> <[user].name> <[reason]>"
+        - define sender <context.interaction.user.nickname[<context.group>].if_null[<context.interaction.user.name>]>
+        - bungeeexecute "litebans:ban <proc[IsSilent].context[<[silent]>]> <[user].name> <[reason]> --sender=<[sender]>"
         - if <[silent]>:
             - ~discordinteraction reply interaction:<context.interaction> "<[user].name> was silently banned for <&dq><[reason]><&dq>"
         - else:
@@ -18,7 +19,8 @@ DiscordPunishCommands:
         - inject DefineUser
         - define reason <context.options.get[reason]>
         - define silent <context.options.get[silent]>
-        - bungeeexecute "litebans:unban <proc[IsSilent].context[<[silent]>]> <[user].name> <[reason]>"
+        - define sender <context.interaction.user.nickname[<context.group>].if_null[<context.interaction.user.name>]>
+        - bungeeexecute "litebans:unban <proc[IsSilent].context[<[silent]>]> <[user].name> <[reason]> --sender=<[sender]>"
         - if <[silent]>:
             - ~discordinteraction reply interaction:<context.interaction> "<[user].name> was silently unbanned for <&dq><[reason]><&dq>"
         - else:
@@ -29,7 +31,8 @@ DiscordPunishCommands:
         - inject DefineUser
         - define reason <context.options.get[reason]>
         - define silent <context.options.get[silent]>
-        - bungeeexecute "litebans:warn <proc[IsSilent].context[<[silent]>]> <[user].name> <[reason]>"
+        - define sender <context.interaction.user.nickname[<context.group>].if_null[<context.interaction.user.name>]>
+        - bungeeexecute "litebans:warn <proc[IsSilent].context[<[silent]>]> <[user].name> <[reason]> --sender=<[sender]>"
         - if <[silent]>:
             - ~discordinteraction reply interaction:<context.interaction> "<[user].name> was silently warned for <&dq><[reason]><&dq>"
         - else:
@@ -40,7 +43,8 @@ DiscordPunishCommands:
         - inject DefineUser
         - define reason <context.options.get[reason]>
         - define silent <context.options.get[silent]>
-        - bungeeexecute "litebans:mute <proc[IsSilent].context[<[silent]>]> <[user].name> <[reason]>"
+        - define sender <context.interaction.user.nickname[<context.group>].if_null[<context.interaction.user.name>]>
+        - bungeeexecute "litebans:mute <proc[IsSilent].context[<[silent]>]> <[user].name> <[reason]> --sender=<[sender]>"
         - if <[silent]>:
             - ~discordinteraction reply interaction:<context.interaction> "<[user].name> was silently muted for <&dq><[reason]><&dq>"
         - else:
@@ -51,7 +55,8 @@ DiscordPunishCommands:
         - inject DefineUser
         - define reason <context.options.get[reason]>
         - define silent <context.options.get[silent]>
-        - bungeeexecute "litebans:unmute <proc[IsSilent].context[<[silent]>]> <[user].name> <[reason]>"
+        - define sender <context.interaction.user.nickname[<context.group>].if_null[<context.interaction.user.name>]>
+        - bungeeexecute "litebans:unmute <proc[IsSilent].context[<[silent]>]> <[user].name> <[reason]> --sender=<[sender]>"
         - if <[silent]>:
             - ~discordinteraction reply interaction:<context.interaction> "<[user].name> was silently unmuted for <&dq><[reason]><&dq>"
         - else:
@@ -62,7 +67,8 @@ DiscordPunishCommands:
         - inject DefineUser
         - define reason <context.options.get[reason]>
         - define silent <context.options.get[silent]>
-        - bungeeexecute "litebans:kick <proc[IsSilent].context[<[silent]>]> <[user].name> <[reason]>"
+        - define sender <context.interaction.user.nickname[<context.group>].if_null[<context.interaction.user.name>]>
+        - bungeeexecute "litebans:kick <proc[IsSilent].context[<[silent]>]> <[user].name> <[reason]> --sender=<[sender]>"
         - if <[silent]>:
             - ~discordinteraction reply interaction:<context.interaction> "<[user].name> was silently kicked for <&dq><[reason]><&dq>"
         - else:
@@ -73,8 +79,9 @@ DiscordPunishCommands:
         - inject DefineUser
         - define reason <context.options.get[reason]>
         - define silent <context.options.get[silent]>
+        - define sender <context.interaction.user.nickname[<context.group>].if_null[<context.interaction.user.name>]>
         - inject DurationHandler
-        - bungeeexecute "litebans:tempban <proc[IsSilent].context[<[silent]>]> <[user].name> <[duration]> <[reason]>"
+        - bungeeexecute "litebans:tempban <proc[IsSilent].context[<[silent]>]> <[user].name> <[duration]> <[reason]> --sender=<[sender]>"
         - if <[silent]>:
             - ~discordinteraction reply interaction:<context.interaction> "<[user].name> was silently banned for <[duration]> for <&dq><[reason]><&dq>"
         - else:
@@ -85,8 +92,9 @@ DiscordPunishCommands:
         - inject DefineUser
         - define reason <context.options.get[reason]>
         - define silent <context.options.get[silent]>
+        - define sender <context.interaction.user.nickname[<context.group>].if_null[<context.interaction.user.name>]>
         - inject DurationHandler
-        - bungeeexecute "litebans:tempmute <proc[IsSilent].context[<[silent]>]> <[user].name> <[duration]> <[reason]>"
+        - bungeeexecute "litebans:tempmute <proc[IsSilent].context[<[silent]>]> <[user].name> <[duration]> <[reason]> --sender=<[sender]>"
         - if <[silent]>:
             - ~discordinteraction reply interaction:<context.interaction> "<[user].name> was silently muted for <[duration]> for <&dq><[reason]><&dq>"
         - else:
