@@ -14,6 +14,7 @@ AutoSmelt_Command:
 
 AutoSmelt_Handler:
     type: world
+    debug: false
     events:
         on block drops raw_* from breaking flagged:!NoAutoSmelt priority:-7152:
         - if <util.random_chance[<placeholder[ecoskills_metallurgy].player[<player>].mul[0.2]>]>:
@@ -22,7 +23,8 @@ AutoSmelt_Handler:
             - define newdrops <list>
             - foreach <[drops]> as:drop:
                 - define newdrops:->:<[drop].with[material=<[drop].material.name.after[raw_]>_ingot]>
-            - if <player.has_flag[itempickup]> && <player.flag[InventoryFilter].if_null[<list>].contains[<[item].material.name>].not>:
-                - give <[newdrops]> to:<player.inventory>
-            - else:
-                - drop <[newdrops]> <context.location>
+            - foreach <[newdrops]> as:item:
+                - if <player.has_flag[itempickup]> && <player.flag[InventoryFilter].if_null[<list>].contains[<[item].material.name>].not>:
+                    - give <[item]> to:<player.inventory>
+                - else:
+                    - drop <[item]> <context.location>
