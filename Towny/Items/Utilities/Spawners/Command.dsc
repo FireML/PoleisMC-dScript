@@ -359,6 +359,7 @@ PT_Spawners_BoostThreshold:
   
 PT_Spawners_Command_TabComplete:
   type: procedure
+  debug: false
   definitions: arg|player|server|args
   script:
   - define result <list>

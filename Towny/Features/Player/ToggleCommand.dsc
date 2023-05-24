@@ -85,6 +85,7 @@ Toggle_Command:
 
 Toggle_TabComplete:
     type: procedure
+    debug: false
     script:
     - define location <script[Toggle_Data].data_key[features]>
     - define tabcompletes <list>

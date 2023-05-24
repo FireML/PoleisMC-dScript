@@ -90,6 +90,7 @@ DisposeFilter_Command:
 
 DisposeFilter_TabComplete:
     type: procedure
+    debug: false
     definitions: args|player
     script:
     - determine <empty> if:<[player].exists.not>
