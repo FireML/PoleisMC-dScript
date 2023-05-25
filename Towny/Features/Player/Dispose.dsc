@@ -8,7 +8,7 @@ Dispose_Command:
     usage: /dispose
     permission: poleis.user.dispose
     script:
-    - inventory open d:DisposeGUI
+    - inventory open d:Dispose_GUI
 
 Dispose_Handler:
     type: world
