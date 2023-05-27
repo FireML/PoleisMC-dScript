@@ -12,7 +12,9 @@ Elevators_Handler:
 
         # Remove Elevator if it doesn't match the server data
         - if <[standingMaterial]> != <[elevatorMaterial]>:
-            - run Elevator_Remove def.loc:<context.location> def.event:false
+            - define loc <context.location>
+            - define drop true
+            - inject Elevator_Remove
             - stop
 
         # Handle Bossbar
@@ -99,6 +101,7 @@ Elevators_Handler:
 
         ## Remove an Elevator
         on player breaks block location_flagged:Elevator:
+        - determine passively cancelled
         - define loc <context.location>
         - define drop true
         - inject Elevator_Remove
@@ -193,6 +196,8 @@ Elevator_Remove:
     - flag <[loc].chunk> Elevators.<[loc].center.x>-<[loc].center.z>:<-:<[loc].center.y>
     # Decrement the chunk elevator count
     - flag <[loc].chunk> Elevators.count:--
+    # Remove the block
+    - modifyblock <[loc]> air
     # Drop if we have to
     - if <[drop]>:
         - drop Elevator_Block <[loc]>
