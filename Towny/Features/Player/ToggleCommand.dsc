@@ -59,10 +59,10 @@ Toggle_Data:
             command: cmi options chatspy toggle
             permission: cmi.command.options.chatspy
         commandspy:
-            command: cmi options chatspy toggle
+            command: cmi options cmdspy toggle
             permission: cmi.command.options.cmdspy
         signspy:
-            command: cmi options chatspy toggle
+            command: cmi options signspy toggle
             permission: cmi.command.options.signspy
         announcements:
             command: announcement
