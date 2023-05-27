@@ -3,7 +3,7 @@ KitHandler:
     debug: false
     events:
         ## Claim
-        on player right clicks !air with:*Kit using:hand:
+        on player right clicks block with:*Kit using:hand:
         - determine passively cancelled
         - ratelimit <player> 1t
         - define block <context.location.material.name>
@@ -13,8 +13,12 @@ KitHandler:
             - stop
 
         ## Container Dump
-        - if <[block]> matches barrel|chest|ender_chest|*Shulker_Box:
+        - if <player.has_flag[kits.unpack]> && <[block]> matches barrel|chest|ender_chest|*Shulker_Box:
             - stop if:<player.is_sneaking.not>
+            - if <player.has_flag[kits.confirmunpack].not>:
+                - flag <player> kits.confirmunpack expire:5s
+                - narrate "<&c>Shift + Right Click again to confirm."
+                - stop
             - if <[block]> == ender_chest:
                 - define inventory <player.enderchest>
             - else:
