@@ -43,7 +43,7 @@ DisposeFilter_Command:
     usage: /disposefilter [add/remove/toggle] [item]
     tab completions:
       1: add|remove|toggle
-      2: <proc[DisposeFilter_TabComplete].context[<context.args>|<player.if_null[null]>]>
+      2: <proc[DisposeFilter_TabComplete].context[<context.args.first>|<player>]>
     permission: poleis.user.disposefilter
     script:
     - stop if:<context.source_type.equals[player].not>
@@ -91,14 +91,13 @@ DisposeFilter_Command:
 DisposeFilter_TabComplete:
     type: procedure
     debug: false
-    definitions: args|player
+    definitions: arg|player
     script:
     - determine <empty> if:<[player].exists.not>
-    - determine <empty> if:<[player].equals[null]>
-    - determine <empty> if:<[args].exists.not>
-    - if <[args].get[1]> == add:
+    - determine <empty> if:<[arg].exists.not>
+    - if <[arg]> == add:
         - determine <server.material_types.parse[name]>
-    - else if <[args].get[1]> == remove:
+    - else if <[arg]> == remove:
         - determine <[player].flag[DisposeFilter.items].if_null[<empty>]>
     - else:
         - determine <empty>
