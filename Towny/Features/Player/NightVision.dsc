@@ -11,11 +11,11 @@ NightVision_Command:
     - if <player.has_flag[nightvision]>:
         - flag <player> nightvision:!
         - wait 1t
-        - cast NIGHT_VISION remove
+        - cast NIGHT_VISION remove <player>
         - narrate "<&c>Disabled Night Vision!"
     - else:
         - flag <player> nightvision
-        - cast NIGHT_VISION amplifier:1 duration:infinite hide_particles
+        - cast NIGHT_VISION amplifier:1 duration:infinite hide_particles <player>
         - narrate "<&a>Enabled Night Vision!"
 
 NightVision_Handler:
@@ -23,5 +23,8 @@ NightVision_Handler:
     debug: false
     events:
         after player join flagged:nightvision:
+        - wait 5t
+        - cast NIGHT_VISION duration:infinite hide_particles <player>
+        after player respawns flagged:nightvision:
         - wait 5t
         - cast NIGHT_VISION duration:infinite hide_particles <player>

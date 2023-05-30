@@ -56,6 +56,6 @@ RenameAllCommand:
         - stop
     # Success messages
     - if <context.raw_args> == remove:
-        - narrate "<server.flag[ServerName]> <&7>» <&a>Successfully removed the name of <[Renamed]> inventory slots of items!"
+        - narrate "<server.flag[ServerName]> <&7>» <&a>Successfully removed the name of <[Renamed]> slots!"
     - else:
-        - narrate "<server.flag[ServerName]> <&7>» <&a>Successfully renamed <&b><[Renamed]> <&a>inventory slots of items to <&r><[NewName]><&a>!"
+        - narrate "<server.flag[ServerName]> <&7>» <&a>Successfully renamed <&b><[Renamed]> <&a>slots to <&r><[NewName]><&a>!"

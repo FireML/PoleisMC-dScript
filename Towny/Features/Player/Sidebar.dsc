@@ -55,8 +55,10 @@ SidebarControl_Events:
   type: world
   events:
     on delta time secondly every:3:
+    - stop if:<server.plugins.parse[name].contains[Settlements].not>
     - sidebar title:<server.flag[ServerName]> values:<proc[SidebarControl].context[<player>]> players:<server.online_players.filter[has_flag[DisableScoreboard].not]> per_player
     on jobs command:
+    - stop if:<server.plugins.parse[name].contains[Settlements].not>
     - stop if:<player.exists.not>
     - stop if:<player.has_flag[DisableScoreboard]>
     - if <context.args.get[1].if_null[null].to_lowercase> == top:
@@ -70,6 +72,10 @@ SidebarControl_Command:
   tab completions:
     1: on|off|toggle
   script:
+  - if <server.plugins.parse[name].contains[Settlements].not>:
+    - narrate "<&c>This command has been disabled."
+    - narrate "<&c>Reason: <&e>Settlements Disabled"
+    - stop
   - choose <context.args.get[1].if_null[toggle]>:
     - case toggle:
       - if <player.has_flag[DisableScoreboard]>:

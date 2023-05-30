@@ -59,13 +59,13 @@ Toggle_Data:
             command: cmi options chatspy toggle
             permission: cmi.command.options.chatspy
         commandspy:
-            command: cmi options chatspy toggle
+            command: cmi options cmdspy toggle
             permission: cmi.command.options.cmdspy
         signspy:
-            command: cmi options chatspy toggle
+            command: cmi options signspy toggle
             permission: cmi.command.options.signspy
         announcements:
-            command: announce
+            command: announcement
             permission: poleis.user.announce
 
 Toggle_Command:
@@ -85,6 +85,7 @@ Toggle_Command:
 
 Toggle_TabComplete:
     type: procedure
+    debug: false
     script:
     - define location <script[Toggle_Data].data_key[features]>
     - define tabcompletes <list>

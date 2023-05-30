@@ -10,60 +10,56 @@ ItemUtilities_Handler:
     type: world
     debug: false
     events:
-        on player drops item:
-            # If the player doing the dropping doesn't have the antidrop perm, exit
-            - stop if:<player.has_permission[poleis.user.antidrop].not>
-            # If the item has the AntiDrop flag, deny the drop
-            - if <context.item.has_flag[AntiDrop]>:
-                # If there's no inventory space, then we're really sorry...
-                - if <player.inventory.can_fit[<context.item>].not>:
-                    - narrate "<server.flag[ServerName]> <&e>»<&c> Could not prevent dropping this item because your inventory is full!"
-                    - stop
-                - narrate "<server.flag[ServerName]> <&e>»<&r> This item is protected from accidental drops! Do <&c><element[/antidrop disable hand].on_click[/antidrop disable hand].on_hover[Toggle antidrop for the item in hand]><&f> to disable protection."
-                - determine cancelled
-                - stop
-            # If the player has disabled the anti-drop, exit
-            - if <player.has_flag[AntiDropOff]>:
-                - stop
-            # If this item doesn't have durability, exit
-            - if <context.item.max_durability> < 1:
-                - stop
-            # If this item has been flagged as temporarily droppable, exit
-            - if <player.has_flag[AntiDropRepeat]> && <player.flag[AntiDropRepeat].as[item]> == <context.item>:
-                - flag player AntiDropRepeat:!
-                - stop
-            # If there is no inventory space, we can't prevent the drop
+        on player drops item permission:poleis.user.antidrop:
+        # If the item has the AntiDrop flag, deny the drop
+        - if <context.item.has_flag[AntiDrop]>:
+            # If there's no inventory space, then we're really sorry...
             - if <player.inventory.can_fit[<context.item>].not>:
-                - narrate "<server.flag[ServerName]> <&e>»<&4> Could not prevent dropping this item because your inventory is full!"
+                - narrate "<server.flag[ServerName]> <&e>»<&c> Could not prevent dropping this item because your inventory is full!"
                 - stop
-            # Otherwise, flag this item for 5 seconds on the player, and notify them of the prevention
-            - flag player AntiDropRepeat:<context.item> duration:5s
-            - narrate "<server.flag[ServerName]> <&e>»<&r> Prevented dropping this item. Press <&c>Q<&f> to confirm dropping, or do <&c><element[/antidrop].on_click[/antidrop].on_hover[Toggle antidrop]><&f> to disable automatic antidrop."
+            - narrate "<server.flag[ServerName]> <&e>»<&r> This item is protected from accidental drops! Do <&c><element[/antidrop disable hand].on_click[/antidrop disable hand].on_hover[Toggle antidrop for the item in hand]><&f> to disable protection."
             - determine cancelled
+            - stop
+        # If the player has disabled the anti-drop, exit
+        - if <player.has_flag[AntiDropOff]>:
+            - stop
+        # If this item doesn't have durability, exit
+        - if <context.item.max_durability> < 1:
+            - stop
+        # If this item has been flagged as temporarily droppable, exit
+        - if <player.has_flag[AntiDropRepeat]> && <player.flag[AntiDropRepeat].as[item]> == <context.item>:
+            - flag <player> AntiDropRepeat:!
+            - stop
+        # If there is no inventory space, we can't prevent the drop
+        - if <player.inventory.can_fit[<context.item>].not>:
+            - narrate "<server.flag[ServerName]> <&e>»<&c> Could not prevent dropping this item because your inventory is full!"
+            - stop
+        # Otherwise, flag this item for 5 seconds on the player, and notify them of the prevention
+        - flag <player> AntiDropRepeat:<context.item> duration:5s
+        - narrate "<server.flag[ServerName]> <&e>»<&r> Prevented dropping this item. Press <&c>Q<&f> to confirm dropping, or do <&c><element[/antidrop].on_click[/antidrop].on_hover[Toggle antidrop]><&f> to disable automatic antidrop."
+        - determine cancelled
         on player places block:
-            # If the item has the AntiPlace flag, block placement
-            - if <context.item_in_hand.has_flag[AntiPlace]>:
-                - narrate "<server.flag[ServerName]> <&e>»<&r> This item is protected from accidental placement! Do <&c><element[/antiplace disable].on_click[/antiplace disable].on_hover[Disable antiplace for the item in hand]><&f> to disable protection."
-                - determine cancelled
-        on player item takes damage:
-            # If the player doesn't have permissions for durability notifications, exit
-            - stop if:<player.has_permission[poleis.user.durability].not>
-            # If the player has notifications disabled, exit
-            - if <player.has_flag[DurabilityAlert]> && <player.flag[DurabilityAlert].is_integer.not>:
-                - stop
-            # Determine whether the item is in the danger zone
-            - define threshold <player.flag[DurabilityAlert]||10>
-            - define durability <context.item.max_durability.sub_int[<context.item.durability>]>
-            - define percent <[durability].div[<context.item.max_durability>].mul[100]>
-            - if <[percent]> < <[threshold]> && <player.has_flag[DurabilityAlertCooldown.<context.slot>].not>:
-                # Add a flag on this slot limiting notifications to 5 minute intervals so we don't spam the player with notifications
-                - flag player DurabilityAlertCooldown.<context.slot>:true duration:5m
-                # Get the name of the item - if it has a display name, use it, otherwise use the material name
-                - if <context.item.has_display>:
-                    - define itemName <context.item.display>
-                - else:
-                    - define itemName <context.item.material.translated_name>
-                - narrate "<server.flag[ServerName]> <&e>»<&r> Your [<element[<[itemName]>].on_hover[<context.item>].type[SHOW_ITEM]>] is below <[threshold]><&pc> durability (<[percent].round_down_to_precision[1]><&pc>). You should consider repairing it, or crafting a replacement!"
+        # If the item has the AntiPlace flag, block placement
+        - if <context.item_in_hand.has_flag[AntiPlace]>:
+            - narrate "<server.flag[ServerName]> <&e>»<&r> This item is protected from accidental placement! Do <&c><element[/antiplace disable].on_click[/antiplace disable].on_hover[Disable antiplace for the item in hand]><&f> to disable protection."
+            - determine cancelled
+        on player item takes damage permission:poleis.user.durability:
+        # If the player has notifications disabled, exit
+        - if <player.has_flag[DurabilityAlert]> && <player.flag[DurabilityAlert].is_integer.not>:
+            - stop
+        # Determine whether the item is in the danger zone
+        - define threshold <player.flag[DurabilityAlert].if_null[10]>
+        - define durability <context.item.max_durability.sub_int[<context.item.durability>]>
+        - define percent <[durability].div[<context.item.max_durability>].mul[100]>
+        - if <[percent]> < <[threshold]> && <player.has_flag[DurabilityAlertCooldown.<context.slot>].not>:
+            # Add a flag on this slot limiting notifications to 5 minute intervals so we don't spam the player with notifications
+            - flag <player> DurabilityAlertCooldown.<context.slot>:true duration:5m
+            # Get the name of the item - if it has a display name, use it, otherwise use the material name
+            - if <context.item.has_display>:
+                - define itemName <context.item.display>
+            - else:
+                - define itemName <context.item.material.translated_name>
+            - narrate "<server.flag[ServerName]> <&e>»<&r> Your [<element[<[itemName]>].hover_item[<context.item>]>] is below <[threshold]><&pc> durability (<[percent].round_down_to_precision[1]><&pc>). You should consider repairing it, or crafting a replacement!"
 
 AntiDrop_Command:
     type: command
@@ -80,12 +76,12 @@ AntiDrop_Command:
         - if <context.args.size> == 0:
             # If the player has the flag, remove it
             - if <player.has_flag[AntiDropOff]>:
-                - flag player AntiDropOff:!
+                - flag <player> AntiDropOff:!
                 - narrate "<server.flag[ServerName]> <&e>»<&r> All armor and tools are now protected from accidental drops."
                 - stop
             # Otherwise, add it
             - else:
-                - flag player AntiDropOff:true
+                - flag <player> AntiDropOff:true
                 - narrate "<server.flag[ServerName]> <&e>»<&r> Armor and tools are no longer protected from accidental drops unless you manually protected them."
                 - stop
         # Otherwise switch on the first argument
@@ -111,7 +107,7 @@ AntiDrop_Command:
                 # And there isn't a second argument...
                 - else:
                     # Turn the player's generic anti-drop on
-                    - flag player AntiDropOff:!
+                    - flag <player> AntiDropOff:!
                     - narrate "<server.flag[ServerName]> <&e>»<&r> All armor and tools are now protected from accidental drops."
                     - stop
             # If the player chose disable...
@@ -135,7 +131,7 @@ AntiDrop_Command:
                 # And there isn't a second argument...
                 - else:
                     # Turn the player's generic anti-drop off
-                    - flag player AntiDropOff:true
+                    - flag <player> AntiDropOff:true
                     - narrate "<server.flag[ServerName]> <&e>»<&r> Armor and tools are no longer protected from accidental drops unless you manually protected them."
                     - stop
             # If the player didn't type 'disable' or 'enable', error out
@@ -200,11 +196,11 @@ Durability_Command:
         - else if <context.args.get[1].to_lowercase> == off:
             # Turn the alerts off for the player and let them know
             - narrate "<server.flag[ServerName]> <&e>»<&r> You will no longer be notified if your equipment durability gets low."
-            - flag player DurabilityAlert:false
+            - flag <player> DurabilityAlert:false
         # If the first argument wasn't off, but also isn't a whole number between 1 and 100
         - else if <context.args.get[1].is_integer.not> || <context.args.get[1]> < 1 || <context.args.get[1]> > 100:
             - narrate "<server.flag[ServerName]> <&e>»<&r> Please specify an integer percentage between 1 and 100 to set your durability warning level"
         # Otherwise, set the players durability alert to their chosen number
         - else:
-            - flag player DurabilityAlert:<context.args.get[1]>
+            - flag <player> DurabilityAlert:<context.args.get[1]>
             - narrate "<server.flag[ServerName]> <&e>»<&r> You will be notified if damage to your equipment reduces it below <context.args.get[1]><&pc>"

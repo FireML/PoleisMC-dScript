@@ -1,4 +1,3 @@
-## Needs Donator List
 LegacyDonator_Handler:
     type: world
     events:

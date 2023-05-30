@@ -1,17 +1,4 @@
-Kits_Command:
-    type: command
-    debug: false
-    name: kits
-    description: Allows the player to redeem kits
-    usage: /kits
-    aliases:
-    - kit
-    - kitopen
-    permission: poleis.user.kits
-    script:
-    - inventory open destination:KitGUI
-
-KitGUI:
+Kit_GUI:
     type: inventory
     debug: false
     gui: true
@@ -52,18 +39,18 @@ Item_KitGUI_PrevPage:
     display name: Previous Page
 
 # Event Handling
-KitGUI_Handler:
+Kit_GUI_Handler:
     type: world
     debug: false
     events:
-        on player drags in KitGUI:
+        on player drags in Kit_GUI:
         - determine passively cancelled
-        on player clicks *Kit in KitGUI:
+        on player clicks *Kit in Kit_GUI:
         - determine passively cancelled
         - if <player.has_flag[kitsclaimed.<context.item.script>].not>:
             - give <context.item.script.name>
-            - inventory close destination:KitGUI
+            - inventory close
             - flag <player> kitsclaimed.<context.item.script> expire:24h
         - else:
-            - inventory close destination:KitGUI
+            - inventory close
             - narrate "<&c>You must wait <player.flag_expiration[kitsclaimed.<context.item.script>].from_now.formatted> until you can claim this again!"

@@ -18,4 +18,5 @@ DeathAnnounce_Handler:
     debug: false
     events:
         on player dies:
-        - announce to_flagged:deathannounce "<player.name> died."
+        - announce to_flagged:deathannounce <context.message>
+        - determine NO_MESSAGE

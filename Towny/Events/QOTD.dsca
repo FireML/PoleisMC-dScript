@@ -1,0 +1,9 @@
+QOTD:
+    type: world
+    events:
+        on system time 22:00:
+        - if <server.flag[QOTD.questions].is_empty>:
+            - discordmessage id:assistant channel:995489099190378587 "Ran out of QOTD Questions."
+            - stop
+        - else:
+            - discordmessage id:assistant channel:1051629520895090758 "<discord_role[995832617553379462].mention> <server.flag[QOTD.questions].random.parse_color>"
