@@ -28,7 +28,7 @@ Chemist_EXPBank_Command:
                 - stop
         - case deposit:
             - define deposit <context.args.get[2].if_null[null]>
-            - if <[deposit].is_integer> && <player.calculate_xp.round_down> >= <[deposit]>:
+            - if <[deposit].is_integer> && <player.calculate_xp> >= <[deposit]>:
                 - flag <player> bankexp.total:+:<[deposit]>
                 - experience take <[deposit]>
                 - narrate "<&color[#de5273]>Chemist <&7>» <&b>Deposited <[deposit]> EXP into your bank."
@@ -42,7 +42,7 @@ Chemist_EXPBank_Command:
                 - narrate "<&color[#de5273]>Chemist <&7>» <&c>Disabled EXP Bank"
             - else:
                 - flag <player> bankexp.enabled
-                - flag <player> bankexp.total:+:<player.calculate_xp.round_down>
+                - flag <player> bankexp.total:+:<player.calculate_xp>
                 - experience set 0
                 - narrate "<&color[#de5273]>Chemist <&7>» <&a>Enabled EXP Bank"
 
