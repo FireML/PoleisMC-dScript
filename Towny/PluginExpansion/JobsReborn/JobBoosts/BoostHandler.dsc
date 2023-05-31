@@ -13,7 +13,7 @@ Boost_Handler:
         - take iteminhand
         - flag <player> PersonalEXP:<util.time_now.add[<[duration]>]> expire:<[duration]>
         - execute as_server "lp user <player.name> permission settemp jobs.boost.all.exp.<[boost].div[100]> true <[duration]> server=towny"
-        - narrate "<server.flag[ServerName]> <&7>» <&a>Started a <&b><[boost]><&pc> <&a>Personal EXP Boost for <&b><[duration]>"
+        - narrate "<server.flag[ServerName]> <&7>» <&a>Started a <&b><[boost]><&pc> <&a>Personal EXP Boost for <&b><duration[<[duration]>].formatted_words>"
         - wait <[duration]>
         - narrate "<server.flag[ServerName]> <&7>» <&a>Your <&b><[boost]><&pc> <&a>Personal EXP Boost has ended"
 
@@ -27,7 +27,7 @@ Boost_Handler:
         - take iteminhand
         - flag <player> PersonalIncome:<util.time_now.add[<[duration]>]> expire:<[duration]>
         - execute as_server "lp user <player.name> permission settemp jobs.boost.all.money.<[boost].div[100]> true <[duration]> server=towny"
-        - narrate "<server.flag[ServerName]> <&7>» <&a>Started a <&b><[boost]><&pc> <&a>Personal Income Boost for <&b><[duration]>"
+        - narrate "<server.flag[ServerName]> <&7>» <&a>Started a <&b><[boost]><&pc> <&a>Personal Income Boost for <&b><duration[<[duration]>].formatted_words>"
         - wait <[duration]>
         - narrate "<server.flag[ServerName]> <&7>» <&a>Your <&b><[boost]><&pc> <&a>Personal Income Boost has ended"
 
@@ -42,7 +42,7 @@ Boost_Handler:
         - take iteminhand
         - flag server GlobalEXP:<util.time_now.add[<[duration]>]> expire:<[duration]>
         - execute as_server "jobs expboost all <[boost].div[100]> <[duration]>"
-        - announce "<server.flag[ServerName]> <&7>» <&b><player.name> <&a>has started a <&b><context.item.flag[boost]><&pc> <&a>Global EXP Boost for <&b><[duration]>"
+        - announce "<server.flag[ServerName]> <&7>» <&b><player.name> <&a>has started a <&b><context.item.flag[boost]><&pc> <&a>Global EXP Boost for <&b><duration[<[duration]>].formatted_words>"
         - wait <[duration]>
         - announce "<server.flag[ServerName]> <&7>» <&a>The <&b><context.item.flag[boost]><&pc> <&a>Global EXP Boost has ended"
 
@@ -56,7 +56,7 @@ Boost_Handler:
         - take iteminhand
         - flag server GlobalIncome:<util.time_now.add[<[duration]>]> expire:<[duration]>
         - execute as_server "jobs moneyboost all <[boost].div[100]> <[duration]>"
-        - announce "<server.flag[ServerName]> <&7>» <&b><player.name> <&a>has started a <&b><context.item.flag[boost]><&pc> <&a>Global Income Boost for <&b><[duration]>"
+        - announce "<server.flag[ServerName]> <&7>» <&b><player.name> <&a>has started a <&b><context.item.flag[boost]><&pc> <&a>Global Income Boost for <&b><duration[<[duration]>].formatted_words>"
         - wait <[duration]>
         - announce "<server.flag[ServerName]> <&7>» <&a>The <&b><context.item.flag[boost]><&pc> <&a>Global Income Boost has ended"
 
