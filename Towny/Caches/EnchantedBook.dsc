@@ -1,10 +1,11 @@
-Enchanted_Book_Cache:
+EnchantedBook_Cache:
     type: item
     debug: false
     material: player_head
     display name: <&d>Enchanted Book Cache
     flags:
-      PreventUse: true
+      PreventPlace: true
+      PreventEquip: true
     mechanisms:
         skull_skin: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGJlMmJhZjQwZmQ4NWViNTczZmU1YjJlNWI2Yzg4MTdjZjUwZjg4M2Q5NTc2OTQxNTgwN2FiMDcyODhhNDdjZCJ9fX0=
     lore:
@@ -15,29 +16,29 @@ Enchanted_Book_Cache:
     - <empty>
     - <&a>Right Click to Open
 
-Enchanted_Book_Cache_Handler:
+EnchantedBook_Cache_Handler:
     type: world
     debug: false
     events:
-        on player right clicks block with:Enchanted_Book_Cache using:hand:
+        on player right clicks block with:EnchantedBook_Cache using:hand:
         - determine passively cancelled
         - take iteminhand quantity:1
-        - define reward <script[Enchanted_Book_Cache_Items].data_key[items].random>
+        - define reward <script[EnchantedBook_Cache_Items].data_key[items].random>
         - if <[reward].starts_with[command<&co>]>:
             - execute as_server "<[reward].after[command<&co>].after[<&dq>].before[<&dq>].replace[{player}].with[<player.name>]>"
         - else:
             - give <[reward]>
 
-Enchanted_Book_Cache_Items:
+EnchantedBook_Cache_Items:
     type: data
-    debug: true
+    debug: false
     items:
     - enchanted_book[enchantments=mending=1]
     - enchanted_book[enchantments=unbreaking=1]
     - enchanted_book[enchantments=unbreaking=2]
     - enchanted_book[enchantments=unbreaking=3]
     - enchanted_book[enchantments=curse_of_vanishing=1]
-    - enchanted_book[enchantments=aqua_infinity=1]
+    - enchanted_book[enchantments=aqua_affinity=1]
     - enchanted_book[enchantments=blast_protection=1]
     - enchanted_book[enchantments=blast_protection=2]
     - enchanted_book[enchantments=blast_protection=3]
@@ -50,10 +51,10 @@ Enchanted_Book_Cache_Items:
     - enchanted_book[enchantments=feather_falling=2]
     - enchanted_book[enchantments=feather_falling=3]
     - enchanted_book[enchantments=feather_falling=4]
-    - enchanted_book[enchantments=fire_protection=1]
-    - enchanted_book[enchantments=fire_protection=2]
-    - enchanted_book[enchantments=fire_protection=3]
-    - enchanted_book[enchantments=fire_protection=4]
+    - enchanted_book[enchantments=protection_fire=1]
+    - enchanted_book[enchantments=protection_fire=2]
+    - enchanted_book[enchantments=protection_fire=3]
+    - enchanted_book[enchantments=protection_fire=4]
     - enchanted_book[enchantments=frost_walker=1]
     - enchanted_book[enchantments=frost_walker=2]
     - enchanted_book[enchantments=projectile_protection=1]
@@ -95,6 +96,7 @@ Enchanted_Book_Cache_Items:
     - enchanted_book[enchantments=impaling=5]
     - enchanted_book[enchantments=knockback=1]
     - enchanted_book[enchantments=knockback=2]
+    - enchanted_book[enchantments=knockback=3]
     - enchanted_book[enchantments=sharpness=1]
     - enchanted_book[enchantments=sharpness=2]
     - enchanted_book[enchantments=sharpness=3]

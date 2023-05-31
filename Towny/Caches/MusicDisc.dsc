@@ -8,6 +8,7 @@ MusicDisc_Cache:
     - <&a>Right Click to Open
     flags:
       PreventPlace: true
+      preventequip: true
 
 MusicDisc_Cache_Handler:
     type: world

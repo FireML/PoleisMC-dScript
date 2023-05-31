@@ -5,6 +5,7 @@ Potion_Cache:
     display name: <&e>Potion Cache
     flags:
       PreventUse: true
+      PreventEquip: true
     lore:
     - <empty>
     - <&a>Right Click to Open
