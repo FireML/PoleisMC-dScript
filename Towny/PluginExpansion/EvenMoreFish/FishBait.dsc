@@ -11,11 +11,14 @@ FishBait_Command:
     script:
     - choose <context.args.first.if_null[null]>:
         - case use:
+            - if <server.online_players_flagged[!vanished].size> < 5:
+                - narrate "<&a>[EvenMoreFish] <&f>There's not enough players online to start a fishing competition. (<server.online_players_flagged[!vanished].size>/5)"
+                - stop
             - if <player.flag[fishbaits].if_null[0]> <= 0:
-                - narrate "<&c>You don't have any Fish Baits"
+                - narrate "<&a>[EvenMoreFish] <&f>You don't have any Fish Baits"
                 - stop
             - if <placeholder[emf_competition_active]>:
-                - narrate "<&c>There is already an EMF Competition active."
+                - narrate "<&a>[EvenMoreFish] <&f>There is already an EMF Competition active."
                 - stop
             - else:
                 - execute as_server "emf admin competition start 600"
@@ -25,21 +28,21 @@ FishBait_Command:
                 - stop
             - define target <server.match_player[<context.args.get[2].if_null[null]>].if_null[<player>]>
             - flag <[target]> fishbaits:++
-            - narrate "<&a>Given <&b><[target].name> <&a>a fish bait. New total is <&b><[target].flag[fishbaits].if_null[0]>" if:<player.equals[<[target]>].not>
-            - narrate "<&a>You have been given a fish bait. New total<&co> <&b><[target].flag[fishbaits].if_null[0]>" targets:<[target]>
+            - narrate "<&a>[EvenMoreFish] <&f>Given <&b><[target].name> <&f>a fish bait. New total is <&b><[target].flag[fishbaits].if_null[0]>" if:<player.equals[<[target]>].not>
+            - narrate "<&a>[EvenMoreFish] <&f>You have been given a fish bait. New total<&co> <&b><[target].flag[fishbaits].if_null[0]>" targets:<[target]>
             - stop
         - case remove:
             - if <player.exists> && <player.has_permission[poleis.admin.fishbait].not>:
                 - stop
             - define target <server.match_player[<context.args.get[2].if_null[null]>].if_null[<player>]>
             - flag <[target]> fishbaits:--
-            - narrate "<&a>Taken a fish bait from <&b><[target].name> <&a>. New total is <&b><[target].flag[fishbaits].if_null[0]>" if:<player.equals[<[target]>].not>
-            - narrate "<&a>You have had a fish bait taken away. New total<&co> <&b><[target].flag[fishbaits].if_null[0]>" targets:<[target]>
+            - narrate "<&a>[EvenMoreFish] <&f>Taken a fish bait from <&b><[target].name> <&f>. New total is <&b><[target].flag[fishbaits].if_null[0]>" if:<player.equals[<[target]>].not>
+            - narrate "<&a>[EvenMoreFish] <&f>You have had a fish bait taken away. New total<&co> <&b><[target].flag[fishbaits].if_null[0]>" targets:<[target]>
             - stop
         - default:
-            - narrate "<&a>Your Fish Baits<&co> <&b><player.flag[fishbaits].if_null[0]>"
+            - narrate "<&a>[EvenMoreFish] <&f>Your Fish Baits<&co> <&b><player.flag[fishbaits].if_null[0]>"
             - if <player.flag[fishbaits].if_null[0]> > 0:
-                - narrate "<&e>Use a fishbait with <&b>/fishbait use"
+                - narrate "<&a>[EvenMoreFish] <&f>Use a fishbait with <&b>/fishbait use"
 
 FishBait_TabComplete:
     type: procedure
