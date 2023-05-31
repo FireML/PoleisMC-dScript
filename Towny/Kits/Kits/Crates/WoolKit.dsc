@@ -3,6 +3,7 @@ Wool_Kit:
    debug: false
    material: lime_shulker_box
    display name: <&c><&l>Wool Kit
+   
    contents:
    - Red_Wool[Quantity=16]
    - Orange_Wool[Quantity=16]

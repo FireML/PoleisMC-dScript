@@ -3,6 +3,7 @@ Concrete_Kit:
    debug: false
    material: lime_shulker_box
    display name: <&c><&l>Concrete Kit
+   
    contents:
    - Red_Concrete[Quantity=16]
    - Orange_Concrete[Quantity=16]

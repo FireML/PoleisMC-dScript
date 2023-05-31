@@ -3,23 +3,24 @@ Terracotta_Kit:
     debug: false
     material: lime_shulker_box
     display name: <&c><&l>Terracotta Kit
+
     contents:
-    - Red_Terracotta[Quantity=32]
-    - Orange_Terracotta[Quantity=32]
-    - Yellow_Terracotta[Quantity=32]
-    - Lime_Terracotta[Quantity=32]
-    - Green_Terracotta[Quantity=32]
-    - Cyan_Terracotta[Quantity=32]
-    - Light_Blue_Terracotta[Quantity=32]
-    - Blue_Terracotta[Quantity=32]
-    - Purple_Terracotta[Quantity=32]
-    - Magenta_Terracotta[Quantity=32]
-    - Pink_Terracotta[Quantity=32]
-    - White_Terracotta[Quantity=32]
-    - Light_Gray_Terracotta[Quantity=32]
-    - Gray_Terracotta[Quantity=32]
-    - Black_Terracotta[Quantity=32]
-    - Brown_Terracotta[Quantity=32]
+    - Red_Terracotta[Quantity=16]
+    - Orange_Terracotta[Quantity=16]
+    - Yellow_Terracotta[Quantity=16]
+    - Lime_Terracotta[Quantity=16]
+    - Green_Terracotta[Quantity=16]
+    - Cyan_Terracotta[Quantity=16]
+    - Light_Blue_Terracotta[Quantity=16]
+    - Blue_Terracotta[Quantity=16]
+    - Purple_Terracotta[Quantity=16]
+    - Magenta_Terracotta[Quantity=16]
+    - Pink_Terracotta[Quantity=16]
+    - White_Terracotta[Quantity=16]
+    - Light_Gray_Terracotta[Quantity=16]
+    - Gray_Terracotta[Quantity=16]
+    - Black_Terracotta[Quantity=16]
+    - Brown_Terracotta[Quantity=16]
     lore:
     - <&e>Left Click to Preview
     - <&e>Right Click to Claim
