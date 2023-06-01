@@ -1,8 +1,8 @@
 CommonMapart_Kit:
     type: item
     debug: false
-    material: light_blue_shulker_box
-    display name: <&c><&l>CommonMapart Kit
+    material: light_gray_shulker_box
+    display name: <&c><&l>Common Mapart Kit
 
     contents:
     - Packed_Ice[Quantity=16]
