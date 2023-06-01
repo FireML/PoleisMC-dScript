@@ -67,6 +67,12 @@ Toggle_Data:
         announcements:
             command: announcement
             permission: poleis.user.announce
+        kitunpack:
+            command: kit unpack
+            permission: <empty>
+        shulkerunpack:
+            command: shulkerunpack
+            permission: poleis.user.shulkerunpack
 
 Toggle_Command:
     type: command

@@ -3,15 +3,8 @@ ShulkerUnpack_Command:
     name: shulkerunpack
     description: Toggles Shulker Unpacking
     usage: /shulkerunpack
-    tab completions:
-      1: howto
     permission: poleis.user.shulkerunpack
     script:
-    - if <context.args.get[1].if_null[null]> == howto:
-        - narrate <empty>
-        - narrate "<&b>Shift + Right Click a Container with a Shulker Box to put the Shulker Box's contents into the Container"
-        - narrate <empty>
-        - stop
     - if <player.has_flag[shulkerunpack]>:
         - flag <player> shulkerunpack:!
         - narrate "<&c>Disabled Shulker Unpacking"
