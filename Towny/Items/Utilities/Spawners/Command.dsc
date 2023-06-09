@@ -10,8 +10,6 @@ PT_Spawners_Command:
       - <&6><&l>Spawners Help<&co>
       - <&3><&l>/spawner [help] <&b>- <&f>Show this help menu
       - <&3><&l>/spawner upgrade <&b>- <&f>Upgrade the targeted spawner
-      - <&3><&l>/spawner info <&b>- <&f>Show the upgrades of the
-      -   <&f>spawner you are looking at
       - <&3><&l>/spawner boost <&b>- <&f>Show the spawner related boosts
       -   <&f>currently applied to you
       HelpAdmin:
