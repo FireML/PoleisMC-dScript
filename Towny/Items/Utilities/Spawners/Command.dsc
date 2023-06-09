@@ -8,22 +8,24 @@ PT_Spawners_Command:
     Messages:
       Help:
       - <&6><&l>Spawners Help<&co>
-      - <&3><&l>/spawner [help] <&b>- <&f>Show this help menu
-      - <&3><&l>/spawner upgrade <&b>- <&f>Upgrade the targeted spawner
-      - <&3><&l>/spawner boost <&b>- <&f>Show the spawner related boosts
+      - <&3>/spawner [help] <&b>- <&f>Show this help menu
+      - <&3>/spawner upgrade <&b>- <&f>Upgrade the targeted spawner
+      - <&3>/spawner boost <&b>- <&f>Show the spawner related boosts
       -   <&f>currently applied to you
+      - <&3>/spawner radiuscharge <&b>- <&f>Charges spawners around you
+      - <&3>/spawner recipe <&b>- <&f>Shows you the spawner recipes
       HelpAdmin:
-      - <&3><&l>/spawner givespawner <&b><&lt>player<&gt> <&lt>type<&gt> [quantity] - <&f>Give a
+      - <&3>/spawner givespawner <&b><&lt>player<&gt> <&lt>type<&gt> [quantity] - <&f>Give a
       -   <&f>spawner to the player
-      - <&3><&l>/spawner giveshard <&b><&lt>player<&gt> [tier] [amount] - <&f>Give
+      - <&3>/spawner giveshard <&b><&lt>player<&gt> [tier] [amount] - <&f>Give
       -   <&f>spawner shards to a player
-      - <&3><&l>/spawner givecore <&b><&lt>player<&gt> <&lt>type<&gt>/random [amount] - <&f>Give
+      - <&3>/spawner givecore <&b><&lt>player<&gt> <&lt>type<&gt>/random [amount] - <&f>Give
       -   <&f>spawner cores to a player
-      - <&3><&l>/spawner boost <&b><&lt>player<&gt> <&lt>type<&gt>/random <&lt>amount<&gt> <&lt>duration<&gt>
+      - <&3>/spawner boost <&b><&lt>player<&gt> <&lt>type<&gt>/random <&lt>amount<&gt> <&lt>duration<&gt>
       -   <&f>Give the specified player a greater drop chance to
       -   <&f>get the spawner drops specified by <&b><&lt>type<&gt><&f>. Using
       -   <&f>a boost of the same type overrides the existing one
-      - <&3><&l>/spawner boost <&b>-global <&lt>type<&gt> <&lt>amount<&gt> <&lt>duration<&gt>
+      - <&3>/spawner boost <&b>-global <&lt>type<&gt> <&lt>amount<&gt> <&lt>duration<&gt>
       -   <&f>Give all players a greater drop chance to get the
       -   <&f>spawner drops specified by <&b><&lt>type<&gt><&f>. Activating
       -   <&f>multiple boosts will increase the duration.
