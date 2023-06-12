@@ -50,7 +50,14 @@ Kit_GUI_Handler:
         - if <player.has_flag[kitsclaimed.<context.item.script>].not>:
             - give <context.item.script.name>
             - inventory close
-            - flag <player> kitsclaimed.<context.item.script> expire:24h
+            - if <context.item.flag[cooldown].if_null[24h]> == infinite:
+                - flag <player> kitsclaimed.<context.item.script>
+            - else:
+                - flag <player> kitsclaimed.<context.item.script> expire:24h
         - else:
             - inventory close
-            - narrate "<&c>You must wait <player.flag_expiration[kitsclaimed.<context.item.script>].from_now.formatted> until you can claim this again!"
+            - define timeLeft <player.flag_expiration[kitsclaimed.<context.item.script>].from_now.formatted.if_null[null]>
+            - if <[timeLeft]> == null:
+                - narrate "<&c>This kit is a one-time use."
+            - else:
+                - narrate "<&c>You must wait <player.flag_expiration[kitsclaimed.<context.item.script>].from_now.formatted> until you can claim this again!"
