@@ -11,6 +11,9 @@ KitHandler:
         - if <[items].is_empty>:
             - narrate "<server.flag[ServerName]> <&7>» <&c>This Kit does not have any contents. Please report this to a Staff Member."
             - stop
+        
+        - define commands <[items].filter[starts_with[command<&co>]]>
+        - define items <[items].filter[starts_with[command<&co>].not]>
 
         ## Container Dump
         - if <player.has_flag[kits.unpack]> && <[block]> matches barrel|chest|ender_chest|*Shulker_Box:
@@ -28,14 +31,22 @@ KitHandler:
                 - stop
             - take item:<context.item>
             - give <[items]> to:<[inventory]>
+            - foreach <[commands]> as:command:
+                - execute as_server <[command].after[command<&co>].after[<&dq>].before[<&dq>].replace[{player}].with[<player.name>]>
+            - narrate "<server.flag[ServerName]> <&7>» <&c>This kit contained commands. Any relevant items have been added to your inventory." if:<[commands].is_empty.not>
 
         ## Inventory Dump
         - else:
-            - if <player.inventory.can_fit[<[items]>].not>:
+            - define checkitems <[items]>
+            - foreach <[commands]> as:c:
+                - define checkitems:->:<item[KitPreview_GUI_CommandMarker]>
+            - if <player.inventory.can_fit[<[checkitems]>].not>:
                 - narrate "<server.flag[ServerName]> <&7>» <&c>You do not have enough inventory space to open this kit."
                 - stop
             - take item:<context.item>
             - give <[items]>
+            - foreach <[commands]> as:command:
+                - execute as_server <[command].after[command<&co>].after[<&dq>].before[<&dq>].replace[{player}].with[<player.name>]>
 
         ## Prevent Place
         on player places *Kit:
@@ -44,9 +55,3 @@ KitHandler:
         ## Prevent Offhand
         on player right clicks block with:*Kit using:off_hand:
         - determine cancelled
-
-        ## Preview
-        on player left clicks block with:*Kit:
-        - define contents <context.item.flag[contents].if_null[<list>]>
-        - inventory open destination:KitPreview_GUI
-        - inventory set destination:<player.open_inventory> origin:<[contents]>

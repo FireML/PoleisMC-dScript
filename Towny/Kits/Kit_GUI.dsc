@@ -6,7 +6,7 @@ Kit_GUI:
     title: <&8>Kits
     size: 45
     procedural items:
-        - define kititems <list[TestKit|Starter_Kit]>
+        - define kititems <list[Test_Kit]>
         - define allowedItems <list>
         - foreach <[kititems]>:
             - if <player.has_permission[<[value].as[item].flag[permission]>]>:
