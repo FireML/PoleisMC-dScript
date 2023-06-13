@@ -40,10 +40,12 @@ Elevators_Handler:
         ## Attempt to Ascend
         on player jumps flagged:ElevatorUser:
         # Gather Definitions
-        - if <player.standing_on.has_flag[Elevator]>:
-            - define sourceElevator <player.standing_on.center>
-        - else if <player.standing_on.is_spawnable>:
-            - define sourceElevator <player.standing_on.below.center>
+        - define standing <player.standing_on>
+        - stop if:<[standing].exists.not>
+        - if <[standing].has_flag[Elevator]>:
+            - define sourceElevator <[standing].center>
+        - else if <[standing].is_spawnable>:
+            - define sourceElevator <[standing].below.center>
         - else:
             - stop
         
@@ -199,5 +201,4 @@ Elevator_Remove:
     # Remove the block
     - modifyblock <[loc]> air
     # Drop if we have to
-    - if <[drop]>:
-        - drop Elevator_Block <[loc]>
+    - drop Elevator_Block <[loc]> if:<[drop]>
