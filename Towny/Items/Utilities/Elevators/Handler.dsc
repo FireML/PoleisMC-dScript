@@ -63,6 +63,7 @@ Elevators_Handler:
             # Store the previous location so we can check that it's clear
             - define targetLocation <player.location.center.with_y[<[stack].get[<[currentIndex].add[1]>]>].above[0.5]>
             - if <[targetLocation].is_spawnable>:
+                - flag <player> Elevators.lastloc:<player.cmi_last_location>
                 - teleport <player> <[targetLocation].with_pose[<player>]>
             - else:
                 - narrate "<&c>The next elevator destination is unsafe!"
@@ -91,6 +92,7 @@ Elevators_Handler:
             # Store the previous location so we can check that it's clear
             - define targetLocation <player.location.center.with_y[<[stack].get[<[currentIndex].sub[1]>]>].above[0.5]>
             - if <[targetLocation].is_spawnable>:
+                - flag <player> Elevators.lastloc:<player.cmi_last_location>
                 - teleport <player> <[targetLocation].with_pose[<player>]>
             - else:
                 - narrate "<&c>The previous elevator destination is unsafe!"
@@ -165,6 +167,15 @@ Elevators_Handler:
         ## Prevent Elevators from priming
         on tnt primes location_flagged:Elevator:
         - determine cancelled
+
+        ## Last Location Handler
+        on player teleports flagged:Elevators.lastloc:
+        - wait 1t
+        - adjust <player> cmi_last_location:<player.flag[Elevators.lastloc]>
+        - flag <player> Elevators.lastloc:!
+
+        on server prestart:
+        - flag <server.players_flagged[Elevators.lastloc]> Elevators.lastloc:!
 
 Elevator_Create:
     type: task
