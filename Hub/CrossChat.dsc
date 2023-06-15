@@ -21,25 +21,25 @@ CrossChat:
         - if <[cleanmessage].contains[@Staff]> && <player.has_permission[poleis.staff]>:
             - ~discordmessage id:Assistant channel:1036364849195790357 <discord[Assistant].group[Poleis Staff Team].role[Staff].mention>
         on player joins:
-        - determine passively none
-        - if <player.has_flag[FirstJoined].not>:
-            - define playername <player.name>
+        - determine none
+        on player quits:
+        - determine none
+        on bungee player joins network:
+        - define playername <context.name>
+        - if <server.flag[crosschat.firstjoined].contains[<context.uuid>].not>:
+            - flag server crosschat.firstjoined:->:<context.uuid>
             - ~discordmessage id:Assistant channel:1036364849195790357 "<[playername]> joined the server for the first time."
             - bungee <bungee.list_servers>:
                 - narrate "<&color[#8FCEEB]>Welcome <&6><[playername]> <&color[#8FCEEB]>to <server.flag[ServerName]>" targets:<server.online_players_flagged[!NoJoinMSG].exclude[<player>]>
                 - wait 10t
                 - if <player.exists> && <player.is_online>:
                     - narrate "<&color[#8FCEEB]>Welcome <&6><[playername]> <&color[#8FCEEB]>to <server.flag[ServerName]>"
-            - flag <player> FirstJoined
-        on player quits:
-        - determine none
-        on bungee player joins network flagged:FirstJoined:
-        - define playername <context.name>
-        - ~discordmessage id:Assistant channel:1036364849195790357 "<[playername]> joined the server."
-        - bungee <bungee.list_servers>:
-            - narrate "<&7><&lb><&a>+<&7><&rb> <[playername]>" targets:<server.online_players_flagged[!NoLeaveMSG].exclude[<player.if_null[null]>]>
-            - wait 10t
-            - narrate "<&7><&lb><&a>+<&7><&rb> <[playername]>" if:<player.exists>
+        - else:
+            - ~discordmessage id:Assistant channel:1036364849195790357 "<[playername]> joined the server."
+            - bungee <bungee.list_servers>:
+                - narrate "<&7><&lb><&a>+<&7><&rb> <[playername]>" targets:<server.online_players_flagged[!NoLeaveMSG].exclude[<player.if_null[null]>]>
+                - wait 10t
+                - narrate "<&7><&lb><&a>+<&7><&rb> <[playername]>" if:<player.exists>
         on bungee player leaves network:
         - define playername <context.name>
         - ~discordmessage id:Assistant channel:1036364849195790357 "<[playername]> left the server."
