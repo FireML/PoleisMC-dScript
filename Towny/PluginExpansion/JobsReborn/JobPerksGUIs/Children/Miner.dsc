@@ -46,12 +46,16 @@ Miner_GUI_Recipe:
     material: lectern
     display name: <&color[#858177]>Miner Level 25
     lore:
-    -    <&f><&n>Level 25 Recipe: Budding Amethyst
-    - <&b>╾⊰ Craft your own blocks
-    - <&b>╾⊰ for a custom farm!
+    -         <&f><&n>Level 25 Recipe<&co>
+    -    <&f><&n>Budding Amethyst Shard
+    - <&b>╾⊰ Craft a shard that
+    - <&b>╾⊰ will give you a budding
+    - <&b>╾⊰ amethyst when you right
+    - <&b>╾⊰ click with it so you can
+    - <&b>╾⊰ build a custom farm!
     - <empty>
     - <&b>╾⊰ Use a Crafting Table to craft
-    - <&b>╾⊰ /recipe buddingamethyst
+    - <&b>╾⊰ /recipe amethystshard
     - <empty>
     flags:
       permission: poleis.jobperk.miner.0
