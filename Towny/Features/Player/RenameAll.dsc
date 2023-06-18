@@ -26,7 +26,7 @@ RenameAllCommand:
     # Define the slot of the item
     - define Slot <player.held_item_slot>
     # Define the name with CMI color codes translated
-    - define NewName <proc[TranslateCMIHex].context[<context.raw_args>].parse_color>
+    - define NewName <context.raw_args.translate_cmi_colors>
     # Stop if the new name is the same as the current name
     - if <player.item_in_hand.has_display> && <[NewName]> == <player.item_in_hand.display>:
         - narrate "<server.flag[ServerName]> <&7>» <&c>The new name is the same as the current one!"

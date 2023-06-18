@@ -4,14 +4,14 @@ CrossChat:
     events:
         on player chats:
         - determine passively cancelled
-        - define message <proc[TranslateCMIHex].context[<context.message>].parse_color>
-        - define cleanmessage <proc[TranslateCMIHex].context[<context.message>].strip_color>
+        - define message <context.message.translate_cmi_colors>
+        - define cleanmessage <context.message.translate_cmi_colors.strip_color>
         - define playername <placeholder[cmi_user_nickname]>
         - define cleanplayername <placeholder[cmi_user_cleannickname]>
-        - define prefix <player.chat_prefix.parse_color>
-        - define cleanprefix <player.chat_prefix.parse_color.strip_color>
-        - define suffix <player.chat_suffix.parse_color>
-        - define cleansuffix <player.chat_suffix.parse_color.strip_color>
+        - define prefix <player.chat_prefix.translate_cmi_colors>
+        - define cleanprefix <player.chat_prefix.translate_cmi_colors.strip_color>
+        - define suffix <player.chat_suffix.translate_cmi_colors>
+        - define cleansuffix <player.chat_suffix.translate_cmi_colors.strip_color>
         - bungee <bungee.list_servers>:
             - announce "<&7><&lb><&b>C<&7><&rb> <[prefix]><[suffix]> <&f><[playername]> <&b>➦ <&f><[message]>"
             - announce "<&lb>C<&rb> <[cleanprefix]><[cleansuffix]> <[cleanplayername]> ➦ <[cleanmessage]>" to_console
