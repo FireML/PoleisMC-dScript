@@ -12,3 +12,11 @@ GlobalChat-Discord:
             - ~discordmessage id:Assistant channel:1036364849195790357 <discord[Assistant].group[Poleis Staff Team].role[Admin].mention>
         - if <[cleanmessage].contains[@Staff]> && <player.has_permission[poleis.staff]>:
             - ~discordmessage id:Assistant channel:1036364849195790357 <discord[Assistant].group[Poleis Staff Team].role[Staff].mention>
+
+        ## When a discord message is sent
+        on discord message received for:Assistant channel:1036364849195790357:
+        - define sender <context.new_message.author.nickname[<context.group>].if_null[<context.new_message.author.name>]>
+        - define message <context.new_message.text_display>
+        - stop if:<context.new_message.author.id.equals[942418085179166721]>
+        - announce "<&b><[sender]> <&f>» <[message]>"
+        - announce "<[sender]> » <[message]>" to_console

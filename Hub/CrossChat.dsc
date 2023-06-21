@@ -4,6 +4,10 @@ CrossChat:
     events:
         on player chats:
         - determine passively cancelled
+        - if <server.flag[rulesaccepted].if_null[<list>].contains[<player>].not>:
+            - narrate "<&a>Please accept our rules first.
+            - narrate "<&b>/rules<&a>, then <&b>/rules accept"
+            - stop
         - define message <context.message.translate_cmi_colors>
         - define cleanmessage <context.message.translate_cmi_colors.strip_color>
         - define playername <placeholder[cmi_user_nickname]>
@@ -58,6 +62,5 @@ BotHandler:
         - define sender <context.new_message.author.nickname[<context.group>].if_null[<context.new_message.author.name>]>
         - define message <context.new_message.text_display>
         - stop if:<context.new_message.author.id.equals[942418085179166721]>
-        - bungee <bungee.list_servers>:
-            - announce "<&b><[sender]> <&f>» <[message]>"
-            - announce "<[sender]> » <[message]>" to_console
+        - announce "<&b><[sender]> <&f>» <[message]>"
+        - announce "<[sender]> » <[message]>" to_console

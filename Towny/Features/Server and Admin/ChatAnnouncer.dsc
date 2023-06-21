@@ -23,5 +23,12 @@ ChatAnnouncer:
         - stop if:<server.online_players.is_empty>
         - random:
             - repeat 1:
-                - narrate "<&nbsp.repeat[20]><&color[#87CEEB]>Join our Discord Server!" targets:<server.online_players_flagged[!NoAnnounce]>
-                - narrate <&nbsp.repeat[16]><&e>https://discord.gg/eCTUsrgJnG targets:<server.online_players_flagged[!NoAnnounce]>
+                - narrate <empty> targets:<server.online_players_flagged[!NoAnnounce]>
+                - narrate "<&6>» <&color[#87CEEB]>Join our Discord Server!" targets:<server.online_players_flagged[!NoAnnounce]>
+                - narrate "<&6>» <&e>https://discord.gg/eCTUsrgJnG" targets:<server.online_players_flagged[!NoAnnounce]>
+                - narrate <empty> targets:<server.online_players_flagged[!NoAnnounce]>
+            - repeat 1:
+                - narrate <empty> targets:<server.online_players_flagged[!NoAnnounce]>
+                - narrate "<&6>» <&color[#87CEEB]>Revealing <&color[#87CEEB]><&l><&n>ANY<&color[#87CEEB]> PII will result in a" targets:<server.online_players_flagged[!NoAnnounce]>
+                - narrate "<&6>» <&c><&l>permanent ban <&color[#87CEEB]>without the possibility of appeal." targets:<server.online_players_flagged[!NoAnnounce]>
+                - narrate <empty> targets:<server.online_players_flagged[!NoAnnounce]>

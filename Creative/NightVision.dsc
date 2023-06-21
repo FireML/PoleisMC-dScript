@@ -28,3 +28,6 @@ NightVision_Handler:
         after player respawns flagged:nightvision:
         - wait 5t
         - cast NIGHT_VISION duration:infinite hide_particles <player>
+        after player changes world flagged:nightvision:
+        - wait 5t
+        - cast NIGHT_VISION duration:infinite hide_particles <player>

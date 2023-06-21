@@ -27,3 +27,6 @@ Seafarer_Breathe_Handler:
         after player respawns flagged:breathe:
         - wait 5t
         - cast WATER_BREATHING duration:infinite hide_particles <player>
+        after player changes world flagged:breathe:
+        - wait 5t
+        - cast WATER_BREATHING duration:infinite hide_particles <player>

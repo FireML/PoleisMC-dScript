@@ -64,7 +64,7 @@ PT_SpawnerConfig:
           - adjust <[entity]> health_data:<[entity].health_max.mul[<[level].add[1]>]>/<[entity].health_max.mul[<[level].add[1]>]>
           OnDeath:
           - foreach <[drops]> as:drop:
-            - define drops[<[loop_index]>]:<[drop].with[quantity=<[drop].quantity.mul[<[level].add[1]>]>]>
+            - define drops[<[loop_index]>]:|:<[drop].repeat_as_list[<[level]>]>
           - define xp <[xp].mul[<[level].add[1]>]>
     NaturalDrops:
       BLAZE:
