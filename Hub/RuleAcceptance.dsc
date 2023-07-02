@@ -24,9 +24,9 @@ RuleAcceptance_Handler:
         - if <server.flag[rulesaccepted].if_null[<list>].contains[<player>].not>:
             - determine passively fulfilled
             - narrate "<&a>Please accept our rules first.
-            - narrate "<&b>/rules<&a>, then <&b>/rules accept"
+            - narrate "<&color[#87CEEB]>/rules<&a>, then <&color[#87CEEB]>/rules accept"
         after player join:
         - wait 11t
         - if <server.flag[rulesaccepted].if_null[<list>].contains[<player>].not>:
             - narrate "<&a>Please accept our rules.
-            - narrate "<&b>/rules<&a>, then <&b>/rules accept"
+            - narrate "<&color[#87CEEB]>/rules<&a>, then <&color[#87CEEB]>/rules accept"

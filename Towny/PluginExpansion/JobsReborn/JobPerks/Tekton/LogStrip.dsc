@@ -22,4 +22,4 @@ Tekton_LogStrip_Command:
     - if <[Stripped]> == 0:
         - narrate "<&color[#69522c]>Tekton <&7>» <&c>You have no logs to strip!"
     - else:
-        - narrate "<&color[#69522c]>Tekton <&7>» <&a>Stripped all logs in your inventory"
+        - narrate "<&color[#69522c]>Tekton <&7>» <&color[#87CEEB]>Stripped all logs in your inventory"

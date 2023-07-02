@@ -29,7 +29,7 @@ HnS_Seeker_World:
         on player damages player with:HnS_Seeker_Wand bukkit_priority:LOWEST:
         - determine passively cancelled
         - stop if:<context.damager.item_in_hand.flag[gameId].equals[<server.flag[HideAndSeek.GameID].if_null[-1]>].not>
-        - stop if:<context.entity.location.world.name.to_lowercase.equals[events].not>
+        - stop if:<context.entity.location.world.name.equals[events].not>
         - playeffect at:<context.entity.location.up[2]> effect:REDSTONE quantity:20 offset:1 special_data:1.2|purple
         - playsound <context.entity.location> sound:entity_enderman_teleport
         - narrate "<context.damager.name> has caught <context.entity.name>!" targets:<context.damager.world.players>

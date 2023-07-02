@@ -17,7 +17,7 @@ ItemUtilities_Handler:
             - if <player.inventory.can_fit[<context.item>].not>:
                 - narrate "<server.flag[ServerName]> <&e>»<&c> Could not prevent dropping this item because your inventory is full!"
                 - stop
-            - narrate "<server.flag[ServerName]> <&e>»<&r> This item is protected from accidental drops! Do <&c><element[/antidrop disable hand].on_click[/antidrop disable hand].on_hover[Toggle antidrop for the item in hand]><&f> to disable protection."
+            - narrate "<server.flag[ServerName]> <&e>»<&color[#87CEEB]> This item is protected from accidental drops! Do <&c><element[/antidrop disable hand].on_click[/antidrop disable hand].on_hover[Toggle antidrop for the item in hand]><&color[#87CEEB]> to disable protection."
             - determine cancelled
             - stop
         # If the player has disabled the anti-drop, exit
@@ -36,12 +36,12 @@ ItemUtilities_Handler:
             - stop
         # Otherwise, flag this item for 5 seconds on the player, and notify them of the prevention
         - flag <player> AntiDropRepeat:<context.item> duration:5s
-        - narrate "<server.flag[ServerName]> <&e>»<&r> Prevented dropping this item. Press <&c>Q<&f> to confirm dropping, or do <&c><element[/antidrop].on_click[/antidrop].on_hover[Toggle antidrop]><&f> to disable automatic antidrop."
+        - narrate "<server.flag[ServerName]> <&e>»<&color[#87CEEB]> Prevented dropping this item. Press <&c><&keybind[key.drop]><&color[#87CEEB]> to confirm dropping, or do <&c><element[/antidrop].on_click[/antidrop].on_hover[Toggle antidrop]><&color[#87CEEB]> to disable automatic antidrop."
         - determine cancelled
         on player places block:
         # If the item has the AntiPlace flag, block placement
         - if <context.item_in_hand.has_flag[AntiPlace]>:
-            - narrate "<server.flag[ServerName]> <&e>»<&r> This item is protected from accidental placement! Do <&c><element[/antiplace disable].on_click[/antiplace disable].on_hover[Disable antiplace for the item in hand]><&f> to disable protection."
+            - narrate "<server.flag[ServerName]> <&e>»<&color[#87CEEB]> This item is protected from accidental placement! Do <&c><element[/antiplace disable].on_click[/antiplace disable].on_hover[Disable antiplace for the item in hand]><&color[#87CEEB]> to disable protection."
             - determine cancelled
         on player item takes damage permission:poleis.user.durability:
         # If the player has notifications disabled, exit
@@ -59,7 +59,7 @@ ItemUtilities_Handler:
                 - define itemName <context.item.display>
             - else:
                 - define itemName <context.item.material.translated_name>
-            - narrate "<server.flag[ServerName]> <&e>»<&r> Your [<element[<[itemName]>].hover_item[<context.item>]>] is below <[threshold]><&pc> durability (<[percent].round_down_to_precision[1]><&pc>). You should consider repairing it, or crafting a replacement!"
+            - narrate "<server.flag[ServerName]> <&e>»<&color[#87CEEB]> Your [<element[<[itemName]>].hover_item[<context.item>]>] is below <[threshold]><&pc> durability (<[percent].round_down_to_precision[1]><&pc>). You should consider repairing it, or crafting a replacement!"
 
 AntiDrop_Command:
     type: command
@@ -77,12 +77,12 @@ AntiDrop_Command:
             # If the player has the flag, remove it
             - if <player.has_flag[AntiDropOff]>:
                 - flag <player> AntiDropOff:!
-                - narrate "<server.flag[ServerName]> <&e>»<&r> All armor and tools are now protected from accidental drops."
+                - narrate "<server.flag[ServerName]> <&e>»<&color[#87CEEB]> All armor and tools are now protected from accidental drops."
                 - stop
             # Otherwise, add it
             - else:
                 - flag <player> AntiDropOff:true
-                - narrate "<server.flag[ServerName]> <&e>»<&r> Armor and tools are no longer protected from accidental drops unless you manually protected them."
+                - narrate "<server.flag[ServerName]> <&e>»<&color[#87CEEB]> Armor and tools are no longer protected from accidental drops unless you manually protected them."
                 - stop
         # Otherwise switch on the first argument
         - choose <context.args.get[1].to_lowercase>:
@@ -93,22 +93,22 @@ AntiDrop_Command:
                     - define handItem <player.item_in_hand.material.name>
                     # If the second arugment isn't 'hand', error out
                     - if <context.args.get[2].to_lowercase> != hand:
-                        - narrate "<server.flag[ServerName]> <&e>»<&r> Second argument must be 'hand' or omitted."
+                        - narrate "<server.flag[ServerName]> <&e>»<&color[#87CEEB]> Second argument must be 'hand' or omitted."
                         - stop
                     # If there is no item in the player's hand, error out
                     - else if <[handItem]> == air:
-                        - narrate "<server.flag[ServerName]> <&e>»<&r> You must be holding an item in hand to set hand protection."
+                        - narrate "<server.flag[ServerName]> <&e>»<&color[#87CEEB]> You must be holding an item in hand to set hand protection."
                         - stop
                     # Otherwise, flag the item as antidrop
                     - else:
                         - inventory flag slot:hand AntiDrop:true
-                        - narrate "<server.flag[ServerName]> <&e>»<&r> This item is now protected against accidental drops."
+                        - narrate "<server.flag[ServerName]> <&e>»<&color[#87CEEB]> This item is now protected against accidental drops."
                         - stop
                 # And there isn't a second argument...
                 - else:
                     # Turn the player's generic anti-drop on
                     - flag <player> AntiDropOff:!
-                    - narrate "<server.flag[ServerName]> <&e>»<&r> All armor and tools are now protected from accidental drops."
+                    - narrate "<server.flag[ServerName]> <&e>»<&color[#87CEEB]> All armor and tools are now protected from accidental drops."
                     - stop
             # If the player chose disable...
             - case disable:
@@ -117,26 +117,26 @@ AntiDrop_Command:
                     - define handItem <player.item_in_hand.material.name>
                     # If the second argument isn't 'hand', error out
                     - if <context.args.get[2].to_lowercase> != hand:
-                        - narrate "<server.flag[ServerName]> <&e>»<&r> Second argument must be 'hand' or omitted."
+                        - narrate "<server.flag[ServerName]> <&e>»<&color[#87CEEB]> Second argument must be 'hand' or omitted."
                         - stop
                     # If there is no item in the player's hand, error out
                     - else if <[handItem]> == air:
-                        - narrate "<server.flag[ServerName]> <&e>»<&r> You must be holding an item in hand to set hand protection"
+                        - narrate "<server.flag[ServerName]> <&e>»<&color[#87CEEB]> You must be holding an item in hand to set hand protection"
                         - stop
                     # Otherwise, unflag the item as antidrop
                     - else:
                         - inventory flag slot:hand AntiDrop:!
-                        - narrate "<server.flag[ServerName]> <&e>»<&r> This item is no longer protected against accidental drops."
+                        - narrate "<server.flag[ServerName]> <&e>»<&color[#87CEEB]> This item is no longer protected against accidental drops."
                         - stop
                 # And there isn't a second argument...
                 - else:
                     # Turn the player's generic anti-drop off
                     - flag <player> AntiDropOff:true
-                    - narrate "<server.flag[ServerName]> <&e>»<&r> Armor and tools are no longer protected from accidental drops unless you manually protected them."
+                    - narrate "<server.flag[ServerName]> <&e>»<&color[#87CEEB]> Armor and tools are no longer protected from accidental drops unless you manually protected them."
                     - stop
             # If the player didn't type 'disable' or 'enable', error out
             - default:
-                - narrate "<server.flag[ServerName]> <&e>»<&r> First argument must be 'enable' or 'disable'."
+                - narrate "<server.flag[ServerName]> <&e>»<&color[#87CEEB]> First argument must be 'enable' or 'disable'."
 
 AntiPlace_Command:
     type: command
@@ -152,24 +152,24 @@ AntiPlace_Command:
         - define handItem <player.item_in_hand.material.name>
         # If there isn't an item, that's an error
         - if <[handItem]> == air:
-            - narrate "<server.flag[ServerName]> <&e>»<&r> Must be holding an item in your hand to set protection"
+            - narrate "<server.flag[ServerName]> <&e>»<&color[#87CEEB]> Must be holding an item in your hand to set protection"
             - stop
         # If there is an item, check which operation we're performing
         - if <context.args.is_empty>:
-            - narrate "<server.flag[ServerName]> <&e>»<&r> First argument must be 'enable' or 'disable'."
+            - narrate "<server.flag[ServerName]> <&e>»<&color[#87CEEB]> First argument must be 'enable' or 'disable'."
             - stop
         - choose <context.args.get[1].to_lowercase>:
             - case enable:
                 # Flag the item in the held slot as unplaceable, and notify the player
                 - inventory flag slot:<player.held_item_slot> AntiPlace:true
-                - narrate "<server.flag[ServerName]> <&e>»<&r> This item is now protected against accidental placement"
+                - narrate "<server.flag[ServerName]> <&e>»<&color[#87CEEB]> This item is now protected against accidental placement"
             - case disable:
                 # Delete the flag on the item and notify the player
                 - inventory flag slot:<player.held_item_slot> AntiPlace:!
-                - narrate "<server.flag[ServerName]> <&e>»<&r> This item is no longer protected against accidental placement"
+                - narrate "<server.flag[ServerName]> <&e>»<&color[#87CEEB]> This item is no longer protected against accidental placement"
             - default:
                 # The input was bad, ask the player to try again
-                - narrate "<server.flag[ServerName]> <&e>»<&r> First argument must be 'enable' or 'disable'."
+                - narrate "<server.flag[ServerName]> <&e>»<&color[#87CEEB]> First argument must be 'enable' or 'disable'."
 
 Durability_Command:
     type: command
@@ -185,22 +185,22 @@ Durability_Command:
         - if <context.args.size> == 0:
             - if <player.has_flag[DurabilityAlert].not>:
                 # If the player hasn't set a custom durability warning or disabled it, notifications are at 10%
-                - narrate "<server.flag[ServerName]> <&e>»<&r> You will be notified if damage to your equipment reduces it below 10<&pc>."
+                - narrate "<server.flag[ServerName]> <&e>»<&color[#87CEEB]> You will be notified if damage to your equipment reduces it below 10<&pc>."
             - else if <player.flag[DurabilityAlert].is_integer.not>:
                 # If the durability flag is set to a non-integer, the player has disabled the alerts
-                - narrate "<server.flag[ServerName]> <&e>»<&r> Equipment durability alerts are disabled. Use <&c>/durability <&lt>#<&gt> <&f>to enable them."
+                - narrate "<server.flag[ServerName]> <&e>»<&color[#87CEEB]> Equipment durability alerts are disabled. Use <&c>/durability <&lt>#<&gt> <&color[#87CEEB]>to enable them."
             - else:
                 # Otherwise, show the player the percentage they've set their alert at
-                - narrate "<server.flag[ServerName]> <&e>»<&r> You will be notified if damage to your equipment reduces it below <player.flag[DurabilityAlert]><&pc>"
+                - narrate "<server.flag[ServerName]> <&e>»<&color[#87CEEB]> You will be notified if damage to your equipment reduces it below <player.flag[DurabilityAlert]><&pc>"
         # If the first argument is 'off'
         - else if <context.args.get[1].to_lowercase> == off:
             # Turn the alerts off for the player and let them know
-            - narrate "<server.flag[ServerName]> <&e>»<&r> You will no longer be notified if your equipment durability gets low."
+            - narrate "<server.flag[ServerName]> <&e>»<&color[#87CEEB]> You will no longer be notified if your equipment durability gets low."
             - flag <player> DurabilityAlert:false
         # If the first argument wasn't off, but also isn't a whole number between 1 and 100
         - else if <context.args.get[1].is_integer.not> || <context.args.get[1]> < 1 || <context.args.get[1]> > 100:
-            - narrate "<server.flag[ServerName]> <&e>»<&r> Please specify an integer percentage between 1 and 100 to set your durability warning level"
+            - narrate "<server.flag[ServerName]> <&e>»<&color[#87CEEB]> Please specify an integer percentage between 1 and 100 to set your durability warning level"
         # Otherwise, set the players durability alert to their chosen number
         - else:
             - flag <player> DurabilityAlert:<context.args.get[1]>
-            - narrate "<server.flag[ServerName]> <&e>»<&r> You will be notified if damage to your equipment reduces it below <context.args.get[1]><&pc>"
+            - narrate "<server.flag[ServerName]> <&e>»<&color[#87CEEB]> You will be notified if damage to your equipment reduces it below <context.args.get[1]><&pc>"

@@ -4,7 +4,10 @@ CrossChat:
     events:
         on player chats:
         - determine passively cancelled
-        - define message <context.message.translate_cmi_colors>
+        - if <player.in_group[ccem]> || <player.in_group[helper]>:
+            - define message <context.message.translate_cmi_colors>
+        - else:
+            - define message <context.message.translate_cmi_colors.strip_color>
         - define cleanmessage <context.message.translate_cmi_colors.strip_color>
         - define playername <placeholder[cmi_user_nickname]>
         - define cleanplayername <placeholder[cmi_user_cleannickname]>
@@ -26,7 +29,7 @@ CrossChat:
         - determine none
         after server start:
         - wait 10s
-        - ~discordmessage id:Assistant channel:1036364849195790357 "> Creative Server Online"
+        - ~discordmessage id:Assistant channel:1036364849195790357 "> Creative Server Online" 
 
         ## When a discord message is sent
         on discord message received for:Assistant channel:1036364849195790357:

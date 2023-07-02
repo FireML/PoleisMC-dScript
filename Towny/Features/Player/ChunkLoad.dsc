@@ -16,7 +16,7 @@ ChunkLoad_Command:
             - chunkload remove <player.flag[LoadedChunk]>
             - flag server LoadedChunks:<-:<player.flag[LoadedChunk]>
             - flag <player> LoadedChunk:!
-            - narrate "<server.flag[ServerName]> <&7>» <&6><[chunk].x>,<[chunk].z>,<[chunk].world.name> <&b>will no longer stay loaded."
+            - narrate "<server.flag[ServerName]> <&7>» <&6><[chunk].x>,<[chunk].z>,<[chunk].world.name> <&color[#87CEEB]>will no longer stay loaded."
     - else:
         - if <server.flag[LoadedChunks].if_null[<list>].contains[<[chunk]>]>:
             - narrate "<server.flag[ServerName]> <&7>» <&c>This command has already been used on this chunk!"
@@ -25,14 +25,14 @@ ChunkLoad_Command:
             - flag <player> LoadedChunk:<[chunk]>
             - flag server LoadedChunks:->:<[chunk]>
             - chunkload <[chunk]>
-            - narrate "<server.flag[ServerName]> <&7>» <&6><[chunk].x>,<[chunk].z>,<[chunk].world.name> <&b>will now stay loaded while you are online"
+            - narrate "<server.flag[ServerName]> <&7>» <&6><[chunk].x>,<[chunk].z>,<[chunk].world.name> <&color[#87CEEB]>will now stay loaded while you are online"
         - else:
             - chunkload remove <player.flag[LoadedChunk]>
             - flag server LoadedChunks:<-:<player.flag[LoadedChunk]>
             - flag <player> LoadedChunk:<[chunk]>
             - flag server LoadedChunks:->:<[chunk]>
             - chunkload <[chunk]>
-            - narrate "<server.flag[ServerName]> <&7>» <&6><[chunk].x>,<[chunk].z>,<[chunk].world.name> <&b>will now stay loaded while you are online."
+            - narrate "<server.flag[ServerName]> <&7>» <&6><[chunk].x>,<[chunk].z>,<[chunk].world.name> <&color[#87CEEB]>will now stay loaded while you are online."
 
 ChunkLoad_Handler:
     type: world

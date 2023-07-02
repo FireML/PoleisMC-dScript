@@ -13,7 +13,7 @@ XPBottle_Command:
     script:
     - define arg <context.args.get[1].if_null[null]>
     - if <[arg]> == null:
-        - narrate "<server.flag[ServerName]> <&7>» <&2>You have <player.calculate_xp.round_down> EXP <&e>(Use /<context.alias> <&lt>amount<&gt>)"
+        - narrate "<server.flag[ServerName]> <&7>» <&color[#87CEEB]>You have <player.calculate_xp.round_down> EXP <&e>(Use /<context.alias> <&lt>amount<&gt>)"
         - stop
     - if <[arg].is_integer.not>:
         - narrate "<server.flag[ServerName]> <&7>» <&c><[arg]> is not a number!"

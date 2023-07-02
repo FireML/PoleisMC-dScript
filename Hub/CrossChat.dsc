@@ -6,9 +6,12 @@ CrossChat:
         - determine passively cancelled
         - if <server.flag[rulesaccepted].if_null[<list>].contains[<player>].not>:
             - narrate "<&a>Please accept our rules first.
-            - narrate "<&b>/rules<&a>, then <&b>/rules accept"
+            - narrate "<&color[#87CEEB]>/rules<&a>, then <&color[#87CEEB]>/rules accept"
             - stop
-        - define message <context.message.translate_cmi_colors>
+        - if <player.in_group[ccem]> || <player.in_group[helper]>:
+            - define message <context.message.translate_cmi_colors>
+        - else:
+            - define message <context.message.translate_cmi_colors.strip_color>
         - define cleanmessage <context.message.translate_cmi_colors.strip_color>
         - define playername <placeholder[cmi_user_nickname]>
         - define cleanplayername <placeholder[cmi_user_cleannickname]>
@@ -34,10 +37,10 @@ CrossChat:
             - flag server crosschat.firstjoined:->:<context.uuid>
             - ~discordmessage id:Assistant channel:1036364849195790357 "<[playername]> joined the server for the first time."
             - bungee <bungee.list_servers>:
-                - narrate "<&color[#8FCEEB]>Welcome <&6><[playername]> <&color[#8FCEEB]>to <server.flag[ServerName]>" targets:<server.online_players_flagged[!NoJoinMSG].exclude[<player>]>
+                - narrate "<&color[#87CEEB]>Welcome <&6><[playername]> <&color[#87CEEB]>to <server.flag[ServerName]>" targets:<server.online_players_flagged[!NoJoinMSG].exclude[<player>]>
                 - wait 10t
                 - if <player.exists> && <player.is_online>:
-                    - narrate "<&color[#8FCEEB]>Welcome <&6><[playername]> <&color[#8FCEEB]>to <server.flag[ServerName]>"
+                    - narrate "<&color[#87CEEB]>Welcome <&6><[playername]> <&color[#87CEEB]>to <server.flag[ServerName]>"
         - else:
             - ~discordmessage id:Assistant channel:1036364849195790357 "<[playername]> joined the server."
             - bungee <bungee.list_servers>:

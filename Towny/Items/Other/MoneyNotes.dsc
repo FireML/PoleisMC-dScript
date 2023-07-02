@@ -34,7 +34,7 @@ MoneyNoteCommand:
             - flag server MoneyNoteCreators.<player.name>:++ expire:30m
             - flag <player> MoneyNote_dUUID:!
             - flag <player> MoneyNote:!
-            - narrate "<&b>Money Note Created! <&e>Value<&co> ☧ <[arg]>"
+            - narrate "<&color[#87CEEB]>Money Note Created! <&e>Value<&co> ☧ <[arg]>"
 
 MoneyNoteItem:
     type: item

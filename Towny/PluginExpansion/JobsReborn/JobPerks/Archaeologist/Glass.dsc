@@ -23,4 +23,4 @@ Archaeologist_Glass_Command:
     - if <[Glass]> == 0:
         - narrate "<&color[#b56e28]>Archaeologist <&7>» <&c>You have no items to convert!"
     - else:
-        - narrate "<&color[#b56e28]>Archaeologist <&7>» <&a>Converted all sand in your inventory to glass"
+        - narrate "<&color[#b56e28]>Archaeologist <&7>» <&color[#87CEEB]>Converted all sand in your inventory to glass"

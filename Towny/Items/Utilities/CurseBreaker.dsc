@@ -30,7 +30,7 @@ CurseBreakHandler:
         - if <context.item.enchantment_types.contains[<enchantment[vanishing_curse]>]> || <context.item.enchantment_types.contains[<enchantment[binding_curse]>]>:
             - inventory adjust slot:<context.slot> destination:<context.clicked_inventory> remove_enchantments:vanishing_curse
             - inventory adjust slot:<context.slot> destination:<context.clicked_inventory> remove_enchantments:binding_curse
-            - narrate "<&b>Removed all curses on this item"
+            - narrate "<&color[#87CEEB]>Removed all curses on this item"
             - take cursoritem quantity:1
         - else:
             - narrate "<&c>This item isn't cursed"

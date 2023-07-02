@@ -3,7 +3,10 @@ CrossChat:
     debug: false
     events:
         on settlements player chats channel:general:
-        - define message <context.message.translate_cmi_colors>
+        - if <player.in_group[ccem]> || <player.in_group[helper]>:
+            - define message <context.message.translate_cmi_colors>
+        - else:
+            - define message <context.message.translate_cmi_colors.strip_color>
         - define cleanmessage <context.message.translate_cmi_colors.strip_color>
         - define playername <placeholder[cmi_user_nickname]>
         - define cleanplayername <placeholder[cmi_user_cleannickname]>

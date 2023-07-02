@@ -171,15 +171,15 @@ Title_Menu_Handler:
         - if <context.item.has_flag[title]> && <[player].has_permission[<context.item.flag[permission]>]>:
             - if <player.in_group[helper]>:
                 - execute as_server "lp user <[playername]> meta setprefix <&b>*<context.item.flag[title]>" silent
-                - narrate "Set <[playername]>'s title to <&b>*<context.item.flag[title]>"
+                - narrate "<&color[#87CEEB]>Set <[playername]>'s title to <&b>*<context.item.flag[title]>"
             - else:
                 - execute as_server "lp user <[playername]> meta setprefix <context.item.flag[title]>" silent
-                - narrate "Set <[playername]>'s title to <context.item.flag[title]>"
+                - narrate "<&color[#87CEEB]>Set <[playername]>'s title to <context.item.flag[title]>"
             - inventory close destination:Title_Menu
             - flag <player> target_player:!
         - else if <context.item.has_flag[clear]>:
             - execute as_server "lp user <[playername]> meta clear prefixes" silent
-            - narrate "Cleared <[playername]>'s title"
+            - narrate "<&color[#87CEEB]>Cleared <[playername]>'s title"
             - inventory close destination:Title_Menu
             - flag <player> target_player:!
         on player drags in Title_Menu:

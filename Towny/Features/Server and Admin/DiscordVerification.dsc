@@ -18,7 +18,7 @@ DiscordVerifyHandler:
             - flag <[player]> Verification:<context.new_message.author> expire:30s
             - flag <[player]> VerificationUsername:<context.new_message.author.name> expire:30s
             # Tell the player and link to the command
-            - narrate "<&d>Verification <&7>» <&6><context.new_message.author.name> <&b>is trying to verify with your username." targets:<[player]>
+            - narrate "<&d>Verification <&7>» <&6><context.new_message.author.name> <&color[#87CEEB]>is trying to verify with your username." targets:<[player]>
             - narrate "<&a><element[Confirm this is you by clicking <&n>here].on_click[/discordverify confirm]>" targets:<[player]>
         # If the player doesn't exist
         - else:
@@ -44,7 +44,7 @@ DiscordVerifyCommand:
     script:
     # Check if an arg was specified
     - if <context.args.size> == 0:
-        - narrate "<&a>Usage<&co> <&e>/discordverify confirm/reset"
+        - narrate "/discordverify confirm/reset" format:usage_format
         - stop
     # Choose the arg
     - choose <context.args.first>:
@@ -52,7 +52,7 @@ DiscordVerifyCommand:
         - case confirm:
             # Check if the player is already verified
             - if <player.has_flag[DiscordAccount]>:
-                - narrate "<&d>Verification <&7>» <&c>You are already verified.<&nl><&b>Use <&e>/discordverify reset <&b>to unverify."
+                - narrate "<&d>Verification <&7>» <&c>You are already verified.<&nl><&color[#87CEEB]>Use <&e>/discordverify reset <&color[#87CEEB]>to unverify."
                 - stop
             # Check if player has a pending verification:
             - if <player.has_flag[Verification].not>:
@@ -65,7 +65,7 @@ DiscordVerifyCommand:
             # Give the discord user the member role
             - ~discord id:Assistant add_role user:<player.flag[Verification]> role:995477090675724298 group:995362137339858944
             # Tell the player that the verification was successful
-            - narrate "<&d>Verification <&7>» <&a>Successfully linked your account with <&b><player.flag[VerificationUsername]>"
+            - narrate "<&d>Verification <&7>» <&color[#87CEEB]>Successfully linked your account with <&b><player.flag[VerificationUsername]>"
             # Make a log in the correct discord channel
             - ~discordmessage id:Assistant channel:1031901017048109126 "<discord_embed[title=Verification Log;description=Linked Minecraft User <player.name> and Discord User <player.flag[VerificationUsername]>].with[color].as[<&a>]>"
             # Remove Temporary Flags
@@ -84,7 +84,7 @@ DiscordVerifyCommand:
             - narrate <[member]> targets:<player[FireML]>
             - ~discord id:Assistant remove_role user:<player.flag[DiscordAccount]> role:995477090675724298 group:995362137339858944 if:<server.flag[MainDiscord].member[<[member]>].exists>
             # Tell the player that the unverification was successful
-            - narrate "<&d>Verification <&7>» <&a>Successfully unlinked your account from <&b><player.flag[DiscordAccountName]>"
+            - narrate "<&d>Verification <&7>» <&color[#87CEEB]>Successfully unlinked your account from <&b><player.flag[DiscordAccountName]>"
             # Make a log in the correct discord channel
             - ~discordmessage id:Assistant channel:1031901017048109126 "<discord_embed[title=Verification Log;Description=Unlinked Minecraft User <player.name> and Discord User <player.flag[DiscordAccountName]>].with[color].as[<&c>]>"
             # Remove Reference Flags
@@ -97,4 +97,4 @@ DiscordVerifyCommand:
         # If arg isn't confirm or reset
         - default:
             # Tell the player how to use the command
-            - narrate "<&a>Usage<&co> <&e>/discordverify confirm/reset"
+            - narrate "/discordverify confirm/reset" format:usage_format

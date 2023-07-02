@@ -50,14 +50,14 @@ DisposeFilter_Command:
     - if <context.args.size> == 0:
         - if <player.has_flag[DisposeFilter.enabled]>:
             - flag <player> DisposeFilter.enabled:!
-            - narrate "<&b>Disabled the Dispose Filter"
+            - narrate "<&color[#87CEEB]>Disabled the Dispose Filter"
             - stop
         - else:
             - flag <player> DisposeFilter.enabled
-            - narrate "<&b>Enabled the Dispose Filter"
+            - narrate "<&color[#87CEEB]>Enabled the Dispose Filter"
             - stop
     - if <context.args.get[1].if_null[null]> == null:
-        - narrate "<&b>Usage<&co> <&a>/<context.alias> add/remove/toggle"
+        - narrate "/<context.alias> add/remove/toggle" format:usage_format
         - stop
     - define item <context.args.get[2].if_null[null].to_lowercase>
     - if <[item]> == null && <context.args.get[1]> != toggle:
@@ -69,24 +69,24 @@ DisposeFilter_Command:
                 - narrate "<&c>This item is already part of the filter"
                 - stop
             - flag <player> DisposeFilter.items:->:<[item]>
-            - narrate "<&b>Added <&6><[item]> <&b>to your filter"
+            - narrate "<&color[#87CEEB]>Added <&6><[item]> <&color[#87CEEB]>to your filter"
 
         - case remove:
             - if <player.flag[DisposeFilter.items].if_null[null].contains[<[item]>].not>:
                 - narrate "<&c>This item is not part of the filter"
                 - stop
             - flag <player> DisposeFilter.items:<-:<[item]>
-            - narrate "<&b>Removed <&6><[item]> <&b>from your filter"
+            - narrate "<&color[#87CEEB]>Removed <&6><[item]> <&color[#87CEEB]>from your filter"
 
         - case toggle:
             - if <player.has_flag[DisposeFilter.enabled]>:
                 - flag <player> DisposeFilter.enabled:!
-                - narrate "<&b>Disabled the Dispose Filter"
+                - narrate "<&color[#87CEEB]>Disabled the Dispose Filter"
             - else:
                 - flag <player> DisposeFilter.enabled
-                - narrate "<&b>Enabled the Dispose Filter"
+                - narrate "<&color[#87CEEB]>Enabled the Dispose Filter"
         - default:
-            - narrate "<&b>Usage<&co> <&a>/<context.alias> add/remove/toggle"
+            - narrate "/<context.alias> add/remove/toggle" format:usage_format
 
 DisposeFilter_TabComplete:
     type: procedure

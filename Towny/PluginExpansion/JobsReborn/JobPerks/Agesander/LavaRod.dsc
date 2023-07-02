@@ -8,7 +8,7 @@ Agesander_LavaRod_Item:
     - <&8>» <&color[#fc0313]>Places lava when
     - <&8>» <&color[#fc0313]>you right click a block
     - <empty>
-    - <&8>» <&color[#f5424e]> Has 20 uses
+    - <&8>» <&color[#f5424e]>Has 20 uses
     - <empty>
     flags:
       Uses: 0

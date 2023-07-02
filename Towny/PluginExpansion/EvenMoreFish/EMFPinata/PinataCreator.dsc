@@ -21,6 +21,6 @@ EMFPinata_PinataCreator:
         - rename <[name]> t:<entry[entity].spawned_entity>
         - flag <entry[entity].spawned_entity> PreventPickup
         - flag <entry[entity].spawned_entity> EMFPinata.rarity:<[rarity]>
-        - narrate "Pinata Created at <[location].x> <[location].y> <[location].z> in <[location].world.name>"
+        - narrate "<&color[#87CEEB]>Pinata Created at <[location].x> <[location].y> <[location].z> in <[location].world.name>"
         - if <context.source_type> == player:
             - announce to_console "<[rarity]> Pinata Created at <[location].x> <[location].y> <[location].z> in <[location].world>"

@@ -39,7 +39,7 @@ RainbowBeacon_Command:
                     - narrate "<&c>Please look at a rainbow location"
                     - stop
         - default:
-            - narrate "<&b>Usage<&co> <&e>/<context.alias> <&lb>set/remove<&rb>"
+            - narrate "/<context.alias> <&lb>set/remove<&rb>" format:usage_format
             - stop
 
 RainbowBeacon_Handler:

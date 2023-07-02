@@ -56,6 +56,6 @@ RenameAllCommand:
         - stop
     # Success messages
     - if <context.raw_args> == remove:
-        - narrate "<server.flag[ServerName]> <&7>» <&a>Successfully removed the name of <[Renamed]> slots!"
+        - narrate "<server.flag[ServerName]> <&7>» <&color[#87CEEB]>Successfully removed the name of <[Renamed]> slots!"
     - else:
-        - narrate "<server.flag[ServerName]> <&7>» <&a>Successfully renamed <&b><[Renamed]> <&a>slots to <&r><[NewName]><&a>!"
+        - narrate "<server.flag[ServerName]> <&7>» <&color[#87CEEB]>Successfully renamed <&b><[Renamed]> <&color[#87CEEB]>slots to <&r><[NewName]><&color[#87CEEB]>!"

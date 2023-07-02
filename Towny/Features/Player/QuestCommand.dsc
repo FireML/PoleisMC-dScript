@@ -7,7 +7,7 @@ Quest_Command:
     script:
     - if <player.calculate_xp> >= 5000:
         - experience take 5000 player:<player>
-        - narrate "<&b>Successfully purchased a quest"
+        - narrate "<&color[#87CEEB]>Successfully purchased a quest"
         - execute as_server "cluescroll give <player.name> scroll mystery mystery 1"
     - else:
         - narrate "<&c>You need 5000 EXP to do this! (Current<&co> <player.calculate_xp.round_down>)"

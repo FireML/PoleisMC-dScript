@@ -38,12 +38,12 @@ RepairToken_Handler:
             - determine passively cancelled
             - if <context.item.flag[Repairs].if_null[0]> == 3:
                 - narrate "<&c>This item has reached its repair limit. (3)"
-                - narrate "<&b>Use a <&6>Reset Token <&b>on it to Reset the limit."
+                - narrate "<&color[#87CEEB]>Use a <&6>Reset Token <&color[#87CEEB]>on it to Reset the limit."
                 - stop
             - if <context.item.durability> > 0:
                 - inventory adjust slot:<context.slot> durability:0
                 - inventory flag slot:<context.slot> Repairs:++
                 - take cursoritem quantity:1
-                - narrate "<server.flag[ServerName]> <&7>» <&b>Successfully repaired your item!"
+                - narrate "<server.flag[ServerName]> <&7>» <&color[#87CEEB]>Successfully repaired your item!"
             - else:
                 - narrate "<server.flag[ServerName]> <&7>» <&c>This item cannot be repaired."

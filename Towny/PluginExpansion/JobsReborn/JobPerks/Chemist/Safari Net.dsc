@@ -37,7 +37,7 @@ Chemist_SafariNet_Handler:
         - inventory flag slot:hand entity:<context.entity.name>
         - inventory adjust slot:hand custom_model_data:1
         - inventory adjust slot:hand "display:<&color[#65e645]>Safari Net <&7>(<context.entity.translated_name>)"
-        - narrate "<&color[#65e645]>Safari Net <&7>» <&a>Captured a <context.entity.translated_name>."
+        - narrate "<&color[#65e645]>Safari Net <&7>» <&color[#87CEEB]>Captured a <context.entity.translated_name>."
         - remove <context.entity>
         # Teleport
         on player right clicks block with:Chemist_SafariNet_Item using:hand flagged:!safarinet.norepeats:
@@ -54,7 +54,7 @@ Chemist_SafariNet_Handler:
         - inventory flag slot:hand entity:none
         - inventory adjust slot:hand custom_model_data:1
         - inventory adjust slot:hand "display:<&color[#65e645]>Safari Net <&7>(Empty)"
-        - narrate "<&color[#65e645]>Safari Net <&7>» <&a>Released the <entity[<context.item.flag[entity]>].translated_name>"
+        - narrate "<&color[#65e645]>Safari Net <&7>» <&color[#87CEEB]>Released the <entity[<context.item.flag[entity]>].translated_name>"
 
 Chemist_SafariNet_Blacklist:
     type: data

@@ -11,7 +11,7 @@ CustomItemCommand:
     permission: poleis.admin.customitem
     script:
     - if <context.args.size> == 0:
-        - narrate "<&e>Usage<&co> <&b>/customitem [item] [quantity] [target]"
+        - narrate "/customitem [item] [quantity] [target]" format:usage_format
         - stop
     - define possibleitems <util.scripts.filter[container_type.equals[item]].parse[name].include[<util.scripts.filter[container_type.equals[book]].parse[name]>]>
     - define item <context.args.get[1].if_null[null]>
@@ -32,5 +32,5 @@ CustomItemCommand:
     - give <[item]> quantity:<[quantity]> to:<[target].inventory>
     - if <context.args.get[4].if_null[null]> != -s:
         - define newitem <item[<[item]>]>
-        - narrate "<server.flag[ServerName]> <&7>» <&a>Given <&6><[target].name> <&b><[quantity]>x <[newitem].display.if_null[<[newitem].material.name>].hover_item[<[newitem]>]>"
-        - narrate "<server.flag[ServerName]> <&7>» <&a>You have been given <&b><[quantity]>x <[newitem].display.if_null[<[newitem].material.name>].hover_item[<[newitem]>]>" targets:<[target]> if:<[target].equals[<player.if_null[null]>].not>
+        - narrate "<server.flag[ServerName]> <&7>» <&color[#87CEEB]>Given <&6><[target].name> <&b><[quantity]>x <[newitem].display.if_null[<[newitem].material.name>].hover_item[<[newitem]>]>"
+        - narrate "<server.flag[ServerName]> <&7>» <&color[#87CEEB]>You have been given <&b><[quantity]>x <[newitem].display.if_null[<[newitem].material.name>].hover_item[<[newitem]>]>" targets:<[target]> if:<[target].equals[<player.if_null[null]>].not>
