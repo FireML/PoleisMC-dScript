@@ -10,10 +10,10 @@ AmethystProtect_Command:
     script:
     - if <player.has_flag[NoAmethystProtect]>:
         - flag player NoAmethystProtect:!
-        - narrate "<&b>Enabled Amethyst Protection"
+        - narrate "<&color[#87CEEB]>Enabled Amethyst Protection"
     - else:
         - flag player NoAmethystProtect
-        - narrate "<&b>Disabled Amethyst Protection"
+        - narrate "<&color[#87CEEB]>Disabled Amethyst Protection"
 
 AmethystProtect_Handler:
     type: world
@@ -23,4 +23,4 @@ AmethystProtect_Handler:
         - if <player.world.name> == Kingdoms || <player.world.name> == Kingdoms_nether:
             - determine passively cancelled
             - ratelimit <player> 1m
-            - narrate "<&nl><&b>AmethystProtect has protected this block.<&nl><&c>You can disable this with /amethystprotect<&nl>"
+            - narrate "<&nl><&color[#87CEEB]>AmethystProtect has protected this block.<&nl><&c>You can disable this with /amethystprotect<&nl>"
