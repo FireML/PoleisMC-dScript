@@ -46,9 +46,9 @@ Architect_Oxidize_Command:
         - define Oxidized:++
     # Success messages
     - if <[Oxidized]> == 0:
-        - narrate "<&a>Architect <&7>» <&c>You have no items to Oxidize!"
+        - narrate "<&color[#9c17a6]>Architect <&7>» <&c>You have no items to Oxidize!"
     - else:
-        - narrate "<&a>Architect <&7>» <&color[#87CEEB]>Oxidized all copper inside your inventory!"
+        - narrate "<&color[#9c17a6]>Architect <&7>» <&color[#87CEEB]>Oxidized all copper inside your inventory!"
 
 # Unoxidize Command
 # Written by FireML (18/10/2022)
@@ -98,6 +98,6 @@ Architect_Unoxidize_Command:
         - define Unoxidized:++
     # Success messages
     - if <[Unoxidized]> == 0:
-        - narrate "<&a>Architect <&7>» <&c>You have no items to Deoxidize!"
+        - narrate "<&color[#9c17a6]>Architect <&7>» <&c>You have no items to Deoxidize!"
     - else:
-        - narrate "<&a>Architect <&7>» <&color[#87CEEB]>Deoxidized all copper in your inventory!"
+        - narrate "<&color[#9c17a6]>Architect <&7>» <&color[#87CEEB]>Deoxidized all copper in your inventory!"

@@ -9,10 +9,10 @@ Blacksmith_Sturdy_Command:
     script:
     - if <player.has_flag[sturdy].not>:
         - flag player sturdy
-        - narrate "<&3>Blacksmith <&7>» <&a>Enabled Sturdy"
+        - narrate "<&color[#c4a602]>Blacksmith <&7>» <&a>Enabled Sturdy"
     - else:
         - flag player sturdy:!
-        - narrate "<&3>Blacksmith <&7>» <&c>Disabled Sturdy"
+        - narrate "<&color[#c4a602]>Blacksmith <&7>» <&c>Disabled Sturdy"
 
 Blacksmith_Sturdy_Handler:
     type: world
