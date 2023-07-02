@@ -17,7 +17,7 @@ Dispose_Handler:
         on player closes Dispose_GUI flagged:DisposeFilter.enabled:
         - define contents <context.inventory.list_contents>
         - foreach <[contents]> as:FilterCheck:
-            - if <player.flag[DisposeFilter.items].contains[<[FilterCheck].material.name>]>:
+            - if <player.flag[DisposeFilter.items].contains[<[FilterCheck].with[quantity=1]>]>:
                 - give <[FilterCheck]> to:<player.inventory>
 
 Dispose_GUI:
@@ -47,46 +47,38 @@ DisposeFilter_Command:
     permission: poleis.user.disposefilter
     script:
     - stop if:<context.source_type.equals[player].not>
-    - if <context.args.size> == 0:
+
+    # Toggle if not add/remove
+    - if <context.args.get[1].if_null[null]> != add && <context.args.get[1].if_null[null]> != remove:
         - if <player.has_flag[DisposeFilter.enabled]>:
             - flag <player> DisposeFilter.enabled:!
-            - narrate "<&color[#87CEEB]>Disabled the Dispose Filter"
+            - narrate "<server.flag[ServerName]> <&7>» <&color[#87CEEB]>Disabled the Dispose Filter"
             - stop
         - else:
             - flag <player> DisposeFilter.enabled
-            - narrate "<&color[#87CEEB]>Enabled the Dispose Filter"
+            - narrate "<server.flag[ServerName]> <&7>» <&color[#87CEEB]>Enabled the Dispose Filter"
             - stop
-    - if <context.args.get[1].if_null[null]> == null:
-        - narrate "/<context.alias> add/remove/toggle" format:usage_format
-        - stop
-    - define item <context.args.get[2].if_null[null].to_lowercase>
-    - if <[item]> == null && <context.args.get[1]> != toggle:
-        - narrate "<&c>Please specify an item"
-        - stop
-    - choose <context.args.first>:
-        - case add:
-            - if <player.flag[DisposeFilter.items].if_null[null].contains[<[item]>]>:
-                - narrate "<&c>This item is already part of the filter"
-                - stop
-            - flag <player> DisposeFilter.items:->:<[item]>
-            - narrate "<&color[#87CEEB]>Added <&6><[item]> <&color[#87CEEB]>to your filter"
 
-        - case remove:
-            - if <player.flag[DisposeFilter.items].if_null[null].contains[<[item]>].not>:
-                - narrate "<&c>This item is not part of the filter"
-                - stop
-            - flag <player> DisposeFilter.items:<-:<[item]>
-            - narrate "<&color[#87CEEB]>Removed <&6><[item]> <&color[#87CEEB]>from your filter"
+    # Get the Item
+    - define arg2 <context.args.get[2].if_null[null]>
+    - define item <item[<[arg2]>]>
+    - if <[item].exists.not>:
+        - narrate "<server.flag[ServerName]> <&7>» <&c>Please specify a valid item"
+        - stop
 
-        - case toggle:
-            - if <player.has_flag[DisposeFilter.enabled]>:
-                - flag <player> DisposeFilter.enabled:!
-                - narrate "<&color[#87CEEB]>Disabled the Dispose Filter"
-            - else:
-                - flag <player> DisposeFilter.enabled
-                - narrate "<&color[#87CEEB]>Enabled the Dispose Filter"
-        - default:
-            - narrate "/<context.alias> add/remove/toggle" format:usage_format
+    # Add/Remove
+    - if <context.args.get[1]> == add:
+        - if <player.flag[DisposeFilter.items].if_null[null].contains[<[item]>]>:
+            - narrate "<server.flag[ServerName]> <&7>» <&c>This item is already part of the filter"
+            - stop
+        - flag <player> DisposeFilter.items:->:<[item]>
+        - narrate "<server.flag[ServerName]> <&7>» <&color[#87CEEB]>Added <&6><[item].display.if_null[<[item].material.name>].hover_item[<[item]>]> <&color[#87CEEB]>to your filter"
+    - if <context.args.get[1]> == remove:
+        - if <player.flag[DisposeFilter.items].if_null[null].contains[<[item]>].not>:
+            - narrate "<server.flag[ServerName]> <&7>» <&c>This item is not part of the filter"
+            - stop
+        - flag <player> DisposeFilter.items:<-:<[item]>
+        - narrate "<server.flag[ServerName]> <&7>» <&color[#87CEEB]>Removed <&6><[item].display.if_null[<[item].material.name>].hover_item[<[item]>]> <&color[#87CEEB]>from your filter"
 
 DisposeFilter_TabComplete:
     type: procedure
@@ -96,7 +88,7 @@ DisposeFilter_TabComplete:
     - determine <empty> if:<[player].exists.not>
     - determine <empty> if:<[arg].exists.not>
     - if <[arg]> == add:
-        - determine <server.material_types.parse[name]>
+        - determine <server.material_types.exclude[<player.flag[DisposeFilter.items].if_null[<list>].parse[material]>].parse[name]>
     - else if <[arg]> == remove:
         - determine <[player].flag[DisposeFilter.items].if_null[<empty>]>
     - else:
