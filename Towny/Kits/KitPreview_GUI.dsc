@@ -1,5 +1,6 @@
 KitPreview_GUI:
     type: inventory
+    debug: false
     inventory: chest
     gui: true
     title: <&8>Kit Preview
@@ -25,6 +26,7 @@ KitPreview_GUI_Handler:
 
 KitPreview_GUI_CommandMarker:
     type: item
+    debug: false
     material: paper
     display name: <&b>Command
     lore:
