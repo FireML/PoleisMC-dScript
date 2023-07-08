@@ -3,6 +3,7 @@
 
 Toggle_Data:
     type: data
+    debug: false
     features:
         vanish:
             command: cmi vanish
@@ -73,9 +74,58 @@ Toggle_Data:
         shulkerunpack:
             command: shulkerunpack
             permission: poleis.user.shulkerunpack
+        buriedtreasure:
+            command: toggletreasure
+            permission: <empty>
+        autosmelt:
+            command: autosmelt
+            permission: <empty>
+        msg:
+            command: cmi options acceptingpm toggle
+            permission: cmi.command.options.acceptingpm
+        tpa:
+            command: cmi options acceptingtpa toggle
+            permission: cmi.command.options.acceptingtpa
+        disposefilter:
+            command: disposefilter toggle
+            permission: poleis.user.disposefilter
+        trashfilter:
+            command: disposefilter toggle
+            permission: poleis.user.disposefilter
+        instabreak:
+            command: instabreak
+            permission: <empty>
+        antidrop:
+            command: antidrop
+            permission: poleis.user.antidrop
+        joinmessages:
+            command: messages join
+            permission: poleis.user.messages
+        leavemessages:
+            command: messages join
+            permission: poleis.user.messages
+        scoreboard:
+            command: scoreboard
+            permission: <empty>
+        sidebar:
+            command: scoreboard
+            permission: <empty>
+        resourcereminder:
+            command: togglereminder
+            permission: <empty>
+        ablaze:
+            command: ablaze
+            permission: poleis.jobperk.blacksmith.2
+        pickup:
+            command: pickup
+            permission: poleis.jobperk.miner.3
+        itempickup:
+            command: pickup
+            permission: poleis.jobperk.miner.3
 
 Toggle_Command:
     type: command
+    debug: false
     name: toggle
     description: Toggles a lot of different features
     usage: /toggle
