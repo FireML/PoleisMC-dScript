@@ -1,5 +1,6 @@
 LegacyDonator_Handler:
     type: world
+    debug: false
     events:
         after player join permission:!poleis.suffix.legacydonator:
         - if <script.data_key[data.donors].contains[<player.uuid>]>:
