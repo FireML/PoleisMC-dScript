@@ -1,9 +1,25 @@
-CrossChat:
+ToggleChat_Command:
+    type: command
+    debug: false
+    name: togglechat
+    description: Toggles Chat
+    usage: /togglechat
+    script:
+    - if <player.flag[chatdisabled].if_null[false]>:
+        - flag <player> chatdisabled:false
+        - narrate "<&7>You have joined Chat Channel <&6>General"
+    - else:
+        - flag <player> chatdisabled:true
+        - narrate "<&7>You have left Chat Channel General"
+
+CrossChat_Handler:
     type: world
     debug: false
     events:
         on player chats:
         - determine passively cancelled
+        - if <player.flag[chatDisabled].if_null[false]>:
+            - stop
         - if <player.in_group[ccem]> || <player.in_group[helper]>:
             - define message <context.message.translate_cmi_colors>
         - else:
@@ -16,7 +32,10 @@ CrossChat:
         - define suffix <player.chat_suffix.translate_cmi_colors>
         - define cleansuffix <player.chat_suffix.translate_cmi_colors.strip_color>
         - bungee <bungee.list_servers>:
-            - announce "<&7><&lb><&b>C<&7><&rb> <[prefix]><[suffix]> <&f><[playername]> <&b>➦ <&f><[message]>"
+            - if <bungee.server> == towny:
+                - narrate "<&7><&lb><&b>C<&7><&rb> <[prefix]><[suffix]> <&f><[playername]> <&b>➦ <&f><[message]>" targets:<server.online_players.filter[resident.chat_channels.contains[general]]>
+            - else:
+                - narrate "<&7><&lb><&b>C<&7><&rb> <[prefix]><[suffix]> <&f><[playername]> <&b>➦ <&f><[message]>" targets:<server.online_players.filter[flag[chatDisabled].if_null[false].equals[false]]>
             - announce "<&lb>C<&rb> <[cleanprefix]><[cleansuffix]> <[cleanplayername]> ➦ <[cleanmessage]>" to_console
         - ~discordmessage id:Assistant channel:1036364849195790357 "<&lb>C<&rb> <[cleanprefix]><[cleansuffix]> <[cleanplayername]> ➦ <[cleanmessage]>"
         - if <[cleanmessage].contains[@Admin]> && <player.has_permission[poleis.staff]>:
@@ -29,7 +48,7 @@ CrossChat:
         - determine none
         after server start:
         - wait 10s
-        - ~discordmessage id:Assistant channel:1036364849195790357 "> Creative Server Online" 
+        - ~discordmessage id:Assistant channel:1036364849195790357 "> Creative Server Online"
 
         ## When a discord message is sent
         on discord message received for:Assistant channel:1036364849195790357:
