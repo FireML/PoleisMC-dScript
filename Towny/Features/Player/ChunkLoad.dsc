@@ -8,16 +8,17 @@ ChunkLoad_Command:
       1: remove
     permission: poleis.user.chunkload
     script:
-    - define chunk <player.location.chunk>
     - if <context.args.get[1].if_null[null]> == remove:
         - if <player.has_flag[LoadedChunk].not>:
             - narrate "<server.flag[ServerName]> <&7>» <&c>You do not have a loaded chunk"
         - else:
-            - chunkload remove <player.flag[LoadedChunk]>
-            - flag server LoadedChunks:<-:<player.flag[LoadedChunk]>
+            - define chunk <player.flag[LoadedChunk]>
+            - chunkload remove <[chunk]>
+            - flag server LoadedChunks:<-:<[chunk]>
             - flag <player> LoadedChunk:!
             - narrate "<server.flag[ServerName]> <&7>» <&6><[chunk].x>,<[chunk].z>,<[chunk].world.name> <&color[#87CEEB]>will no longer stay loaded."
     - else:
+        - define chunk <player.location.chunk>
         - if <server.flag[LoadedChunks].if_null[<list>].contains[<[chunk]>]>:
             - narrate "<server.flag[ServerName]> <&7>» <&c>This command has already been used on this chunk!"
             - stop
