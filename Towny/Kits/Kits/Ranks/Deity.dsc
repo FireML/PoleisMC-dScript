@@ -4,10 +4,10 @@ Deity_Kit:
     material: light_blue_shulker_box
     display name: <&6><&l>Deity Kit
     contents:
-    - command:"ecoarmor give {player} set:deity helmet"
-    - command:"ecoarmor give {player} set:deity chestplate"
-    - command:"ecoarmor give {player} set:deity leggings"
-    - command:"ecoarmor give {player} set:deity boots"
+    - <armorset[deity].helmet>
+    - <armorset[deity].chestplate>
+    - <armorset[deity].leggings>
+    - <armorset[deity].boots>
     lore:
     - <&e>Rewarded upon reaching Deity Rank
     - <empty>
