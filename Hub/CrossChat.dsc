@@ -39,7 +39,7 @@ CrossChat_Handler:
             - if <bungee.server> == towny:
                 - narrate "<&7><&lb><&b>H<&7><&rb> <[prefix]><[suffix]> <&f><[playername]> <&b>➦ <&f><[message]>" targets:<server.online_players.filter[resident.chat_channels.contains[general]]>
             - else:
-                - narrate "<&7><&lb><&b>C<&7><&rb> <[prefix]><[suffix]> <&f><[playername]> <&b>➦ <&f><[message]>" targets:<server.online_players.filter[flag[chatDisabled].if_null[false].equals[false]]>
+                - narrate "<&7><&lb><&b>H<&7><&rb> <[prefix]><[suffix]> <&f><[playername]> <&b>➦ <&f><[message]>" targets:<server.online_players.filter[flag[chatDisabled].if_null[false].equals[false]]>
             - announce "<&lb>H<&rb> <[cleanprefix]><[cleansuffix]> <[cleanplayername]> ➦ <[cleanmessage]>" to_console
         - ~discordmessage id:Assistant channel:1036364849195790357 "<&lb>H<&rb> <[cleanprefix]><[cleansuffix]> <[cleanplayername]> ➦ <[cleanmessage]>"
         - if <[cleanmessage].contains[@Admin]> && <player.has_permission[poleis.staff]>:
