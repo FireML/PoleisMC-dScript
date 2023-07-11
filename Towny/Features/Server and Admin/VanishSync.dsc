@@ -3,18 +3,20 @@ VanishSync:
     debug: false
     events:
         on cmi player vanish flagged:!NoFire:
+        - define player <player>
         - bungee <bungee.list_servers.exclude[<bungee.server>]>:
-            - if <player.exists>:
-                - flag <player> NoFire
-                - adjust <player> is_cmi_vanished:true
-                - flag <player> NoFire:!
+            - if <[player].exists>:
+                - flag <[player]> NoFire
+                - adjust <[player]> is_cmi_vanished:true
+                - flag <[player]> NoFire:!
 
         on cmi player unvanish flagged:!NoFire:
+        - define player <player>
         - bungee <bungee.list_servers.exclude[<bungee.server>]>:
-            - if <player.exists>:
-                - flag <player> NoFire
-                - adjust <player> is_cmi_vanished:false
-                - flag <player> NoFire:!
+            - if <[player].exists>:
+                - flag <[player]> NoFire
+                - adjust <[player]> is_cmi_vanished:false
+                - flag <[player]> NoFire:!
 
         on tab complete:
         - stop if:<context.server>
