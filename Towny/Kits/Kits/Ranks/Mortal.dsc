@@ -8,10 +8,10 @@ Mortal_Kit:
     - Torch[quantity=8]
     - Stone_Axe[quantity=1]
     - FirstJoin_Book[quantity=1]
-    - <armorset[mortal].helmet>
-    - <armorset[mortal].chestplate>
-    - <armorset[mortal].leggings>
-    - <armorset[mortal].boots>
+    - command:"ecoarmor give {player} set:mortal helmet"
+    - command:"ecoarmor give {player} set:mortal chestplate"
+    - command:"ecoarmor give {player} set:mortal leggings"
+    - command:"ecoarmor give {player} set:mortal boots"
     lore:
     - <&e>Welcome to the Server!
     - <empty>
