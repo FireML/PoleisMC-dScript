@@ -1,3 +1,12 @@
+ChunkLoad_Data:
+    type: data
+    debug: false
+    # Specify the worlds to disable flight in here.
+    Disabled_Worlds:
+    - Spawn
+    - SpawnBuilds
+    - Events
+
 ChunkLoad_Command:
     type: command
     debug: false
@@ -19,6 +28,9 @@ ChunkLoad_Command:
             - narrate "<server.flag[ServerName]> <&7>» <&6><[chunk].x>,<[chunk].z>,<[chunk].world.name> <&color[#87CEEB]>will no longer stay loaded."
     - else:
         - define chunk <player.location.chunk>
+        - if <script[ChunkLoad_Data].data_key[Disabled_Worlds].contains[<[chunk].world.name>]>:
+            - narrate "<server.flag[ServerName]> <&7>» <&c>You cannot use this command in this world!"
+            - stop
         - if <server.flag[LoadedChunks].if_null[<list>].contains[<[chunk]>]>:
             - narrate "<server.flag[ServerName]> <&7>» <&c>This command has already been used on this chunk!"
             - stop
