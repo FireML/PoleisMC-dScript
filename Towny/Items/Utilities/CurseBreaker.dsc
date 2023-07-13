@@ -27,7 +27,7 @@ CurseBreakHandler:
         - if <context.item.exists.not> || <context.item.material.name.equals[air]>:
           - stop
         - determine passively cancelled
-        - if <context.item.enchantment_types.contains[<enchantment[vanishing_curse]>]> || <context.item.enchantment_types.contains[<enchantment[binding_curse]>]>:
+        - if <context.item.enchantment_types.parse[name].contains[vanishing_curse]> || <context.item.enchantment_types.parse[name].contains[binding_curse]>:
             - inventory adjust slot:<context.slot> destination:<context.clicked_inventory> remove_enchantments:vanishing_curse
             - inventory adjust slot:<context.slot> destination:<context.clicked_inventory> remove_enchantments:binding_curse
             - narrate "<&color[#87CEEB]>Removed all curses on this item"
