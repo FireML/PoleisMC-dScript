@@ -17,7 +17,7 @@ ItemUtilities_Handler:
             - if <player.inventory.can_fit[<context.item>].not>:
                 - narrate "<server.flag[ServerName]> <&e>»<&c> Could not prevent dropping this item because your inventory is full!"
                 - stop
-            - narrate "<server.flag[ServerName]> <&e>»<&color[#87CEEB]> This item is protected from accidental drops! Do <&c><element[/antidrop disable hand].on_click[/antidrop disable hand].on_hover[Toggle antidrop for the item in hand]><&color[#87CEEB]> to disable protection."
+            - narrate "<server.flag[ServerName]> <&e>»<&color[#87CEEB]> This item is protected from accidental drops! Do <&c><element[/antidrop disable hand].on_click[/antidrop disable hand].on_hover[<&color[#87CEEB]>Toggle AntiDrop for the item in hand]><&color[#87CEEB]> to disable protection."
             - determine cancelled
             - stop
         # If the player has disabled the anti-drop, exit
@@ -36,12 +36,12 @@ ItemUtilities_Handler:
             - stop
         # Otherwise, flag this item for 5 seconds on the player, and notify them of the prevention
         - flag <player> AntiDropRepeat:<context.item> duration:5s
-        - narrate "<server.flag[ServerName]> <&e>»<&color[#87CEEB]> Prevented dropping this item. Press <&c><&keybind[key.drop]><&color[#87CEEB]> to confirm dropping, or do <&c><element[/antidrop].on_click[/antidrop].on_hover[Toggle antidrop]><&color[#87CEEB]> to disable automatic antidrop."
+        - narrate "<server.flag[ServerName]> <&e>»<&color[#87CEEB]> Prevented dropping this item. Press <&c><&keybind[key.drop]><&color[#87CEEB]> to confirm dropping, or do <&c><element[/antidrop].on_click[/antidrop].on_hover[<&color[#87CEEB]>Toggle AntiDrop]><&color[#87CEEB]> to disable automatic antidrop."
         - determine cancelled
         on player places block:
         # If the item has the AntiPlace flag, block placement
         - if <context.item_in_hand.has_flag[AntiPlace]>:
-            - narrate "<server.flag[ServerName]> <&e>»<&color[#87CEEB]> This item is protected from accidental placement! Do <&c><element[/antiplace disable].on_click[/antiplace disable].on_hover[Disable antiplace for the item in hand]><&color[#87CEEB]> to disable protection."
+            - narrate "<server.flag[ServerName]> <&e>»<&color[#87CEEB]> This item is protected from accidental placement! Do <&c><element[/antiplace disable].on_click[/antiplace disable].on_hover[<&color[#87CEEB]>Disable AntiPlace for the item in hand]><&color[#87CEEB]> to disable protection."
             - determine cancelled
         on player item takes damage permission:poleis.user.durability:
         # If the player has notifications disabled, exit
