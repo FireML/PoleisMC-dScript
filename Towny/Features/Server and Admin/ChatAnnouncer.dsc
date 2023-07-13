@@ -33,3 +33,8 @@ ChatAnnouncer:
                 - narrate "<&6>» <&c><&l>permanent ban <&color[#87CEEB]>without the possibility of appeal." targets:<server.online_players_flagged[!NoAnnounce]>
                 - narrate "<&6>» <&a>Link to Rules (Placeholder)" targets:<server.online_players_flagged[!NoAnnounce]>
                 - narrate <empty> targets:<server.online_players_flagged[!NoAnnounce]>
+            - repeat 1:
+                - narrate <empty> targets:<server.online_players_flagged[!NoAnnounce]>
+                - narrate "<&6>» <&color[#87CEEB]>Remember to use the Resource Worlds" targets:<server.online_players_flagged[!NoAnnounce]>
+                - narrate "<&6>» <&color[#87CEEB]>to gather materials!" targets:<server.online_players_flagged[!NoAnnounce]>
+                - narrate <empty> targets:<server.online_players_flagged[!NoAnnounce]>
