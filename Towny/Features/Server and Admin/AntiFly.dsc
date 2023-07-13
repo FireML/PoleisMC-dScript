@@ -3,7 +3,7 @@
 
 ## Config Start ##
 
-AntiFlyData:
+AntiFly_Data:
     type: data
     debug: false
     # Specify the worlds to disable flight in here.
@@ -15,7 +15,7 @@ AntiFlyData:
 
 ## Config End ##
 
-AntiFlyHandler:
+AntiFly_Handler:
     type: world
     debug: false
     events:
@@ -71,6 +71,6 @@ AntiFly_DisabledLand_Proc:
     script:
     - define state <player.resident.land.settlement.state.if_null[null]>
     - define world <player.world.name>
-    - if <player.gamemode> == survival && <script[AntiFlyData].data_key[Disabled_Worlds].contains[<[world]>]> && <player.has_permission[poleis.antifly.bypass.<[world]>].not> && <player.can_fly> && <[state].equals[Kingdom].not>:
+    - if <player.gamemode> == survival && <script[AntiFly_Data].data_key[Disabled_Worlds].contains[<[world]>]> && <player.has_permission[poleis.antifly.bypass.<[world]>].not> && <player.can_fly> && <[state].equals[Kingdom].not>:
         - determine true
     - determine false
