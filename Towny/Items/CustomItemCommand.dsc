@@ -26,9 +26,9 @@ CustomItemCommand:
     - if <[quantity]> > 64:
         - narrate "<server.flag[ServerName]> <&7>» <&c>Quantity must be 64 or less"
         - stop
-    - define target <server.match_offline_player[<context.args.get[3].if_null[null]>].if_null[null]> if:<player.exists.not>
-    - define target <server.match_offline_player[<context.args.get[3].if_null[<player.name>]>]> if:<player.exists>
-    - stop if:<[target].equals[null]>
+    - define target <server.match_offline_player[<context.args.get[3].if_null[<player.name>]>]>
+    - stop if:<[target].exists.not>
+    - stop if:<[target].name.equals[<context.args.get[3].if_null[<player.name>]>].not>
     - give <[item]> quantity:<[quantity]> to:<[target].inventory>
     - if <context.args.get[4].if_null[null]> != -s:
         - define newitem <item[<[item]>]>
