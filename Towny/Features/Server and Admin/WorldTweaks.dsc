@@ -14,6 +14,7 @@ WorldTweaks_Handler:
             - flag <player> godmode expire:3s
         
         after player teleports:
+        - stop if:<world[Resource_the_end].exists.not>
         - if <context.origin.world> == <world[Resource_the_end]> && <context.destination.world> == <world[Resource_the_end]>:
             - define cuboid <cuboid[Resource_the_end,200,500,200,-200,-500,-200]>
             - if <player.location.is_within[<[cuboid]>]>:
