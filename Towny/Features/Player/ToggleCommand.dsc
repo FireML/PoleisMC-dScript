@@ -122,6 +122,9 @@ Toggle_Data:
         itempickup:
             command: pickup
             permission: poleis.jobperk.miner.3
+        sleep:
+            command: sleep auto
+            permission: poleis.jobperk.chemist.3
 
 Toggle_Command:
     type: command
