@@ -8,7 +8,7 @@ DiscordPunishCommands:
         - define reason <context.options.get[reason]>
         - define silent <context.options.get[silent]>
         - define sender <context.interaction.user.nickname[<context.group>].if_null[<context.interaction.user.name>]>
-        - bungeeexecute "litebans:ban <proc[IsSilent].context[<[silent]>]> <[user].name> <[reason]> --sender=<[sender]>"
+        - execute as_server "litebans:ban <proc[IsSilent].context[<[silent]>]> <[user].name> <[reason]> --sender=<[sender]>"
         - if <[silent]>:
             - ~discordinteraction reply interaction:<context.interaction> "<[user].name> was silently banned for <&dq><[reason]><&dq>"
         - else:
@@ -20,7 +20,7 @@ DiscordPunishCommands:
         - define reason <context.options.get[reason]>
         - define silent <context.options.get[silent]>
         - define sender <context.interaction.user.nickname[<context.group>].if_null[<context.interaction.user.name>]>
-        - bungeeexecute "litebans:unban <proc[IsSilent].context[<[silent]>]> <[user].name> <[reason]> --sender=<[sender]>"
+        - execute as_server "litebans:unban <proc[IsSilent].context[<[silent]>]> <[user].name> <[reason]> --sender=<[sender]>"
         - if <[silent]>:
             - ~discordinteraction reply interaction:<context.interaction> "<[user].name> was silently unbanned for <&dq><[reason]><&dq>"
         - else:
@@ -32,7 +32,7 @@ DiscordPunishCommands:
         - define reason <context.options.get[reason]>
         - define silent <context.options.get[silent]>
         - define sender <context.interaction.user.nickname[<context.group>].if_null[<context.interaction.user.name>]>
-        - bungeeexecute "litebans:warn <proc[IsSilent].context[<[silent]>]> <[user].name> <[reason]> --sender=<[sender]>"
+        - execute as_server "litebans:warn <proc[IsSilent].context[<[silent]>]> <[user].name> <[reason]> --sender=<[sender]>"
         - if <[silent]>:
             - ~discordinteraction reply interaction:<context.interaction> "<[user].name> was silently warned for <&dq><[reason]><&dq>"
         - else:
@@ -44,7 +44,7 @@ DiscordPunishCommands:
         - define reason <context.options.get[reason]>
         - define silent <context.options.get[silent]>
         - define sender <context.interaction.user.nickname[<context.group>].if_null[<context.interaction.user.name>]>
-        - bungeeexecute "litebans:mute <proc[IsSilent].context[<[silent]>]> <[user].name> <[reason]> --sender=<[sender]>"
+        - execute as_server "litebans:mute <proc[IsSilent].context[<[silent]>]> <[user].name> <[reason]> --sender=<[sender]>"
         - if <[silent]>:
             - ~discordinteraction reply interaction:<context.interaction> "<[user].name> was silently muted for <&dq><[reason]><&dq>"
         - else:
@@ -56,7 +56,7 @@ DiscordPunishCommands:
         - define reason <context.options.get[reason]>
         - define silent <context.options.get[silent]>
         - define sender <context.interaction.user.nickname[<context.group>].if_null[<context.interaction.user.name>]>
-        - bungeeexecute "litebans:unmute <proc[IsSilent].context[<[silent]>]> <[user].name> <[reason]> --sender=<[sender]>"
+        - execute as_server "litebans:unmute <proc[IsSilent].context[<[silent]>]> <[user].name> <[reason]> --sender=<[sender]>"
         - if <[silent]>:
             - ~discordinteraction reply interaction:<context.interaction> "<[user].name> was silently unmuted for <&dq><[reason]><&dq>"
         - else:
@@ -68,7 +68,7 @@ DiscordPunishCommands:
         - define reason <context.options.get[reason]>
         - define silent <context.options.get[silent]>
         - define sender <context.interaction.user.nickname[<context.group>].if_null[<context.interaction.user.name>]>
-        - bungeeexecute "litebans:kick <proc[IsSilent].context[<[silent]>]> <[user].name> <[reason]> --sender=<[sender]>"
+        - execute as_server "litebans:kick <proc[IsSilent].context[<[silent]>]> <[user].name> <[reason]> --sender=<[sender]>"
         - if <[silent]>:
             - ~discordinteraction reply interaction:<context.interaction> "<[user].name> was silently kicked for <&dq><[reason]><&dq>"
         - else:
@@ -81,7 +81,7 @@ DiscordPunishCommands:
         - define silent <context.options.get[silent]>
         - define sender <context.interaction.user.nickname[<context.group>].if_null[<context.interaction.user.name>]>
         - inject DurationHandler
-        - bungeeexecute "litebans:tempban <proc[IsSilent].context[<[silent]>]> <[user].name> <[duration]> <[reason]> --sender=<[sender]>"
+        - execute as_server "litebans:tempban <proc[IsSilent].context[<[silent]>]> <[user].name> <[duration]> <[reason]> --sender=<[sender]>"
         - if <[silent]>:
             - ~discordinteraction reply interaction:<context.interaction> "<[user].name> was silently banned for <[duration]> for <&dq><[reason]><&dq>"
         - else:
@@ -94,7 +94,7 @@ DiscordPunishCommands:
         - define silent <context.options.get[silent]>
         - define sender <context.interaction.user.nickname[<context.group>].if_null[<context.interaction.user.name>]>
         - inject DurationHandler
-        - bungeeexecute "litebans:tempmute <proc[IsSilent].context[<[silent]>]> <[user].name> <[duration]> <[reason]> --sender=<[sender]>"
+        - execute as_server "litebans:tempmute <proc[IsSilent].context[<[silent]>]> <[user].name> <[duration]> <[reason]> --sender=<[sender]>"
         - if <[silent]>:
             - ~discordinteraction reply interaction:<context.interaction> "<[user].name> was silently muted for <[duration]> for <&dq><[reason]><&dq>"
         - else:
@@ -137,13 +137,13 @@ DurationHandler:
     type: task
     debug: false
     script:
-    - define duration <context.options.get[duration]>
-    - if <[duration].ends_with[m]> || <[duration].ends_with[s]> || <[duration].ends_with[h]> || <[duration].ends_with[d]>:
-        - if <[duration].ends_with[d]> && <[duration].before[d]> > 7:
-            - ~discordinteraction reply interaction:<context.interaction> ephemeral "Duration is too long! 7d Maximum."
+    - define duration <duration[<context.options.get[duration]>]>
+    - if <[duration].exists>:
+        - if <[duration]> > <duration[7d]>:
+            - ~discordinteraction reply interaction:<context.interaction> ephemeral "Invalid Duration Specified (Too Long)"
             - stop
     - else:
-        - ~discordinteraction reply interaction:<context.interaction> ephemeral "Duration must end with a time identifier. (s/m/h/d)"
+        - ~discordinteraction reply interaction:<context.interaction> ephemeral "Invalid Duration Specified (Incorrect Format)"
         - stop
 
 IsSilent:

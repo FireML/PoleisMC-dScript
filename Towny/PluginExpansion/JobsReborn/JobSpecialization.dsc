@@ -44,7 +44,7 @@ SpecializationCommand:
                 - stop
             # Add the job to the player's specializations
             - flag <player> Specializations:->:<[job]>
-            - narrate "<&b>You are now specialized in <&6><[job]>"
+            - narrate "<&color[#87CEEB]>You are now specialized in <&6><[job]>"
         # If it is "remove", run this
         - case remove:
             # Check if the player has the specialization, if they don't, tell them
@@ -53,7 +53,7 @@ SpecializationCommand:
                 - stop
             # Remove the job from the player's specializations
             - flag <player> Specializations:<-:<[job]>
-            - narrate "<&b>You are no longer specialized in <&6><[job]>"
+            - narrate "<&color[#87CEEB]>You are no longer specialized in <&6><[job]>"
 
 SpecializationGUI:
     type: inventory
@@ -84,7 +84,7 @@ SpecializationAdd_Task:
     # Add the job to the player's specializations
     - inject specialization_permissiongiver
     - flag <player> Specializations:->:<[job]>
-    - narrate "<&b>You are now specialized in <&6><[job]>"
+    - narrate "<&color[#87CEEB]>You are now specialized in <&6><[job]>"
 
 SpecializationRemove_Task:
     type: task
@@ -98,7 +98,7 @@ SpecializationRemove_Task:
     # Remove the job from the player's specializations
     - inject specialization_permissionremover
     - flag <player> Specializations:<-:<[job]>
-    - narrate "<&b>You are no longer specialized in <&6><[job]>"
+    - narrate "<&color[#87CEEB]>You are no longer specialized in <&6><[job]>"
 
 JobSpecializationHandler:
     type: world
@@ -109,7 +109,7 @@ JobSpecializationHandler:
         - if <player.flag[Specializations].if_null[<list>].contains[<context.job.name>]>:
             - inject specialization_permissionremover
             - flag <player> Specializations:<-:<context.job.name>
-            - narrate "<&b>You are no longer specialized in <&6><context.job.name>"
+            - narrate "<&color[#87CEEB]>You are no longer specialized in <&6><context.job.name>"
         ## Add Specialization for Job
         on player left clicks item in SpecializationGUI:
         - ratelimit <player> 5t
@@ -403,13 +403,13 @@ SpecializationGUI_Info:
     display name: <&e>Specialization Information
     lore:
     - <empty>
-    - <&b>When chosen, Job Specializations
-    - <&b>boost both Income and EXP for a job.
+    - <&color[#87CEEB]>When chosen, Job Specializations
+    - <&color[#87CEEB]>boost both Income and EXP for a job.
     - <empty>
-    - <&b>╾⊰ Job Levels 1-25<&co> <&e>2<&pc>
-    - <&b>╾⊰ Job Levels 25-50<&co> <&e>3<&pc>
-    - <&b>╾⊰ Job Levels 50-75<&co> <&e>4<&pc>
-    - <&b>╾⊰ Job Levels 75+<&co> <&e>5<&pc>
+    - <&color[#87CEEB]>╾⊰ Job Levels 1-25<&co> <&e>2<&pc>
+    - <&color[#87CEEB]>╾⊰ Job Levels 25-50<&co> <&e>3<&pc>
+    - <&color[#87CEEB]>╾⊰ Job Levels 50-75<&co> <&e>4<&pc>
+    - <&color[#87CEEB]>╾⊰ Job Levels 75+<&co> <&e>5<&pc>
 
 SpecializationGUI_Empty:
     type: item

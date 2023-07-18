@@ -9,7 +9,7 @@ PlayerHeadCommand:
     permission: poleis.user.playerhead
     script:
     - if <context.args.size> == 0:
-        - narrate "<server.flag[ServerName]> <&7>» <&b>Usage<&co> <&e>/playerhead lock/update"
+        - narrate "/playerhead lock/update" format:usage_format
         - stop
     - if <player.item_in_hand.material.name> != player_head:
         - narrate "<server.flag[ServerName]> <&7>» <&c>You must hold a player head to use this command"
@@ -22,15 +22,15 @@ PlayerHeadCommand:
         - case lock:
             - if <player.item_in_hand.has_flag[LockedHead]>:
                 - inventory flag slot:hand LockedHead:!
-                - narrate "<server.flag[ServerName]> <&7>» <&a>This head is no longer locked."
+                - narrate "<server.flag[ServerName]> <&7>» <&color[#87CEEB]>This head is no longer locked."
             - else:
                 - inventory flag slot:hand LockedHead
-                - narrate "<server.flag[ServerName]> <&7>» <&a>This head is now locked."
+                - narrate "<server.flag[ServerName]> <&7>» <&color[#87CEEB]>This head is now locked."
         - case update:
             - if <player.item_in_hand.has_flag[LockedHead]>:
                 - narrate "<server.flag[ServerName]> <&7>» <&c>This head is locked. You cannot update it."
                 - stop
             - inventory adjust slot:hand skull_skin:<[skinuser].name>
-            - narrate "<server.flag[ServerName]> <&7>» <&a>Successfully updated this head's skin"
+            - narrate "<server.flag[ServerName]> <&7>» <&color[#87CEEB]>Successfully updated this head's skin"
         - default:
-            - narrate "<server.flag[ServerName]> <&7>» <&b>Usage<&co> <&e>/playerhead lock/update"
+            - narrate "/playerhead lock/update" format:usage_format

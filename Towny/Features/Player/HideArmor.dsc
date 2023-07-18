@@ -7,11 +7,11 @@ HideArmorCommand:
     permission: poleis.user.hidearmor
     script:
     - if <player.has_flag[HideArmor]>:
-        - narrate "<server.flag[ServerName]> <&7>» <&a>Now showing the armor of all players"
+        - narrate "<server.flag[ServerName]> <&7>» <&color[#87CEEB]>Now showing the armor of all players"
         - flag <player> HideArmor:!
         - fakeequip <server.players> for:<player> duration:reset
     - else:
-        - narrate "<server.flag[ServerName]> <&7>» <&a>Hidden the armor of all players"
+        - narrate "<server.flag[ServerName]> <&7>» <&color[#87CEEB]>Hidden the armor of all players"
         - flag <player> HideArmor
         - fakeequip <server.online_players> for:<player> head:air chest:air legs:air boots:air
 

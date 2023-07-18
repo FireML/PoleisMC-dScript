@@ -64,7 +64,7 @@ PT_SpawnerConfig:
           - adjust <[entity]> health_data:<[entity].health_max.mul[<[level].add[1]>]>/<[entity].health_max.mul[<[level].add[1]>]>
           OnDeath:
           - foreach <[drops]> as:drop:
-            - define drops[<[loop_index]>]:<[drop].with[quantity=<[drop].quantity.mul[<[level].add[1]>]>]>
+            - define drops[<[loop_index]>]:|:<[drop].repeat_as_list[<[level]>]>
           - define xp <[xp].mul[<[level].add[1]>]>
     NaturalDrops:
       BLAZE:
@@ -126,7 +126,7 @@ PT_SpawnerConfig:
         # If the player hasn't placed a spawner in a while, remind them to charge it up
         - if <player.has_flag[SpawnerChargeReminder].not>:
           - flag <player> SpawnerChargeReminder expire:1d
-          - narrate "<script.parsed_key[data.Prefix]>Don't forget to charge your spawners so they can spawn mobs! <&c>Any remaining charge will be lost if you break a spawner."
+          - narrate "<script.parsed_key[data.Prefix]><&color[#87CEEB]>Don't forget to charge your spawners so they can spawn mobs! <&c>Any remaining charge will be lost if you break a spawner."
       - else:
         - determine passively cancelled
         - narrate "<script.parsed_key[data.Prefix]><&c>This spawner item is not valid"
@@ -251,7 +251,7 @@ PT_SpawnerConfig:
       # Increase the duration
       - flag <[location]> rechargeduration expire:<[location].flag_expiration[rechargeduration].from_now.if_null[<duration[0]>].add[<[rechargeData].get[CostDuration]>]>
       - inventory open d:<proc[PT_Spawners_getUpgradeGui].context[<[location]>|<player>]>
-      - narrate "<script.parsed_key[data.Prefix]>Recharged spawner - <&7><[location].flag_expiration[rechargeduration].from_now.formatted><&f> remaining"
+      - narrate "<script.parsed_key[data.Prefix]><&color[#87CEEB]>Recharged spawner - <&7><[location].flag_expiration[rechargeduration].from_now.formatted><&color[#87CEEB]> remaining"
     ## Prevent players from using spawn eggs on spawners
     on player right clicks spawner with:*_spawn_egg:
       - narrate "<&4>Spawners can not be changed using spawn eggs"

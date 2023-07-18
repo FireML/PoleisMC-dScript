@@ -18,7 +18,7 @@ SecretTrade_Handler:
             - stop
         - take <context.item>
         - permission add poleis.title.trader
-        - narrate "<&a>Redeemed the <&gradient[from=#55FF55;to=#00AA00]>Trader <&a>Title!"
+        - narrate "<&color[#87CEEB]>Redeemed the <&gradient[from=#55FF55;to=#00AA00]>Trader <&color[#87CEEB]>Title!"
 
 SecretTitle_Voucher_Item:
     type: item

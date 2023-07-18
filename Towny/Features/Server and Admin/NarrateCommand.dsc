@@ -20,5 +20,5 @@ Narrate_Command:
     - if <[message]> == null:
         - narrate "<&c>Message is Invalid"
         - stop
-    - define finalmessage <proc[TranslateCMIHex].context[<[message]>].parse_color>
+    - define finalmessage <[message].translate_cmi_colors>
     - narrate <[finalmessage]> targets:<[target]>

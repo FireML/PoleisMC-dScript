@@ -9,10 +9,10 @@ Agesander_IronSkin_Command:
     script:
     - if <player.has_flag[ironskin].not>:
         - flag player ironskin
-        - narrate "<&c>Agesander <&7>» <&a>Enabled Iron Skin"
+        - narrate "<&color[#f0551a]>Agesander <&7>» <&a>Enabled Iron Skin"
     - else:
         - flag player ironskin:!
-        - narrate "<&c>Agesander <&7>» <&c>Disabled Iron Skin"
+        - narrate "<&color[#f0551a]>Agesander <&7>» <&c>Disabled Iron Skin"
 
 Agesander_IronSkin_Handler:
     type: world

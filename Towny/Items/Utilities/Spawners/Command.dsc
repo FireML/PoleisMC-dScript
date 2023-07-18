@@ -97,12 +97,12 @@ PT_Spawners_Command:
       # Set the quantity
       - define quantity <context.args.get[4].null_if_tag[<[null_if_value].is_integer.not>].if_null[1]>
       - give <[spawnerType]> to:<[targetPlayer].inventory> quantity:<[quantity]>
-      - narrate "<script[PT_SpawnerConfig].parsed_key[data.Prefix]><&a>Received <[quantity]>x <[spawnerType].as[item].display.if_null[<[spawnerType]>]><&a>!" targets:<[targetPlayer]>
+      - narrate "<script[PT_SpawnerConfig].parsed_key[data.Prefix]><&color[#87CEEB]>Received <[quantity]>x <[spawnerType].as[item].display.if_null[<[spawnerType]>]><&color[#87CEEB]>!" targets:<[targetPlayer]>
       - if <context.source_type> == PLAYER:
         - if <player.equals[<[targetPlayer]>].not>:
-          - narrate "<script[PT_SpawnerConfig].parsed_key[data.Prefix]>Gave <[targetPlayer].name> <[quantity]>x <[spawnerType].as[item].display.if_null[<[spawnerType]>]>"
+          - narrate "<script[PT_SpawnerConfig].parsed_key[data.Prefix]><&color[#87CEEB]>Gave <[targetPlayer].name> <[quantity]>x <[spawnerType].as[item].display.if_null[<[spawnerType]>]>"
       - else:
-        - announce to_console "<script[PT_SpawnerConfig].parsed_key[data.Prefix]>Gave <[targetPlayer].name> <[quantity]>x <[spawnerType].as[item].display.if_null[<[spawnerType]>]>"
+        - announce to_console "<script[PT_SpawnerConfig].parsed_key[data.Prefix]><&color[#87CEEB]>Gave <[targetPlayer].name> <[quantity]>x <[spawnerType].as[item].display.if_null[<[spawnerType]>]>"
     ## /spawner giveshard <player> [tier] [quantity]
     - case giveshard:
       - if <context.source_type> == PLAYER && <player.has_permission[PoleisSpawners.Admin].not>:
@@ -127,12 +127,12 @@ PT_Spawners_Command:
       # Set the quantity
       - define quantity <context.args.get[4].null_if_tag[<[null_if_value].is_integer.not>].if_null[1]>
       - give <[shardScript]> to:<[targetPlayer].inventory> quantity:<[quantity]>
-      - narrate "<script[PT_SpawnerConfig].parsed_key[data.Prefix]><&a>Received <[quantity]>x <[shardScript].as[item].display.if_null[<[shardScript]>]><&a>!" targets:<[targetPlayer]>
+      - narrate "<script[PT_SpawnerConfig].parsed_key[data.Prefix]><&color[#87CEEB]>Received <[quantity]>x <[shardScript].as[item].display.if_null[<[shardScript]>]><&color[#87CEEB]>!" targets:<[targetPlayer]>
       - if <context.source_type> == PLAYER:
         - if <player.equals[<[targetPlayer]>].not>:
-          - narrate "<script[PT_SpawnerConfig].parsed_key[data.Prefix]>Gave <[targetPlayer].name> <[quantity]>x <[shardScript].as[item].display.if_null[<[shardScript]>]>"
+          - narrate "<script[PT_SpawnerConfig].parsed_key[data.Prefix]><&color[#87CEEB]>Gave <[targetPlayer].name> <[quantity]>x <[shardScript].as[item].display.if_null[<[shardScript]>]>"
       - else:
-        - announce to_console "<script[PT_SpawnerConfig].parsed_key[data.Prefix]>Gave <[targetPlayer].name> <[quantity]>x <[shardScript].as[item].display.if_null[<[shardScript]>]>"
+        - announce to_console "<script[PT_SpawnerConfig].parsed_key[data.Prefix]><&color[#87CEEB]>Gave <[targetPlayer].name> <[quantity]>x <[shardScript].as[item].display.if_null[<[shardScript]>]>"
     ## /spawner givecore <player> [type] [quantity]
     - case givecore:
       - if <context.source_type> == PLAYER && <player.has_permission[PoleisSpawners.Admin].not>:
@@ -161,12 +161,12 @@ PT_Spawners_Command:
       # Set the quantity
       - define quantity <context.args.get[4].null_if_tag[<[null_if_value].is_integer.not>].if_null[1]>
       - give <[coreScript]> to:<[targetPlayer].inventory> quantity:<[quantity]>
-      - narrate "<script[PT_SpawnerConfig].parsed_key[data.Prefix]><&a>Received <[quantity]>x <[coreScript].as[item].display.if_null[<[coreScript]>]><&a>!" targets:<[targetPlayer]>
+      - narrate "<script[PT_SpawnerConfig].parsed_key[data.Prefix]><&color[#87CEEB]>Received <[quantity]>x <[coreScript].as[item].display.if_null[<[coreScript]>]><&color[#87CEEB]>!" targets:<[targetPlayer]>
       - if <context.source_type> == PLAYER:
         - if <player.equals[<[targetPlayer]>].not>:
-          - narrate "<script[PT_SpawnerConfig].parsed_key[data.Prefix]>Gave <[targetPlayer].name> <[quantity]>x <[coreScript].as[item].display.if_null[<[coreScript]>]>"
+          - narrate "<script[PT_SpawnerConfig].parsed_key[data.Prefix]><&color[#87CEEB]>Gave <[targetPlayer].name> <[quantity]>x <[coreScript].as[item].display.if_null[<[coreScript]>]>"
       - else:
-        - announce to_console "<script[PT_SpawnerConfig].parsed_key[data.Prefix]>Gave <[targetPlayer].name> <[quantity]>x <[coreScript].as[item].display.if_null[<[coreScript]>]>"
+        - announce to_console "<script[PT_SpawnerConfig].parsed_key[data.Prefix]><&color[#87CEEB]>Gave <[targetPlayer].name> <[quantity]>x <[coreScript].as[item].display.if_null[<[coreScript]>]>"
     ## /spawner boost [<player|-global> <all|cores|shards> <multiplier> <duration>]
     - case boost:
       # The second argument is always either a player or -global
@@ -281,7 +281,7 @@ PT_Spawners_Command:
         - flag <[location]> rechargeduration expire:<[location].flag_expiration[rechargeduration].from_now.if_null[<duration[0]>].add[<[rechargeData].get[CostDuration]>]>
         - define charged:++
       - if <[charged].if_null[0]> >= 1:
-        - narrate "<script[PT_SpawnerConfig].parsed_key[data.Prefix]>Successfully charged <[charged]> Spawner(s) within <[radius]> Blocks"
+        - narrate "<script[PT_SpawnerConfig].parsed_key[data.Prefix]><&color[#87CEEB]>Successfully charged <[charged]> Spawner(s) within <[radius]> Blocks"
       - else:
         - narrate "<script[PT_SpawnerConfig].parsed_key[data.Prefix]><&c>No Spawners were Charged."
     ## Default path
@@ -329,14 +329,15 @@ PT_Spawners_BoostWatcher:
         - define nextDuration <server.flag[Spawners.QueuedBoosts.Shards.<[nextMultiplier]>]>
         - flag server Spawners.QueuedBoosts.Shards.<[nextMultiplier]>:!
         - flag server Spawners.ActiveBoosts.Shards:<[nextMultiplier]> expire:<[nextDuration]>
-        - run PT_Spawners_BoostBar def.players:<server.online_players> "def.message:<&b><[nextMultiplier]>x <&f>Spawner Cores for the next <&b><[nextDuration].formatted>"
+        - run PT_Spawners_BoostBar def.players:<server.online_players> "def.message:<&b><[nextMultiplier]>x <&color[#87CEEB]>Spawner Cores for the next <&b><[nextDuration].formatted>"
       # If there's no active core boost, check for a queued one
       - if <server.has_flag[Spawners.ActiveBoosts.Cores].not> && <server.flag[Spawners.QueuedBoosts.Cores].size.if_null[0]> > 0:
         - define nextMultiplier <server.flag[Spawners.QueuedBoosts.Cores].keys.first>
         - define nextDuration <server.flag[Spawners.QueuedBoosts.Cores.<[nextMultiplier]>]>
         - flag server Spawners.QueuedBoosts.Cores.<[nextMultiplier]>:!
         - flag server Spawners.ActiveBoosts.Cores:<[nextMultiplier]> expire:<[nextDuration]>
-        - run PT_Spawners_BoostBar def.players:<server.online_players> "def.message:<&b><[nextMultiplier]>x <&f>Spawner Cores for the next <&b><[nextDuration].formatted>"
+        - run PT_Spawners_BoostBar def.players:<server.online_players> "def.message:<&b><[nextMultiplier]>x <&color[#87CEEB]>Spawner Cores for the next <&b><[nextDuration].formatted>"
+
 PT_Spawners_BoostBar:
   type: task
   debug: false
@@ -349,6 +350,7 @@ PT_Spawners_BoostBar:
       - bossbar update <[bossbar]> progress:<[value].div[150]>
       - wait 0.1s
     - bossbar remove <[bossbar]>
+
 PT_Spawners_BoostThreshold:
   type: procedure
   debug: false

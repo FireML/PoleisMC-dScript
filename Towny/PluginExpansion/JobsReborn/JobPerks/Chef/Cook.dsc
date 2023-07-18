@@ -23,4 +23,4 @@ Chef_Cook_Command:
     - if <[Cooked]> == 0:
         - narrate "<&color[#b09f71]>Chef <&7>» <&c>You have no items to cook!"
     - else:
-        - narrate "<&color[#b09f71]>Chef <&7>» <&a>Cooked all food in your inventory"
+        - narrate "<&color[#b09f71]>Chef <&7>» <&color[#87CEEB]>Cooked all food in your inventory"

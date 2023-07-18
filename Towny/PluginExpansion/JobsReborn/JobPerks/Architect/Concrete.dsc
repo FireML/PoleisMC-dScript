@@ -23,7 +23,7 @@ Architect_Concrete_Command:
     - if <[Concreted]> == 0:
         - narrate "<&a>Architect <&7>» <&c>You have no items to convert!"
     - else:
-        - narrate "<&a>Architect <&7>» <&a>Converted all concrete powder in your inventory to concrete"
+        - narrate "<&a>Architect <&7>» <&color[#87CEEB]>Converted all concrete powder in your inventory to concrete"
 
 # Unconcrete Command
 # Written by FireML (26/10/2022)
@@ -48,6 +48,6 @@ Architect_Unconcrete_Command:
         - inventory adjust slot:<[Concrete]> material:<player.inventory.slot[<[Concrete]>].material.name>_powder
     # Success messages
     - if <[Unconcreted]> == 0:
-        - narrate "<&a>Architect <&7>» <&c>You have no items to convert!"
+        - narrate "<&color[#9c17a6]>Architect <&7>» <&c>You have no items to convert!"
     - else:
-        - narrate "<&a>Architect <&7>» <&a>Converted all concrete in your inventory to concrete powder"
+        - narrate "<&color[#9c17a6]>Architect <&7>» <&color[#87CEEB]>Converted all concrete in your inventory to concrete powder"

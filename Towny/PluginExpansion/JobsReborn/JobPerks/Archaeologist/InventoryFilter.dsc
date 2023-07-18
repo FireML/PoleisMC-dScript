@@ -16,14 +16,14 @@ Archaeologist_InventoryFilter_Command:
     - if <context.args.size> == 0:
         - if <player.has_flag[InventoryFilterEnabled]>:
             - flag <player> InventoryFilterEnabled:!
-            - narrate "<&b>Disabled the Inventory Filter"
+            - narrate "<&color[#87CEEB]>Disabled the Inventory Filter"
             - stop
         - else:
             - flag <player> InventoryFilterEnabled
-            - narrate "<&b>Enabled the Inventory Filter"
+            - narrate "<&color[#87CEEB]>Enabled the Inventory Filter"
             - stop
     - if <context.args.get[1].if_null[null]> == null:
-        - narrate "<&b>Usage<&co> <&a>/<context.alias> add|remove|toggle"
+        - narrate "/<context.alias> add|remove|toggle" format:usage_format
         - stop
     - define item <context.args.get[2].if_null[null].to_lowercase>
     - if <[item]> == null && <context.args.get[1]> != toggle:
@@ -35,24 +35,24 @@ Archaeologist_InventoryFilter_Command:
                 - narrate "<&c>This item is already part of the filter"
                 - stop
             - flag <player> InventoryFilter:->:<[item]>
-            - narrate "<&b>Added <&6><[item]> <&b>to your filter"
+            - narrate "<&color[#87CEEB]>Added <&6><[item]> <&color[#87CEEB]>to your filter"
 
         - case remove:
             - if <player.flag[InventoryFilter].if_null[<list>].contains[<[item]>].not>:
                 - narrate "<&c>This item is not part of the filter"
                 - stop
             - flag <player> InventoryFilter:<-:<[item]>
-            - narrate "<&b>Removed <&6><[item]> <&b>from your filter"
+            - narrate "<&color[#87CEEB]>Removed <&6><[item]> <&color[#87CEEB]>from your filter"
 
         - case toggle:
             - if <player.has_flag[InventoryFilterEnabled]>:
                 - flag <player> InventoryFilterEnabled:!
-                - narrate "<&b>Disabled the Inventory Filter"
+                - narrate "<&color[#87CEEB]>Disabled the Inventory Filter"
             - else:
                 - flag <player> InventoryFilterEnabled
-                - narrate "<&b>Enabled the Inventory Filter"
+                - narrate "<&color[#87CEEB]>Enabled the Inventory Filter"
         - default:
-            - narrate "<&b>Usage<&co> <&a>/<context.alias> add|remove|toggle"
+            - narrate "/<context.alias> add|remove|toggle" format:usage_format
 
 Archaeologist_InventoryFilter_Handler:
     type: world

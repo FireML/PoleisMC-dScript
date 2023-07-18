@@ -11,7 +11,7 @@ CustomItemCommand:
     permission: poleis.admin.customitem
     script:
     - if <context.args.size> == 0:
-        - narrate "<&e>Usage<&co> <&b>/customitem [item] [quantity] [target]"
+        - narrate "/customitem [item] [quantity] [target]" format:usage_format
         - stop
     - define possibleitems <util.scripts.filter[container_type.equals[item]].parse[name].include[<util.scripts.filter[container_type.equals[book]].parse[name]>]>
     - define item <context.args.get[1].if_null[null]>
@@ -19,17 +19,18 @@ CustomItemCommand:
         - narrate "<server.flag[ServerName]> <&7>» <&c>You must specify an item"
         - stop
     - define quantity <context.args.get[2].if_null[1]>
+    - define quantity 1 if:<[quantity].is_integer.not>
     - if <[quantity]> < 1:
         - narrate "<server.flag[ServerName]> <&7>» <&c>Quantity must be 1 or more"
         - stop
     - if <[quantity]> > 64:
         - narrate "<server.flag[ServerName]> <&7>» <&c>Quantity must be 64 or less"
         - stop
-    - define target <server.match_offline_player[<context.args.get[3].if_null[null]>].if_null[null]> if:<player.exists.not>
-    - define target <server.match_offline_player[<context.args.get[3].if_null[<player.name>]>]> if:<player.exists>
-    - stop if:<[target].equals[null]>
+    - define target <server.match_offline_player[<context.args.get[3].if_null[<player.name>]>]>
+    - stop if:<[target].exists.not>
+    - stop if:<[target].name.equals[<context.args.get[3].if_null[<player.name>]>].not>
     - give <[item]> quantity:<[quantity]> to:<[target].inventory>
     - if <context.args.get[4].if_null[null]> != -s:
         - define newitem <item[<[item]>]>
-        - narrate "<server.flag[ServerName]> <&7>» <&a>Given <&6><[target].name> <&b><[quantity]>x <[newitem].display.if_null[<[newitem].material.name>].hover_item[<[newitem]>]>"
-        - narrate "<server.flag[ServerName]> <&7>» <&a>You have been given <&b><[quantity]>x <[newitem].display.if_null[<[newitem].material.name>].hover_item[<[newitem]>]>" targets:<[target]> if:<[target].equals[<player.if_null[null]>].not>
+        - narrate "<server.flag[ServerName]> <&7>» <&color[#87CEEB]>Given <&6><[target].name> <&b><[quantity]>x <[newitem].display.if_null[<[newitem].material.name>].hover_item[<[newitem]>]>"
+        - narrate "<server.flag[ServerName]> <&7>» <&color[#87CEEB]>You have been given <&b><[quantity]>x <[newitem].display.if_null[<[newitem].material.name>].hover_item[<[newitem]>]>" targets:<[target]> if:<[target].equals[<player.if_null[null]>].not>

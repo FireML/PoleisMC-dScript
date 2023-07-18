@@ -3,12 +3,20 @@ GlobalChat-Discord:
     debug: false
     events:
         on settlements player chats channel:general:
-        - define cleanmessage <proc[TranslateCMIHex].context[<context.message>].strip_color>
+        - define cleanmessage <context.message.translate_cmi_colors.strip_color>
         - define cleanplayername <placeholder[cmi_user_cleannickname]>
-        - define cleanprefix <player.chat_prefix.parse_color.strip_color>
-        - define cleansuffix <player.chat_suffix.parse_color.strip_color>
+        - define cleanprefix <player.chat_prefix.translate_cmi_colors.strip_color>
+        - define cleansuffix <player.chat_suffix.translate_cmi_colors.strip_color>
         - ~discordmessage id:Assistant channel:1036364849195790357 "<&lb>T<&rb> <[cleanprefix]><[cleansuffix]> <[cleanplayername]> ➦ <[cleanmessage]>"
         - if <[cleanmessage].contains[@Admin]> && <player.has_permission[poleis.staff]>:
             - ~discordmessage id:Assistant channel:1036364849195790357 <discord[Assistant].group[Poleis Staff Team].role[Admin].mention>
         - if <[cleanmessage].contains[@Staff]> && <player.has_permission[poleis.staff]>:
             - ~discordmessage id:Assistant channel:1036364849195790357 <discord[Assistant].group[Poleis Staff Team].role[Staff].mention>
+
+        ## When a discord message is sent
+        on discord message received for:Assistant channel:1036364849195790357:
+        - define sender <context.new_message.author.nickname[<context.group>].if_null[<context.new_message.author.name>]>
+        - define message <context.new_message.text_display>
+        - stop if:<context.new_message.author.id.equals[942418085179166721]>
+        - announce "<&b><[sender]> <&f>» <[message]>"
+        - announce "<[sender]> » <[message]>" to_console

@@ -34,7 +34,7 @@ Miner_Polish_Command:
     - if <[Polished]> == 0:
         - narrate "<&color[#858177]>Miner <&7>» <&c>You have no items to Polish!"
     - else:
-        - narrate "<&color[#858177]>Miner <&7>» <&a>Successfully polished all items in your inventory!"
+        - narrate "<&color[#858177]>Miner <&7>» <&color[#87CEEB]>Successfully polished all items in your inventory!"
 
 # Unpolish Command
 # Written by FireML (23/09/2022)
@@ -72,4 +72,4 @@ Miner_UnpolishCommand:
     - if <[Unpolished]> == 0:
         - narrate "<&color[#858177]>Miner <&7>» <&c>You have no items to Unpolish!"
     - else:
-        - narrate "<&color[#858177]>Miner <&7>» <&a>Successfully unpolished all items in your inventory!"
+        - narrate "<&color[#858177]>Miner <&7>» <&color[#87CEEB]>Successfully unpolished all items in your inventory!"

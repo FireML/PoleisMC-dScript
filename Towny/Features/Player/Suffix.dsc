@@ -111,12 +111,12 @@ Suffix_Menu_Handler:
         - define playername <[player].name>
         - if <context.item.has_flag[suffix]> && <[player].has_permission[<context.item.flag[permission]>]>:
             - execute as_server "lp user <[playername]> meta setsuffix <context.item.flag[suffix]>" silent
-            - narrate "Set <[playername]>'s suffix to <context.item.flag[suffix].parse_color>"
+            - narrate "<&color[#87CEEB]>Set <[playername]>'s suffix to <context.item.flag[suffix].parse_color>"
             - inventory close
             - flag <player> target_player:!
         - else if <context.item.has_flag[clear]>:
             - execute as_server "lp user <[playername]> meta clear suffixes" silent
-            - narrate "Reset <[playername]>'s suffix"
+            - narrate "<&color[#87CEEB]>Reset <[playername]>'s suffix"
             - inventory close
             - flag <player> target_player:!
         on player drags in Suffix_Menu:

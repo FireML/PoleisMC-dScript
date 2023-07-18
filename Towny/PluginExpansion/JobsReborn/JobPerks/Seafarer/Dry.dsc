@@ -23,7 +23,7 @@ Seafarer_Dry_Command:
     - if <[Dried]> == 0:
         - narrate "<&color[#0cfafa]>Seafarer <&7>» <&c>You have no items to Dry!"
     - else:
-        - narrate "<&color[#0cfafa]>Seafarer <&7>» <&a>Successfully Dried <[Dried]> items!"
+        - narrate "<&color[#0cfafa]>Seafarer <&7>» <&color[#87CEEB]>Successfully Dried <[Dried]> items!"
 
 # Undry Command
 # Written by FireML (01/11/2022)
@@ -50,4 +50,4 @@ Seafarer_Undry_Command:
     - if <[Undried]> == 0:
         - narrate "<&color[#0cfafa]>Seafarer <&7>» <&c>You have no items to Undry!"
     - else:
-        - narrate "<&color[#0cfafa]>Seafarer <&7>» <&a>Successfully undried all sponge inside your inventory!"
+        - narrate "<&color[#0cfafa]>Seafarer <&7>» <&color[#87CEEB]>Successfully undried all sponge inside your inventory!"

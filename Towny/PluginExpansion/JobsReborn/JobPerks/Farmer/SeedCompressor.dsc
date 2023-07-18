@@ -14,12 +14,12 @@ Farmer_SeedCompressor_Command:
     script:
     - define seedtype <context.args.first.if_null[null]>
     - if <[seedtype]> != wheat && <[seedtype]> != beetroot:
-        - narrate "<&c>Usage<&co> <&e>/<context.alias> wheat/beetroot"
+        - narrate "/<context.alias> wheat/beetroot" format:usage_format
         - stop
     - if <player.inventory.contains_item[<[seedtype]>_seeds].quantity[256]>:
         - take item:<[seedtype]>_seeds quantity:256 from:<player.inventory>
         - give farmer_seedcompressor_item to:<player.inventory>
-        - narrate "<&color[#07ab80]>Farmer <&7>» <&a>Seed Compression Successful"
+        - narrate "<&color[#07ab80]>Farmer <&7>» <&color[#87CEEB]>Seed Compression Successful"
         - stop
     - else:
         - narrate "<&c>You need 256 <material[<[seedtype]>].name> seeds to use this command."

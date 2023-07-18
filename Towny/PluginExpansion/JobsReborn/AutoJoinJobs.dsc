@@ -1,3 +1,5 @@
+## Do not add color to these messages - This is meant to look like a Jobs command.
+
 AutoJoinJobs_Command:
     type: command
     debug: false

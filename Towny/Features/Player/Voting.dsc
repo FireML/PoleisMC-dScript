@@ -12,4 +12,4 @@ Vote_Book:
     title: Voting Links
     author: PoleisMC
     text:
-    - <&d>Vote Links<&co><&r><&n><n><n><element[Link1].on_click[https://www.spigotmc.org/].type[OPEN_URL]><n><element[Link2].on_click[https://www.spigotmc.org/].type[OPEN_URL]><n><element[Link3].on_click[https://www.spigotmc.org/].type[OPEN_URL]><n><&r>etc
+    - <&color[#87CEEB]>Vote Links<&co><&r><&n><n><n><element[Link1].on_click[https://www.spigotmc.org/].type[OPEN_URL]><n><element[Link2].on_click[https://www.spigotmc.org/].type[OPEN_URL]><n><element[Link3].on_click[https://www.spigotmc.org/].type[OPEN_URL]><n><&r>etc

@@ -6,7 +6,9 @@ Mortal_Kit:
     contents:
     - Cooked_Beef[quantity=8]
     - Torch[quantity=8]
+    - Stone_Pickaxe[quantity=1]
     - Stone_Axe[quantity=1]
+    - Stone_Shovel[quantity=1]
     - FirstJoin_Book[quantity=1]
     - command:"ecoarmor give {player} set:mortal helmet"
     - command:"ecoarmor give {player} set:mortal chestplate"

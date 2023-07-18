@@ -1,1 +1,1 @@
-Budding Amethyst is handled by CustomCrafting
+Budding Amethyst is handled by EcoItems

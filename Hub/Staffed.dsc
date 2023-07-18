@@ -7,7 +7,7 @@ MessageHandler:
     events:
         on bungee player joins network:
         - if <player.has_permission[poleis.staff].if_null[false]>:
-            - ~discordmessage id:Assistant channel:993170619707437137 "<player.name> joined the server."
+            - ~discordmessage id:Assistant channel:993170619707437137 "<context.name> joined the server."
         on bungee player leaves network:
         - if <player.has_permission[poleis.staff].if_null[false]>:
-            - ~discordmessage id:Assistant channel:993170619707437137 "<player.name> left the server."
+            - ~discordmessage id:Assistant channel:993170619707437137 "<context.name> left the server."

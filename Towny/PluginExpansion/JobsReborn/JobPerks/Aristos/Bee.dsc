@@ -20,4 +20,4 @@ Aristos_Bee_Command:
     - else:
         - flag <player> beecooldown expire:10m
         - spawn bee <player.location>
-        - narrate "<&color[#eba937]>Aristos <&7>» <&a>Summoned a bee to your location"
+        - narrate "<&color[#eba937]>Aristos <&7>» <&color[#87CEEB]>Summoned a bee to your location"

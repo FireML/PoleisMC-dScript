@@ -42,3 +42,4 @@ MusicDisc_Cache_Items:
     - music_disc_otherside
     - disc_fragment_5
     - music_disc_pigstep
+    - music_disc_relic

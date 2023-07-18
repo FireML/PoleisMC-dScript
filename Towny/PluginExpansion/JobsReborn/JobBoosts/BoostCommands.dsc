@@ -48,4 +48,4 @@ CustomBoost_Command:
             - give PersonalIncomeBoost_Item to:<player.inventory>
     - flag <player> BoostPC:!
     - flag <player> BoostMinutes:!
-    - narrate "<server.flag[ServerName]> <&7>» <&a>Custom Boost Created"
+    - narrate "<server.flag[ServerName]> <&7>» <&color[#87CEEB]>Custom Boost Created"

@@ -1,13 +1,14 @@
 LegacyDonator_Handler:
     type: world
+    debug: false
     events:
         after player join permission:!poleis.suffix.legacydonator:
         - if <script.data_key[data.donors].contains[<player.uuid>]>:
             - wait 5s
             - stop if:<player.is_online.not>
             - permission add poleis.suffix.legacydonator
-            - narrate "<server.flag[ServerName]> <&7>» <&b>You have been awarded the <&f>Legacy Donator <&b>Suffix. (<&a>✵<&b>)"
-            - narrate "<&b>Equip it with <&f>/suffix<&b>!"
+            - narrate "<server.flag[ServerName]> <&7>» <&color[#87CEEB]>You have been awarded the <&f>Legacy Donator <&color[#87CEEB]>Suffix. (<&a>✵<&color[#87CEEB]>)"
+            - narrate "<&color[#87CEEB]>Equip it with <&f>/suffix<&color[#87CEEB]>!"
     data:
         donors:
         - 09572058-63c7-418b-bd8f-5c43459cad33

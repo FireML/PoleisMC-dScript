@@ -17,7 +17,7 @@ Blacksmith_FireyOpponent_Command:
         - narrate "<&color[#c4a602]>Blacksmith <&7>» <&c>Armored Opponents no longer have a chance of being set on fire."
     - else:
         - flag <player> fireyopponent
-        - narrate "<&color[#c4a602]>Blacksmith <&7>» <&a>Armored Opponents now have a chance of being set on fire."
+        - narrate "<&color[#c4a602]>Blacksmith <&7>» <&color[#87CEEB]>Armored Opponents now have a chance of being set on fire."
 
 Blacksmith_FireyOpponent_Handler:
     type: world

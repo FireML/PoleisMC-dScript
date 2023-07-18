@@ -223,15 +223,15 @@ Prefix_Menu_Handler:
         - if <context.item.has_flag[prefix]> && <[player].has_permission[<context.item.flag[permission]>]>:
             - if <player.in_group[helper]>:
                 - execute as_server "lp user <[playername]> meta setprefix <&b>*<context.item.flag[prefix]>" silent
-                - narrate "Set <[playername]>'s prefix to <&b>*<context.item.flag[prefix].parse_color>"
+                - narrate "<&color[#87CEEB]>Set <[playername]>'s prefix to <&b>*<context.item.flag[prefix].parse_color>"
             - else:
                 - execute as_server "lp user <[playername]> meta setprefix <context.item.flag[prefix]>" silent
-                - narrate "Set <[playername]>'s prefix to <context.item.flag[prefix].parse_color>"
+                - narrate "<&color[#87CEEB]>Set <[playername]>'s prefix to <context.item.flag[prefix].parse_color>"
             - inventory close
             - flag <player> target_player:!
         - else if <context.item.has_flag[clear]>:
             - execute as_server "lp user <[playername]> meta clear prefixes" silent
-            - narrate "Reset <[playername]>'s prefix"
+            - narrate "<&color[#87CEEB]>Reset <[playername]>'s prefix"
             - inventory close
             - flag <player> target_player:!
         on player drags in Prefix_Menu:

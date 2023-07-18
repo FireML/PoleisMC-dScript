@@ -32,7 +32,7 @@ CCEM_Command:
                 - stop
             - execute as_player "lp user <[target].name> group remove content"
         - default:
-            - narrate "<&b>Usage<&co> <&e>/content add/remove|list"
+            - narrate "/content add/remove|list" format:usage_format
 
 CCEM_TabComplete:
     type: procedure

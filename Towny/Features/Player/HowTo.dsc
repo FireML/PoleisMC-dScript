@@ -5,21 +5,21 @@ HowTo_Config:
     Caches:
         title: Caches
         information:
-        - <&b>Right Click any block with a
-        - <&b>Cache to be given a random
-        - <&b>item from its loot table
+        - <&color[#87CEEB]>Right Click any block with a
+        - <&color[#87CEEB]>Cache to be given a random
+        - <&color[#87CEEB]>item from its loot table
     DiscordVerify:
         title: Discord Verification
         information:
-        - <&b>Type your username in the Discord
-        - <&6>#rank-claim <&b>channel and confirm
-        - <&b>in-game with <&6>/discordverify confirm
+        - <&color[#87CEEB]>Type your username in the Discord
+        - <&6>#rank-claim <&color[#87CEEB]>channel and confirm
+        - <&color[#87CEEB]>in-game with <&6>/discordverify confirm
     ChunkLoad:
         title: Chunk Loading
         information:
-        - <&b>Each player gets 1 chunk they can keep
-        - <&b>loaded while they are online.
-        - <&b>Use <&6>/chunkload <&b>to do this.
+        - <&color[#87CEEB]>Each player gets 1 chunk they can keep
+        - <&color[#87CEEB]>loaded while they are online.
+        - <&color[#87CEEB]>Use <&6>/chunkload <&color[#87CEEB]>to do this.
         - <empty>
         - <&c>Anything that requires a
         - <&c>player will not work normally.
@@ -27,61 +27,61 @@ HowTo_Config:
     Dispose:
         title: Dispose
         information:
-        - <&b>Type <&6>/dispose <&b>to open
-        - <&b>the Dispose GUI. Place any items
-        - <&b>you do not need and then close it.
+        - <&color[#87CEEB]>Type <&6>/dispose <&color[#87CEEB]>to open
+        - <&color[#87CEEB]>the Dispose GUI. Place any items
+        - <&color[#87CEEB]>you do not need and then close it.
         - <empty>
-        - <&b>You can filter items that
-        - <&b>this GUI will destroy to prevent
-        - <&b>accidents. <&6>/disposefilter
+        - <&color[#87CEEB]>You can filter items that
+        - <&color[#87CEEB]>this GUI will destroy to prevent
+        - <&color[#87CEEB]>accidents. <&6>/disposefilter
     Instabreak:
         title: Instabreak
         information:
-        - <&b>Instabreak is usable in
-        - <&b>the Mapart World. You can
-        - <&b>enable it with <&6>/instabreak
+        - <&color[#87CEEB]>Instabreak is usable in
+        - <&color[#87CEEB]>the Mapart World. You can
+        - <&color[#87CEEB]>enable it with <&6>/instabreak
         - <empty>
-        - <&b>It will not work outside
-        - <&b>of the Mapart World.
+        - <&color[#87CEEB]>It will not work outside
+        - <&color[#87CEEB]>of the Mapart World.
     ShulkerUnpack:
         title: Shulker Unpacking
         information:
-        - <&b>Shift + Right Click a Container with a
-        - <&b>Shulker Box to transfer its contents.
-        - <&b>Enable this with <&6>/shulkerunpack
+        - <&color[#87CEEB]>Shift + Right Click a Container with a
+        - <&color[#87CEEB]>Shulker Box to transfer its contents.
+        - <&color[#87CEEB]>Enable this with <&6>/shulkerunpack
     SilentMobs:
         title: Mob Silencing
         information:
         - <&c>Unlocked at Philosopher Rank
         - <empty>
-        - <&b>Look at a mob and type
-        - <&6>/silent <&b>to stop the
-        - <&b>mob from making sounds.
+        - <&color[#87CEEB]>Look at a mob and type
+        - <&6>/silent <&color[#87CEEB]>to stop the
+        - <&color[#87CEEB]>mob from making sounds.
     PrefixSuffix:
         title: Prefix and Suffix
         information:
-        - <&b>Apply Prefixes and Suffixes
-        - <&b>with the <&6>/title <&b>command.
+        - <&color[#87CEEB]>Apply Prefixes and Suffixes
+        - <&color[#87CEEB]>with the <&6>/title <&color[#87CEEB]>command.
         - <empty>
-        - <&b>You can only apply one of
-        - <&b>these if you have unlocked it.
+        - <&color[#87CEEB]>You can only apply one of
+        - <&color[#87CEEB]>these if you have unlocked it.
     Kits:
         title: Kits
         information:
-        - <&b>Right Click any block with a Kit
-        - <&b>to open it. Left click to preview.
+        - <&color[#87CEEB]>Right Click any block with a Kit
+        - <&color[#87CEEB]>to open it. Left click to preview.
         - <empty>
-        - <&b>You can unpack these into containers
-        - <&b>like you can with Shulkers.
-        - <&6>/kits unpack <&b>to enable this.
+        - <&color[#87CEEB]>You can unpack these into containers
+        - <&color[#87CEEB]>like you can with Shulkers.
+        - <&6>/kits unpack <&color[#87CEEB]>to enable this.
     FishBait:
         title: Fish Bait
         information:
-        - <&b>Use <&6>/fishbait <&b>to
-        - <&b>view your Fish Baits.
+        - <&color[#87CEEB]>Use <&6>/fishbait <&color[#87CEEB]>to
+        - <&color[#87CEEB]>view your Fish Baits.
         - <empty>
-        - <&b>Use <&6>/fishbait use <&b>to start
-        - <&b>a competition. Uses 1 Fish Bait.
+        - <&color[#87CEEB]>Use <&6>/fishbait use <&color[#87CEEB]>to start
+        - <&color[#87CEEB]>a competition. Uses 1 Fish Bait.
     Settlements:
         title: Settlements
         information:
