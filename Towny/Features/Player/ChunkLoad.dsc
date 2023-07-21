@@ -20,12 +20,14 @@ ChunkLoad_Command:
     - if <context.args.get[1].if_null[null]> == remove:
         - if <player.has_flag[LoadedChunk].not>:
             - narrate "<server.flag[ServerName]> <&7>» <&c>You do not have a loaded chunk"
+            - stop
         - else:
             - define chunk <player.flag[LoadedChunk]>
-            - chunkload remove <[chunk]>
+            - adjust <[chunk]> force_loaded:false
             - flag server LoadedChunks:<-:<[chunk]>
             - flag <player> LoadedChunk:!
             - narrate "<server.flag[ServerName]> <&7>» <&6><[chunk].x>,<[chunk].z>,<[chunk].world.name> <&color[#87CEEB]>will no longer stay loaded."
+            - stop
     - else:
         - define chunk <player.location.chunk>
         - if <script[ChunkLoad_Data].data_key[Disabled_Worlds].contains[<[chunk].world.name>]>:
@@ -37,21 +39,25 @@ ChunkLoad_Command:
         - if <player.has_flag[LoadedChunk].not>:
             - flag <player> LoadedChunk:<[chunk]>
             - flag server LoadedChunks:->:<[chunk]>
-            - chunkload <[chunk]>
+            - adjust <[chunk]> force_loaded:true
             - narrate "<server.flag[ServerName]> <&7>» <&6><[chunk].x>,<[chunk].z>,<[chunk].world.name> <&color[#87CEEB]>will now stay loaded while you are online"
+            - stop
         - else:
-            - chunkload remove <player.flag[LoadedChunk]>
+            - adjust <player.flag[LoadedChunk]> force_loaded:false
             - flag server LoadedChunks:<-:<player.flag[LoadedChunk]>
             - flag <player> LoadedChunk:<[chunk]>
             - flag server LoadedChunks:->:<[chunk]>
-            - chunkload <[chunk]>
+            - adjust <[chunk]> force_loaded:true
             - narrate "<server.flag[ServerName]> <&7>» <&6><[chunk].x>,<[chunk].z>,<[chunk].world.name> <&color[#87CEEB]>will now stay loaded while you are online."
+            - stop
 
 ChunkLoad_Handler:
     type: world
     debug: false
     events:
         after player joins flagged:loadedchunk:
-        - chunkload <player.flag[LoadedChunk]>
+        - adjust <player.flag[LoadedChunk]> force_loaded:true
         after player quits flagged:loadedchunk:
-        - chunkload remove <player.flag[LoadedChunk]>
+        - adjust <player.flag[LoadedChunk]> force_loaded:false
+        on custom event id:serverShutdown:
+        - adjust <server.flag[LoadedChunks]> force_loaded:false

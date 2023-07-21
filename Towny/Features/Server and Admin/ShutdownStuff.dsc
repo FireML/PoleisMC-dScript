@@ -14,6 +14,7 @@ ShutdownRedirect:
     - wait 1t
     - adjust <[players]> send_to:hub
     - ~discordmessage id:Assistant channel:1036364849195790357 "> Towny Server Offline"
+    - customevent id:serverShutdown
     - wait 5t
     - adjust server shutdown
 
@@ -56,5 +57,6 @@ DailyRestart_Handler:
         - wait 1t
         - adjust <[players]> send_to:hub
         - ~discordmessage id:Assistant channel:1036364849195790357 "> Towny Server Offline - Automatic Restart"
+        - customevent id:serverShutdown
         - wait 5t
         - adjust server shutdown
