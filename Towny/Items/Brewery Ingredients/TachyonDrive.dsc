@@ -17,7 +17,7 @@ TachyonDrive_Item:
   
 TachyonDrive_Handler:
     type: world
-	debug: true
+	debug: false
     events:
         on loot generates for:chest chance:25:
         - if <context.loot_table_id> == minecraft:chests/end_city_treasure:
