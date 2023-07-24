@@ -59,6 +59,8 @@ Treasure_Handler:
                 - stop
             - else:
                 - foreach next
+        on player right clicks block with:TreasureChest_Item using:off_hand:
+        - determine cancelled
 
 TreasureChest_Item:
     type: item
