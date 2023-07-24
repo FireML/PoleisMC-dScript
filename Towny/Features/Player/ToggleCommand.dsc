@@ -125,6 +125,9 @@ Toggle_Data:
         sleep:
             command: sleep auto
             permission: poleis.jobperk.chemist.3
+        amethystprotect:
+            command: amethystprotect
+            permission: <empty>
 
 Toggle_Command:
     type: command
