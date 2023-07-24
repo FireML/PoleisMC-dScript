@@ -1,0 +1,65 @@
+RandomFishLoot_Handler:
+    type: world
+    debug: false
+    events:
+        on player fishes:
+        - if <util.random_chance[<placeholder[ecoskills_halieus].player[<player>].mul[0.1]>]>:
+            - determine CAUGHT:<item[randomfishloot_item]>
+        on player right clicks block with:RandomFishLoot_Item using:hand:
+        - determine passively cancelled
+        - take iteminhand quantity:1
+        - give to:<player.inventory> <script[RandomFishLoot_Data].data_key[data.drops].if_null[<list>].random>
+        on player right clicks block with:RandomFishLoot_Item using:off_hand:
+        - determine cancelled
+
+RandomFishLoot_Item:
+    type: item
+    material: player_head
+    display name: <&d>Halieus Cache
+    mechanisms:
+      skull_skin: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjg3YjM1ZDE5ZTcxMjNhMzMzMzg0YmNmMmY2NGZhMTM2ZTY0ZDE2OGIwNGE5YmRkZmZlZThmM2IzNTQ5NzJiMSJ9fX0=
+
+RandomFishLoot_Data:
+    type: data
+    data:
+      drops:
+      - netherite_ingot
+      - trident
+      - heart_of_the_sea
+      - musicdisc_cache
+      - nautilus_shell
+      - seagrass
+      - sea_pickle
+      - kelp
+      - brain_coral
+      - brain_coral_block
+      - brain_coral_wall_fan
+      - brain_coral_fan
+      - dead_brain_coral
+      - dead_brain_coral_block
+      - dead_brain_coral_wall_fan
+      - dead_brain_coral_fan
+      - bubble_coral
+      - bubble_coral_block
+      - bubble_coral_wall_fan
+      - bubble_coral_fan
+      - dead_bubble_coral
+      - dead_bubble_coral_block
+      - dead_bubble_coral_wall_fan
+      - dead_bubble_coral_fan
+      - fire_coral
+      - fire_coral_block
+      - fire_coral_wall_fan
+      - fire_coral_fan
+      - dead_fire_coral
+      - dead_fire_coral_block
+      - dead_fire_coral_wall_fan
+      - dead_fire_coral_fan
+      - horn_coral
+      - horn_coral_block
+      - horn_coral_wall_fan
+      - horn_coral_fan
+      - dead_horn_coral
+      - dead_horn_coral_block
+      - dead_horn_coral_wall_fan
+      - dead_horn_coral_fan
