@@ -49,3 +49,8 @@ ChatAnnouncer:
                 - narrate "<&6>» <&color[#87CEEB]>give them some time before messaging" targets:<server.online_players_flagged[!NoAnnounce]>
                 - narrate "<&6>» <&color[#87CEEB]>about joining your settlement!" targets:<server.online_players_flagged[!NoAnnounce]>
                 - narrate <empty> targets:<server.online_players_flagged[!NoAnnounce]>
+            - repeat 1:
+                - narrate <empty> targets:<server.online_players_flagged[!NoAnnounce]>
+                - narrate "<&6>» <&color[#87CEEB]>Don't want to see swearing?" targets:<server.online_players_flagged[!NoAnnounce]>
+                - narrate "<&6>» <&color[#87CEEB]>Toggle with <&d>/swear" targets:<server.online_players_flagged[!NoAnnounce]>
+                - narrate <empty> targets:<server.online_players_flagged[!NoAnnounce]>
