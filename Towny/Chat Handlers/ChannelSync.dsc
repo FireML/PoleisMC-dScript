@@ -4,7 +4,9 @@ ChannelSync_Handler:
     events:
         after player quit:
         - if <bungee.server> == towny:
-            - define action <player.resident.chat_channels.contains[general].if_true[add].if_false[remove]>
+            - if <player.resident.exists.not>:
+                - stop
+            - define action <player.resident.chat_channels.contains[general].if_true[add].if_false[remove].if_null[]>
         - else:
             - define action <player.flag[chatDisabled].if_null[false].if_true[remove].if_false[add]>
         - bungeerun <bungee.list_servers> ChannelSync_Task def:<[action]>|<player>

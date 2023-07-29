@@ -4,3 +4,4 @@ FishCounter:
     events:
         on emf fish caught:
         - flag server FishCaught.<player>:++
+        - flag <player> FishCaught:++
