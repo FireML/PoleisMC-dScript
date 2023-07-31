@@ -3,14 +3,21 @@ CustomBoost_Command:
     debug: false
     name: customboost
     description: Gives you a custom job boost item
-    usage: /customboost [type] [percentage] [duration]
+    usage: /customboost [type] [percentage] [duration] [target] -s
     tab completions:
       1: globalexp|globalincome|personalexp|personalincome
       2: Percentage (No <&pc>)
       3: Duration (Minutes)
     permission: poleis.admin.customboost
     script:
-    - stop if:<context.source_type.is[!=].than[player]>
+    - if <context.source_type> == player:
+        - define target <player>
+    - else:
+        - if <context.args.get[4].exists> && <server.match_offline_player[<context.args.get[4]>].exists>:
+            - define target <server.match_offline_player[<context.args.get[4]>]>
+        - else:
+            - narrate "<&c>Invalid Target"
+            - stop
     - define type <context.args.get[1].if_null[null]>
     - if <list[globalexp|globalincome|personalexp|personalincome].contains[<[type]>].not>:
         - narrate "<server.flag[ServerName]> <&7>» <&c>Invalid Type Specified."
@@ -48,4 +55,5 @@ CustomBoost_Command:
             - give PersonalIncomeBoost_Item to:<player.inventory>
     - flag <player> BoostPC:!
     - flag <player> BoostMinutes:!
-    - narrate "<server.flag[ServerName]> <&7>» <&color[#87CEEB]>Custom Boost Created"
+    - if <context.args.get[5].if_null[null]> != -s:
+        - narrate "<server.flag[ServerName]> <&7>» <&color[#87CEEB]>Custom Boost Created"
