@@ -175,11 +175,10 @@ PT_SpawnerConfig:
         - flag <context.entity> Upgrades.<[upgrade]>:<[level]>
         - run <script> path:data.Upgrades.<[upgrade]>.Actions.OnSpawn def.entity:<context.entity> def.level:<[level]> if:<script.list_keys[data.Upgrades.<[upgrade]>.Actions].if_null[<list>].contains[OnSpawn]>
     ## Transformed entities from spawners are still from spawners
-    on entity transforms:
-      - if <context.entity.has_flag[from_spawner]>:
-        - flag <context.new_entities> from_spawner
-        - equip <context.new_entities> head:air chest:air legs:air boots:air hand:air offhand:air
-        - adjust <context.new_entities> is_aware:false
+    on entity_flagged:from_spawner transforms:
+    - flag <context.new_entities> from_spawner
+    - equip <context.new_entities> head:air chest:air legs:air boots:air hand:air offhand:air
+    - adjust <context.new_entities> is_aware:false
     ## Make sure spawner entities cannot pick up items
     on entity picks up item:
       - determine cancelled if:<context.pickup_entity.has_flag[from_spawner]>
