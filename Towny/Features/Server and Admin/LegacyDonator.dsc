@@ -16,5 +16,4 @@ LegacyDonator_Handler:
         on script reload:
         - ~fileread path:data/donors.yml save:read
         - define yaml <entry[read].data.utf8_decode.parse_yaml>
-        - announce to_console <[yaml]>
         - flag server LegacyDonators:<[yaml].get[donors]>
