@@ -105,7 +105,6 @@ BlockLimiter_Handler:
         on hopper destroyed by explosion:
         - if <context.block.chunk.flag[limits.hoppers].if_null[0]> > 0:
             - flag <context.block.chunk> limits.hoppers:--
-
         ## Chests
         on player places chest:
         - if <context.location.chunk.flag[limits.chests].if_null[0]> < <script[BlockLimiter_Handler].data_key[data.chests]>:
@@ -131,16 +130,28 @@ BlockLimiter_Handler:
         on trapped_chest destroyed by explosion:
         - if <context.block.chunk.flag[limits.chests].if_null[0]> > 0:
             - flag <context.block.chunk> limits.chests:--
+        on player places ender_chest:
+        - if <context.location.chunk.flag[limits.chests].if_null[0]> < <script[BlockLimiter_Handler].data_key[data.chests]>:
+            - flag <context.location.chunk> limits.chests:++
+        - else:
+            - narrate "<&c>The chest limit in this chunk has been reached. (<script[BlockLimiter_Handler].data_key[data.chests]>)"
+            - determine cancelled
+        on player breaks ender_chest:
+        - if <context.location.chunk.flag[limits.chests].if_null[0]> > 0:
+            - flag <context.location.chunk> limits.chests:--
+        on ender_chest destroyed by explosion:
+        - if <context.block.chunk.flag[limits.chests].if_null[0]> > 0:
+            - flag <context.block.chunk> limits.chests:--
 
         ## Item Frames
         on player places hanging item:item_frame:
         - if <context.hanging.location.chunk.flag[limits.itemframes-armorstands].if_null[0]> < <script[BlockLimiter_Handler].data_key[data.itemframes-armorstands]>:
-            - flag <context.location.chunk> limits.itemframes-armorstands:++
+            - flag <context.hanging.location.chunk> limits.itemframes-armorstands:++
         - else:
             - determine cancelled
         on item_frame breaks:
         - if <context.hanging.location.chunk.flag[limits.itemframes-armorstands].if_null[0]> > 0:
-            - flag <context.entity.location.chunk> limits.itemframes-armorstands:--
+            - flag <context.hanging.location.chunk> limits.itemframes-armorstands:--
 
         ## Armor Stands
         on armor_stand spawns:
@@ -148,9 +159,6 @@ BlockLimiter_Handler:
             - flag <context.location.chunk> limits.itemframes-armorstands:++
         - else:
             - determine cancelled
-        on armor_stand dies:
-        - if <context.entity.location.chunk.flag[limits.itemframes-armorstands].if_null[0]> > 0:
-            - flag <context.entity.location.chunk> limits.itemframes-armorstands:--
-        on armor_stand killed:
+        on armor_stand despawns:
         - if <context.entity.location.chunk.flag[limits.itemframes-armorstands].if_null[0]> > 0:
             - flag <context.entity.location.chunk> limits.itemframes-armorstands:--
