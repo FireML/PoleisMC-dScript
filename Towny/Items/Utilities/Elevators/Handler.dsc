@@ -40,8 +40,8 @@ Elevators_Handler:
         ## Attempt to Ascend
         on player jumps flagged:ElevatorUser:
         # Gather Definitions
-        - define standing <player.standing_on>
-        - stop if:<[standing].exists.not>
+        - define standing <player.standing_on.if_null[null]>
+        - stop if:<[standing].equals[null]>
         - if <[standing].has_flag[Elevator]>:
             - define sourceElevator <[standing].center>
         - else if <[standing].is_spawnable>:
@@ -71,10 +71,12 @@ Elevators_Handler:
         ## Attempt to Descend
         on player starts sneaking flagged:ElevatorUser:
         # Gather Definitions
-        - if <player.standing_on.has_flag[Elevator]>:
-            - define sourceElevator <player.standing_on.center>
-        - else if <player.standing_on.is_spawnable> && <player.standing_on.below.has_flag[Elevator]>:
-            - define sourceElevator <player.standing_on.below.center>
+        - define standing <player.standing_on.if_null[null]>
+        - stop if:<[standing].equals[null]>
+        - if <[standing].has_flag[Elevator]>:
+            - define sourceElevator <[standing].center>
+        - else if <[standing].is_spawnable> && <[standing].below.has_flag[Elevator]>:
+            - define sourceElevator <[standing].below.center>
         - else:
             - stop
         
