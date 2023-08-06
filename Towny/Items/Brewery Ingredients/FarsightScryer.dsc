@@ -5,7 +5,7 @@ FarsightScryer_Item:
     display name: <&4>F<&7>arsight <&4>S<&7>cryer
     lore:
     - <empty>
-    - <&8><&l>INGREDIENT
+    - <&8><&l>Brew Ingredient
     flags:
         PreventPlace: true
         PreventEntityUse: true

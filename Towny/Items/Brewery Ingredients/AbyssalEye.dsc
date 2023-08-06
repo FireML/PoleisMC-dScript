@@ -5,7 +5,7 @@ AbyssalEye_Item:
     display name: <&b>A<&3>byssal <&b>E<&3>ye
     lore:
     - <empty>
-    - <&8><&l>INGREDIENT
+    - <&8><&l>Brew Ingredient
     flags:
         PreventUse: true
         PreventPlace: true

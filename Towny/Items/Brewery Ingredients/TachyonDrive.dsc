@@ -5,7 +5,7 @@ TachyonDrive_Item:
     display name: <&b>T<&7>achyon <&b>D<&7>rive
     lore:
 	- <empty>
-    - <&8><&l>INGREDIENT
+    - <&8><&l>Brew Ingredient
     flags:
         PreventUse: true
         PreventPlace: true
