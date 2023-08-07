@@ -5,7 +5,7 @@ Rhododengem_Item:
     display name: <&5>R<&d>hododengem
     lore:
     - <empty>
-    - <&8><&l>INGREDIENT
+    - <&8><&l>Brew Ingredient
     flags:
         PreventUse: true
         PreventPlace: true

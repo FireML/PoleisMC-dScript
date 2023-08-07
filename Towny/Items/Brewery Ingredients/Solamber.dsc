@@ -5,7 +5,7 @@ Solamber_Item:
     display name: <&6>S<&7>olamber
     lore:
     - <empty>
-    - <&8><&l>INGREDIENT
+    - <&8><&l>Brew Ingredient
     flags:
         PreventUse: true
         PreventPlace: true

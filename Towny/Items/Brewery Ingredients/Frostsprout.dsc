@@ -5,7 +5,7 @@ Frostsprout_Item:
     display name: <&a>F<&7>rostsprout
     lore:
     - <empty>
-    - <&8><&l>INGREDIENT
+    - <&8><&l>Brew Ingredient
     flags:
         PreventUse: true
         PreventPlace: true

@@ -5,7 +5,7 @@ Summerbloom_Item:
     display name: <&3>S<&b>ummerbloom
     lore:
     - <empty>
-    - <&8><&l>INGREDIENT
+    - <&8><&l>Brew Ingredient
     flags:
         PreventUse: true
         PreventPlace: true

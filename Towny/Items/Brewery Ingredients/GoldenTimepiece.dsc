@@ -5,7 +5,7 @@ GoldenTimepiece_Item:
     display name: <&e>G<&6>olden <&e>T<&6>imepiece
     lore:
     - <empty>
-    - <&8><&l>INGREDIENT
+    - <&8><&l>Brew Ingredient
     flags:
         PreventUse: true
         PreventPlace: true

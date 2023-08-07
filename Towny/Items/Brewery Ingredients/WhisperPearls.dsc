@@ -5,7 +5,7 @@ WhisperPearls_Item:
     display name: <&b>W<&f>hisper <&b>P<&f>earls
     lore:
     - <empty>
-    - <&8><&l>INGREDIENT
+    - <&8><&l>Brew Ingredient
     flags:
         PreventUse: true
         PreventPlace: true
