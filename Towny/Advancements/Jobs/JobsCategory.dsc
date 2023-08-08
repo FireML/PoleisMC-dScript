@@ -3,11 +3,11 @@ Jobs_Advancement:
     debug: false
     events:
         on server prestart:
-        - advancement create id:Jobs icon:DIAMOND_BLOCK "title:<&a>Jobs" "description:<&b>Jobs Advancements" toast:false announce:false
+        - advancement id:Jobs icon:IRON_HOE parent:PoleisMC "title:<&a>Jobs" "description:<&b>Goals for Jobs!" hidden:false toast:false announce:false frame:challenge x:-9 y:0
         on reload scripts:
-        - advancement create id:Jobs icon:DIAMOND_BLOCK "title:<&a>Jobs" "description:<&b>Jobs Advancements" toast:false announce:false
+        - advancement id:Jobs icon:IRON_HOE parent:PoleisMC "title:<&a>Jobs" "description:<&b>Goals for Jobs!" hidden:false toast:false announce:false frame:challenge x:-9 y:0
         on server resources reloaded:
-        - advancement create id:Jobs icon:DIAMOND_BLOCK "title:<&a>Jobs" "description:<&b>Jobs Advancements" toast:false announce:false
+        - advancement id:Jobs icon:IRON_HOE parent:PoleisMC "title:<&a>Jobs" "description:<&b>Goals for Jobs!" hidden:false toast:false announce:false frame:challenge x:-9 y:0
         on player join:
         - if <player.has_advancement[denizen:jobs].not>:
             - advancement grant:<player> id:Jobs
