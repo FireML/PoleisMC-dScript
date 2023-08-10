@@ -3,11 +3,11 @@ Aristos25_Advancement:
     debug: false
     events:
         on server prestart:
-        - advancement id:Aristos25 icon:COPPER_BLOCK "title:Aristos" "description:<&color[#eba937]>Reached Level 25" hidden:false frame:challenge parent:AristosTree x:-7 y:4
+        - advancement create id:Aristos25 icon:COPPER_BLOCK parent:AristosTree hidden:false frame:challenge "title:Aristos" "description:<&color[#eba937]>Reach Level 25" x:2 y:4
         on reload scripts:
-        - advancement id:Aristos25 icon:COPPER_BLOCK "title:Aristos" "description:<&color[#eba937]>Reached Level 25" hidden:false frame:challenge parent:AristosTree x:-7 y:4
+        - advancement create id:Aristos25 icon:COPPER_BLOCK parent:AristosTree hidden:false frame:challenge "title:Aristos" "description:<&color[#eba937]>Reach Level 25" x:2 y:4
         on server resources reloaded:
-        - advancement id:Aristos25 icon:COPPER_BLOCK "title:Aristos" "description:<&color[#eba937]>Reached Level 25" hidden:false frame:challenge parent:AristosTree x:-7 y:4
-        on player join:
-        - if <player.has_advancement[denizen:Aristos25].not>:
-            - advancement grant:<player> id:Aristos25
+        - advancement create id:Aristos25 icon:COPPER_BLOCK parent:AristosTree hidden:false frame:challenge "title:Aristos" "description:<&color[#eba937]>Reach Level 25" x:2 y:4
+        on jobs player levels up job:
+        - if <player.has_advancement[denizen:Aristos25].not> and <player.job[Aristos].level> >= 25:
+            - advancement id:Aristos25 grant:<player>

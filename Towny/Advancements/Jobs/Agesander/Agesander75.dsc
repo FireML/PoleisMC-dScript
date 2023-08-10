@@ -2,12 +2,9 @@ Agesander75_Advancement:
     type: world
     debug: false
     events:
-        on server prestart:
-        - advancement id:Agesander75 icon:GOLD_BLOCK "title:Agesander" "description:<&color[#f0551a]>Reached Level 75" hidden:false frame:challenge parent:Agesander50 x:-5 y:1
-        on reload scripts:
-        - advancement id:Agesander75 icon:GOLD_BLOCK "title:Agesander" "description:<&color[#f0551a]>Reached Level 75" hidden:false frame:challenge parent:Agesander50 x:-5 y:1
-        on server resources reloaded:
-        - advancement id:Agesander75 icon:GOLD_BLOCK "title:Agesander" "description:<&color[#f0551a]>Reached Level 75" hidden:false frame:challenge parent:Agesander50 x:-5 y:1
-        on player join:
-        - if <player.has_advancement[denizen:Agesander75].not>:
-            - advancement grant:<player> id:Agesander75
+        on custom event id:AgesanderLoad75:
+        - advancement id:Agesander75 icon:GOLD_BLOCK parent:AgesanderTree hidden:false frame:challenge "title:Agesander" "description:<&color[#f0551a]>Reach Level 75" x:4 y:1
+        - register advancement
+        on jobs player levels up job:
+        - if <player.has_advancement[denizen:Agesander75].not> and <player.job[Agesander].level> >= 75:
+            - advancement id:Agesander75 grant:<player>

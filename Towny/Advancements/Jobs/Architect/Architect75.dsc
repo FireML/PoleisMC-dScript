@@ -3,11 +3,11 @@ Architect75_Advancement:
     debug: false
     events:
         on server prestart:
-        - advancement id:Architect75 icon:GOLD_BLOCK "title:Architect" "description:<&color[#9c17a6]>Reached Level 75" hidden:false frame:challenge parent:Architect50 x:-5 y:3
+        - advancement id:Architect75 icon:GOLD_BLOCK parent:ArchitectTree hidden:false frame:challenge "title:Architect" "description:<&color[#9c17a6]>Reach Level 75" x:4 y:3
         on reload scripts:
-        - advancement id:Architect75 icon:GOLD_BLOCK "title:Architect" "description:<&color[#9c17a6]>Reached Level 75" hidden:false frame:challenge parent:Architect50 x:-5 y:3
+        - advancement id:Architect75 icon:GOLD_BLOCK parent:ArchitectTree hidden:false frame:challenge "title:Architect" "description:<&color[#9c17a6]>Reach Level 75" x:4 y:3
         on server resources reloaded:
-        - advancement id:Architect75 icon:GOLD_BLOCK "title:Architect" "description:<&color[#9c17a6]>Reached Level 75" hidden:false frame:challenge parent:Architect50 x:-5 y:3
-        on player join:
-        - if <player.has_advancement[denizen:Architect75].not>:
-            - advancement grant:<player> id:Architect75
+        - advancement id:Architect75 icon:GOLD_BLOCK parent:ArchitectTree hidden:false frame:challenge "title:Architect" "description:<&color[#9c17a6]>Reach Level 75" x:4 y:3
+        on jobs player levels up job:
+        - if <player.has_advancement[denizen:Architect75].not> and <player.job[Architect].level> >= 75:
+            - advancement id:Architect75 grant:<player>
