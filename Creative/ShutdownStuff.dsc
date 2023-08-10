@@ -15,21 +15,21 @@ ShutdownRedirect:
             - narrate "<&c>A restart is already scheduled"
             - stop
         - flag server norestart
-        - announce "<server.flag[ServerName]> <&7>» <&color[#87ceeb]>The server is restarting in 1 Minute"
+        - announce "<proc[ServerName]> <&color[#87ceeb]>The server is restarting in 1 Minute"
         - wait 55s
-        - announce "<server.flag[ServerName]> <&7>» <&color[#87ceeb]>The server will restart in 5 Seconds"
+        - announce "<proc[ServerName]> <&color[#87ceeb]>The server will restart in 5 Seconds"
         - wait 1s
-        - announce "<server.flag[ServerName]> <&7>» <&color[#87ceeb]>The server will restart in 4 Seconds"
+        - announce "<proc[ServerName]> <&color[#87ceeb]>The server will restart in 4 Seconds"
         - wait 1s
-        - announce "<server.flag[ServerName]> <&7>» <&color[#87ceeb]>The server will restart in 3 Seconds"
+        - announce "<proc[ServerName]> <&color[#87ceeb]>The server will restart in 3 Seconds"
         - wait 1s
-        - announce "<server.flag[ServerName]> <&7>» <&color[#87ceeb]>The server will restart in 2 Seconds"
+        - announce "<proc[ServerName]> <&color[#87ceeb]>The server will restart in 2 Seconds"
         - wait 1s
-        - announce "<server.flag[ServerName]> <&7>» <&color[#87ceeb]>The server will restart in 1 Seconds"
+        - announce "<proc[ServerName]> <&color[#87ceeb]>The server will restart in 1 Seconds"
         - wait 1s
     - define players <server.online_players>
     - flag server ReturnPlayers:<[players]>
-    - announce "<server.flag[ServerName]> <&7>» <&c>The Creative Server is restarting"
+    - announce "<proc[ServerName]> <&c>The Creative Server is restarting"
     - wait 1t
     - flag server norestart:!
     - adjust <[players]> send_to:hub
@@ -55,25 +55,25 @@ DailyRestart_Handler:
     debug: false
     events:
         on system time 05:30:
-        - announce "<server.flag[ServerName]> <&7>» <&color[#87ceeb]>The server will restart in 30 Minutes"
+        - announce "<proc[ServerName]> <&color[#87ceeb]>The server will restart in 30 Minutes"
         - wait 25m
-        - announce "<server.flag[ServerName]> <&7>» <&color[#87ceeb]>The server will restart in 5 Minutes"
+        - announce "<proc[ServerName]> <&color[#87ceeb]>The server will restart in 5 Minutes"
         - wait 4m
-        - announce "<server.flag[ServerName]> <&7>» <&color[#87ceeb]>The server will restart in 1 Minute"
+        - announce "<proc[ServerName]> <&color[#87ceeb]>The server will restart in 1 Minute"
         - wait 55s
-        - announce "<server.flag[ServerName]> <&7>» <&color[#87ceeb]>The server will restart in 5 Seconds"
+        - announce "<proc[ServerName]> <&color[#87ceeb]>The server will restart in 5 Seconds"
         - wait 1s
-        - announce "<server.flag[ServerName]> <&7>» <&color[#87ceeb]>The server will restart in 4 Seconds"
+        - announce "<proc[ServerName]> <&color[#87ceeb]>The server will restart in 4 Seconds"
         - wait 1s
-        - announce "<server.flag[ServerName]> <&7>» <&color[#87ceeb]>The server will restart in 3 Seconds"
+        - announce "<proc[ServerName]> <&color[#87ceeb]>The server will restart in 3 Seconds"
         - wait 1s
-        - announce "<server.flag[ServerName]> <&7>» <&color[#87ceeb]>The server will restart in 2 Seconds"
+        - announce "<proc[ServerName]> <&color[#87ceeb]>The server will restart in 2 Seconds"
         - wait 1s
-        - announce "<server.flag[ServerName]> <&7>» <&color[#87ceeb]>The server will restart in 1 Seconds"
+        - announce "<proc[ServerName]> <&color[#87ceeb]>The server will restart in 1 Seconds"
         - wait 1s
         - define players <server.online_players>
         - flag server ReturnPlayers:<[players]>
-        - announce "<server.flag[ServerName]> <&7>» <&c>The Creative Server is restarting"
+        - announce "<proc[ServerName]> <&c>The Creative Server is restarting"
         - wait 1t
         - adjust <[players]> send_to:hub
         - ~discordmessage id:Assistant channel:1036364849195790357 "> Creative Server Offline - Automatic Restart"

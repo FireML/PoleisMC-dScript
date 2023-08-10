@@ -9,7 +9,7 @@ KitHandler:
         - define block <context.location.material.name>
         - define items <context.item.flag[Contents].if_null[<list>]>
         - if <[items].is_empty>:
-            - narrate "<server.flag[ServerName]> <&7>» <&c>This Kit does not have any contents. Please report this to a Staff Member."
+            - narrate "<proc[ServerName]> <&c>This Kit does not have any contents. Please report this to a Staff Member."
             - stop
         
         - define commands <[items].filter[starts_with[command<&co>]]>
@@ -27,13 +27,13 @@ KitHandler:
             - else:
                 - define inventory <context.location.inventory>
             - if <[inventory].can_fit[<[items]>].not>:
-                - narrate "<server.flag[ServerName]> <&7>» <&c>There is not enough space in this container to dump this kit."
+                - narrate "<proc[ServerName]> <&c>There is not enough space in this container to dump this kit."
                 - stop
             - take item:<context.item>
             - give <[items]> to:<[inventory]>
             - foreach <[commands]> as:command:
                 - execute as_server <[command].after[command<&co>].after[<&dq>].before[<&dq>].replace[{player}].with[<player.name>]>
-            - narrate "<server.flag[ServerName]> <&7>» <&c>This kit contained commands. Any relevant items have been added to your inventory." if:<[commands].is_empty.not>
+            - narrate "<proc[ServerName]> <&c>This kit contained commands. Any relevant items have been added to your inventory." if:<[commands].is_empty.not>
 
         ## Inventory Dump
         - else:
@@ -41,7 +41,7 @@ KitHandler:
             - foreach <[commands]> as:c:
                 - define checkitems:->:<item[KitPreview_GUI_CommandMarker]>
             - if <player.inventory.can_fit[<[checkitems]>].not>:
-                - narrate "<server.flag[ServerName]> <&7>» <&c>You do not have enough inventory space to open this kit."
+                - narrate "<proc[ServerName]> <&c>You do not have enough inventory space to open this kit."
                 - stop
             - take item:<context.item>
             - give <[items]>

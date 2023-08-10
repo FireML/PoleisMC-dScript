@@ -52,33 +52,33 @@ DisposeFilter_Command:
     - if <context.args.get[1].if_null[null]> != add && <context.args.get[1].if_null[null]> != remove:
         - if <player.has_flag[DisposeFilter.enabled]>:
             - flag <player> DisposeFilter.enabled:!
-            - narrate "<server.flag[ServerName]> <&7>» <&color[#87CEEB]>Disabled the Dispose Filter"
+            - narrate "<proc[ServerName]> <&color[#87CEEB]>Disabled the Dispose Filter"
             - stop
         - else:
             - flag <player> DisposeFilter.enabled
-            - narrate "<server.flag[ServerName]> <&7>» <&color[#87CEEB]>Enabled the Dispose Filter"
+            - narrate "<proc[ServerName]> <&color[#87CEEB]>Enabled the Dispose Filter"
             - stop
 
     # Get the Item
     - define arg2 <context.args.get[2].if_null[null]>
     - define item <item[<[arg2]>]>
     - if <[item].exists.not>:
-        - narrate "<server.flag[ServerName]> <&7>» <&c>Please specify a valid item"
+        - narrate "<proc[ServerName]> <&c>Please specify a valid item"
         - stop
 
     # Add/Remove
     - if <context.args.get[1]> == add:
         - if <player.flag[DisposeFilter.items].if_null[null].contains[<[item]>]>:
-            - narrate "<server.flag[ServerName]> <&7>» <&c>This item is already part of the filter"
+            - narrate "<proc[ServerName]> <&c>This item is already part of the filter"
             - stop
         - flag <player> DisposeFilter.items:->:<[item]>
-        - narrate "<server.flag[ServerName]> <&7>» <&color[#87CEEB]>Added <&6><[item].display.if_null[<[item].material.name>].hover_item[<[item]>]> <&color[#87CEEB]>to your filter"
+        - narrate "<proc[ServerName]> <&color[#87CEEB]>Added <&6><[item].display.if_null[<[item].material.name>].hover_item[<[item]>]> <&color[#87CEEB]>to your filter"
     - if <context.args.get[1]> == remove:
         - if <player.flag[DisposeFilter.items].if_null[null].contains[<[item]>].not>:
-            - narrate "<server.flag[ServerName]> <&7>» <&c>This item is not part of the filter"
+            - narrate "<proc[ServerName]> <&c>This item is not part of the filter"
             - stop
         - flag <player> DisposeFilter.items:<-:<[item]>
-        - narrate "<server.flag[ServerName]> <&7>» <&color[#87CEEB]>Removed <&6><[item].display.if_null[<[item].material.name>].hover_item[<[item]>]> <&color[#87CEEB]>from your filter"
+        - narrate "<proc[ServerName]> <&color[#87CEEB]>Removed <&6><[item].display.if_null[<[item].material.name>].hover_item[<[item]>]> <&color[#87CEEB]>from your filter"
 
 DisposeFilter_TabComplete:
     type: procedure

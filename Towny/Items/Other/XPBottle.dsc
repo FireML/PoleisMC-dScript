@@ -13,17 +13,17 @@ XPBottle_Command:
     script:
     - define arg <context.args.get[1].if_null[null]>
     - if <[arg]> == null:
-        - narrate "<server.flag[ServerName]> <&7>» <&color[#87CEEB]>You have <player.calculate_xp.round_down> EXP <&e>(Use /<context.alias> <&lt>amount<&gt>)"
+        - narrate "<proc[ServerName]> <&color[#87CEEB]>You have <player.calculate_xp.round_down> EXP <&e>(Use /<context.alias> <&lt>amount<&gt>)"
         - stop
     - if <[arg].is_integer.not>:
-        - narrate "<server.flag[ServerName]> <&7>» <&c><[arg]> is not a number!"
+        - narrate "<proc[ServerName]> <&c><[arg]> is not a number!"
         - stop
     - if <[arg].is_integer>:
         - if <[arg]> > 20000:
-            - narrate "<server.flag[ServerName]> <&7>» <&c>You can't bottle this much EXP! <&e>(Max: 20000)"
+            - narrate "<proc[ServerName]> <&c>You can't bottle this much EXP! <&e>(Max: 20000)"
             - stop
         - if <[arg]> <= 0:
-            - narrate "<server.flag[ServerName]> <&7>» <&c>Value must be over 0"
+            - narrate "<proc[ServerName]> <&c>Value must be over 0"
             - stop
         - if <player.calculate_xp.round_down> >= <[arg]>:
             - experience take <[arg]>
@@ -38,7 +38,7 @@ XPBottle_Command:
             - flag <player> XPBottle:!
             - narrate "<&c>- <[arg]> XP"
         - else:
-            - narrate "<server.flag[ServerName]> <&7>» <&c>You don't have enough EXP!"
+            - narrate "<proc[ServerName]> <&c>You don't have enough EXP!"
 
 XPBottle_Item:
     type: item

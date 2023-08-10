@@ -5,7 +5,7 @@ CustomItemHandler:
         on player crafts item_flagged:Permission:
         - if <player.has_permission[<context.item.flag[permission]>].not>:
             - determine passively cancelled
-            - narrate "<server.flag[ServerName]> <&7>» <&c>You do not have permission to craft this item!"
+            - narrate "<proc[ServerName]> <&c>You do not have permission to craft this item!"
             - inventory close
 
         on player prepares anvil craft item:

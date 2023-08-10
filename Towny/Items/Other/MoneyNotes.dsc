@@ -8,10 +8,10 @@ MoneyNoteCommand:
     script:
     - define arg <context.args.get[1].if_null[null]>
     - if <[arg]> == null:
-        - narrate "<server.flag[ServerName]> <&7>» <&c>You must specify a value!"
+        - narrate "<proc[ServerName]> <&c>You must specify a value!"
         - stop
     - if <[arg].is_integer.not>:
-        - narrate "<server.flag[ServerName]> <&7>» <&c><[arg]> is not a number!"
+        - narrate "<proc[ServerName]> <&c><[arg]> is not a number!"
         - stop
     - if <[arg].is_integer>:
         - if <[arg]> < 0:
@@ -61,7 +61,7 @@ MoneyNoteEvents:
         - determine passively cancelled
         - stop if:<context.location.material.advanced_matches[vanilla_tagged:signs]>
         - if <server.flag[MoneyNotes].if_null[<list>].contains[<context.item.flag[dUUID]>].not>:
-            - narrate "<server.flag[ServerName]> <&7>» <&c>This Money Note is Invalid!<&nl>Contact an admin if you believe this is a mistake"
+            - narrate "<proc[ServerName]> <&c>This Money Note is Invalid!<&nl>Contact an admin if you believe this is a mistake"
             - stop
         - execute as_server "cmi money add <player.name> <context.item.flag[MoneyContained]>"
         - flag server MoneyNotes:<-:<context.item.flag[dUUID]>

@@ -8,7 +8,7 @@ RandomBoost_Handler:
         - define CommandBoost <[boost].div[100]>
         - wait <[RandomMinute]>
         - execute as_server "lp group default permission settemp jobs.boost.all.all.<[CommandBoost]> true 30m server=towny"
-        - announce "<server.flag[ServerName]> <&7>» <&color[#87CEEB]>A <&6><[boost]><&pc> <&color[#87CEEB]>Global EXP and Income Boost for <&6>30 Minutes <&color[#87CEEB]>has started"
+        - announce "<proc[ServerName]> <&color[#87CEEB]>A <&6><[boost]><&pc> <&color[#87CEEB]>Global EXP and Income Boost for <&6>30 Minutes <&color[#87CEEB]>has started"
         - flag server RandomBoostActive:<util.time_now.add[<duration[30m]>]> expire:30m
         - wait 30m
-        - announce "<server.flag[ServerName]> <&7>» <&color[#87CEEB]>The <&6><[boost]><&pc> <&color[#87CEEB]>Global EXP and Income Boost has ended."
+        - announce "<proc[ServerName]> <&color[#87CEEB]>The <&6><[boost]><&pc> <&color[#87CEEB]>Global EXP and Income Boost has ended."

@@ -7,7 +7,7 @@ LegacyDonator_Handler:
             - wait 5s
             - stop if:<player.is_online.not>
             - permission add poleis.suffix.legacydonator
-            - narrate "<server.flag[ServerName]> <&7>» <&color[#87CEEB]>You have been awarded the <&f>Legacy Donator <&color[#87CEEB]>Suffix. (<&a>✵<&color[#87CEEB]>)"
+            - narrate "<proc[ServerName]> <&color[#87CEEB]>You have been awarded the <&f>Legacy Donator <&color[#87CEEB]>Suffix. (<&a>✵<&color[#87CEEB]>)"
             - narrate "<&color[#87CEEB]>Equip it with <&f>/suffix<&color[#87CEEB]>!"
         on server prestart:
         - ~fileread path:data/donors.yml save:read

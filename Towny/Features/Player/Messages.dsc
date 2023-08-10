@@ -15,19 +15,19 @@ Messages_Command:
             - if <player.has_flag[NoJoinMSG]>:
                 - bungee <bungee.list_servers>:
                     - flag <player> NoJoinMSG:!
-                - narrate "<server.flag[ServerName]> <&7>» <&a>Enabled Join Messages"
+                - narrate "<proc[ServerName]> <&a>Enabled Join Messages"
             - else:
                 - bungee <bungee.list_servers>:
                     - flag <player> NoJoinMSG
-                - narrate "<server.flag[ServerName]> <&7>» <&c>Disabled Join Messages"
+                - narrate "<proc[ServerName]> <&c>Disabled Join Messages"
         - case leave:
             - if <player.has_flag[NoLeaveMSG]>:
                 - bungee <bungee.list_servers>:
                     - flag <player> NoLeaveMSG:!
-                - narrate "<server.flag[ServerName]> <&7>» <&a>Enabled Leave Messages"
+                - narrate "<proc[ServerName]> <&a>Enabled Leave Messages"
             - else:
                 - bungee <bungee.list_servers>:
                     - flag <player> NoLeaveMSG
-                - narrate "<server.flag[ServerName]> <&7>» <&c>Disabled Leave Messages"
+                - narrate "<proc[ServerName]> <&c>Disabled Leave Messages"
         - default:
             - execute as_player "cp messages"
