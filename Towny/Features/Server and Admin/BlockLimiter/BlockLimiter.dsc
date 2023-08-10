@@ -1,19 +1,3 @@
-Chunk_Command:
-    type: command
-    debug: false
-    name: chunk
-    description: Shows chunk info
-    usage: /chunk
-    permission: poleis.user.chunk
-    script:
-    - narrate "<&color[#87CEEB]><&l><&m>-----<&6> Chunk Info <&color[#87CEEB]><&l><&m>-----"
-    - narrate <empty>
-    - narrate "<&color[#87CEEB]>Hoppers<&co> <&f><player.location.chunk.flag[limits.hoppers].if_null[0]>/<script[BlockLimiter_Handler].data_key[data.hoppers]>"
-    - narrate "<&color[#87CEEB]>Item Frames / Armor Stands<&co> <&f><player.location.chunk.flag[limits.itemframes-armorstands].if_null[0]>/<script[BlockLimiter_Handler].data_key[data.itemframes-armorstands]>"
-    - narrate "<&color[#87CEEB]>Chests<&co> <&f><player.location.chunk.flag[limits.chests].if_null[0]>/<script[BlockLimiter_Handler].data_key[data.chests]>"
-    - narrate <empty>
-    - narrate "<&color[#87CEEB]><&l><&m>-----<&6> Chunk Info <&color[#87CEEB]><&l><&m>-----"
-
 BlockLimiter_Command:
     type: command
     debug: false
@@ -50,8 +34,8 @@ BlockLimiter_Command:
                         - else:
                             - narrate "<&c>Cannot decrement Item Frame / Armor Stand count"
                     - case chest:
-                        - if <context.location.chunk.flag[limits.chests].if_null[0]> > 0:
-                            - flag <player.location.chunk> limits.chests:--
+                        - if <context.location.chunk.flag[limits.containers].if_null[0]> > 0:
+                            - flag <player.location.chunk> limits.containers:--
                             - narrate "<&color[#87CEEB]>Successfully decremented the number of Chests in this chunk"
                         - else:
                             - narrate "<&c>Cannot decrement Chest count"
@@ -75,8 +59,8 @@ BlockLimiter_Command:
                         - else:
                             - narrate "<&c>Cannot increment Item Frame / Armor Stand count"
                     - case chest:
-                        - if <context.location.chunk.flag[limits.chests].if_null[0]> > <script[BlockLimiter_Handler].data_key[data.chests]>:
-                            - flag <player.location.chunk> limits.chests:--
+                        - if <context.location.chunk.flag[limits.containers].if_null[0]> > <script[BlockLimiter_Handler].data_key[data.containers]>:
+                            - flag <player.location.chunk> limits.containers:--
                             - narrate "<&color[#87CEEB]>Successfully incremented the number of Chests in this chunk"
                         - else:
                             - narrate "<&c>Cannot increment Chest count"
@@ -89,7 +73,7 @@ BlockLimiter_Handler:
     debug: false
     data:
         hoppers: 100
-        chests: 500
+        containers: 500
         itemframes-armorstands: 200
     events:
         ## Hoppers
@@ -105,43 +89,56 @@ BlockLimiter_Handler:
         on hopper destroyed by explosion:
         - if <context.block.chunk.flag[limits.hoppers].if_null[0]> > 0:
             - flag <context.block.chunk> limits.hoppers:--
-        ## Chests
+
+        ## Containers
         on player places chest:
-        - if <context.location.chunk.flag[limits.chests].if_null[0]> < <script[BlockLimiter_Handler].data_key[data.chests]>:
-            - flag <context.location.chunk> limits.chests:++
+        - if <context.location.chunk.flag[limits.containers].if_null[0]> < <script[BlockLimiter_Handler].data_key[data.containers]>:
+            - flag <context.location.chunk> limits.containers:++
         - else:
-            - narrate "<&c>The chest limit in this chunk has been reached. (<script[BlockLimiter_Handler].data_key[data.chests]>)"
+            - narrate "<&c>The chest limit in this chunk has been reached. (<script[BlockLimiter_Handler].data_key[data.containers]>)"
             - determine cancelled
         on player breaks chest:
-        - if <context.location.chunk.flag[limits.chests].if_null[0]> > 0:
-            - flag <context.location.chunk> limits.chests:--
+        - if <context.location.chunk.flag[limits.containers].if_null[0]> > 0:
+            - flag <context.location.chunk> limits.containers:--
         on chest destroyed by explosion:
-        - if <context.block.chunk.flag[limits.chests].if_null[0]> > 0:
-            - flag <context.block.chunk> limits.chests:--
+        - if <context.block.chunk.flag[limits.containers].if_null[0]> > 0:
+            - flag <context.block.chunk> limits.containers:--
         on player places trapped_chest:
-        - if <context.location.chunk.flag[limits.chests].if_null[0]> < <script[BlockLimiter_Handler].data_key[data.chests]>:
-            - flag <context.location.chunk> limits.chests:++
+        - if <context.location.chunk.flag[limits.containers].if_null[0]> < <script[BlockLimiter_Handler].data_key[data.containers]>:
+            - flag <context.location.chunk> limits.containers:++
         - else:
-            - narrate "<&c>The chest limit in this chunk has been reached. (<script[BlockLimiter_Handler].data_key[data.chests]>)"
+            - narrate "<&c>The chest limit in this chunk has been reached. (<script[BlockLimiter_Handler].data_key[data.containers]>)"
             - determine cancelled
         on player breaks trapped_chest:
-        - if <context.location.chunk.flag[limits.chests].if_null[0]> > 0:
-            - flag <context.location.chunk> limits.chests:--
+        - if <context.location.chunk.flag[limits.containers].if_null[0]> > 0:
+            - flag <context.location.chunk> limits.containers:--
         on trapped_chest destroyed by explosion:
-        - if <context.block.chunk.flag[limits.chests].if_null[0]> > 0:
-            - flag <context.block.chunk> limits.chests:--
+        - if <context.block.chunk.flag[limits.containers].if_null[0]> > 0:
+            - flag <context.block.chunk> limits.containers:--
         on player places ender_chest:
-        - if <context.location.chunk.flag[limits.chests].if_null[0]> < <script[BlockLimiter_Handler].data_key[data.chests]>:
-            - flag <context.location.chunk> limits.chests:++
+        - if <context.location.chunk.flag[limits.containers].if_null[0]> < <script[BlockLimiter_Handler].data_key[data.containers]>:
+            - flag <context.location.chunk> limits.containers:++
         - else:
-            - narrate "<&c>The chest limit in this chunk has been reached. (<script[BlockLimiter_Handler].data_key[data.chests]>)"
+            - narrate "<&c>The chest limit in this chunk has been reached. (<script[BlockLimiter_Handler].data_key[data.containers]>)"
             - determine cancelled
         on player breaks ender_chest:
-        - if <context.location.chunk.flag[limits.chests].if_null[0]> > 0:
-            - flag <context.location.chunk> limits.chests:--
+        - if <context.location.chunk.flag[limits.containers].if_null[0]> > 0:
+            - flag <context.location.chunk> limits.containers:--
         on ender_chest destroyed by explosion:
-        - if <context.block.chunk.flag[limits.chests].if_null[0]> > 0:
-            - flag <context.block.chunk> limits.chests:--
+        - if <context.block.chunk.flag[limits.containers].if_null[0]> > 0:
+            - flag <context.block.chunk> limits.containers:--
+        on player places barrel:
+        - if <context.location.chunk.flag[limits.containers].if_null[0]> < <script[BlockLimiter_Handler].data_key[data.containers]>:
+            - flag <context.location.chunk> limits.containers:++
+        - else:
+            - narrate "<&c>The chest limit in this chunk has been reached. (<script[BlockLimiter_Handler].data_key[data.containers]>)"
+            - determine cancelled
+        on player breaks barrel:
+        - if <context.location.chunk.flag[limits.containers].if_null[0]> > 0:
+            - flag <context.location.chunk> limits.containers:--
+        on barrel destroyed by explosion:
+        - if <context.block.chunk.flag[limits.containers].if_null[0]> > 0:
+            - flag <context.block.chunk> limits.containers:--
 
         ## Item Frames
         on player places hanging item:item_frame:
