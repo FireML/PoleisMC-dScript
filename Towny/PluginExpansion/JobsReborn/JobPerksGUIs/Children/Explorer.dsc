@@ -65,18 +65,15 @@ Explorer_GUI_Perk1:
     material: map
     display name: <&color[#1e8005]>Explorer Level 50
     lore:
-    -    <&f><&n>Level 50 Perk: Dump
-    - <&b>╾⊰ Dumps your inventory into
-    - <&b>╾⊰ a container that you are
-    - <&b>╾⊰ looking at
+    -    <&f><&n>Level 50 Perk: /locate
+    - <&b>╾⊰ Locates a structure
+    - <&b>╾⊰ within a 2,000 block
+    - <&b>╾⊰ radius.
     - <empty>
-    - <&b>╾⊰ Valid Containers<&co>
-    - <&b>╾⊰ Chest, Shulker, Barrel,
-    - <&b>╾⊰ Trapped Chest, and
-    - <&b>╾⊰ EnderChest
+    - <&b>╾⊰ This has a cooldown of
+    - <&b>╾⊰ 10 minutes per use.
     - <empty>
-    - <&b>╾⊰ While looking at a container
-    - <&b>╾⊰ Use with: /dump
+    - <&b>╾⊰ /locate [structureName]
     - <empty>
     flags:
       permission: poleis.jobperk.Explorer.1
