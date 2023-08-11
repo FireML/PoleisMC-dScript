@@ -158,7 +158,7 @@ HowTo_Command:
     script:
     - define topicname <context.args.first.if_null[null]>
     - if <script[HowTo_Config].list_keys.exclude[type|debug].contains[<[topicname]>].not>:
-        - narrate "<server.flag[ServerName]> <&7>» <&c>Invalid Topic Specified"
+        - narrate "<proc[ServerName]> <&c>Invalid Topic Specified"
         - stop
 
     - define topic <script[HowTo_Config].parsed_key[<[topicname]>]>

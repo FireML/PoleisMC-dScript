@@ -33,6 +33,6 @@ ResetToken_Handler:
             - if <context.item.flag[Repairs].if_null[0]> > 0:
                 - inventory flag slot:<context.slot> Repairs:0
                 - take cursoritem quantity:1
-                - narrate "<server.flag[ServerName]> <&7>» <&color[#87CEEB]>Successfully reset your item's repairs"
+                - narrate "<proc[ServerName]> <&color[#87CEEB]>Successfully reset your item's repairs"
             - else:
-                - narrate "<server.flag[ServerName]> <&7>» <&c>This item has never been repaired"
+                - narrate "<proc[ServerName]> <&c>This item has never been repaired"

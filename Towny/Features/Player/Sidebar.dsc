@@ -56,7 +56,7 @@ SidebarControl_Events:
   events:
     on delta time secondly every:3:
     - stop if:<server.plugins.parse[name].contains[Settlements].not>
-    - sidebar title:<server.flag[ServerName]> values:<proc[SidebarControl].context[<player>]> players:<server.online_players.filter[has_flag[DisableScoreboard].not]> per_player
+    - sidebar title:<proc[ServerName]> values:<proc[SidebarControl].context[<player>]> players:<server.online_players.filter[has_flag[DisableScoreboard].not]> per_player
     on jobs command:
     - stop if:<server.plugins.parse[name].contains[Settlements].not>
     - stop if:<player.exists.not>
@@ -81,7 +81,7 @@ SidebarControl_Command:
       - if <player.has_flag[DisableScoreboard]>:
         - flag <player> DisableScoreboard:!
         - narrate "<&a>Enabled the scoreboard!"
-        - sidebar title:<server.flag[ServerName]> values:<proc[SidebarControl].context[<player>]>
+        - sidebar title:<proc[ServerName]> values:<proc[SidebarControl].context[<player>]>
       - else:
         - flag <player> DisableScoreboard
         - narrate "<&c>Disabled the scoreboard!"
@@ -90,7 +90,7 @@ SidebarControl_Command:
     - case on:
       - flag <player> DisableScoreboard:!
       - narrate "<&a>Enabled the scoreboard!"
-      - sidebar title:<server.flag[ServerName]> values:<proc[SidebarControl].context[<player>]>
+      - sidebar title:<proc[ServerName]> values:<proc[SidebarControl].context[<player>]>
     - case off:
       - flag <player> DisableScoreboard
       - narrate "<&c>Disabled the scoreboard!"

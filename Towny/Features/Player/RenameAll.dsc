@@ -13,11 +13,11 @@ RenameAllCommand:
     script:
     # Stop if the Player is holding nothing
     - if <player.item_in_hand.material.name> == air:
-        - narrate "<server.flag[ServerName]> <&7>» <&c>Please hold the item(s) you would like to rename!"
+        - narrate "<proc[ServerName]> <&c>Please hold the item(s) you would like to rename!"
         - stop
     # Stop if no args are present
     - if <context.args.size> == 0:
-        - narrate "<server.flag[ServerName]> <&7>» <&c>You must provide a new name for the item(s)!"
+        - narrate "<proc[ServerName]> <&c>You must provide a new name for the item(s)!"
         - stop
     # Add a ratelimit to prevent spam
     - ratelimit <player> 10s
@@ -29,15 +29,15 @@ RenameAllCommand:
     - define NewName <context.raw_args.translate_cmi_colors>
     # Stop if the new name is the same as the current name
     - if <player.item_in_hand.has_display> && <[NewName]> == <player.item_in_hand.display>:
-        - narrate "<server.flag[ServerName]> <&7>» <&c>The new name is the same as the current one!"
+        - narrate "<proc[ServerName]> <&c>The new name is the same as the current one!"
         - stop
     # Stop if we're removing an item's name when it doesn't have one
     - if <player.item_in_hand.has_display.not> && <context.raw_args> == remove:
-        - narrate "<server.flag[ServerName]> <&7>» <&c>This item is not named!"
+        - narrate "<proc[ServerName]> <&c>This item is not named!"
         - stop
     # Stop if the player's held item is a custom item
     - if <player.item_in_hand.script.exists>:
-        - narrate "<server.flag[ServerName]> <&7>» <&c>You cannot mass-rename custom items!"
+        - narrate "<proc[ServerName]> <&c>You cannot mass-rename custom items!"
         - stop
     # Start the checked slot count at 0
     - define Renamed 0
@@ -52,10 +52,10 @@ RenameAllCommand:
             - inventory adjust slot:<[RenameSlot]> display:<&r><[NewName]>
     # Stop if nothing was changed
     - if <[Renamed]> == 0:
-        - narrate "<server.flag[ServerName]> <&7>» <&c>Failed. Please contact an admin"
+        - narrate "<proc[ServerName]> <&c>Failed. Please contact an admin"
         - stop
     # Success messages
     - if <context.raw_args> == remove:
-        - narrate "<server.flag[ServerName]> <&7>» <&color[#87CEEB]>Successfully removed the name of <[Renamed]> slots!"
+        - narrate "<proc[ServerName]> <&color[#87CEEB]>Successfully removed the name of <[Renamed]> slots!"
     - else:
-        - narrate "<server.flag[ServerName]> <&7>» <&color[#87CEEB]>Successfully renamed <&b><[Renamed]> <&color[#87CEEB]>slots to <&r><[NewName]><&color[#87CEEB]>!"
+        - narrate "<proc[ServerName]> <&color[#87CEEB]>Successfully renamed <&b><[Renamed]> <&color[#87CEEB]>slots to <&r><[NewName]><&color[#87CEEB]>!"

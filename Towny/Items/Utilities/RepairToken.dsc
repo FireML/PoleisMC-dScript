@@ -44,6 +44,6 @@ RepairToken_Handler:
                 - inventory adjust slot:<context.slot> durability:0
                 - inventory flag slot:<context.slot> Repairs:++
                 - take cursoritem quantity:1
-                - narrate "<server.flag[ServerName]> <&7>» <&color[#87CEEB]>Successfully repaired your item!"
+                - narrate "<proc[ServerName]> <&color[#87CEEB]>Successfully repaired your item!"
             - else:
-                - narrate "<server.flag[ServerName]> <&7>» <&c>This item cannot be repaired."
+                - narrate "<proc[ServerName]> <&c>This item cannot be repaired."

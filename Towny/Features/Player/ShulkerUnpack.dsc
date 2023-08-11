@@ -30,14 +30,14 @@ ShulkerUnpack_Handler:
                 - narrate "<&c>Shift + Right Click again to confirm."
                 - stop
             - if <[items]> == null || <[items].is_empty>:
-                - narrate "<server.flag[ServerName]> <&7>» <&c>This Shulker does not have any contents."
+                - narrate "<proc[ServerName]> <&c>This Shulker does not have any contents."
                 - stop
             - if <[block]> == ender_chest:
                 - define inventory <player.enderchest>
             - else:
                 - define inventory <context.location.inventory>
             - if <[inventory].can_fit[<[items]>].not>:
-                - narrate "<server.flag[ServerName]> <&7>» <&c>There is not enough space in this container to dump this shulker."
+                - narrate "<proc[ServerName]> <&c>There is not enough space in this container to dump this shulker."
                 - stop
             - inventory adjust slot:hand inventory_contents:<list>
             - give <[items]> to:<[inventory]>

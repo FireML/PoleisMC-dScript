@@ -56,10 +56,10 @@ CrossChat_Handler:
             - flag server crosschat.firstjoined:->:<context.uuid>
             - ~discordmessage id:Assistant channel:1036364849195790357 "<[playername]> joined the server for the first time."
             - bungee <bungee.list_servers>:
-                - narrate "<&color[#87CEEB]>Welcome <&6><[playername]> <&color[#87CEEB]>to <server.flag[ServerName]>" targets:<server.online_players_flagged[!NoJoinMSG].exclude[<player>]>
+                - narrate "<&color[#87CEEB]>Welcome <&6><[playername]> <&color[#87CEEB]>to <proc[ServerName]>" targets:<server.online_players_flagged[!NoJoinMSG].exclude[<player>]>
                 - wait 10t
                 - if <player.exists> && <player.is_online>:
-                    - narrate "<&color[#87CEEB]>Welcome <&6><[playername]> <&color[#87CEEB]>to <server.flag[ServerName]>"
+                    - narrate "<&color[#87CEEB]>Welcome <&6><[playername]> <&color[#87CEEB]>to <proc[ServerName]>"
         - else:
             - ~discordmessage id:Assistant channel:1036364849195790357 "<[playername]> joined the server."
             - bungee <bungee.list_servers>:

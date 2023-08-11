@@ -12,25 +12,25 @@ PlayerHeadCommand:
         - narrate "/playerhead lock/update" format:usage_format
         - stop
     - if <player.item_in_hand.material.name> != player_head:
-        - narrate "<server.flag[ServerName]> <&7>» <&c>You must hold a player head to use this command"
+        - narrate "<proc[ServerName]> <&c>You must hold a player head to use this command"
         - stop
     - define skinuser <server.match_offline_player[<player.item_in_hand.skull_skin.after_last[|]>].if_null[null]>
     - if <[skinuser]> == null:
-       - narrate "<server.flag[ServerName]> <&7>» <&c>This head doesn't belong to a player."
+       - narrate "<proc[ServerName]> <&c>This head doesn't belong to a player."
        - stop
     - choose <context.args.first>:
         - case lock:
             - if <player.item_in_hand.has_flag[LockedHead]>:
                 - inventory flag slot:hand LockedHead:!
-                - narrate "<server.flag[ServerName]> <&7>» <&color[#87CEEB]>This head is no longer locked."
+                - narrate "<proc[ServerName]> <&color[#87CEEB]>This head is no longer locked."
             - else:
                 - inventory flag slot:hand LockedHead
-                - narrate "<server.flag[ServerName]> <&7>» <&color[#87CEEB]>This head is now locked."
+                - narrate "<proc[ServerName]> <&color[#87CEEB]>This head is now locked."
         - case update:
             - if <player.item_in_hand.has_flag[LockedHead]>:
-                - narrate "<server.flag[ServerName]> <&7>» <&c>This head is locked. You cannot update it."
+                - narrate "<proc[ServerName]> <&c>This head is locked. You cannot update it."
                 - stop
             - inventory adjust slot:hand skull_skin:<[skinuser].name>
-            - narrate "<server.flag[ServerName]> <&7>» <&color[#87CEEB]>Successfully updated this head's skin"
+            - narrate "<proc[ServerName]> <&color[#87CEEB]>Successfully updated this head's skin"
         - default:
             - narrate "/playerhead lock/update" format:usage_format

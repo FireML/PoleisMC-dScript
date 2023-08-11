@@ -22,10 +22,10 @@ AntiFly_Handler:
         after player changes world:
         - if <proc[AntiFly_DisabledLand_Proc].context[<player>]>:
             - adjust <player> can_fly:false
-            - narrate "<server.flag[ServerName]> <&7>» <&c>Your flight was disabled."
+            - narrate "<proc[ServerName]> <&c>Your flight was disabled."
         on player toggles flying:
         - if <proc[AntiFly_DisabledLand_Proc].context[<player>]>:
-            - narrate "<server.flag[ServerName]> <&7>» <&c>Flight is disabled in this world!"
+            - narrate "<proc[ServerName]> <&c>Flight is disabled in this world!"
             - adjust <player> can_fly:false
             - determine cancelled
         after settlements land exit:
