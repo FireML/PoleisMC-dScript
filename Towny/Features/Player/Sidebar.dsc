@@ -56,7 +56,7 @@ SidebarControl_Events:
   events:
     on delta time secondly every:3:
     - stop if:<server.plugins.parse[name].contains[Settlements].not>
-    - sidebar title:<proc[ServerName]> values:<proc[SidebarControl].context[<player>]> players:<server.online_players.filter[has_flag[DisableScoreboard].not]> per_player
+    - sidebar title:<&color[#0de2e8]><&l>Poleis<&f><&l>MC values:<proc[SidebarControl].context[<player>]> players:<server.online_players.filter[has_flag[DisableScoreboard].not]> per_player
     on jobs command:
     - stop if:<server.plugins.parse[name].contains[Settlements].not>
     - stop if:<player.exists.not>
