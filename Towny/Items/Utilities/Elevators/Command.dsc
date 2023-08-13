@@ -15,22 +15,21 @@ Elevator_Command:
             - stop
 
         - case adjust:
-            - define possibleblocks <server.material_types.filter[is_solid].parse[name]>
+            - define possibleblocks <server.material_types.filter[is_solid].parse[name].exclude[dragon_egg]>
             - define material <material[<context.args.get[2]>]>
             - define materialName <[material].name>
             - if <context.args.size> <= 1:
                 - narrate "<&c>You must specify a block to change to!"
                 - stop
-            - if <server.material_types.filter[is_solid].parse[name].exclude[dragon_egg].contains[<[materialName]>].not>:
+            - if <[possibleblocks].contains[<[materialName]>].not>:
                 - narrate "<&c><[materialName]> is not valid!"
                 - stop
-            - else if:<server.material_types.filter[is_solid].parse[name].exclude[dragon_egg].contains[<[materialName]>]>:
-                - if <player.cursor_on_solid.has_flag[Elevator]>:
-                    - modifyblock <player.cursor_on_solid> <[materialName]>
-                    - flag <player.cursor_on> Elevator.Material:<[materialName]>
-                    - narrate "<&color[#87CEEB]>Successfully modified the Elevator Block"
-                - else:
-                    - narrate "<&c>This block is not an elevator!"
+            - if <player.cursor_on_solid.has_flag[Elevator]>:
+                - modifyblock <player.cursor_on_solid> <[materialName]>
+                - flag <player.cursor_on> Elevator.Material:<[materialName]>
+                - narrate "<&color[#87CEEB]>Successfully modified the Elevator Block"
+            - else:
+                - narrate "<&c>This block is not an elevator!"
 
         - case giveblock:
             - give Elevator_Block to:<player.inventory>
