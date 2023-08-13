@@ -1,6 +1,6 @@
 PunishPanel_Command:
     type: command
-    debug: true
+    debug: false
     name: punish
     description: Does something
     usage: /punish [user]
