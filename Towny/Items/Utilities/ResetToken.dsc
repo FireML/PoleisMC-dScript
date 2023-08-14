@@ -8,8 +8,12 @@ ResetToken_Item:
     material: player_head
     display name: <&6>Reset Token
     lore:
-    - <&b>Click an item with this to reset its Repair Count!
-    - <&7><&o>The Repair Count is increased by Repair Tokens
+    - <&color[#87ceeb]>Resets the repair limit of a custom item.
+    - <empty>
+    - <&color[#87ceeb]>Just click the item you want to
+    - <&color[#87ceeb]>reset in your inventory!
+    - <empty>
+    - <&8><&l>Token
     mechanisms:
         custom_model_data: 2
         hides:

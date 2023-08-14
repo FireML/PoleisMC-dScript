@@ -7,8 +7,13 @@ RepairToken_Item:
     material: player_head
     display name: <&d>Repair Token
     lore:
-    - <&b>Click a Custom Item
-    - <&b>to Repair it!
+    - <&color[#87ceeb]>Fully repairs a custom item.
+    - <empty>
+    - <&color[#87ceeb]>Just click the item you want to
+    - <&color[#87ceeb]>repair in your inventory!
+    - <&a>Maximum 3 Uses (Unless a Reset Token is used)
+    - <empty>
+    - <&8><&l>Token
     mechanisms:
         custom_model_data: 1
         hides:
