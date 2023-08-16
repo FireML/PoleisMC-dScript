@@ -23,7 +23,7 @@ CurseBreaker_Item:
             - book|ender_eye|book
             - air|air|air
 
-CurseBreakHandler:
+CurseBreaker_Handler:
     type: world
     debug: false
     events:
