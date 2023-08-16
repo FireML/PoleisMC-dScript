@@ -1,4 +1,4 @@
-CustomItemHandler:
+CustomItem_Handler:
     type: world
     debug: false
     events:
