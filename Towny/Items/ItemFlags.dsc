@@ -48,3 +48,15 @@ ItemFlag_Handler:
     on player drags item_flagged:PreventClone in inventory:
     - if <player.open_inventory.inventory_type> == cartography:
         - determine cancelled
+    on player clicks item_flagged:PreventAnvil in inventory:
+    - if <player.open_inventory.inventory_type> == anvil:
+        - determine cancelled
+    on player drags item_flagged:PreventAnvil in inventory:
+    - if <player.open_inventory.inventory_type> == anvil:
+        - determine cancelled
+    on player clicks item_flagged:PreventEnchant in inventory:
+    - if <player.open_inventory.inventory_type> == enchanting:
+        - determine cancelled
+    on player drags item_flagged:PreventEnchant in inventory:
+    - if <player.open_inventory.inventory_type> == enchanting:
+        - determine cancelled
