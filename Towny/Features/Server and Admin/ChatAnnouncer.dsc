@@ -55,3 +55,8 @@ ChatAnnouncer:
                 - narrate "<&6>» <&color[#87CEEB]>Don't want to see swearing?" targets:<server.online_players_flagged[!NoAnnounce]>
                 - narrate "<&6>» <&color[#87CEEB]>Toggle with <&d>/swear" targets:<server.online_players_flagged[!NoAnnounce]>
                 - narrate <empty> targets:<server.online_players_flagged[!NoAnnounce]>
+            - repeat 1:
+                - narrate <empty> targets:<server.online_players_flagged[!NoAnnounce]>
+                - narrate "<&6>» <&color[#87CEEB]>Want to learn about our job perks?" targets:<server.online_players_flagged[!NoAnnounce]>
+                - narrate "<&6>» <&color[#87CEEB]>explore with <&d>/jobs perks" targets:<server.online_players_flagged[!NoAnnounce]>
+                - narrate <empty> targets:<server.online_players_flagged[!NoAnnounce]>
