@@ -39,7 +39,7 @@ RepairToken_Handler:
         on player clicks item in inventory with:RepairToken_Item:
         - ratelimit <player> 10t
         - stop if:<context.item.material.name.equals[air]>
-        - if <context.item.script.exists> || <context.item.all_raw_nbt.get[PublicBukkitValues].if_null[<map>].keys.parse[starts_with[eco]].contains[true].if_null[false]>:
+        - if <context.item.script.exists> || <context.item.is_ecoitem> || <context.item.is_ecoarmor>:
             - determine passively cancelled
             - if <context.item.flag[Repairs].if_null[0]> == 3:
                 - narrate "<&c>This item has reached its repair limit. (3)"
