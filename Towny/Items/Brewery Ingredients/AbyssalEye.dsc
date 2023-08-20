@@ -6,6 +6,9 @@ AbyssalEye_Item:
     lore:
     - <empty>
     - <&8>Brew Ingredient
+    - <&7>A magical sphere believed by
+    - <&7>sailors to grant luck when
+    - <&7>upon the waves
     flags:
         PreventUse: true
         PreventPlace: true
