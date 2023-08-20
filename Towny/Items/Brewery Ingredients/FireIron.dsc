@@ -4,6 +4,7 @@ FireIron_Item:
     material: netherite_scrap
     display name: <&6>F<&c>ire <&6>I<&c>ron
     lore:
+    - <empty>
     - <&8>Brew Ingredient
     flags:
         PreventUse: true
