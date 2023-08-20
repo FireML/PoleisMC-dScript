@@ -1,11 +1,11 @@
 Summerbloom_Item:
     type: item
     debug: false
-    material: echo_shard
+    material: blue_orchid
     display name: <&3>S<&b>ummerbloom
     lore:
     - <empty>
-    - <&8><&l>Brew Ingredient
+    - <&8>Brew Ingredient
     flags:
         PreventUse: true
         PreventPlace: true
