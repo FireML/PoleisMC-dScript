@@ -6,6 +6,9 @@ FireIron_Item:
     lore:
     - <empty>
     - <&8>Brew Ingredient
+    - <&7>A metal which feels red hot
+    - <&7>to touch, it is hoarded by
+    - <&7>piglins in bastions
     flags:
         PreventUse: true
         PreventPlace: true
