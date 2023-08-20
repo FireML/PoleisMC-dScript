@@ -5,7 +5,10 @@ Voidglass_Item:
     display name: <&1>V<&8>oidglass
     lore:
     - <empty>
-    - <&8><&l>Brew Ingredient
+    - <&8>Brew Ingredient
+    - <&7>A shard of glass which glows
+    - <&7>sickly green, it warns that
+    - <&7>sunken treasure may be cursed
     flags:
         PreventUse: true
         PreventPlace: true
@@ -19,6 +22,6 @@ Voidglass_Handler:
     type: world
     debug: false
     events:
-        on loot generates for:chest chance:12.5:
-        - if <context.loot_table_id> == undetermined:
+        on loot generates for:chest chance:25:
+        - if <context.loot_table_id> == minecraft:chests/shipwreck_treasure:
             - determine LOOT:<context.items.include[Voidglass_Item]>
