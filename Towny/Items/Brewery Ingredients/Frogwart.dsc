@@ -6,6 +6,9 @@ Frogwart_Item:
     lore:
     - <empty>
     - <&8>Brew Ingredient
+    - <&7>A sticky substance which was
+    - <&7>used as an adhesive by lost
+    - <&7>inhabitants of sunken ruins
     flags:
         PreventUse: true
         PreventPlace: true
