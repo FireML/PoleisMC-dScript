@@ -4,7 +4,11 @@ Oordleaf_Item:
     material: lily_pad
     display name: <&2>O<&a>ordleaf
     lore:
+    - <empty>
     - <&8>Brew Ingredient
+    - <&7>A large leaf of a tree which
+    - <&7>is eaten as celebration by
+    - <&7>grateful villagers
     flags:
         PreventUse: true
         PreventPlace: true
