@@ -4,8 +4,7 @@ Frostsprout_Item:
     material: green_dye
     display name: <&a>F<&7>rostsprout
     lore:
-    - <empty>
-    - <&8><&l>Brew Ingredient
+    - <&8>Brew Ingredient
     flags:
         PreventUse: true
         PreventPlace: true
