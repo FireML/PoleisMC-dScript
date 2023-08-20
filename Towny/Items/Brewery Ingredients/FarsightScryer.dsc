@@ -1,11 +1,14 @@
 FarsightScryer_Item:
     type: item
     debug: false
-    material: spyglass
+    material: glass_pane
     display name: <&4>F<&7>arsight <&4>S<&7>cryer
     lore:
     - <empty>
     - <&8>Brew Ingredient
+    - <&7>A magical glass able to view
+    - <&7>far off locations, they are
+    - <&7>kept in ancient libraries
     flags:
         PreventPlace: true
         PreventEntityUse: true
