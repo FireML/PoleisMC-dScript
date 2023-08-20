@@ -21,6 +21,7 @@ CrossChat_Handler:
         - if <server.flag[rulesaccepted].if_null[<list>].contains[<player>].not>:
             - narrate "<&a>Please accept our rules first.
             - narrate "<&color[#87CEEB]>/rules<&a>, then <&color[#87CEEB]>/rules accept"
+            - narrate "<&c>Getting around these restrictions will count as acceptance."
             - stop
         - if <player.flag[chatDisabled].if_null[false]>:
             - stop
