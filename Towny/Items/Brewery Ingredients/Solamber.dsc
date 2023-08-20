@@ -10,7 +10,6 @@ Solamber_Item:
     - <&7>fallen from a distant star. It was
     - <&7>treasured by desert civilisations
     flags:
-        PreventUse: true
         PreventPlace: true
         PreventEntityUse: true
     enchantments:
