@@ -10,7 +10,6 @@ TachyonDrive_Item:
     - <&7>vibrates at high speeds. It appears
     - <&7>to have been made in the End
     flags:
-        PreventUse: true
         PreventPlace: true
         PreventEntityUse: true
 	enchantments:
