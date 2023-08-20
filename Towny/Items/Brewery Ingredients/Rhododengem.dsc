@@ -1,14 +1,14 @@
 Rhododengem_Item:
     type: item
     debug: false
-    material: amethyst_shard
+    material: magenta_dye
     display name: <&5>R<&d>hododengem
     lore:
     - <empty>
     - <&8>Brew Ingredient
-    - <&7>A gemstone that glows with a strange
-    - <&7>purple light. They often grow near
-    - <&7>mob spawners underground
+    - <&7>A sparkling dust that glows with a
+    - <&7>purple light. These crystals grow
+    - <&7>near mob spawners underground
     flags:
         PreventPlace: true
         PreventEntityUse: true
