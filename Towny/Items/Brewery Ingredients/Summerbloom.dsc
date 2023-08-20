@@ -10,7 +10,6 @@ Summerbloom_Item:
     - <&7>blossoms on the summer solstice,
     - <&7>it is kept in villagers homes
     flags:
-        PreventUse: true
         PreventPlace: true
         PreventEntityUse: true
     enchantments:
