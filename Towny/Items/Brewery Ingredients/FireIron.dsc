@@ -1,7 +1,7 @@
 FireIron_Item:
     type: item
     debug: false
-    material: gold_ingot
+    material: ancient_debris
     display name: <&6>F<&c>ire <&6>I<&c>ron
     lore:
     - <empty>
