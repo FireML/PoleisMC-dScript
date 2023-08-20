@@ -6,6 +6,9 @@ GoldenTimepiece_Item:
     lore:
     - <empty>
     - <&8>Brew Ingredient
+    - <&7>Broken steam piping crafted
+    - <&7>by ancient sorcerors of the
+    - <&7>eerie woodland mansions
     flags:
         PreventUse: true
         PreventPlace: true
