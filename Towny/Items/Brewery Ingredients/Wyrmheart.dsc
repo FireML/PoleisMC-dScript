@@ -5,7 +5,7 @@ Wyrmheart_Item:
     display name: <&4>W<&d>yrmheart
     lore:
     - <empty>
-    - <&8><&l>Brew Ingredient
+    - <&8>Brew Ingredient
     - <&7>The bloody heart of a beastly
     - <&7>wyrm, once inhabitants of the
     - <&7>ruined nether fortresses
