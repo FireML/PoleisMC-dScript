@@ -1,7 +1,7 @@
 Oordleaf_Item:
     type: item
     debug: false
-    material: lily_pad
+    material: grass
     display name: <&2>O<&a>ordleaf
     lore:
     - <empty>
@@ -10,7 +10,6 @@ Oordleaf_Item:
     - <&7>is eaten as celebration by
     - <&7>grateful villagers
     flags:
-        PreventUse: true
         PreventPlace: true
         PreventEntityUse: true
     enchantments:
