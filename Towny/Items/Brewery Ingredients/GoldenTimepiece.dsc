@@ -4,6 +4,7 @@ GoldenTimepiece_Item:
     material: blaze_rod
     display name: <&e>G<&6>olden <&e>P<&6>iping
     lore:
+    - <empty>
     - <&8>Brew Ingredient
     flags:
         PreventUse: true
