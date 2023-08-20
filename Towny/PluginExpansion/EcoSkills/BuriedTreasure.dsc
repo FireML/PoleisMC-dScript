@@ -44,7 +44,7 @@ Treasure_Handler:
         on player right clicks block with:TreasureChest_Item using:hand:
         - determine passively cancelled
         - define yaml <server.flag[EcoSkills.treasure]>
-        - define number <util.random.int[1].to[75]>
+        - define number <util.random.int[1].to[71]>
         - foreach <[yaml].keys> as:category:
             - define min <[yaml].get[<[category]>].get[chancemin]>
             - define max <[yaml].get[<[category]>].get[chancemax]>
