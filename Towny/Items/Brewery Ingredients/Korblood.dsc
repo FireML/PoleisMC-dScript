@@ -6,6 +6,9 @@ Korblood_Item:
     lore:
     - <empty>
     - <&8>Brew Ingredient
+    - <&7>The lifeblood of a long dead
+    - <&7>warlord who rallied raiders to
+    - <&7>pillage foolish travellers
     flags:
         PreventUse: true
         PreventPlace: true
