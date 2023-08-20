@@ -1,7 +1,7 @@
 GoldenTimepiece_Item:
     type: item
     debug: false
-    material: blaze_rod
+    material: magma_cream
     display name: <&e>G<&6>olden <&e>O<&6>rb
     lore:
     - <empty>
