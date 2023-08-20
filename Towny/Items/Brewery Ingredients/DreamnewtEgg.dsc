@@ -1,7 +1,7 @@
 DreamnewtEgg_Item:
     type: item
     debug: false
-    material: turtle_egg
+    material: egg
     display name: <&2>D<&3>reamnewt <&2>E<&3>gg
     lore:
     - <empty>
@@ -10,7 +10,6 @@ DreamnewtEgg_Item:
     - <&7>forest newt. They were collected
     - <&7>by ancient jungle mystics
     flags:
-        PreventUse: true
         PreventPlace: true
         PreventEntityUse: true
     enchantments:
