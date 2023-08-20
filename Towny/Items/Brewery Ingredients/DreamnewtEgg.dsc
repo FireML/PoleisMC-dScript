@@ -4,6 +4,7 @@ DreamnewtEgg_Item:
     material: turtle_egg
     display name: <&2>D<&3>reamnewt <&2>E<&3>gg
     lore:
+    - <empty>
     - <&8>Brew Ingredient
     flags:
         PreventUse: true
