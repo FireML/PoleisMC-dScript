@@ -1,11 +1,14 @@
 TachyonDrive_Item:
     type: item
 	debug: false
-    material: music_disc_5
+    material: diamond
     display name: <&b>T<&7>achyon <&b>D<&7>rive
     lore:
 	- <empty>
-    - <&8><&l>Brew Ingredient
+    - <&8>Brew Ingredient
+    - <&7>A strange device that randomly
+    - <&7>vibrates at high speeds. It appears
+    - <&7>to have been made in the End
     flags:
         PreventUse: true
         PreventPlace: true
