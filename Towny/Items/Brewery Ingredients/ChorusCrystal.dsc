@@ -1,16 +1,15 @@
 ChorusCrystal_Item:
     type: item
     debug: false
-    material: amethyst_shard
-    display name: <&5>C<&d>horus <&5>C<&d>rystal
+    material: purple_dye
+    display name: <&5>C<&d>horus <&5>C<&d>rystals
     lore:
     - <empty>
     - <&8>Brew Ingredient
-    - <&7>A glowing shard of a purple
-    - <&7>gemstone coveted by the lost
+    - <&7>A glowing powder of purple
+    - <&7>gemstones coveted by the lost
     - <&7>denizens of End Cities
     flags:
-        PreventUse: true
         PreventPlace: true
         PreventEntityUse: true
     enchantments:
