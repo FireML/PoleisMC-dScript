@@ -6,6 +6,9 @@ GoldenCrust_Item:
     lore:
     - <empty>
     - <&8>Brew Ingredient
+    - <&7>The pure golden scales of an
+    - <&7>ancient hellish creature which
+    - <&7>swam beneath Nether Fortresses
     flags:
         PreventUse: true
         PreventPlace: true
