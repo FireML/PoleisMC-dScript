@@ -4,8 +4,7 @@ Frogwart_Item:
     material: slime_ball
     display name: <&a>F<&d>rogwart
     lore:
-    - <empty>
-    - <&8><&l>Brew Ingredient
+    - <&8>Brew Ingredient
     flags:
         PreventUse: true
         PreventPlace: true
