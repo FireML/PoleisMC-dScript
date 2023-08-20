@@ -10,7 +10,6 @@ Frogwart_Item:
     - <&7>used as an adhesive by lost
     - <&7>inhabitants of sunken ruins
     flags:
-        PreventUse: true
         PreventPlace: true
         PreventEntityUse: true
     enchantments:
