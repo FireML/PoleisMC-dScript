@@ -6,6 +6,9 @@ Solamber_Item:
     lore:
     - <empty>
     - <&8>Brew Ingredient
+    - <&7>A metal forged from a meteorite
+    - <&7>fallen from a distant star. It was
+    - <&7>treasured by desert civilisations
     flags:
         PreventUse: true
         PreventPlace: true
