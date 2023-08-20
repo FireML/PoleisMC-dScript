@@ -8,7 +8,7 @@ GoldenCrust_Item:
     - <&8>Brew Ingredient
     - <&7>The pure golden scales of an
     - <&7>ancient hellish creature which
-    - <&7>swam beneath Nether Fortresses
+    - <&7>swam beneath the Nether lava
     flags:
         PreventUse: true
         PreventPlace: true
