@@ -6,6 +6,9 @@ DreamnewtEgg_Item:
     lore:
     - <empty>
     - <&8>Brew Ingredient
+    - <&7>A misshapen egg of a colorful
+    - <&7>forest newt. They were collected
+    - <&7>by ancient jungle mystics
     flags:
         PreventUse: true
         PreventPlace: true
