@@ -1,11 +1,10 @@
 GoldenTimepiece_Item:
     type: item
     debug: false
-    material: clock
-    display name: <&e>G<&6>olden <&e>T<&6>imepiece
+    material: blaze_rod
+    display name: <&e>G<&6>olden <&e>P<&6>iping
     lore:
-    - <empty>
-    - <&8><&l>Brew Ingredient
+    - <&8>Brew Ingredient
     flags:
         PreventUse: true
         PreventPlace: true
