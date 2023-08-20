@@ -4,8 +4,7 @@ ChorusCrystal_Item:
     material: amethyst_shard
     display name: <&5>C<&d>horus <&5>C<&d>rystal
     lore:
-    - <empty>
-    - <&8><&l>Brew Ingredient
+    - <&8>Brew Ingredient
     flags:
         PreventUse: true
         PreventPlace: true
