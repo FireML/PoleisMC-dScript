@@ -4,7 +4,7 @@ AbyssalEye_Item:
     material: heart_of_the_sea
     display name: <&b>A<&3>byssal <&b>E<&3>ye
     lore:
-    - <&8><&l>Brew Ingredient
+    - <&8>Brew Ingredient
     flags:
         PreventUse: true
         PreventPlace: true
