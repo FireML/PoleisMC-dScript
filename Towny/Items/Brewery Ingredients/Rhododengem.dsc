@@ -1,7 +1,7 @@
 Rhododengem_Item:
     type: item
     debug: false
-    material: ender_eye
+    material: amethyst_shard
     display name: <&5>R<&d>hododengem
     lore:
     - <empty>
@@ -10,7 +10,6 @@ Rhododengem_Item:
     - <&7>purple light. They often grow near
     - <&7>mob spawners underground
     flags:
-        PreventUse: true
         PreventPlace: true
         PreventEntityUse: true
     enchantments:
