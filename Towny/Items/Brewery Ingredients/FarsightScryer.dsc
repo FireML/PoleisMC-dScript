@@ -4,6 +4,7 @@ FarsightScryer_Item:
     material: spyglass
     display name: <&4>F<&7>arsight <&4>S<&7>cryer
     lore:
+    - <empty>
     - <&8>Brew Ingredient
     flags:
         PreventPlace: true
