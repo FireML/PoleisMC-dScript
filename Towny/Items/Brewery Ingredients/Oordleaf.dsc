@@ -4,8 +4,7 @@ Oordleaf_Item:
     material: lily_pad
     display name: <&2>O<&a>ordleaf
     lore:
-    - <empty>
-    - <&8><&l>Brew Ingredient
+    - <&8>Brew Ingredient
     flags:
         PreventUse: true
         PreventPlace: true
