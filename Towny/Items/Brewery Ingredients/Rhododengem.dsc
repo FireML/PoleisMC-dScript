@@ -1,7 +1,7 @@
 Rhododengem_Item:
     type: item
     debug: false
-    material: magenta_dye
+    material: amethyst_shard
     display name: <&5>R<&d>hododengem
     lore:
     - <empty>
