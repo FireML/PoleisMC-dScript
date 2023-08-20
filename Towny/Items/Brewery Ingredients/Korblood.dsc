@@ -10,10 +10,8 @@ Korblood_Item:
     - <&7>warlord who rallied raiders to
     - <&7>pillage foolish travellers
     flags:
-        PreventUse: true
         PreventPlace: true
         PreventEntityUse: true
-        PreventConsume: true
     enchantments:
     - unbreaking:10
     mechanisms:
