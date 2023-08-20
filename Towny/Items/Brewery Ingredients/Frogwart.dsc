@@ -1,7 +1,7 @@
 Frogwart_Item:
     type: item
     debug: false
-    material: slime_ball
+    material: slime_block
     display name: <&a>F<&d>rogwart
     lore:
     - <empty>
