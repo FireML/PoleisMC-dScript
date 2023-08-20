@@ -10,7 +10,6 @@ Voidglass_Item:
     - <&7>sickly green, it warns that
     - <&7>sunken treasure may be cursed
     flags:
-        PreventUse: true
         PreventPlace: true
         PreventEntityUse: true
     enchantments:
