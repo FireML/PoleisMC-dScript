@@ -10,7 +10,6 @@ Wyrmheart_Item:
     - <&7>wyrm, once inhabitants of the
     - <&7>ruined nether fortresses
     flags:
-        PreventUse: true
         PreventPlace: true
         PreventEntityUse: true
     enchantments:
