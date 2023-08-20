@@ -1,7 +1,7 @@
 FarsightScryer_Item:
     type: item
     debug: false
-    material: glass_pane
+    material: glass
     display name: <&4>F<&7>arsight <&4>S<&7>cryer
     lore:
     - <empty>
