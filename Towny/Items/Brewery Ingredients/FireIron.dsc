@@ -1,7 +1,7 @@
 FireIron_Item:
     type: item
     debug: false
-    material: netherite_scrap
+    material: gold_ingot
     display name: <&6>F<&c>ire <&6>I<&c>ron
     lore:
     - <empty>
@@ -10,7 +10,6 @@ FireIron_Item:
     - <&7>to touch, it is hoarded by
     - <&7>piglins in bastions
     flags:
-        PreventUse: true
         PreventPlace: true
         PreventEntityUse: true
     enchantments:
