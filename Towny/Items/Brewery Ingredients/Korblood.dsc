@@ -4,8 +4,7 @@ Korblood_Item:
     material: potion
     display name: <&4>K<&8>orblood
     lore:
-    - <empty>
-    - <&8><&l>Brew Ingredient
+    - <&8>Brew Ingredient
     flags:
         PreventUse: true
         PreventPlace: true
