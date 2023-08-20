@@ -23,5 +23,5 @@ AbyssalEye_Handler:
     debug: false
     events:
         on loot generates for:chest chance:25:
-        - if <context.loot_table_id> == minecraft:chests/shipwreck_treasure:
+        - if <context.loot_table_id> == minecraft:chests/shipwreck_supply:
             - determine LOOT:<context.items.include[AbyssalEye_Item]>
