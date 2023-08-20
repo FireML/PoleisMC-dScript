@@ -6,6 +6,9 @@ ChorusCrystal_Item:
     lore:
     - <empty>
     - <&8>Brew Ingredient
+    - <&7>A glowing shard of a purple
+    - <&7>gemstone coveted by the lost
+    - <&7>denizens of End Cities
     flags:
         PreventUse: true
         PreventPlace: true
