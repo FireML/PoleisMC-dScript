@@ -6,6 +6,9 @@ Frostsprout_Item:
     lore:
     - <empty>
     - <&8>Brew Ingredient
+    - <&7>The frozen shoots of a small
+    - <&7>herb cultivated in arctic climes,
+    - <&7>they can be found in igloos
     flags:
         PreventUse: true
         PreventPlace: true
