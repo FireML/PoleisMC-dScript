@@ -6,6 +6,9 @@ Rhododengem_Item:
     lore:
     - <empty>
     - <&8>Brew Ingredient
+    - <&7>A gemstone that glows with a strange
+    - <&7>purple light. They often grow near
+    - <&7>mob spawners underground
     flags:
         PreventUse: true
         PreventPlace: true
