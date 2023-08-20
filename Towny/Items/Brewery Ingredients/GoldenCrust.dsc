@@ -10,7 +10,6 @@ GoldenCrust_Item:
     - <&7>ancient hellish creature which
     - <&7>swam beneath the Nether lava
     flags:
-        PreventUse: true
         PreventPlace: true
         PreventEntityUse: true
     enchantments:
