@@ -10,7 +10,6 @@ WhisperPearls_Item:
     - <&7>give off a faint light. They were
     - <&7>treasured by the miners of old
     flags:
-        PreventUse: true
         PreventPlace: true
         PreventEntityUse: true
     enchantments:
