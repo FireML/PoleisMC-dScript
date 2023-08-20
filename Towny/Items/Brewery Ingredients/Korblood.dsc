@@ -1,9 +1,10 @@
 Korblood_Item:
     type: item
     debug: false
-    material: potion
+    material: dragon_breath
     display name: <&4>K<&8>orblood
     lore:
+    - <empty>
     - <&8>Brew Ingredient
     flags:
         PreventUse: true
