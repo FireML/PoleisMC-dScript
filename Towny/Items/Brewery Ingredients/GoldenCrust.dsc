@@ -4,8 +4,7 @@ GoldenCrust_Item:
     material: honeycomb
     display name: <&8>G<&6>olden <&8>C<&6>rust
     lore:
-    - <empty>
-    - <&8><&l>Brew Ingredient
+    - <&8>Brew Ingredient
     flags:
         PreventUse: true
         PreventPlace: true
