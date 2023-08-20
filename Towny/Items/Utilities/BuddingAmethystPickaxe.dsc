@@ -25,5 +25,5 @@ BuddingAmethystPickaxe_Handler:
         on BuddingAmethystPickaxe_Item enchanted:
         - determine cancelled
         on player prepares anvil craft item:
-        - if <context.item.script.name> == BuddingAmethystPickaxe_Item:
+        - if <context.item.script.exists> && <context.item.script.name> == BuddingAmethystPickaxe_Item:
             - determine AIR
