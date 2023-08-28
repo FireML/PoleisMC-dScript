@@ -51,7 +51,7 @@ Tekton_GUI_Recipe:
     - <&b>╾⊰ enchanted apple in minecraft
     - <empty>
     - <&b>╾⊰ Use a Crafting Table to craft
-    - <&b>╾⊰ /recipe goldenapple
+    - <&b>╾⊰ /recipe enchantedgoldenapple
     - <empty>
     flags:
       permission: poleis.jobperk.Tekton.0
