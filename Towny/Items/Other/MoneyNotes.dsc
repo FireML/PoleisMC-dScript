@@ -61,7 +61,7 @@ MoneyNoteEvents:
         - determine passively cancelled
         - stop if:<context.location.material.advanced_matches[vanilla_tagged:signs]>
         - if <server.flag[MoneyNotes].if_null[<list>].contains[<context.item.flag[dUUID]>].not>:
-            - narrate "<proc[ServerName]> <&c>This Money Note is Invalid!<&nl>Contact an admin if you believe this is a mistake"
+            - narrate "<proc[ServerName]> <&c>This Money Note is Invalid!<&nl>Contact an archon if you believe this is a mistake"
             - stop
         - execute as_server "cmi money add <player.name> <context.item.flag[MoneyContained]>"
         - flag server MoneyNotes:<-:<context.item.flag[dUUID]>
