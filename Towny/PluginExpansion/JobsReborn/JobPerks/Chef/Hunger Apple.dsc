@@ -27,7 +27,5 @@ Chef_HungerApple_Handler:
         - flag <player> NoGappleEffect expire:5t
         - adjust <player> food_level:<player.food_level.sub[6]>
         - adjust <player> health:<player.health.sub[2]>
-        on player potion effects added effect:regeneration flagged:NoGappleEffect:
-        - determine cancelled
-        on player potion effects added effect:absorption flagged:NoGappleEffect:
+        on player potion effects added flagged:NoGappleEffect:
         - determine cancelled
