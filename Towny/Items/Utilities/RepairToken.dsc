@@ -1,5 +1,23 @@
 # Repair Token
 # Written by FireML (23/09/2022)
+# Added a Command - FireML (29/08/2023)
+
+Repairs_Command:
+    type: command
+    name: repairs
+    description: Check the repair count on a Custom Item
+    usage: /repairs
+    permission: poleis.user.repairs
+    script:
+    - define item <player.item_in_hand>
+    - if <[item].script.exists> || <[item].is_ecoitem> || <[item].is_ecoarmor>:
+        - define repairs <[item].flag[repairs].if_null[0]>
+        - define message "<proc[ServerName]> <&color[#87ceeb]>Repair Count: <&a><[repairs]>/3"
+        - if <[repairs]> >= 3:
+            - define message "<[message]><&nl><&c>Using a Reset Token is recommended."
+        - narrate <[message]>
+    - else:
+        - narrate "<proc[ServerName]> <&c>This item is not a custom item."
 
 RepairToken_Item:
     type: item
