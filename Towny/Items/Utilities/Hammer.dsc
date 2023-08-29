@@ -96,6 +96,7 @@ Hammer_Item:
     recipes:
         1:
             type: smithing
+            template: netherite_upgrade_smithing_template
             base: HammerCore_Item
             retain: enchantments
             upgrade: netherite_ingot
