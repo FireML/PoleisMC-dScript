@@ -23,4 +23,15 @@ CrossChat:
         - determine none
         after server start:
         - wait 10s
-        - ~discordmessage id:Assistant channel:<secret[CrossChat_Channel]> "> Towny Server Online"
+        - ~discordmessage id:Assistant channel:<proc[CrossChat_Channel]> "> Towny Server Online"
+
+CrossChat_Channel:
+    type: procedure
+    debug: false
+    script:
+    - if <server.port> == 31566:
+        - determine 1036364849195790357
+    - else if <server.port> == 21566:
+        - determine 1146308456689713162
+    - else:
+        - determine 0

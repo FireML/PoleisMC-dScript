@@ -42,11 +42,11 @@ CrossChat_Handler:
             - else:
                 - narrate "<&7><&lb><&b>H<&7><&rb> <[prefix]><[suffix]> <&f><[playername]> <&b>➦ <&f><[message]>" targets:<server.online_players_flagged[!chatDisabled]>
             - announce "<&lb>H<&rb> <[cleanprefix]><[cleansuffix]> <[cleanplayername]> ➦ <[cleanmessage]>" to_console
-        - ~discordmessage id:Assistant channel:<secret[CrossChat_Channel]> "<&lb>H<&rb> <[cleanprefix]><[cleansuffix]> <[cleanplayername]> ➦ <[cleanmessage]>"
+        - ~discordmessage id:Assistant channel:<proc[CrossChat_Channel]> "<&lb>H<&rb> <[cleanprefix]><[cleansuffix]> <[cleanplayername]> ➦ <[cleanmessage]>"
         - if <[cleanmessage].contains[@Archon]> && <player.has_permission[poleis.staff]>:
-            - ~discordmessage id:Assistant channel:<secret[CrossChat_Channel]> <discord[Assistant].group[Poleis Staff Team].role[Archon].mention>
+            - ~discordmessage id:Assistant channel:<proc[CrossChat_Channel]> <discord[Assistant].group[Poleis Staff Team].role[Archon].mention>
         - if <[cleanmessage].contains[@Staff]> && <player.has_permission[poleis.staff]>:
-            - ~discordmessage id:Assistant channel:<secret[CrossChat_Channel]> <discord[Assistant].group[Poleis Staff Team].role[Staff].mention>
+            - ~discordmessage id:Assistant channel:<proc[CrossChat_Channel]> <discord[Assistant].group[Poleis Staff Team].role[Staff].mention>
         on player joins:
         - determine none
         on player quits:
@@ -55,32 +55,43 @@ CrossChat_Handler:
         - define playername <context.name>
         - if <server.flag[crosschat.firstjoined].contains[<context.uuid>].not>:
             - flag server crosschat.firstjoined:->:<context.uuid>
-            - ~discordmessage id:Assistant channel:<secret[CrossChat_Channel]> "<[playername]> joined the server for the first time."
+            - ~discordmessage id:Assistant channel:<proc[CrossChat_Channel]> "<[playername]> joined the server for the first time."
             - bungee <bungee.list_servers>:
                 - narrate "<&color[#87CEEB]>Welcome <&6><[playername]> <&color[#87CEEB]>to <&color[#0de2e8]><&l>Poleis<&f><&l>MC" targets:<server.online_players_flagged[!NoJoinMSG].exclude[<player>]>
                 - wait 10t
                 - if <player.exists> && <player.is_online>:
                     - narrate "<&color[#87CEEB]>Welcome <&6><[playername]> <&color[#87CEEB]>to <&color[#0de2e8]><&l>Poleis<&f><&l>MC"
         - else:
-            - ~discordmessage id:Assistant channel:<secret[CrossChat_Channel]> "<[playername]> joined the server."
+            - ~discordmessage id:Assistant channel:<proc[CrossChat_Channel]> "<[playername]> joined the server."
             - bungee <bungee.list_servers>:
                 - narrate "<&7><&lb><&a>+<&7><&rb> <[playername]>" targets:<server.online_players_flagged[!NoLeaveMSG].exclude[<player.if_null[null]>]>
                 - wait 10t
                 - narrate "<&7><&lb><&a>+<&7><&rb> <[playername]>" if:<player.exists>
         on bungee player leaves network:
         - define playername <context.name>
-        - ~discordmessage id:Assistant channel:<secret[CrossChat_Channel]> "<[playername]> left the server."
+        - ~discordmessage id:Assistant channel:<proc[CrossChat_Channel]> "<[playername]> left the server."
         - bungee <bungee.list_servers>:
             - narrate "<&7><&lb><&c>-<&7><&rb> <[playername]>" targets:<server.online_players_flagged[!NoLeaveMSG].exclude[<player.if_null[null]>]>
         after server start:
         - wait 10s
-        - ~discordmessage id:Assistant channel:<secret[CrossChat_Channel]> "> Hub Server Online"
+        - ~discordmessage id:Assistant channel:<proc[CrossChat_Channel]> "> Hub Server Online"
 
         ## When a discord message is sent
         on discord message received for:Assistant:
-        - if <context.channel.id> == <secret[CrossChat_Channel]>:
+        - if <context.channel.id> == <proc[CrossChat_Channel]>:
             - define sender <context.new_message.author.nickname[<context.group>].if_null[<context.new_message.author.name>]>
             - define message <context.new_message.text_display>
             - stop if:<context.new_message.author.id.equals[942418085179166721]>
             - announce "<&b><[sender]> <&f>» <[message]>"
             - announce "<[sender]> » <[message]>" to_console
+
+CrossChat_Channel:
+    type: procedure
+    debug: false
+    script:
+    - if <server.port> == 31567:
+        - determine 1036364849195790357
+    - else if <server.port> == 21567:
+        - determine 1146308456689713162
+    - else:
+        - determine 0

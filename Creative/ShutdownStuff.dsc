@@ -33,7 +33,7 @@ ShutdownRedirect:
     - wait 1t
     - flag server norestart:!
     - adjust <[players]> send_to:hub
-    - ~discordmessage id:Assistant channel:<secret[CrossChat_Channel]> "> Creative Server Offline"
+    - ~discordmessage id:Assistant channel:<proc[CrossChat_Channel]> "> Creative Server Offline"
     - wait 5t
     - adjust server shutdown
 
@@ -76,6 +76,6 @@ DailyRestart_Handler:
         - announce "<proc[ServerName]> <&c>The Creative Server is restarting"
         - wait 1t
         - adjust <[players]> send_to:hub
-        - ~discordmessage id:Assistant channel:<secret[CrossChat_Channel]> "> Creative Server Offline - Automatic Restart"
+        - ~discordmessage id:Assistant channel:<proc[CrossChat_Channel]> "> Creative Server Offline - Automatic Restart"
         - wait 5t
         - adjust server shutdown

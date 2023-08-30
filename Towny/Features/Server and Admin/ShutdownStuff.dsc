@@ -33,7 +33,7 @@ ShutdownRedirect:
     - wait 1t
     - flag server norestart:!
     - adjust <[players]> send_to:hub
-    - ~discordmessage id:Assistant channel:<secret[CrossChat_Channel]> "> Towny Server Offline"
+    - ~discordmessage id:Assistant channel:<proc[CrossChat_Channel]> "> Towny Server Offline"
     - customevent id:serverShutdown
     - wait 5t
     - adjust server shutdown
@@ -77,7 +77,7 @@ DailyRestart_Handler:
         - announce "<proc[ServerName]> <&c>The Towny Server is restarting"
         - wait 1t
         - adjust <[players]> send_to:hub
-        - ~discordmessage id:Assistant channel:<secret[CrossChat_Channel]> "> Towny Server Offline - Automatic Restart"
+        - ~discordmessage id:Assistant channel:<proc[CrossChat_Channel]> "> Towny Server Offline - Automatic Restart"
         - customevent id:serverShutdown
         - wait 5t
         - adjust server shutdown
