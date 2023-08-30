@@ -9,19 +9,19 @@ Jobs:
         on server resources reloaded:
         - advancement id:Jobs icon:IRON_HOE "title:Jobs Reborn" "description:<&b>Custom Advancements - Level Challenges" hidden:false background:minecraft:textures/gui/advancements/backgrounds/adventure.png frame:goal toast:false announce:false x:0 y:7
         after server prestart:
-        - foreach <Jobs.parse[name]> as:job:
+        - foreach <jobs.parse[name]> as:job:
             - wait 1t
             - foreach <list[Tree|25|50|75|100]> as:level:
                 - wait 1t
                 - customevent id:<[job]>Load<[level]>
         after reload scripts:
-        - foreach <Jobs.parse[name]> as:job:
+        - foreach <jobs.parse[name]> as:job:
             - wait 1t
-            - foreach <list[tree|25|50|75|100]> as:level:
+            - foreach <list[Tree|25|50|75|100]> as:level:
                 - wait 1t
                 - customevent id:<[job]>Load<[level]>
         after server resources reloaded:
-        - foreach <Jobs.parse[name]> as:job:
+        - foreach <jobs.parse[name]> as:job:
             - wait 1t
             - foreach <list[Tree|25|50|75|100]> as:level:
                 - wait 1t
