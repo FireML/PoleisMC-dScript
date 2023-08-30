@@ -1,7 +1,7 @@
 Korblood_Item:
     type: item
     debug: false
-    material: dragon_breath
+    material: potion
     display name: <&4>K<&8>orblood
     lore:
     - <empty>

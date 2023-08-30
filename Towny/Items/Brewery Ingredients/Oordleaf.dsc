@@ -1,7 +1,7 @@
 Oordleaf_Item:
     type: item
     debug: false
-    material: lilypad
+    material: lily_pad
     display name: <&2>O<&a>ordleaf
     lore:
     - <empty>
