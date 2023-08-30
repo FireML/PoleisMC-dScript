@@ -4,6 +4,6 @@ Farmer25_Advancement:
     events:
         on custom event id:FarmerLoad25:
         - advancement id:Farmer25 icon:COPPER_BLOCK parent:FarmerTree hidden:false frame:challenge "title:Farmer" "description:<&color[#07ab80]>Reach Level 25" x:2 y:9
-        on jobs player levels up job:
-        - if <player.has_advancement[denizen:Farmer25].not> and <player.job[Farmer].level> >= 25:
+        on jobs player levels up Farmer:
+        - if <player.has_advancement[denizen:Farmer25].not> && <context.job.level> >= 25:
             - advancement id:Farmer25 grant:<player>

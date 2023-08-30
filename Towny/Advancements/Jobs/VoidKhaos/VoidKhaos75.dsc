@@ -4,6 +4,6 @@ VoidKhaos75_Advancement:
     events:
         on custom event id:VoidKhaosLoad75:
         - advancement id:VoidKhaos75 icon:GOLD_BLOCK parent:VoidKhaosTree hidden:false frame:challenge "title:VoidKhaos" "description:<&color[#9d00a8]>Reach Level 75" x:4 y:13
-        on jobs player levels up job:
-        - if <player.has_advancement[denizen:VoidKhaos75].not> and <player.job[VoidKhaos].level> >= 75:
+        on jobs player levels up VoidKhaos:
+        - if <player.has_advancement[denizen:VoidKhaos75].not> && <context.job.level> >= 75:
             - advancement id:VoidKhaos75 grant:<player>

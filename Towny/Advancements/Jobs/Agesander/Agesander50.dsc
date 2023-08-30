@@ -5,5 +5,5 @@ Agesander50_Advancement:
         on custom event id:AgesanderLoad50:
         - advancement id:Agesander50 icon:IRON_BLOCK parent:AgesanderTree hidden:false frame:challenge "title:Agesander" "description:<&color[#f0551a]>Reach Level 50" x:3 y:1
         on jobs player levels up Agesander:
-        - if <player.has_advancement[denizen:Agesander50].not> and <context.job.level> >= 50:
+        - if <player.has_advancement[denizen:Agesander50].not> && <context.job.level> >= 50:
             - advancement id:Agesander50 grant:<player>
