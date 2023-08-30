@@ -11,7 +11,9 @@ GetTime:
     debug: false
     definitions: time|__player
     script:
-    - determine <util.time_now.to_zone[<placeholder[geolocation_timezone].player[<player>]>]>
+    - if <[time].exists.not> || <player.exists.not>:
+        - determine "Invalid"
+    - determine <[time].to_zone[<placeholder[geolocation_timezone].player[<player>]>]>
 
 GetFormattedTime:
     type: procedure
@@ -27,6 +29,8 @@ DateFormat_Proc:
     debug: false
     definitions: __player
     script:
+    - if <player.exists.not>:
+        - determine invalid
     - define format <player.flag[time.dateformat].if_null[dd/MM/yyyy]>
     - if <script[DateFormats_Data].data_key[formats].contains[<[format]>].not>:
         - determine dd/mm/yyyy
