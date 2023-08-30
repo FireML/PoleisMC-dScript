@@ -4,6 +4,6 @@ Archaeologist50_Advancement:
     events:
         on custom event id:ArchaeologistLoad50:
         - advancement id:Archaeologist50 icon:IRON_BLOCK parent:ArchaeologistTree hidden:false frame:challenge "title:Archaeologist" "description:<&color[#b56e28]>Reach Level 50" x:3 y:2
-        on jobs player levels up job:
-        - if <player.has_advancement[denizen:Archaeologist50].not> and <player.job[Archaeologist].level> >= 50:
+        on jobs player levels up Archaeologist:
+        - if <player.has_advancement[denizen:Archaeologist50].not> && <context.job.level> >= 50:
             - advancement id:Archaeologist50 grant:<player>

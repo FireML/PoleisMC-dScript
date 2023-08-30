@@ -4,6 +4,6 @@ Explorer50_Advancement:
     events:
         on custom event id:ExplorerLoad50:
         - advancement id:Explorer50 icon:IRON_BLOCK parent:ExplorerTree hidden:false frame:challenge "title:Explorer" "description:<&color[#1e8005]>Reach Level 50" x:3 y:8
-        on jobs player levels up job:
-        - if <player.has_advancement[denizen:Explorer50].not> and <player.job[Explorer].level> >= 50:
+        on jobs player levels up Explorer:
+        - if <player.has_advancement[denizen:Explorer50].not> && <context.job.level> >= 50:
             - advancement id:Explorer50 grant:<player>
