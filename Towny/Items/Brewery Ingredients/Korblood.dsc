@@ -1,16 +1,17 @@
 Korblood_Item:
     type: item
     debug: false
-    material: potion
+    material: dragon_breath
     display name: <&4>K<&8>orblood
     lore:
     - <empty>
-    - <&8><&l>Brew Ingredient
+    - <&8>Brew Ingredient
+    - <&7>The lifeblood of a long dead
+    - <&7>warlord who rallied raiders to
+    - <&7>pillage foolish travellers
     flags:
-        PreventUse: true
         PreventPlace: true
         PreventEntityUse: true
-        PreventConsume: true
     enchantments:
     - unbreaking:10
     mechanisms:

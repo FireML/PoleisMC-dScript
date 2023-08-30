@@ -5,9 +5,11 @@ Frostsprout_Item:
     display name: <&a>F<&7>rostsprout
     lore:
     - <empty>
-    - <&8><&l>Brew Ingredient
+    - <&8>Brew Ingredient
+    - <&7>The frozen shoots of a small
+    - <&7>herb cultivated in arctic climes,
+    - <&7>they can be found in igloos
     flags:
-        PreventUse: true
         PreventPlace: true
         PreventEntityUse: true
     enchantments:

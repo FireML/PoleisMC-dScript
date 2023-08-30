@@ -1,13 +1,15 @@
 Rhododengem_Item:
     type: item
     debug: false
-    material: ender_eye
+    material: amethyst_shard
     display name: <&5>R<&d>hododengem
     lore:
     - <empty>
-    - <&8><&l>Brew Ingredient
+    - <&8>Brew Ingredient
+    - <&7>A sparkling dust that glows with a
+    - <&7>purple light. These crystals grow
+    - <&7>near mob spawners underground
     flags:
-        PreventUse: true
         PreventPlace: true
         PreventEntityUse: true
     enchantments:

@@ -2,9 +2,9 @@ RandomFishLoot_Handler:
     type: world
     debug: false
     events:
-        on player fishes:
+        on player fishes while CAUGHT_FISH:
         - if <util.random_chance[<placeholder[ecoskills_halieus].player[<player>].mul[0.1]>]>:
-            - determine CAUGHT:<item[randomfishloot_item]>
+            - determine CAUGHT:RandomFishLoot_Item
         on player right clicks block with:RandomFishLoot_Item using:hand:
         - determine passively cancelled
         - take iteminhand quantity:1

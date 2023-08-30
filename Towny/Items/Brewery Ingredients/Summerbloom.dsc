@@ -1,13 +1,15 @@
 Summerbloom_Item:
     type: item
     debug: false
-    material: echo_shard
+    material: blue_orchid
     display name: <&3>S<&b>ummerbloom
     lore:
     - <empty>
-    - <&8><&l>Brew Ingredient
+    - <&8>Brew Ingredient
+    - <&7>A rare blue flower which only
+    - <&7>blossoms on the summer solstice,
+    - <&7>it is kept in villagers homes
     flags:
-        PreventUse: true
         PreventPlace: true
         PreventEntityUse: true
     enchantments:

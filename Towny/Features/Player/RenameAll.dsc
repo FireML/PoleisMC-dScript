@@ -52,7 +52,7 @@ RenameAllCommand:
             - inventory adjust slot:<[RenameSlot]> display:<&r><[NewName]>
     # Stop if nothing was changed
     - if <[Renamed]> == 0:
-        - narrate "<proc[ServerName]> <&c>Failed. Please contact an admin"
+        - narrate "<proc[ServerName]> <&c>Failed. Please contact an archon"
         - stop
     # Success messages
     - if <context.raw_args> == remove:

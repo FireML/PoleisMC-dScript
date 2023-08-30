@@ -1,13 +1,15 @@
 DreamnewtEgg_Item:
     type: item
     debug: false
-    material: turtle_egg
+    material: egg
     display name: <&2>D<&3>reamnewt <&2>E<&3>gg
     lore:
     - <empty>
-    - <&8><&l>Brew Ingredient
+    - <&8>Brew Ingredient
+    - <&7>A misshapen egg of a colorful
+    - <&7>forest newt. They were collected
+    - <&7>by ancient jungle mystics
     flags:
-        PreventUse: true
         PreventPlace: true
         PreventEntityUse: true
     enchantments:

@@ -15,7 +15,7 @@ CrossChat:
         - define suffix <player.chat_suffix.translate_cmi_colors>
         - define cleansuffix <player.chat_suffix.translate_cmi_colors.strip_color>
         - bungee <bungee.list_servers.exclude[<bungee.server>]>:
-            - announce "<&7><&lb><&b>T<&7><&rb> <[prefix]><[suffix]> <&f><[playername]> <&b>➦ <&f><[message]>" to_flagged:!chatDisabled
+            - narrate "<&7><&lb><&b>T<&7><&rb> <[prefix]><[suffix]> <&f><[playername]> <&b>➦ <&f><[message]>" targets:<server.online_players_flagged[!chatDisabled]>
             - announce "<&lb>T<&rb> <[cleanprefix]><[cleansuffix]> <[cleanplayername]> ➦ <[cleanmessage]>" to_console
         on player joins:
         - determine none

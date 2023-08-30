@@ -1,13 +1,15 @@
 GoldenTimepiece_Item:
     type: item
     debug: false
-    material: clock
-    display name: <&e>G<&6>olden <&e>T<&6>imepiece
+    material: magma_cream
+    display name: <&e>G<&6>olden <&e>O<&6>rb
     lore:
     - <empty>
-    - <&8><&l>Brew Ingredient
+    - <&8>Brew Ingredient
+    - <&7>A magical golden orb crafted
+    - <&7>by ancient sorcerors of the
+    - <&7>eerie woodland mansions
     flags:
-        PreventUse: true
         PreventPlace: true
         PreventEntityUse: true
     enchantments:

@@ -6,7 +6,7 @@ ChannelSync_Handler:
         - if <bungee.server> == towny:
             - define action <player.resident.chat_channels.contains[general].if_true[add].if_false[remove]>
         - else:
-            - define action <player.flag[chatDisabled].if_null[false].if_true[remove].if_false[add]>
+            - define action <player.has_flag[chatDisabled].if_true[remove].if_false[add]>
         - bungeerun <bungee.list_servers> ChannelSync_Task def:<[action]>|<player>
 
 ChannelSync_Task:
@@ -17,4 +17,7 @@ ChannelSync_Task:
     - if <bungee.server> == towny:
         - adjust <player.resident> <[action]>_channel:general
     - else:
-        - flag <player> chatDisabled:<[action].equals[add].not>
+        - if <[action]> == add:
+            - flag <player> chatDisabled:!
+        - else:
+            - flag <player> chatDisabled

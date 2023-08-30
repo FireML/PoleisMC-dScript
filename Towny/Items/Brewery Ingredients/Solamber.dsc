@@ -5,9 +5,11 @@ Solamber_Item:
     display name: <&6>S<&7>olamber
     lore:
     - <empty>
-    - <&8><&l>Brew Ingredient
+    - <&8>Brew Ingredient
+    - <&7>A metal forged from a meteorite
+    - <&7>fallen from a distant star. It was
+    - <&7>treasured by desert civilisations
     flags:
-        PreventUse: true
         PreventPlace: true
         PreventEntityUse: true
     enchantments:

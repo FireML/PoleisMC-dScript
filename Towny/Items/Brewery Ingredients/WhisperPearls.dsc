@@ -5,9 +5,11 @@ WhisperPearls_Item:
     display name: <&b>W<&f>hisper <&b>P<&f>earls
     lore:
     - <empty>
-    - <&8><&l>Brew Ingredient
+    - <&8>Brew Ingredient
+    - <&7>Translucent gemstones which
+    - <&7>give off a faint light. They were
+    - <&7>treasured by the miners of old
     flags:
-        PreventUse: true
         PreventPlace: true
         PreventEntityUse: true
     enchantments:

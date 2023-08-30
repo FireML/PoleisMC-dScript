@@ -5,7 +5,10 @@ AbyssalEye_Item:
     display name: <&b>A<&3>byssal <&b>E<&3>ye
     lore:
     - <empty>
-    - <&8><&l>Brew Ingredient
+    - <&8>Brew Ingredient
+    - <&7>A magical sphere believed by
+    - <&7>sailors to grant luck when
+    - <&7>upon the waves
     flags:
         PreventUse: true
         PreventPlace: true
@@ -20,5 +23,5 @@ AbyssalEye_Handler:
     debug: false
     events:
         on loot generates for:chest chance:25:
-        - if <context.loot_table_id> == minecraft:chests/shipwreck_treasure:
+        - if <context.loot_table_id> == minecraft:chests/shipwreck_supply:
             - determine LOOT:<context.items.include[AbyssalEye_Item]>

@@ -5,9 +5,11 @@ GoldenCrust_Item:
     display name: <&8>G<&6>olden <&8>C<&6>rust
     lore:
     - <empty>
-    - <&8><&l>Brew Ingredient
+    - <&8>Brew Ingredient
+    - <&7>The pure golden scales of an
+    - <&7>ancient hellish creature which
+    - <&7>swam beneath the Nether lava
     flags:
-        PreventUse: true
         PreventPlace: true
         PreventEntityUse: true
     enchantments:

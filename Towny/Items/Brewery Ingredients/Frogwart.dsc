@@ -1,13 +1,15 @@
 Frogwart_Item:
     type: item
     debug: false
-    material: slime_ball
+    material: slime_block
     display name: <&a>F<&d>rogwart
     lore:
     - <empty>
-    - <&8><&l>Brew Ingredient
+    - <&8>Brew Ingredient
+    - <&7>A sticky substance which was
+    - <&7>used as an adhesive by lost
+    - <&7>inhabitants of sunken ruins
     flags:
-        PreventUse: true
         PreventPlace: true
         PreventEntityUse: true
     enchantments:
