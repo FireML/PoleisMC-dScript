@@ -37,23 +37,24 @@ CrossChat_Handler:
             - else:
                 - narrate "<&7><&lb><&b>C<&7><&rb> <[prefix]><[suffix]> <&f><[playername]> <&b>➦ <&f><[message]>" targets:<server.online_players_flagged[!chatDisabled]>
             - announce "<&lb>C<&rb> <[cleanprefix]><[cleansuffix]> <[cleanplayername]> ➦ <[cleanmessage]>" to_console
-        - ~discordmessage id:Assistant channel:1036364849195790357 "<&lb>C<&rb> <[cleanprefix]><[cleansuffix]> <[cleanplayername]> ➦ <[cleanmessage]>"
+        - ~discordmessage id:Assistant channel:<secret[CrossChat_Channel]> "<&lb>C<&rb> <[cleanprefix]><[cleansuffix]> <[cleanplayername]> ➦ <[cleanmessage]>"
         - if <[cleanmessage].contains[@Archon]> && <player.has_permission[poleis.staff]>:
-            - ~discordmessage id:Assistant channel:1036364849195790357 <discord[Assistant].group[Poleis Staff Team].role[Archon].mention>
+            - ~discordmessage id:Assistant channel:<secret[CrossChat_Channel]> <discord[Assistant].group[Poleis Staff Team].role[Archon].mention>
         - if <[cleanmessage].contains[@Staff]> && <player.has_permission[poleis.staff]>:
-            - ~discordmessage id:Assistant channel:1036364849195790357 <discord[Assistant].group[Poleis Staff Team].role[Staff].mention>
+            - ~discordmessage id:Assistant channel:<secret[CrossChat_Channel]> <discord[Assistant].group[Poleis Staff Team].role[Staff].mention>
         on player joins:
         - determine none
         on player quits:
         - determine none
         after server start:
         - wait 10s
-        - ~discordmessage id:Assistant channel:1036364849195790357 "> Creative Server Online"
+        - ~discordmessage id:Assistant channel:<secret[CrossChat_Channel]> "> Creative Server Online"
 
         ## When a discord message is sent
-        on discord message received for:Assistant channel:1036364849195790357:
-        - define sender <context.new_message.author.nickname[<context.group>].if_null[<context.new_message.author.name>]>
-        - define message <context.new_message.text_display>
-        - stop if:<context.new_message.author.id.equals[942418085179166721]>
-        - announce "<&b><[sender]> <&f>» <[message]>"
-        - announce "<[sender]> » <[message]>" to_console
+        on discord message received for:Assistant:
+        - if <context.channel.id> == <secret[CrossChat_Channel]>:
+            - define sender <context.new_message.author.nickname[<context.group>].if_null[<context.new_message.author.name>]>
+            - define message <context.new_message.text_display>
+            - stop if:<context.new_message.author.id.equals[942418085179166721]>
+            - announce "<&b><[sender]> <&f>» <[message]>"
+            - announce "<[sender]> » <[message]>" to_console

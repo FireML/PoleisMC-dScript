@@ -23,4 +23,4 @@ CrossChat:
         - determine none
         after server start:
         - wait 10s
-        - ~discordmessage id:Assistant channel:1036364849195790357 "> Towny Server Online"
+        - ~discordmessage id:Assistant channel:<secret[CrossChat_Channel]> "> Towny Server Online"

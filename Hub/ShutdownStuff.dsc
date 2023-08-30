@@ -30,7 +30,7 @@ ShutdownKick:
     - define players <server.online_players>
     - kick <[players]> "reason:<proc[ServerName]> <&c>The Hub Server is restarting"
     - flag server norestart:!
-    - ~discordmessage id:Assistant channel:1036364849195790357 "> Hub Server Offline"
+    - ~discordmessage id:Assistant channel:<secret[CrossChat_Channel]> "> Hub Server Offline"
     - wait 5t
     - adjust server shutdown
 
