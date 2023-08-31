@@ -4,6 +4,8 @@ DiscordVerifyHandler:
     events:
         # Check for any new messages in the verify channel
         on discord message received channel:1031901318501122058 for:Assistant:
+        # Stop if the server isn't live
+        - stop if:<server.port.equals[31566].not>
         # Stop if the message was sent by the bot
         - stop if:<context.new_message.author.id.equals[<discord[Assistant].self_user.id>]>
         # Define the player for easy reference
@@ -26,9 +28,11 @@ DiscordVerifyHandler:
             - ~discordmessage id:Assistant user:<context.new_message.author.id> "The player you specified isn't online"
         # Reverify a player if they rejoin the discord server
         on discord user joins group:995362137339858944 for:Assistant:
+        # Stop if the server isn't live
+        - stop if:<server.port.equals[31566].not>
         - define user <context.user>
         - define username <context.user.name>
-        - if <server.flag[VerifiedDiscordAccounts].contains[<[username]>]>:
+        - if <server.flag[VerifiedDiscordAccounts].if_null[<list>].contains[<[user]>]>:
             - ~discord id:Assistant add_role user:<[user]> role:995477090675724298 group:995362137339858944
             - ~discordmessage id:Assistant channel:1031901017048109126 "<discord_embed[title=Verification Log;description=Reverified Discord User <[username]> as they are linked to a Minecraft User].with[color].as[<&a>]>"
 
@@ -42,6 +46,10 @@ DiscordVerifyCommand:
       1: confirm|reset|updatename|<player.is_op.if_true[resend].if_false[<empty>]>
     permission: poleis.user.discordverify
     script:
+    # Stop if the server isn't live
+    - if <server.port> != 31566:
+        - narrate "<&c>This command is disabled on this server."
+        - stop
     # Check if an arg was specified
     - if <context.args.size> == 0:
         - narrate "/discordverify confirm/reset/updatename" format:usage_format
@@ -61,7 +69,7 @@ DiscordVerifyCommand:
             # Apply flags for permanent reference
             - flag <player> DiscordAccount:<player.flag[Verification]>
             - flag <player> DiscordAccountName:<player.flag[VerificationUsername]>
-            - flag server VerifiedDiscordAccounts:->:<player.flag[VerificationUsername]> if:<server.flag[VerifiedDiscordAccounts].contains[<player.flag[VerificationUsername]>].not>
+            - flag server VerifiedDiscordAccounts:->:<player.flag[Verification]> if:<server.flag[VerifiedDiscordAccounts].contains[<player.flag[Verification]>].not>
             # Give the discord user the member role
             - ~discord id:Assistant add_role user:<player.flag[Verification]> role:995477090675724298 group:995362137339858944
             # Set the discord user's name to the member's name
