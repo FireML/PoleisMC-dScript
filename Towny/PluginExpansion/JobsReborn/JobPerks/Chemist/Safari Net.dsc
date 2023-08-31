@@ -4,8 +4,8 @@ Chemist_SafariNet_Item:
     material: string
     display name: <&color[#65e645]>Safari Net <&7>(Empty)
     lore:
-    - <&a>Right Click to Capture
-    - <&a>Shift + Right Click to Release
+    - <&color[#87ceeb]>Right Click to Capture
+    - <&color[#87ceeb]>Shift + Right Click to Release
     flags:
       entity: none
       PreventPlace: true
@@ -17,29 +17,41 @@ Chemist_SafariNet_Item:
       - ENCHANTS
     enchantments:
     - unbreaking:10
+    recipes:
+        1:
+            type: shaped
+            input:
+            - cobweb|ender_eye|cobweb
+            - ender_eye|slime_block|ender_eye
+            - cobweb|ender_eye|cobweb
 
 Chemist_SafariNet_Handler:
     type: world
-    debug: false
+    debug: true
     events:
-        # Save
+        # Capture
         on player right clicks entity with:Chemist_SafariNet_Item:
         - ratelimit <player> 5t
         - stop if:<context.hand.equals[offhand]>
         - determine passively cancelled
+        - if <context.item.flag[uses].if_null[0]> >= 10:
+            - take iteminhand
+            - narrate "<&color[#65e645]>Safari Net <&7>» <&c>Your Safari Net broke!
+            - stop
         - flag <player> safarinet.norepeats expire:5t
         - if <context.entity.is_mob.not> || <context.entity.has_flag[from_spawner]> || <context.entity.is_aware.not> || <context.entity.has_ai.not> || <script[Chemist_SafariNet_Blacklist].data_key[blocked].contains[<context.entity.name.to_lowercase>]>:
             - narrate "<&color[#65e645]>Safari Net <&7>» <&c>This entity cannot be captured"
             - stop
-        - if <player.item_in_hand.flag[entity].if_null[null]> matches !none|!null:
+        - if <player.item_in_hand.flag[entity].exists.not> || <player.item_in_hand.flag[entity]> != none:
             - narrate "<&color[#65e645]>Safari Net <&7>» <&c>You already have a captured entity"
             - stop
         - inventory flag slot:hand entity:<context.entity.name>
+        - inventory flag slot:hand uses:++
         - inventory adjust slot:hand custom_model_data:1
         - inventory adjust slot:hand "display:<&color[#65e645]>Safari Net <&7>(<context.entity.translated_name>)"
         - narrate "<&color[#65e645]>Safari Net <&7>» <&color[#87CEEB]>Captured a <context.entity.translated_name>."
         - remove <context.entity>
-        # Teleport
+        # Release
         on player right clicks block with:Chemist_SafariNet_Item using:hand flagged:!safarinet.norepeats:
         - ratelimit <player> 5t
         - stop if:<player.is_sneaking.not>
