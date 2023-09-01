@@ -6,6 +6,7 @@ KitHandler:
         on player right clicks block with:*Kit using:hand:
         - determine passively cancelled
         - ratelimit <player> 1t
+        - stop if:<context.location.exists.not>
         - define block <context.location.material.name>
         - define items <context.item.flag[Contents].if_null[<list>]>
         - if <[items].is_empty>:
