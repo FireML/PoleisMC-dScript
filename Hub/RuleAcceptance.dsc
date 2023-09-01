@@ -12,7 +12,7 @@ RuleAcceptance_Command:
         - flag server rulesaccepted:->:<player>
         - narrate "<&a>Thank you for accepting the rules."
         - stop
-    - narrate "<&a>https://rules.poleismc.com"
+    - narrate "<&a>https://www.poleismc.com/rules.php"
 
 RuleAcceptance_Handler:
     type: world
