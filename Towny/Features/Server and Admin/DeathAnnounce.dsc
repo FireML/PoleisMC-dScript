@@ -19,4 +19,5 @@ DeathAnnounce_Handler:
     events:
         on player dies:
         - announce to_flagged:deathannounce <context.message>
+        - narrate <context.message> targets:<player>
         - determine NO_MESSAGE

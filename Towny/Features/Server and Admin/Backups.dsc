@@ -12,5 +12,4 @@ Backups_Handler:
         - ~yaml id:save-file savefile:../../serverBackup.yml
         - ~yaml unload id:save-file
         - waituntil max:3h rate:15s <util.has_file[../../serverBackup.yml].not>
-        - execute as_server "save-all"
         - execute as_server "save-on"

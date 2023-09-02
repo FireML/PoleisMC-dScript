@@ -44,7 +44,7 @@ Hammer_Handler:
         # Hammer Core
         on player breaks block with:HammerCore_Item:
         - narrate "<&c>This item is not strong enough to act as a hammer!"
-        - narrate "<&7><&o>Maybe it can be made stronger?"
+        - narrate "<&7><&o>Netherite will make it stronger!"
         - determine cancelled
 
 Hammer_Durability_Helper:
@@ -111,7 +111,7 @@ HammerCore_Item:
     - <empty>
     - <&color[#87ceeb]>A hammer that looks like
     - <&color[#87ceeb]>it could mine in a 3x3 area
-    - <&7><&o>It doesn't seem strong enough
+    - <&7><&o>Needs to be upgraded with Netherite to work.
     - <empty>
     - <&8><&l>Hammer
     recipes:

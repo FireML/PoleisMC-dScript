@@ -2,11 +2,21 @@ WorldTweaks_Handler:
     type: world
     debug: false
     events:
-        after world loads:
-        - gamerule <context.world> announceAdvancements false
-
-        - if <context.world.name> == Resource_the_end || <context.world.name> == Kingdoms_the_end:
-            - adjust <context.world> view_distance:12
+        after server start:
+        - foreach <server.worlds> as:world:
+            - gamerule <[world]> announceAdvancements false
+            - if <[world].name> == Resource_the_end || <[world].name> == Kingdoms_the_end:
+                - adjust <[world]> view_distance:12
+            - if <[world].name.starts_with[Kingdoms]>:
+                - gamerule <[world]> doInsomnia false
+        
+        after script reload:
+        - foreach <server.worlds> as:world:
+            - gamerule <[world]> announceAdvancements false
+            - if <[world].name> == Resource_the_end || <[world].name> == Kingdoms_the_end:
+                - adjust <[world]> view_distance:12
+            - if <[world].name.starts_with[Kingdoms]>:
+                - gamerule <[world]> doInsomnia false
 
         after player changes world to Resource_the_end:
         - define cuboid <cuboid[Resource_the_end,200,500,200,-200,-500,-200]>

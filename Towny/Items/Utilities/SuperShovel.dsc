@@ -25,7 +25,7 @@ SuperShovel_Handler:
         # SuperShovel Core
         on player breaks block with:SuperShovelCore_Item:
         - narrate "<&c>This item is not strong enough to act as a super shovel!"
-        - narrate "<&7><&o>Maybe it can be made stronger?"
+        - narrate "<&7><&o>Netherite will make it stronger!"
         - determine cancelled
 
 SuperShovel_Durability_Helper:
@@ -92,7 +92,7 @@ SuperShovelCore_Item:
     - <empty>
     - <&color[#87ceeb]>A super shovel that looks like
     - <&color[#87ceeb]>it could mine in a 3x3 area
-    - <&7><&o>It doesn't seem strong enough
+    - <&7><&o>Needs to be upgraded with Netherite to work.
     - <empty>
     - <&8><&l>Super Shovel
     recipes:

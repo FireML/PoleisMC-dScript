@@ -52,6 +52,8 @@ CrossChat_Handler:
         on player quits:
         - determine none
         on bungee player joins network:
+        - if <player.exists> && <player.is_cmi_vanished>:
+            - stop
         - define playername <context.name>
         - if <server.flag[crosschat.firstjoined].contains[<context.uuid>].not>:
             - flag server crosschat.firstjoined:->:<context.uuid>
@@ -68,6 +70,8 @@ CrossChat_Handler:
                 - wait 10t
                 - narrate "<&7><&lb><&a>+<&7><&rb> <[playername]>" if:<player.exists>
         on bungee player leaves network:
+        - if <player.exists> && <player.is_cmi_vanished>:
+            - stop
         - define playername <context.name>
         - ~discordmessage id:Assistant channel:<proc[CrossChat_Channel]> "<[playername]> left the server."
         - bungee <bungee.list_servers>:

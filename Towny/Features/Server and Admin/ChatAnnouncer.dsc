@@ -32,7 +32,7 @@ ChatAnnouncer:
                 - narrate <empty> targets:<server.online_players_flagged[!NoAnnounce]>
                 - narrate "<&6>» <&color[#87CEEB]>Revealing <&color[#87CEEB]><&l><&n>ANY<&color[#87CEEB]> unapproved <element[PII].on_hover[<[PIIHover]>]> will result in a" targets:<server.online_players_flagged[!NoAnnounce]>
                 - narrate "<&6>» <&c><&l>permanent ban <&color[#87CEEB]>without the possibility of appeal." targets:<server.online_players_flagged[!NoAnnounce]>
-                - narrate "<&6>» <&a>Link to Rules (Placeholder)" targets:<server.online_players_flagged[!NoAnnounce]>
+                - narrate "<&6>» <&a>Rule 2.11: https://www.poleismc.com/rules.php" targets:<server.online_players_flagged[!NoAnnounce]>
                 - narrate <empty> targets:<server.online_players_flagged[!NoAnnounce]>
             - repeat 1:
                 - narrate <empty> targets:<server.online_players_flagged[!NoAnnounce]>
