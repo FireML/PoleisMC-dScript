@@ -17,7 +17,7 @@ AutoSmelt_Handler:
     debug: false
     events:
         on block drops raw_* from breaking flagged:!NoAutoSmelt priority:-7152:
-        - if <util.random_chance[<placeholder[ecoskills_metallurgy].player[<player>].mul[0.2]>]>:
+        - if <util.random_chance[<placeholder[ecoskills_metallurgy].player[<player>].mul[0.1]>]>:
             - determine passively cancelled
             - define drops <context.drop_entities.parse[item]>
             - define newdrops <list>
