@@ -67,6 +67,7 @@ SidebarControl_Events:
 
 SidebarControl_Command:
   type: command
+  debug: false
   name: scoreboard
   description: Enable or disable the scoreboard
   usage: /scoreboard <&lt>on|off|{toggle}<&gt>
