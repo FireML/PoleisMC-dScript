@@ -134,10 +134,8 @@ Item_Daily1_Title:
     display name: <&3>Sisyphus
     lore:
     - <empty>
-    - <&6>This title is
-    - <&6>rewarded by
-    - <&6>reaching day 30
-    - <&6>during the launch
+    - <&6>Unlocked after
+    - <&6>169 Hours of Playtime.
     - <empty>
     - <proc[Prefix_Menu_ItemProc].context[poleis.title.daily1]>
     flags:
