@@ -26,6 +26,6 @@ PT_SpawnerCore_Ravager_Register:
       - run PT_Spawners_registerCore def:RAVAGER|PT_SpawnerCore_Ravager
     on player kills Ravager:
       - stop if:<context.entity.has_flag[from_spawner]>
-      - if <util.random.int[1].to[1024]>  <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
+      - if <util.random.int[1].to[2048]>  <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
         - flag server SpawnerDrops.Cores.Ravager:++
         - drop PT_SpawnerCore_Ravager <context.entity.location>

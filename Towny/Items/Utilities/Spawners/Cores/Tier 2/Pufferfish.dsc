@@ -30,6 +30,6 @@ PT_SpawnerCore_Pufferfish_Register:
         - determine CAUGHT:PT_SpawnerCore_Pufferfish
     on player kills pufferfish:
       - stop if:<context.entity.has_flag[from_spawner]>
-      - if <util.random.int[1].to[256]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
+      - if <util.random.int[1].to[512]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
         - flag server SpawnerDrops.Cores.Pufferfish:++
         - drop PT_SpawnerCore_Pufferfish <context.entity.location>

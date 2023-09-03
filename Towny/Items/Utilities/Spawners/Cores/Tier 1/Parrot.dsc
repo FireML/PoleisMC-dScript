@@ -31,11 +31,11 @@ PT_SpawnerCore_Parrot_Register:
     on PARROT dies:
       - stop if:<context.entity.has_flag[from_spawner]>
       - stop if:<context.entity.has_flag[cookied].not>
-      - if <util.random.int[1].to[128]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<context.entity.flag[cookied]>]>:
+      - if <util.random.int[1].to[256]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<context.entity.flag[cookied]>]>:
         - flag server SpawnerDrops.Cores.Parrot:++
         - determine <context.drops.include_single[PT_SpawnerCore_Parrot]>
     on player tames PARROT:
       - stop if:<context.entity.has_flag[from_spawner]>
-      - if <util.random.int[1].to[128]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
+      - if <util.random.int[1].to[256]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
         - flag server SpawnerDrops.Cores.Parrot:++
         - drop PT_SpawnerCore_Parrot <context.entity.location>

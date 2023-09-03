@@ -26,12 +26,12 @@ PT_SpawnerCore_Blaze_Register:
       - run PT_Spawners_registerCore def:BLAZE|PT_SpawnerCore_Blaze
     on player kills BLAZE:
       - stop if:<context.entity.has_flag[from_spawner]>
-      - if <util.random.int[1].to[512]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
+      - if <util.random.int[1].to[1024]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
         - flag server SpawnerDrops.Cores.Blaze:++
         - drop PT_SpawnerCore_Blaze <context.entity.location>
     on player breaks spawner:
       - stop if:<context.location.has_flag[spawner]>
       - stop if:<context.location.spawner_type.advanced_matches[BLAZE].not>
-      - if <util.random.int[1].to[512]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
+      - if <util.random.int[1].to[1024]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
         - flag server SpawnerDrops.Cores.Blaze:++
         - drop PT_SpawnerCore_Blaze <context.location>

@@ -24,6 +24,6 @@ PT_SpawnerCore_PiglinBrute_Register:
     - run PT_Spawners_registerCore def:PiglinBrute|PT_SpawnerCore_PiglinBrute
     on player kills Piglin_Brute:
     - stop if:<context.entity.has_flag[from_spawner]>
-    - if <util.random.int[1].to[512]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
+    - if <util.random.int[1].to[1024]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
       - flag server SpawnerDrops.Cores.PiglinBrute:++
       - drop PT_SpawnerCore_PiglinBrute <context.entity.location>

@@ -24,12 +24,12 @@ PT_SpawnerCore_Skeleton_Register:
       - run PT_Spawners_registerCore def:SKELETON|PT_SpawnerCore_Skeleton
     on player kills SKELETON:
       - stop if:<context.entity.has_flag[from_spawner]>
-      - if <util.random.int[1].to[256]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
+      - if <util.random.int[1].to[512]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
         - flag server SpawnerDrops.Cores.Skeleton:++
         - drop PT_SpawnerCore_Skeleton <context.entity.location>
     on player breaks spawner:
       - stop if:<context.location.has_flag[spawner]>
       - stop if:<context.location.spawner_type.advanced_matches[SKELETON].not>
-      - if <util.random.int[1].to[256]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
+      - if <util.random.int[1].to[512]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
         - flag server SpawnerDrops.Cores.Skeleton:++
         - drop PT_SpawnerCore_Skeleton <context.location>

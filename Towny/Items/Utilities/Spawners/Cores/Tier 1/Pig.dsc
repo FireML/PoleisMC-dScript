@@ -27,7 +27,7 @@ PT_SpawnerCore_Pig_Register:
       - run PT_Spawners_registerCore def:PIG|PT_SpawnerCore_Pig
     on player kills PIG:
       - stop if:<context.entity.has_flag[from_spawner]>
-      - if <util.random.int[1].to[128]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
+      - if <util.random.int[1].to[256]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
         - flag server SpawnerDrops.Cores.Pig:++
         - drop PT_SpawnerCore_Pig <context.entity.location>
     on PIG spawns because BREEDING:

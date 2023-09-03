@@ -28,6 +28,6 @@ PT_SpawnerCore_Cat_Register:
       - run PT_Spawners_registerCore def:CAT|PT_SpawnerCore_Cat
     on player kills CAT|OCELOT:
       - stop if:<context.entity.has_flag[from_spawner]>
-      - if <util.random.int[1].to[128]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
+      - if <util.random.int[1].to[256]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
         - flag server SpawnerDrops.Cores.Cat:++
         - drop PT_SpawnerCore_Cat <context.entity.location>

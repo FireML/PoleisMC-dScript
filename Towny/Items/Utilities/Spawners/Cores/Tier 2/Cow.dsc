@@ -26,7 +26,7 @@ PT_SpawnerCore_Cow_Register:
       - run PT_Spawners_registerCore def:COW|PT_SpawnerCore_Cow
     on player kills cow:
       - stop if:<context.entity.has_flag[from_spawner]>
-      - if <util.random.int[1].to[256]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
+      - if <util.random.int[1].to[512]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
         - flag server SpawnerDrops.Cores.Cow:++
         - drop PT_SpawnerCore_Cow <context.entity.location>
     on cow spawns because BREEDING:

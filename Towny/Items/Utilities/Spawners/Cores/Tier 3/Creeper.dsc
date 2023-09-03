@@ -25,10 +25,10 @@ PT_SpawnerCore_Creeper_Register:
     on player kills creeper:
       - stop if:<context.entity.has_flag[from_spawner]>
       - if <context.entity.powered>:
-        - if <util.random.int[1].to[256]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
+        - if <util.random.int[1].to[512]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
           - flag server SpawnerDrops.Cores.Creeper:++
           - drop PT_SpawnerCore_Creeper <context.entity.location>
       - else:
-        - if <util.random.int[1].to[512]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
+        - if <util.random.int[1].to[1024]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
           - flag server SpawnerDrops.Cores.Creeper:++
           - drop PT_SpawnerCore_Creeper <context.entity.location>

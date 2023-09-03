@@ -26,6 +26,6 @@ PT_SpawnerCore_Pillager_Register:
       - run PT_Spawners_registerCore def:PILLAGER|PT_SpawnerCore_Pillager
     on player kills pillager:
       - stop if:<context.entity.has_flag[from_spawner]>
-      - if <util.random.int[1].to[256]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
+      - if <util.random.int[1].to[512]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
         - flag server SpawnerDrops.Cores.Pillager:++
         - drop PT_SpawnerCore_Pillager <context.entity.location>

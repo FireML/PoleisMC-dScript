@@ -26,6 +26,6 @@ PT_SpawnerCore_Witch_Register:
       - run PT_Spawners_registerCore def:WITCH|PT_SpawnerCore_Witch
     on player kills witch:
       - stop if:<context.entity.has_flag[from_spawner]>
-      - if <util.random.int[1].to[512]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
+      - if <util.random.int[1].to[1024]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
         - flag server SpawnerDrops.Cores.Witch:++
         - drop PT_SpawnerCore_Witch <context.entity.location>

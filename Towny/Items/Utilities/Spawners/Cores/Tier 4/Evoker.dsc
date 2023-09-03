@@ -26,6 +26,6 @@ PT_SpawnerCore_Evoker_Register:
       - run PT_Spawners_registerCore def:EVOKER|PT_SpawnerCore_Evoker
     on player kills Evoker:
       - stop if:<context.entity.has_flag[from_spawner]>
-      - if <util.random.int[1].to[1024]>  <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
+      - if <util.random.int[1].to[2048]>  <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
         - flag server SpawnerDrops.Cores.Evoker:++
         - drop PT_SpawnerCore_Evoker <context.entity.location>
