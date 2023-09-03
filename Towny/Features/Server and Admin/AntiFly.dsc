@@ -20,6 +20,12 @@ AntiFly_Handler:
     debug: false
     events:
         after player changes world:
+        - if <script[AntiFly_Data].data_key[Disabled_Worlds].contains[<context.destination_world.name>]>:
+            - bossbar create flywarn-<player.uuid> players:<player> "title:<&c>Flight is disabled in this world!" color:red
+            - title "title:<&d>AntiFly" "subtitle:<&c>Flight is disabled in this world!"
+        - else:
+            - if <server.current_bossbars.contains[flywarn-<player.uuid>]>:
+                - bossbar remove flywarn-<player.uuid>
         - if <proc[AntiFly_DisabledLand_Proc].context[<player>]>:
             - adjust <player> can_fly:false
             - narrate "<proc[ServerName]> <&c>Your flight was disabled."
