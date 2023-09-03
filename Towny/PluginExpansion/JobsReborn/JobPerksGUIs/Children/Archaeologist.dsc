@@ -50,7 +50,7 @@ Archaeologist_GUI_Recipe:
     - <&b>╾⊰ Using this item will increase
     - <&b>╾⊰ your digging speed and
     - <&b>╾⊰ each block has a 50% chance
-    - <&b>╾⊰ to lose durability insead of
+    - <&b>╾⊰ to lose durability instead of
     - <&b>╾⊰ 100%
     - <empty>
     - <&b>╾⊰ Craftable item, right click
