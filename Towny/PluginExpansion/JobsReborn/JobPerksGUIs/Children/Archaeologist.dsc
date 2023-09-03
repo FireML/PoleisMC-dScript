@@ -55,7 +55,7 @@ Archaeologist_GUI_Recipe:
     - <empty>
     - <&b>╾⊰ Craftable item, right click
     - <&b>╾⊰ to use the item, then dig!
-    - <&b>╾⊰ /craft potion
+    - <&b>╾⊰ /recipe potion
     - <empty>
     flags:
       permission: poleis.jobperk.Archaeologist.0
