@@ -142,16 +142,16 @@ Specialization_PermissionGiver:
     debug: false
     script:
     - if <player.flag[specializations].if_null[<list>].contains[<[job]>]>:
-        - if <player.job[<[job]>].level> < 25:
+        - if <player.job[<[job]>].level.if_null[1]> < 25:
             - execute as_server "lp user <player.name> permission set jobs.boost.<[job]>.all.0.02 server=towny"
-        - if <player.job[<[job]>].level> < 50:
+        - else if <player.job[<[job]>].level.if_null[1]> < 50:
             - execute as_server "lp user <player.name> permission unset jobs.boost.<[job]>.all.0.02 server=towny"
             - execute as_server "lp user <player.name> permission set jobs.boost.<[job]>.all.0.03 server=towny"
-        - if <player.job[<[job]>].level> < 75:
+        - else if <player.job[<[job]>].level.if_null[1]> < 75:
             - execute as_server "lp user <player.name> permission unset jobs.boost.<[job]>.all.0.02 server=towny"
             - execute as_server "lp user <player.name> permission unset jobs.boost.<[job]>.all.0.03 server=towny"
             - execute as_server "lp user <player.name> permission set jobs.boost.<[job]>.all.0.04 server=towny"
-        - if <player.job[<[job]>].level> >= 75:
+        - else if <player.job[<[job]>].level.if_null[1]> >= 75:
             - execute as_server "lp user <player.name> permission unset jobs.boost.<[job]>.all.0.02 server=towny"
             - execute as_server "lp user <player.name> permission unset jobs.boost.<[job]>.all.0.03 server=towny"
             - execute as_server "lp user <player.name> permission unset jobs.boost.<[job]>.all.0.04 server=towny"
