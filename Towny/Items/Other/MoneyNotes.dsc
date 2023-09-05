@@ -14,8 +14,8 @@ MoneyNoteCommand:
         - narrate "<proc[ServerName]> <&c><[arg]> is not a number!"
         - stop
     - if <[arg].is_integer>:
-        - if <[arg]> < 0:
-            - narrate "<&c>Value must be higher than 0!"
+        - if <[arg]> < 17000:
+            - narrate "<&c>Value must be higher than 17,000!"
             - stop
         - if <[arg]> > 1000000:
             - narrate "<&c>Value must be 1,000,000 or less!"
