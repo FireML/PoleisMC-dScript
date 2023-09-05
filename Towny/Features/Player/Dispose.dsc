@@ -17,7 +17,7 @@ Dispose_Handler:
         on player closes Dispose_GUI flagged:DisposeFilter.enabled:
         - define contents <context.inventory.list_contents>
         - foreach <[contents]> as:FilterCheck:
-            - if <player.flag[DisposeFilter.items].contains[<[FilterCheck].with[quantity=1]>]>:
+            - if <player.flag[DisposeFilter.items].if_null[<list>].contains[<[FilterCheck].with[quantity=1]>]>:
                 - give <[FilterCheck]> to:<player.inventory>
 
 Dispose_GUI:
