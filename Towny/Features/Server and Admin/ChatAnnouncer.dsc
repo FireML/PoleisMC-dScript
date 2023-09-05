@@ -59,3 +59,13 @@ ChatAnnouncer:
                 - narrate "<&6>» <&color[#87CEEB]>Want to learn about our job perks?" targets:<server.online_players_flagged[!NoAnnounce]>
                 - narrate "<&6>» <&color[#87CEEB]>explore with <&d>/jobs perks" targets:<server.online_players_flagged[!NoAnnounce]>
                 - narrate <empty> targets:<server.online_players_flagged[!NoAnnounce]>
+            - repeat 1:
+                - narrate <empty> targets:<server.online_players_flagged[!NoAnnounce]>
+                - narrate "<&6>» <&color[#87CEEB]>Want your question to stand out to staff?" targets:<server.online_players_flagged[!NoAnnounce]>
+                - narrate "<&6>» <&color[#87CEEB]>Use <&d>/c help" targets:<server.online_players_flagged[!NoAnnounce]>
+                - narrate <empty> targets:<server.online_players_flagged[!NoAnnounce]>
+            - repeat 1:
+                - narrate <empty> targets:<server.online_players_flagged[!NoAnnounce]>
+                - narrate "<&6>» <&color[#87CEEB]>Have you found a bug and want it fixed?" targets:<server.online_players_flagged[!NoAnnounce]>
+                - narrate "<&6>» <&color[#87CEEB]>Report it in our Discord as a bug!" targets:<server.online_players_flagged[!NoAnnounce]>
+                - narrate <empty> targets:<server.online_players_flagged[!NoAnnounce]>
