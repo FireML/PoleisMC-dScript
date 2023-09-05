@@ -992,6 +992,226 @@ Stonecutter_MangroveDoor:
       output_quantity: 2
       input: material:mangrove_log/mangrove_wood
 
+## Cherry
+Stonecutter_CherryPlanks:
+  type: item
+  debug: false
+  no_id: true
+  material: cherry_planks
+  recipes:
+    1:
+      type: stonecutting
+      output_quantity: 4
+      input: material:cherry_log/cherry_wood
+Stonecutter_CherrySlabs:
+  type: item
+  debug: false
+  no_id: true
+  material: cherry_slab
+  recipes:
+    1:
+      type: stonecutting
+      output_quantity: 8
+      input: material:cherry_log/cherry_wood
+    2:
+      type: stonecutting
+      output_quantity: 2
+      input: material:cherry_planks
+Stonecutter_CherryStairs:
+  type: item
+  debug: false
+  no_id: true
+  material: cherry_stairs
+  recipes:
+    1:
+      type: stonecutting
+      output_quantity: 3
+      input: material:cherry_log/cherry_wood
+Stonecutter_CherryFence:
+  type: item
+  debug: false
+  no_id: true
+  material: cherry_fence
+  recipes:
+    1:
+      type: stonecutting
+      output_quantity: 3
+      input: material:cherry_log/cherry_wood
+Stonecutter_CherryFenceGate:
+  type: item
+  debug: false
+  no_id: true
+  material: cherry_fence_gate
+  recipes:
+    1:
+      type: stonecutting
+      output_quantity: 1
+      input: material:cherry_log/cherry_wood
+Stonecutter_CherryTrapdoor:
+  type: item
+  debug: false
+  no_id: true
+  material: cherry_trapdoor
+  recipes:
+    1:
+      type: stonecutting
+      output_quantity: 1
+      input: material:cherry_log/cherry_wood
+Stonecutter_CherryPressurePlate:
+  type: item
+  debug: false
+  no_id: true
+  material: cherry_pressure_plate
+  recipes:
+    1:
+      type: stonecutting
+      output_quantity: 2
+      input: material:cherry_log/cherry_wood
+Stonecutter_CherryButton:
+  type: item
+  debug: false
+  no_id: true
+  material: cherry_button
+  recipes:
+    1:
+      type: stonecutting
+      output_quantity: 4
+      input: material:cherry_log/cherry_wood
+    2:
+      type: stonecutting
+      output_quantity: 1
+      input: material:Cherry_planks
+Stonecutter_CherrySign:
+  type: item
+  debug: false
+  no_id: true
+  material: cherry_sign
+  recipes:
+    1:
+      type: stonecutting
+      output_quantity: 2
+      input: material:cherry_log/cherry_wood
+Stonecutter_CherryDoor:
+  type: item
+  debug: false
+  no_id: true
+  material: cherry_door
+  recipes:
+    1:
+      type: stonecutting
+      output_quantity: 2
+      input: material:cherry_log/cherry_wood
+
+## Bamboo
+Stonecutter_BambooPlanks:
+  type: item
+  debug: false
+  no_id: true
+  material: bamboo_planks
+  recipes:
+    1:
+      type: stonecutting
+      output_quantity: 2
+      input: material:bamboo_block
+Stonecutter_BambooSlabs:
+  type: item
+  debug: false
+  no_id: true
+  material: bamboo_slab
+  recipes:
+    1:
+      type: stonecutting
+      output_quantity: 8
+      input: material:bamboo_block
+    2:
+      type: stonecutting
+      output_quantity: 2
+      input: material:bamboo_planks
+Stonecutter_BambooStairs:
+  type: item
+  debug: false
+  no_id: true
+  material: bamboo_stairs
+  recipes:
+    1:
+      type: stonecutting
+      output_quantity: 3
+      input: material:bamboo_block
+Stonecutter_BambooFence:
+  type: item
+  debug: false
+  no_id: true
+  material: bamboo_fence
+  recipes:
+    1:
+      type: stonecutting
+      output_quantity: 3
+      input: material:bamboo_block
+Stonecutter_BambooFenceGate:
+  type: item
+  debug: false
+  no_id: true
+  material: bamboo_fence_gate
+  recipes:
+    1:
+      type: stonecutting
+      output_quantity: 1
+      input: material:bamboo_block
+Stonecutter_BambooTrapdoor:
+  type: item
+  debug: false
+  no_id: true
+  material: bamboo_trapdoor
+  recipes:
+    1:
+      type: stonecutting
+      output_quantity: 1
+      input: material:bamboo_block
+Stonecutter_BambooPressurePlate:
+  type: item
+  debug: false
+  no_id: true
+  material: bamboo_pressure_plate
+  recipes:
+    1:
+      type: stonecutting
+      output_quantity: 2
+      input: material:bamboo_block
+Stonecutter_BambooButton:
+  type: item
+  debug: false
+  no_id: true
+  material: bamboo_button
+  recipes:
+    1:
+      type: stonecutting
+      output_quantity: 4
+      input: material:bamboo_block
+    2:
+      type: stonecutting
+      output_quantity: 1
+      input: material:bamboo_planks
+Stonecutter_BambooSign:
+  type: item
+  debug: false
+  no_id: true
+  material: bamboo_sign
+  recipes:
+    1:
+      type: stonecutting
+      output_quantity: 2
+      input: material:bamboo_block
+Stonecutter_BambooDoor:
+  type: item
+  debug: false
+  no_id: true
+  material: bamboo_door
+  recipes:
+    1:
+      type: stonecutting
+      output_quantity: 2
+      input: material:bamboo_block
+
 ## Generic
 Stonecutter_Stick:
   type: item
