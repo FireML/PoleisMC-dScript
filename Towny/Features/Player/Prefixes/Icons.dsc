@@ -1,25 +1,4 @@
-Suffix_Command:
-    type: command
-    name: suffix
-    debug: false
-    description: Change your suffix
-    usage: /suffix [<&lt>player<&gt>]
-    permission: poleis.user.suffix
-    tab completions:
-        1: <server.online_players.filter[has_flag[Vanished].not].parse[name]>
-    script:
-    # Determine the targetted player
-    - if <context.args.is_empty.not> && <player.has_permission[poleis.admin.suffixothers]>:
-        - define target_player <server.match_offline_player[<context.args.get[1]>].if_null[null]>
-        - if <[target_player]> == null:
-            - narrate "Specified player (<context.args.get[1]>) not found."
-            - stop
-        - flag <player> target_player:<[target_player]>
-    - else:
-        - flag <player> target_player:<player>
-    - inventory open destination:Suffix_Menu
-
-Suffix_Menu:
+Icons_Menu:
     type: inventory
     debug: false
     inventory: CHEST
@@ -33,7 +12,7 @@ Suffix_Menu:
     - [Item_Suffix_Nothing] [] [] [] [] [] [] [] [Item_Suffix_Nothing]
     - [Item_Suffix_Nothing] [] [] [] [] [] [] [] [Item_Suffix_Nothing]
     - [Item_Suffix_Nothing] [] [] [] [] [] [] [] [Item_Suffix_Nothing]
-    - [Item_Suffix_Nothing] [Item_Suffix_Nothing] [Item_Suffix_Nothing] [Item_Suffix_Nothing] [Item_Suffix_Clear] [Item_Suffix_Nothing] [Item_Suffix_Nothing] [Item_Suffix_Nothing] [Item_Suffix_Nothing]
+    - [Item_Suffix_Nothing] [Item_Suffix_Nothing] [Item_Suffix_Nothing] [Item_Suffix_Nothing] [Prefix_MainMenu_ReturnTo] [Item_Suffix_Nothing] [Item_Suffix_Nothing] [Item_Suffix_Nothing] [Item_Suffix_Nothing]
 
 ## Item Definitions
 Item_Suffix_Nothing:
@@ -95,7 +74,7 @@ Item_LegacyDonator_Suffix:
     - <&a>✵
     - <&f>Received by Legacy Donators
     - <empty>
-    - <proc[Suffix_Menu_ItemProc].context[permission]>
+    - <proc[Suffix_Menu_ItemProc].context[poleis.suffix.legacydonator]>
     flags:
         Suffix: <&a>✵
         permission: poleis.suffix.legacydonator
@@ -105,7 +84,7 @@ Suffix_Menu_Handler:
     type: world
     debug: false
     events:
-        on player clicks in Suffix_Menu:
+        on player clicks in Icons_Menu:
         - determine passively cancelled
         - define player <player.flag[target_player]>
         - define playername <[player].name>
@@ -114,15 +93,8 @@ Suffix_Menu_Handler:
             - narrate "<&color[#87CEEB]>Set <[playername]>'s suffix to <context.item.flag[suffix].parse_color>"
             - inventory close
             - flag <player> target_player:!
-        - else if <context.item.has_flag[clear]>:
-            - execute as_server "lp user <[playername]> meta clear suffixes" silent
-            - narrate "<&color[#87CEEB]>Reset <[playername]>'s suffix"
-            - inventory close
-            - flag <player> target_player:!
-        on player drags in Suffix_Menu:
+        on player drags in Icons_Menu:
         - determine passively cancelled
-        on player closes Suffix_Menu:
-        - flag <player> target_player:!
 
 Suffix_Menu_ItemProc:
     type: procedure

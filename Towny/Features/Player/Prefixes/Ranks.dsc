@@ -1,39 +1,18 @@
-Prefix_Command:
-    type: command
-    name: prefix
-    debug: false
-    description: Change your prefix
-    usage: /prefix [<&lt>player<&gt>]
-    permission: poleis.user.prefix
-    tab completions:
-        1: <server.online_players.filter[has_flag[Vanished].not].parse[name]>
-    script:
-    # Determine the targetted player
-    - if <context.args.is_empty.not> && <player.has_permission[poleis.admin.prefixothers]>:
-        - define target_player <server.match_offline_player[<context.args.get[1]>].if_null[null]>
-        - if <[target_player]> == null:
-            - narrate "Specified player (<context.args.get[1]>) not found."
-            - stop
-        - flag <player> target_player:<[target_player]>
-    - else:
-        - flag <player> target_player:<player>
-    - inventory open destination:Prefix_Menu
-
-Prefix_Menu:
+Ranks_Menu:
     type: inventory
     debug: false
     inventory: CHEST
     title: Prefix: <player.flag[target_player].name>
     size: 45
     procedural items:
-        - define items <list[Item_Mortal_Prefix|Item_Scholar_Prefix|Item_Philosopher_Prefix|Item_Shaman_Prefix|Item_Muse_Prefix|Item_Seer_Prefix|Item_Oracle_Prefix|Item_DemiDeity_Prefix|Item_Deity_Prefix]>
-        - determine <[items]>
+    - define items <list[Item_Mortal_Prefix|Item_Scholar_Prefix|Item_Philosopher_Prefix|Item_Shaman_Prefix|Item_Muse_Prefix|Item_Seer_Prefix|Item_Oracle_Prefix|Item_DemiDeity_Prefix|Item_Deity_Prefix]>
+    - determine <[items]>
     slots:
     - [Item_Prefix_Nothing] [Item_Prefix_Nothing] [Item_Prefix_Nothing] [Item_Prefix_Nothing] [Item_Prefix_Nametag] [Item_Prefix_Nothing] [Item_Prefix_Nothing] [Item_Prefix_Nothing] [Item_Prefix_Nothing]
     - [Item_Prefix_Nothing] [] [] [] [] [] [] [] [Item_Prefix_Nothing]
     - [Item_Prefix_Nothing] [] [] [] [] [] [] [] [Item_Prefix_Nothing]
     - [Item_Prefix_Nothing] [] [] [] [] [] [] [] [Item_Prefix_Nothing]
-    - [Item_Prefix_Nothing] [Item_Prefix_Nothing] [Item_Prefix_Nothing] [Item_Prefix_Nothing] [Item_Prefix_Clear] [Item_Prefix_Nothing] [Item_Prefix_Nothing] [Item_Prefix_Nothing] [Item_Prefix_Nothing]
+    - [Item_Prefix_Nothing] [Item_Prefix_Nothing] [Item_Prefix_Nothing] [Item_Prefix_Nothing] [Prefix_MainMenu_ReturnTo] [Item_Prefix_Nothing] [Item_Prefix_Nothing] [Item_Prefix_Nothing] [Item_Prefix_Nothing]
 
 ## Item Definitions
 Item_Prefix_Nothing:
@@ -216,7 +195,7 @@ Prefix_Menu_Handler:
     type: world
     debug: false
     events:
-        on player clicks in Prefix_Menu:
+        on player clicks in Ranks_Menu:
         - determine passively cancelled
         - define player <player.flag[target_player]>
         - define playername <[player].name>
@@ -229,15 +208,8 @@ Prefix_Menu_Handler:
                 - narrate "<&color[#87CEEB]>Set <[playername]>'s prefix to <context.item.flag[prefix].parse_color>"
             - inventory close
             - flag <player> target_player:!
-        - else if <context.item.has_flag[clear]>:
-            - execute as_server "lp user <[playername]> meta clear prefixes" silent
-            - narrate "<&color[#87CEEB]>Reset <[playername]>'s prefix"
-            - inventory close
-            - flag <player> target_player:!
-        on player drags in Prefix_Menu:
+        on player drags in Ranks_Menu:
         - determine passively cancelled
-        on player closes Prefix_Menu:
-        - flag <player> target_player:!
 
 Prefix_Menu_ItemProc:
     type: procedure

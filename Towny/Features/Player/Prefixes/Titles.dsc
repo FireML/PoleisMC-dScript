@@ -1,27 +1,4 @@
-Titles_Command:
-    type: command
-    name: titles
-    debug: false
-    description: Change the title displayed in your prefix
-    usage: /titles [<&lt>player<&gt>]
-    aliases:
-    - title
-    permission: poleis.user.titles
-    tab completions:
-        1: <server.online_players.filter[has_flag[Vanished].not].parse[name]>
-    script:
-    # Determine the targetted player
-    - if <context.args.is_empty.not> && <player.has_permission[poleis.admin.titleothers]>:
-        - define target_player <server.match_offline_player[<context.args.get[1]>].if_null[null]>
-        - if <[target_player]> == null:
-            - narrate "Specified player (<context.args.get[1]>) not found."
-            - stop
-        - flag <player> target_player:<[target_player]>
-    - else:
-        - flag <player> target_player:<player>
-    - inventory open destination:Title_Menu
-
-Title_Menu:
+Titles_Menu:
     type: inventory
     debug: false
     inventory: CHEST
@@ -39,7 +16,7 @@ Title_Menu:
     - [Item_Title_Nothing] [] [] [] [] [] [] [] [Item_Title_Nothing]
     - [Item_Title_Nothing] [] [] [] [] [] [] [] [Item_Title_Nothing]
     - [Item_Title_Nothing] [] [] [] [] [] [] [] [Item_Title_Nothing]
-    - [Item_Title_Nothing] [Item_Title_Nothing] [Item_Title_Nothing] [Item_Title_Nothing] [Item_Title_Clear] [Item_Title_Nothing] [Item_Title_Nothing] [Item_Title_Nothing] [Item_Title_Nothing]
+    - [Item_Title_Nothing] [Item_Title_Nothing] [Item_Title_Nothing] [Item_Title_Nothing] [Prefix_MainMenu_ReturnTo] [Item_Title_Nothing] [Item_Title_Nothing] [Item_Title_Nothing] [Item_Title_Nothing]
 
 ## Item Definitions
 Item_Title_Nothing:
@@ -162,7 +139,7 @@ Title_Menu_Handler:
     type: world
     debug: false
     events:
-        on player clicks in Title_Menu:
+        on player clicks in Titles_Menu:
         - determine passively cancelled
         - define player <player.flag[target_player]>
         - define playername <[player].name>
@@ -175,15 +152,8 @@ Title_Menu_Handler:
                 - narrate "<&color[#87CEEB]>Set <[playername]>'s title to <context.item.flag[title]>"
             - inventory close destination:Title_Menu
             - flag <player> target_player:!
-        - else if <context.item.has_flag[clear]>:
-            - execute as_server "lp user <[playername]> meta clear prefixes" silent
-            - narrate "<&color[#87CEEB]>Cleared <[playername]>'s title"
-            - inventory close destination:Title_Menu
-            - flag <player> target_player:!
-        on player drags in Title_Menu:
+        on player drags in Titles_Menu:
         - determine passively cancelled
-        on player closes Title_Menu:
-        - flag <player> target_player:!
 
 Title_Menu_ItemProc:
     type: procedure
