@@ -51,11 +51,11 @@ HowTo_Config:
         - <&color[#87CEEB]>Look at a mob and type
         - <&6>/silent <&color[#87CEEB]>to stop the
         - <&color[#87CEEB]>mob from making sounds.
-    PrefixSuffix:
-        title: Prefix and Suffix
+    Prefix:
+        title: Prefix
         information:
-        - <&color[#87CEEB]>Apply Prefixes and Suffixes
-        - <&color[#87CEEB]>with the <&6>/prefix <&color[#87CEEB]>command.
+        - <&color[#87CEEB]>Modify your Prefix with
+        - <&color[#87CEEB]>the <&6>/prefix <&color[#87CEEB]>command.
         - <empty>
         - <&color[#87CEEB]>You can only apply one of
         - <&color[#87CEEB]>these if you have unlocked it.
