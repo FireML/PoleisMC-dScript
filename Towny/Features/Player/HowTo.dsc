@@ -12,7 +12,7 @@ HowTo_Config:
         title: Discord Verification
         information:
         - <&color[#87CEEB]>Type your username in the Discord
-        - <&6>#rank-claim <&color[#87CEEB]>channel and confirm
+        - <&6>#verify <&color[#87CEEB]>channel and confirm
         - <&color[#87CEEB]>in-game with <&6>/discordverify confirm
     ChunkLoad:
         title: Chunk Loading
@@ -43,12 +43,6 @@ HowTo_Config:
         - <empty>
         - <&color[#87CEEB]>It will not work outside
         - <&color[#87CEEB]>of the Mapart World.
-    ShulkerUnpack:
-        title: Shulker Unpacking
-        information:
-        - <&color[#87CEEB]>Shift + Right Click a Container with a
-        - <&color[#87CEEB]>Shulker Box to transfer its contents.
-        - <&color[#87CEEB]>Enable this with <&6>/shulkerunpack
     SilentMobs:
         title: Mob Silencing
         information:
@@ -61,7 +55,7 @@ HowTo_Config:
         title: Prefix and Suffix
         information:
         - <&color[#87CEEB]>Apply Prefixes and Suffixes
-        - <&color[#87CEEB]>with the <&6>/title <&color[#87CEEB]>command.
+        - <&color[#87CEEB]>with the <&6>/prefix <&color[#87CEEB]>command.
         - <empty>
         - <&color[#87CEEB]>You can only apply one of
         - <&color[#87CEEB]>these if you have unlocked it.
@@ -82,70 +76,6 @@ HowTo_Config:
         - <empty>
         - <&color[#87CEEB]>Use <&6>/fishbait use <&color[#87CEEB]>to start
         - <&color[#87CEEB]>a competition. Uses 1 Fish Bait.
-    Settlements:
-        title: Settlements
-        information:
-        - <&a>[Wiki Link]
-    Warps:
-        title: Warps
-        information:
-        - <&a>[Wiki Link]
-    Spawners:
-        title: Spawners
-        information:
-        - <&a>[Wiki Link]
-    Brewery:
-        title: Brewery
-        information:
-        - <&a>[Wiki Link]
-    Jobs:
-        title: Jobs
-        information:
-        - <&a>[Wiki Link]
-    AuctionHouse:
-        title: Auction House
-        information:
-        - <&a>[Wiki Link]
-    ChestShops:
-        title: Chest Shops
-        information:
-        - <&a>[Wiki Link]
-    ShopLocator:
-        title: Chest Shop Locator
-        information:
-        - <&a>[Wiki Link]
-    Ranks:
-        title: Ranks
-        information:
-        - <&a>[Wiki Link]
-    Quests:
-        title: Quests
-        information:
-        - <&a>[Wiki Link]
-    Skills:
-        title: EcoSkills
-        information:
-        - <&a>[Wiki Link]
-    Pets:
-        title: EcoPets
-        information:
-        - <&a>[Wiki Link]
-    Enchants:
-        title: EcoEnchants
-        information:
-        - <&a>[Wiki Link]
-    CustomItems:
-        title: Custom Items
-        information:
-        - <&a>[Wiki Link]
-    Elevators:
-        title: Elevators
-        information:
-        - <&a>[Wiki Link]
-    Mapart:
-        title: Mapart
-        information:
-        - <&a>[Wiki Link]
 
 HowTo_Command:
     type: command
