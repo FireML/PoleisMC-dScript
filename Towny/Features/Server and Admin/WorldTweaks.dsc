@@ -18,17 +18,11 @@ WorldTweaks_Handler:
             - if <[world].name.starts_with[Kingdoms]>:
                 - gamerule <[world]> doInsomnia false
 
-        after player changes world to Resource_the_end:
-        - define cuboid <cuboid[Resource_the_end,200,500,200,-200,-500,-200]>
-        - if <player.location.is_within[<[cuboid]>]>:
-            - flag <player> godmode expire:3s
+        after player changes world:
+        - flag <player> godmode expire:3s
         
         after player teleports:
-        - stop if:<world[Resource_the_end].exists.not>
-        - if <context.origin.world> == <world[Resource_the_end]> && <context.destination.world> == <world[Resource_the_end]>:
-            - define cuboid <cuboid[Resource_the_end,200,500,200,-200,-500,-200]>
-            - if <player.location.is_within[<[cuboid]>]>:
-                - flag <player> godmode expire:3s
+        - flag <player> godmode expire:3s
         
         on player damaged flagged:godmode:
         - determine cancelled
