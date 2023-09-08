@@ -50,6 +50,10 @@ ShutDownRedirect_Handler:
             - foreach <[players]> as:player:
                 - adjust <[player]> send_to:towny if:<[player].is_online>
         - flag server ReturnPlayers:!
+        - wait 3s
+        - if <server.has_flag[startEMF]> && <server.online_players.size> >= 5:
+            - flag server startEMF:!
+            - execute as_server "emf admin competition start 600"
 
 DailyRestart_Handler:
     type: world
@@ -79,5 +83,6 @@ DailyRestart_Handler:
         - adjust <[players]> send_to:hub
         - ~discordmessage id:Assistant channel:<proc[CrossChat_Channel]> "> Towny Server Offline - Automatic Restart"
         - customevent id:serverShutdown
+        - flag server startEMF
         - wait 5t
         - adjust server shutdown
