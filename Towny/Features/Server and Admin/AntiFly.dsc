@@ -77,6 +77,6 @@ AntiFly_DisabledLand_Proc:
     script:
     - define state <player.resident.land.settlement.state.if_null[null]>
     - define world <player.world.name>
-    - if <player.gamemode> == survival && <script[AntiFly_Data].data_key[Disabled_Worlds].contains[<[world]>]> && <player.has_permission[poleis.antifly.bypass.<[world]>].not> && <player.can_fly> && <[state].equals[Kingdom].not>:
+    - if <player.is_cmi_vanished.not> && <player.gamemode> == survival && <script[AntiFly_Data].data_key[Disabled_Worlds].contains[<[world]>]> && <player.has_permission[poleis.antifly.bypass.<[world]>].not> && <player.can_fly> && <[state].equals[Kingdom].not>:
         - determine true
     - determine false
