@@ -12,7 +12,7 @@ Icons_Menu:
     - [Item_Suffix_Nothing] [] [] [] [] [] [] [] [Item_Suffix_Nothing]
     - [Item_Suffix_Nothing] [] [] [] [] [] [] [] [Item_Suffix_Nothing]
     - [Item_Suffix_Nothing] [] [] [] [] [] [] [] [Item_Suffix_Nothing]
-    - [Item_Suffix_Nothing] [Item_Suffix_Nothing] [Item_Suffix_Nothing] [Item_Suffix_Nothing] [Prefix_MainMenu_ReturnTo] [Item_Suffix_Nothing] [Item_Suffix_Nothing] [Item_Suffix_Nothing] [Item_Suffix_Nothing]
+    - [Item_Suffix_Nothing] [Item_Suffix_Nothing] [Item_Suffix_Nothing] [Prefix_MainMenu_ReturnTo] [Item_Prefix_Nothing] [Prefix_MainMenu_Reset] [Item_Suffix_Nothing] [Item_Suffix_Nothing] [Item_Suffix_Nothing]
 
 ## Item Definitions
 Item_Suffix_Nothing:

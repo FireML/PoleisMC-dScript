@@ -47,7 +47,7 @@ Prefix_MainMenu_Handler:
         - inventory open d:Titles_Menu
         on player clicks Prefix_MainMenu_Ranks in Prefix_MainMenu:
         - inventory open d:Ranks_Menu
-        on player clicks Prefix_MainMenu_Reset in Prefix_MainMenu:
+        on player clicks Prefix_MainMenu_Reset in inventory:
         - define player <player.flag[target_player]>
         - define playername <[player].name>
         - execute as_server "lp user <[playername]> meta clear prefixes" silent
