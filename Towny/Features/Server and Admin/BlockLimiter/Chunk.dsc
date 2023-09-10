@@ -30,7 +30,7 @@ Chunk_GUI_Containers:
     display name: <&color[#87CEEB]>Containers
     lore:
     - <empty>
-    - <&f><player.location.chunk.flag[limits.itemframes-armorstands].if_null[0]>/<script[BlockLimiter_Handler].data_key[data.itemframes-armorstands]>
+    - <&f><player.location.chunk.flag[limits.containers].if_null[0]>/<script[BlockLimiter_Handler].data_key[data.containers]>
 
 Chunk_GUI_Hoppers:
     type: item
@@ -39,7 +39,7 @@ Chunk_GUI_Hoppers:
     display name: <&color[#87CEEB]>Hoppers
     lore:
     - <empty>
-    - <&f><player.location.chunk.flag[limits.itemframes-armorstands].if_null[0]>/<script[BlockLimiter_Handler].data_key[data.itemframes-armorstands]>
+    - <&f><player.location.chunk.flag[limits.hoppers].if_null[0]>/<script[BlockLimiter_Handler].data_key[data.hoppers]>
 
 Chunk_GUI_ItemFrames-ArmorStands:
     type: item
