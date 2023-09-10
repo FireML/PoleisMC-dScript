@@ -145,7 +145,7 @@ BlockLimiter_Handler:
         - if <context.hanging.location.chunk.flag[limits.itemframes-armorstands].if_null[0]> < <script[BlockLimiter_Handler].data_key[data.itemframes-armorstands]>:
             - flag <context.hanging.location.chunk> limits.itemframes-armorstands:++
         - else:
-            - determine cancelled/o
+            - determine cancelled
         on item_frame breaks:
         - if <context.hanging.location.chunk.flag[limits.itemframes-armorstands].if_null[0]> > 0:
             - flag <context.hanging.location.chunk> limits.itemframes-armorstands:--
@@ -158,4 +158,4 @@ BlockLimiter_Handler:
             - determine cancelled
         on armor_stand despawns:
         - if <context.entity.location.chunk.flag[limits.itemframes-armorstands].if_null[0]> > 0:
-            - flag <context.location.chunk> limits.itemframes-armorstands:--
+            - flag <context.entity.location.chunk> limits.itemframes-armorstands:--
