@@ -152,10 +152,13 @@ BlockLimiter_Handler:
 
         ## Armor Stands
         on armor_stand spawns:
-        - if <context.location.chunk.flag[limits.itemframes-armorstands].if_null[0]> < <script[BlockLimiter_Handler].data_key[data.itemframes-armorstands]>:
+        - if <context.reason> = DEFAULT:          
+          - if <context.location.chunk.flag[limits.itemframes-armorstands].if_null[0]> < <script[BlockLimiter_Handler].data_key[data.itemframes-armorstands]>:
             - flag <context.location.chunk> limits.itemframes-armorstands:++
-        - else:
+          - else:
             - determine cancelled
+        - else:
+          - determine passively
         on armor_stand despawns:
         - if <context.entity.location.chunk.flag[limits.itemframes-armorstands].if_null[0]> > 0:
             - flag <context.entity.location.chunk> limits.itemframes-armorstands:--
