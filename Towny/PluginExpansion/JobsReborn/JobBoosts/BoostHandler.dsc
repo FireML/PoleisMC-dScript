@@ -41,7 +41,7 @@ Boost_Handler:
         - define duration <context.item.flag[duration]>
         - take iteminhand
         - flag server GlobalEXP:<util.time_now.add[<[duration]>]> expire:<[duration]>
-        - execute as_server "jobs expboost all <[boost].div[100]> <[duration]>"
+        - execute as_server "lp group falseperms permission settemp jobs.boost.all.exp.<[boost].div[100]> true <[duration]> server=towny"
         - announce "<proc[ServerName]> <&6><player.name> <&color[#87CEEB]>has started a <&6><context.item.flag[boost]><&pc> <&color[#87CEEB]>Global EXP Boost for <&6><duration[<[duration]>].formatted_words>"
         - wait <[duration]>
         - announce "<proc[ServerName]> <&color[#87CEEB]>The <&6><context.item.flag[boost]><&pc> <&color[#87CEEB]>Global EXP Boost has ended"
@@ -55,7 +55,7 @@ Boost_Handler:
         - define duration <context.item.flag[duration]>
         - take iteminhand
         - flag server GlobalIncome:<util.time_now.add[<[duration]>]> expire:<[duration]>
-        - execute as_server "jobs moneyboost all <[boost].div[100]> <[duration]>"
+        - execute as_server "lp group falseperms permission settemp jobs.boost.all.money.<[boost].div[100]> true <[duration]> server=towny"
         - announce "<proc[ServerName]> <&6><player.name> <&color[#87CEEB]>has started a <&6><context.item.flag[boost]><&pc> <&color[#87CEEB]>Global Income Boost for <&6><duration[<[duration]>].formatted_words>"
         - wait <[duration]>
         - announce "<proc[ServerName]> <&color[#87CEEB]>The <&6><context.item.flag[boost]><&pc> <&color[#87CEEB]>Global Income Boost has ended"
