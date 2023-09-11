@@ -1,7 +1,7 @@
 PT_SpawnerCore_Stray:
   debug: false
   type: item
-  material: stray_spawn_egg
+  material: bone
   display name: <&e>Stray Core
   mechanisms:
     custom_model_data: 1
