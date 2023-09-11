@@ -255,6 +255,17 @@ PT_SpawnerConfig:
     on player right clicks spawner with:*_spawn_egg:
       - narrate "<&4>Spawners can not be changed using spawn eggs"
       - determine cancelled
+    ## Force-Update all Cores in inventory
+    on player opens inventory:
+    - define inv <context.inventory>
+    - define map <[inv].map_slots>
+    - foreach <[map].keys> as:slot:
+      - define script <[map].get[<[slot]>].script>
+      - if <[script].exists> && <[script].name.starts_with[pt_spawnercore]>:
+        - define quantity <[map].get[<[slot]>].quantity>
+        - take slot:<[slot]> from:<[inv]> quantity:<[quantity]>
+        - give <[script].name> to:<[inv]> slot:<[slot]> quantity:<[quantity]>
+
 PT_SpawnerGUI:
   type: inventory
   gui: true
