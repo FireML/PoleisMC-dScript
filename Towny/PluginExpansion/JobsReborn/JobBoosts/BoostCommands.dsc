@@ -42,18 +42,18 @@ CustomBoost_Command:
     - if <[duration]> <= 0:
         - narrate "<proc[ServerName]> <&c>Duration must be more than 0"
         - stop
-    - flag <player> BoostPC:<[percentage]>
-    - flag <player> BoostMinutes:<[duration]>
+    - flag <[target]> BoostPC:<[percentage]>
+    - flag <[target]> BoostMinutes:<[duration]>
     - choose <context.args.first>:
         - case globalexp:
-            - give GlobalEXPBoost_Item to:<player.inventory>
+            - give GlobalEXPBoost_Item to:<[target].inventory>
         - case globalincome:
-            - give GlobalIncomeBoost_Item to:<player.inventory>
+            - give GlobalIncomeBoost_Item to:<[target].inventory>
         - case personalexp:
-            - give PersonalEXPBoost_Item to:<player.inventory>
+            - give PersonalEXPBoost_Item to:<[target].inventory>
         - case personalincome:
-            - give PersonalIncomeBoost_Item to:<player.inventory>
-    - flag <player> BoostPC:!
-    - flag <player> BoostMinutes:!
+            - give PersonalIncomeBoost_Item to:<[target].inventory>
+    - flag <[target]> BoostPC:!
+    - flag <[target]> BoostMinutes:!
     - if <context.args.get[5].if_null[null]> != -s:
         - narrate "<proc[ServerName]> <&color[#87CEEB]>Custom Boost Created"
