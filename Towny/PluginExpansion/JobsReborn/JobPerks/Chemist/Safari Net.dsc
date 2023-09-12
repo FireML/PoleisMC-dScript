@@ -27,7 +27,7 @@ Chemist_SafariNet_Item:
 
 Chemist_SafariNet_Handler:
     type: world
-    debug: true
+    debug: false
     events:
         # Capture
         on player right clicks entity with:Chemist_SafariNet_Item:
