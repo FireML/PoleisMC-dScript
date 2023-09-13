@@ -145,7 +145,7 @@ Item_Seer_Prefix:
     - <empty>
     - <proc[Prefix_Menu_ItemProc].context[poleis.prefix.seer]>
     flags:
-        prefix: §x§3§2§c§d§3§2Se§x§0§0§b§5§f§5e§x§7§8§6§8§e§er
+        prefix: §x§3§1§c§a§3§1S§x§4§9§b§6§8§3e§x§5§b§a§0§a§de§x§6§a§8§8§c§fr
         permission: poleis.prefix.seer
 
 Item_Oracle_Prefix:
