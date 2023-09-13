@@ -3,15 +3,31 @@ Fly_Command:
     debug: false
     name: fly
     description: Toggles Flight
-    usage: /fly
+    usage: /fly [time]
     aliases:
     - tf
     - tfly
     - tempfly
     - flight
+    tab completions:
+      1: time
     permission: poleis.user.tempfly
     script:
-    - define target <server.match_offline_player[<context.args.get[1]>].if_null[null]>
+    - if <context.args.get[1].if_null[null]> == time && <player.exists>:
+        - define time <player.flag[tempfly.time].if_null[0]>
+        - define duration N/A
+        - if <[time]> <= 0:
+            - define duration 0s
+        - else if <player.has_permission[poleis.user.tempfly.bypass]>:
+            - define duration Infinite
+        - else:
+            - define duration <duration[<[time]>].formatted>
+        - narrate "<proc[servername]> <&color[#87CEEB]>Your Flight Time<&co> <&6><[duration]>"
+        - stop
+    - define target <server.match_offline_player[<context.args.get[1].if_null[123456789123456789]>].if_null[null]>
+    - if <[target]> != null && <player.exists> && <[target]> != <player> && <player.has_permission[poleis.user.tempfly.others].not>:
+        - narrate "<proc[servername]> <&c>You don't have permission to toggle another player's flight!"
+        - stop
     - if <[target].exists.not> || <[target]> == null:
         - if <player.exists.not>:
             - narrate "<proc[servername]> <&c>Could not find a player."
