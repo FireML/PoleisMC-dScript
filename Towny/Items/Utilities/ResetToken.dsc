@@ -12,6 +12,7 @@ ResetToken_Item:
     - <empty>
     - <&color[#87ceeb]>Just click the item you want to
     - <&color[#87ceeb]>reset in your inventory!
+    - <&a>Single-Use
     - <empty>
     - <&8><&l>Token
     mechanisms:

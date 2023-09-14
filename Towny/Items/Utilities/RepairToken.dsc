@@ -10,14 +10,7 @@ Repairs_Command:
     permission: poleis.user.repairs
     script:
     - define item <player.item_in_hand>
-    - if <[item].script.exists> || <[item].is_ecoitem> || <[item].is_ecoarmor>:
-        - define repairs <[item].flag[repairs].if_null[0]>
-        - define message "<proc[ServerName]> <&color[#87ceeb]>Repair Count: <&a><[repairs]>/3"
-        - if <[repairs]> >= 3:
-            - define message "<[message]><&nl><&c>Using a Reset Token is recommended."
-        - narrate <[message]>
-    - else:
-        - narrate "<proc[ServerName]> <&c>This item is not a custom item."
+    - inject repairtoken_repaircount
 
 RepairToken_Item:
     type: item
@@ -29,7 +22,7 @@ RepairToken_Item:
     - <empty>
     - <&color[#87ceeb]>Just click the item you want to
     - <&color[#87ceeb]>repair in your inventory!
-    - <&a>Maximum 3 Uses (Unless a Reset Token is used)
+    - <&a>Single-Use
     - <empty>
     - <&8><&l>Token
     mechanisms:
@@ -57,16 +50,39 @@ RepairToken_Handler:
         on player clicks item in inventory with:RepairToken_Item:
         - ratelimit <player> 10t
         - stop if:<context.item.material.name.equals[air]>
-        - if <context.item.script.exists> || <context.item.is_ecoitem> || <context.item.is_ecoarmor>:
+        - define item <context.item>
+        - if <[item].script.exists> || <[item].is_ecoitem> || <[item].is_ecoarmor>:
             - determine passively cancelled
-            - if <context.item.flag[Repairs].if_null[0]> == 3:
+            - if <[item].flag[Repairs].if_null[0]> == 3:
                 - narrate "<&c>This item has reached its repair limit. (3)"
                 - narrate "<&color[#87CEEB]>Use a <&6>Reset Token <&color[#87CEEB]>on it to Reset the limit."
                 - stop
-            - if <context.item.durability> > 0:
-                - inventory adjust slot:<context.slot> durability:0
-                - inventory flag slot:<context.slot> Repairs:++
+            - if <[item].durability> > 0:
+                - inventory adjust slot:<context.slot> durability:0 destination:<context.clicked_inventory>
+                - inventory flag slot:<context.slot> Repairs:++ destination:<context.clicked_inventory>
                 - take cursoritem quantity:1
                 - narrate "<proc[ServerName]> <&color[#87CEEB]>Successfully repaired your item!"
+                - define item <context.clicked_inventory.slot[<context.slot>]>
+                - define disableFail true
+                - inject repairtoken_repaircount
             - else:
                 - narrate "<proc[ServerName]> <&c>This item cannot be repaired."
+
+## Inject or invalid
+RepairToken_RepairCount:
+    type: task
+    debug: false
+    script:
+    - stop if:<player.exists.not>
+    - stop if:<[item].exists.not>
+    - define disableFail false if:<[disableFail].exists.not>
+    - define disableFail false if:<[disableFail].is_boolean.not>
+    - if <[item].script.exists> || <[item].is_ecoitem> || <[item].is_ecoarmor>:
+        - define repairs <[item].flag[repairs].if_null[0]>
+        - define message "<proc[ServerName]> <&color[#87ceeb]>Item Repair Count: <&a><[repairs]>/3"
+        - if <[repairs]> >= 3:
+            - define message "<[message]><&nl><&c>Using a Reset Token is recommended."
+        - narrate <[message]>
+    - else:
+        - if <[disableFail].not>:
+            - narrate "<proc[ServerName]> <&c>This item is not a custom item."
