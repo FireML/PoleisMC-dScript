@@ -160,6 +160,7 @@ PT_SpawnerConfig:
         - determine cancelled if:<context.spawner_location.flag[script].as[script].data_key[data].contains[Recharge]>
       - flag <context.entity> from_spawner
       - stop if:<context.spawner_location.has_flag[spawner].not>
+      - flag <context.entity> from_custom_spawner
       # Remove the entity's awareness
       - adjust <context.entity> is_aware:false
       # Remove the entity's equipment
