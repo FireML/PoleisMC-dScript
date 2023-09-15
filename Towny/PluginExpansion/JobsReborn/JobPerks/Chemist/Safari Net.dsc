@@ -13,7 +13,7 @@ Chemist_SafariNet_Item:
       permission: poleis.jobperk.chemist.0
       uuid: <util.random.duuid>
     mechanisms:
-      custom_model_data: 1
+      custom_model_data: 201
       hides:
       - ENCHANTS
     enchantments:
@@ -49,7 +49,7 @@ Chemist_SafariNet_Handler:
         - inventory flag slot:hand entity:<context.entity.entity_type>
         - inventory flag slot:hand mob_name:<context.entity.custom_name.if_null[]>
         - inventory flag slot:hand uses:++
-        - inventory adjust slot:hand custom_model_data:2
+        - inventory adjust slot:hand custom_model_data:202
         - inventory adjust slot:hand "lore:<&color[#87ceeb]>Right Click to Capture|<&color[#87ceeb]>Shift + Right Click to Release|Remaining Uses: <element[9].sub[<context.item.flag[uses].if_null[0]>]> / 10"
         - inventory adjust slot:hand "display:<&color[#65e645]>Safari Net <&7>(<context.entity.translated_name>)"
         - narrate "<&color[#65e645]>Safari Net <&7>» <&color[#87CEEB]>Captured a <context.entity.translated_name>."
@@ -68,7 +68,7 @@ Chemist_SafariNet_Handler:
         - spawn <player.item_in_hand.flag[entity]> <context.relative.center> save:sn_mob
         - adjust <entry[sn_mob].spawned_entity> custom_name:<player.item_in_hand.flag[mob_name]>
         - inventory flag slot:hand entity:none
-        - inventory adjust slot:hand custom_model_data:1
+        - inventory adjust slot:hand custom_model_data:201
         - inventory adjust slot:hand "display:<&color[#65e645]>Safari Net <&7>(Empty)"
         - narrate "<&color[#65e645]>Safari Net <&7>» <&color[#87CEEB]>Released the <entity[<context.item.flag[entity]>].translated_name>"
         - if <context.item.flag[uses].if_null[0]> >= 10:
