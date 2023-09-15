@@ -6,6 +6,7 @@ Chemist_SafariNet_Item:
     lore:
     - <&color[#87ceeb]>Right Click to Capture
     - <&color[#87ceeb]>Shift + Right Click to Release
+    - Remaining Uses: 10 / 10
     flags:
       entity: none
       PreventPlace: true
@@ -38,10 +39,6 @@ Chemist_SafariNet_Handler:
         - ratelimit <player> 5t
         - stop if:<context.hand.equals[offhand]>
         - determine passively cancelled
-        - if <context.item.flag[uses].if_null[0]> >= 10:
-            - take iteminhand
-            - narrate "<&color[#65e645]>Safari Net <&7>» <&c>Your Safari Net broke!
-            - stop
         - flag <player> safarinet.norepeats expire:5t
         - if <context.entity.is_mob.not> || <context.entity.has_flag[from_spawner]> || <context.entity.is_aware.not> || <context.entity.has_ai.not> || <script[Chemist_SafariNet_Blacklist].data_key[blocked].contains[<context.entity.name.to_lowercase>]>:
             - narrate "<&color[#65e645]>Safari Net <&7>» <&c>This entity cannot be captured"
@@ -51,7 +48,8 @@ Chemist_SafariNet_Handler:
             - stop
         - inventory flag slot:hand entity:<context.entity.name>
         - inventory flag slot:hand uses:++
-        - inventory adjust slot:hand custom_model_data:1
+        - inventory adjust slot:hand custom_model_data:2
+        - inventory adjust slot:hand "lore:<&color[#87ceeb]>Right Click to Capture|<&color[#87ceeb]>Shift + Right Click to Release|Remaining Uses: <element[9].sub[<context.item.flag[uses].if_null[0]>]> / 10"
         - inventory adjust slot:hand "display:<&color[#65e645]>Safari Net <&7>(<context.entity.translated_name>)"
         - narrate "<&color[#65e645]>Safari Net <&7>» <&color[#87CEEB]>Captured a <context.entity.translated_name>."
         - remove <context.entity>
@@ -71,7 +69,9 @@ Chemist_SafariNet_Handler:
         - inventory adjust slot:hand custom_model_data:1
         - inventory adjust slot:hand "display:<&color[#65e645]>Safari Net <&7>(Empty)"
         - narrate "<&color[#65e645]>Safari Net <&7>» <&color[#87CEEB]>Released the <entity[<context.item.flag[entity]>].translated_name>"
-
+        - if <context.item.flag[uses].if_null[0]> >= 10:
+            - take iteminhand
+            - narrate "<&color[#65e645]>Safari Net <&7>» <&c>Your Safari Net broke!
 Chemist_SafariNet_Blacklist:
     type: data
     debug: false
