@@ -29,6 +29,10 @@ Chemist_SafariNet_Handler:
     type: world
     debug: false
     events:
+        # Crafting
+        on player crafts Chemist_SafariNet_Item:
+        - if <context.click_type> = SHIFT_LEFT:
+          - determine cancelled
         # Capture
         on player right clicks entity with:Chemist_SafariNet_Item:
         - ratelimit <player> 5t
