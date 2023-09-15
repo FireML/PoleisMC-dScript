@@ -22,8 +22,8 @@ XPBottle_Command:
         - if <[arg]> > 20000:
             - narrate "<proc[ServerName]> <&c>You can't bottle this much EXP! <&e>(Max: 20000)"
             - stop
-        - if <[arg]> < 1395:
-            - narrate "<proc[ServerName]> <&c>Value must be over 1395"
+        - if <[arg]> < 100:
+            - narrate "<proc[ServerName]> <&c>Value must be over 100"
             - stop
         - if <player.calculate_xp.round_down> >= <[arg]>:
             - experience take <[arg]>
