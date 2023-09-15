@@ -90,7 +90,7 @@ Architect_GUI_Perk2:
     material: book
     display name: <&color[#9c17a6]>Architect Level 75
     lore:
-    -    <&f><&n>Level 50 Perk: Concrete & Unconcrete
+    -    <&f><&n>Level 75 Perk: Concrete & Unconcrete
     - <&b>╾⊰ Converts all concrete powder
     - <&b>╾⊰ to concrete and converts all
     - <&b>╾⊰ concrete into concrete powder
