@@ -40,7 +40,7 @@ Chemist_SafariNet_Handler:
         - stop if:<context.hand.equals[offhand]>
         - determine passively cancelled
         - flag <player> safarinet.norepeats expire:5t
-        - if <context.entity.is_mob.not> || <context.entity.has_flag[from_spawner]> || <context.entity.is_aware.not> || <context.entity.has_ai.not> || <script[Chemist_SafariNet_Blacklist].data_key[blocked].contains[<context.entity.name.to_lowercase>]>:
+        - if <context.entity.is_mob.not> || <context.entity.has_flag[from_spawner]> || <context.entity.is_aware.not> || <context.entity.has_ai.not> || <script[Chemist_SafariNet_Blacklist].data_key[blocked].contains[<context.entity.entity_type>]>:
             - narrate "<&color[#65e645]>Safari Net <&7>» <&c>This entity cannot be captured"
             - stop
         - if <player.item_in_hand.flag[entity].exists.not> || <player.item_in_hand.flag[entity]> != none:
@@ -48,6 +48,7 @@ Chemist_SafariNet_Handler:
             - stop
         - inventory flag slot:hand entity:<context.entity.entity_type>
         - inventory flag slot:hand mob_name:<context.entity.custom_name.if_null[]>
+        - inventory flag slot:hand mob_color:<context.entity.color.if_null[]>
         - inventory flag slot:hand uses:++
         - inventory adjust slot:hand custom_model_data:202
         - inventory adjust slot:hand "lore:<&color[#87ceeb]>Right Click to Capture|<&color[#87ceeb]>Shift + Right Click to Release|Remaining Uses: <element[9].sub[<context.item.flag[uses].if_null[0]>]> / 10"
@@ -67,6 +68,7 @@ Chemist_SafariNet_Handler:
             - stop
         - spawn <player.item_in_hand.flag[entity]> <context.relative.center> save:sn_mob
         - adjust <entry[sn_mob].spawned_entity> custom_name:<player.item_in_hand.flag[mob_name]>
+        - adjust <entry[sn_mob].spawned_entity> color:<player.item_in_hand.flag[mob_color]>
         - inventory flag slot:hand entity:none
         - inventory adjust slot:hand custom_model_data:201
         - inventory adjust slot:hand "display:<&color[#65e645]>Safari Net <&7>(Empty)"
