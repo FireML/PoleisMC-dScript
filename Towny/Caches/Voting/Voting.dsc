@@ -41,6 +41,6 @@ Voting_Cache_Items:
     - nether_star
     - totem_of_undying
     - totem_of_undying
-    - command:"tf give {player} 15m"
+    - command:"flighttime add {player} 900"
     - command:"money give {player} 20000"
     - command:"money give {player} 20000"
