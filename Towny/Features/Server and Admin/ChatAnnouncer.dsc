@@ -69,3 +69,28 @@ ChatAnnouncer:
                 - narrate "<&6>» <&color[#87CEEB]>Have you found a bug and want it fixed?" targets:<server.online_players_flagged[!NoAnnounce]>
                 - narrate "<&6>» <&color[#87CEEB]>Report it in our Discord as a bug!" targets:<server.online_players_flagged[!NoAnnounce]>
                 - narrate <empty> targets:<server.online_players_flagged[!NoAnnounce]>
+            - repeat 1:
+                - narrate <empty> targets:<server.online_players_flagged[!NoAnnounce]>
+                - narrate "<&6>» <&color[#87CEEB]>Want to find out who's in 1st?" targets:<server.online_players_flagged[!NoAnnounce]>
+                - narrate "<&6>» <&color[#87CEEB]>Leaderboards will tell you! <&d>/leaderboards" targets:<server.online_players_flagged[!NoAnnounce]>
+                - narrate <empty> targets:<server.online_players_flagged[!NoAnnounce]>
+            - repeat 1:
+                - narrate <empty> targets:<server.online_players_flagged[!NoAnnounce]>
+                - narrate "<&6>» <&color[#87CEEB]>Not sure what you can toggle?" targets:<server.online_players_flagged[!NoAnnounce]>
+                - narrate "<&6>» <&color[#87CEEB]>Find out with <&d>/settings" targets:<server.online_players_flagged[!NoAnnounce]>
+                - narrate <empty> targets:<server.online_players_flagged[!NoAnnounce]>
+            - repeat 1:
+                - narrate <empty> targets:<server.online_players_flagged[!NoAnnounce]>
+                - narrate "<&6>» <&color[#87CEEB]>Our <&d>/menu <&color[#87CEEB]>is a great place" targets:<server.online_players_flagged[!NoAnnounce]>
+                - narrate "<&6>» <&color[#87CEEB]>to see what's on Poleis!" targets:<server.online_players_flagged[!NoAnnounce]>
+                - narrate <empty> targets:<server.online_players_flagged[!NoAnnounce]>
+            - repeat 1:
+                - narrate <empty> targets:<server.online_players_flagged[!NoAnnounce]>
+                - narrate "<&6>» <&color[#87CEEB]>Want to know more about a feature?" targets:<server.online_players_flagged[!NoAnnounce]>
+                - narrate "<&6>» <&color[#87CEEB]>Head to our <&d>/wiki <&color[#87CEEB]>to learn more!" targets:<server.online_players_flagged[!NoAnnounce]>
+                - narrate <empty> targets:<server.online_players_flagged[!NoAnnounce]>
+            - repeat 1:
+                - narrate <empty> targets:<server.online_players_flagged[!NoAnnounce]>
+                - narrate "<&6>» <&color[#87CEEB]>Not sure on a rule?" targets:<server.online_players_flagged[!NoAnnounce]>
+                - narrate "<&6>» <&color[#87CEEB]>Read up on it with <&d>/rules" targets:<server.online_players_flagged[!NoAnnounce]>
+                - narrate <empty> targets:<server.online_players_flagged[!NoAnnounce]>
