@@ -2,7 +2,7 @@ Geode_Handler:
     type: world
     debug: false
     events:
-        on player breaks vanilla_tagged:MINEABLE/SHOVEL:
+        on player breaks vanilla_tagged:MINEABLE/PICKAXE:
         - define level <placeholder[mcmmo_level_Mining].player[<player>]>
         - define chance <[level].mul[0.001]>
         - if <[level]> < 50
