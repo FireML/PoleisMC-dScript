@@ -5,9 +5,9 @@ Geode_Handler:
         on player breaks vanilla_tagged:MINEABLE/PICKAXE:
         - define level <placeholder[mcmmo_level_Mining].player[<player>]>
         - define chance <[level].mul[0.001]>
-        - if <[level]> < 50
+        - if <[level]> < 50:
             - stop
-        - if <[level]> >= 1000
+        - if <[level]> >= 1000:
             - define chance 1
         - if <util.random_chance[<[chance]>]>:
             - determine CAUGHT:Geode_Item
