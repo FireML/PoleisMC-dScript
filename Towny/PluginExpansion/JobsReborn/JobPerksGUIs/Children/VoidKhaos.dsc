@@ -52,10 +52,10 @@ VoidKhaos_GUI_Recipe:
     - <&b>╾⊰ look at one of them!
     - <empty>
     - <&b>╾⊰ Use a Crafting Table to craft
-    - <&b>╾⊰ /recipe ironhelmet
-    - <&b>╾⊰ /recipe ironchestplate
-    - <&b>╾⊰ /recipe ironleggings
-    - <&b>╾⊰ /recipe ironboots
+    - <&b>╾⊰ /recipe leatherhelmet
+    - <&b>╾⊰ /recipe leatherchestplate
+    - <&b>╾⊰ /recipe leatherleggings
+    - <&b>╾⊰ /recipe leatherboots
     - <empty>
     flags:
       permission: poleis.jobperk.VoidKhaos.0

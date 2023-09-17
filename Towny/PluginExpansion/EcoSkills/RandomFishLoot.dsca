@@ -24,42 +24,136 @@ RandomFishLoot_Data:
     data:
       drops:
       - netherite_ingot
+      - RarePet_Cache
+      - musicdisc_cache
+      - CommonPet_Cache
+      - CommonPet_Cache
+      - trident
       - trident
       - heart_of_the_sea
-      - musicdisc_cache
+      - heart_of_the_sea
+      - nautilus_shell
       - nautilus_shell
       - seagrass
+      - seagrass
+      - sea_pickle
       - sea_pickle
       - kelp
+      - kelp
+      - command:"cc give p RareCrate 1 {player}"
+      - command:"cc give p RareCrate 1 {player}"
+      - command:"cc give p CommonCrate 1 {player}"
+      - command:"cc give p CommonCrate 1 {player}"
+      - command:"cc give p CommonCrate 1 {player}"
+      - brain_coral
+      - brain_coral
       - brain_coral
       - brain_coral_block
+      - brain_coral_block
+      - brain_coral_block
+      - brain_coral_wall_fan
+      - brain_coral_wall_fan
       - brain_coral_wall_fan
       - brain_coral_fan
-      - dead_brain_coral
-      - dead_brain_coral_block
-      - dead_brain_coral_wall_fan
-      - dead_brain_coral_fan
+      - brain_coral_fan
+      - brain_coral_fan
+      - bubble_coral
+      - bubble_coral
       - bubble_coral
       - bubble_coral_block
+      - bubble_coral_block
+      - bubble_coral_block
+      - bubble_coral_wall_fan
+      - bubble_coral_wall_fan
       - bubble_coral_wall_fan
       - bubble_coral_fan
-      - dead_bubble_coral
-      - dead_bubble_coral_block
-      - dead_bubble_coral_wall_fan
-      - dead_bubble_coral_fan
+      - bubble_coral_fan
+      - bubble_coral_fan
+      - fire_coral
+      - fire_coral
       - fire_coral
       - fire_coral_block
+      - fire_coral_block
+      - fire_coral_block
+      - fire_coral_wall_fan
+      - fire_coral_wall_fan
       - fire_coral_wall_fan
       - fire_coral_fan
-      - dead_fire_coral
-      - dead_fire_coral_block
-      - dead_fire_coral_wall_fan
-      - dead_fire_coral_fan
+      - fire_coral_fan
+      - fire_coral_fan
+      - horn_coral
+      - horn_coral
       - horn_coral
       - horn_coral_block
+      - horn_coral_block
+      - horn_coral_block
+      - horn_coral_wall_fan
+      - horn_coral_wall_fan
       - horn_coral_wall_fan
       - horn_coral_fan
+      - horn_coral_fan
+      - horn_coral_fan
+      - dead_horn_coral
+      - dead_horn_coral
+      - dead_horn_coral
       - dead_horn_coral
       - dead_horn_coral_block
+      - dead_horn_coral_block
+      - dead_horn_coral_block
+      - dead_horn_coral_block
+      - dead_horn_coral_wall_fan
+      - dead_horn_coral_wall_fan
+      - dead_horn_coral_wall_fan
       - dead_horn_coral_wall_fan
       - dead_horn_coral_fan
+      - dead_horn_coral_fan
+      - dead_horn_coral_fan
+      - dead_horn_coral_fan
+      - dead_brain_coral
+      - dead_brain_coral
+      - dead_brain_coral
+      - dead_brain_coral
+      - dead_brain_coral_block
+      - dead_brain_coral_block
+      - dead_brain_coral_block
+      - dead_brain_coral_block
+      - dead_brain_coral_wall_fan
+      - dead_brain_coral_wall_fan
+      - dead_brain_coral_wall_fan
+      - dead_brain_coral_wall_fan
+      - dead_brain_coral_fan
+      - dead_brain_coral_fan
+      - dead_brain_coral_fan
+      - dead_brain_coral_fan
+      - dead_bubble_coral
+      - dead_bubble_coral
+      - dead_bubble_coral
+      - dead_bubble_coral
+      - dead_bubble_coral_block
+      - dead_bubble_coral_block
+      - dead_bubble_coral_block
+      - dead_bubble_coral_block
+      - dead_bubble_coral_wall_fan
+      - dead_bubble_coral_wall_fan
+      - dead_bubble_coral_wall_fan
+      - dead_bubble_coral_wall_fan
+      - dead_bubble_coral_fan
+      - dead_bubble_coral_fan
+      - dead_bubble_coral_fan
+      - dead_bubble_coral_fan
+      - dead_fire_coral
+      - dead_fire_coral
+      - dead_fire_coral
+      - dead_fire_coral
+      - dead_fire_coral_block
+      - dead_fire_coral_block
+      - dead_fire_coral_block
+      - dead_fire_coral_block
+      - dead_fire_coral_wall_fan
+      - dead_fire_coral_wall_fan
+      - dead_fire_coral_wall_fan
+      - dead_fire_coral_wall_fan
+      - dead_fire_coral_fan
+      - dead_fire_coral_fan
+      - dead_fire_coral_fan
+      - dead_fire_coral_fan
