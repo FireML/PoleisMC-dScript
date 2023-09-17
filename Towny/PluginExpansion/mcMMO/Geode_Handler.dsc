@@ -1,0 +1,64 @@
+Geode_Handler:
+    type: world
+    debug: false
+    events:
+        on player breaks vanilla_tagged:MINEABLE/SHOVEL:
+        - define level <placeholder[mcmmo_level_Mining].player[<player>]>
+        - define chance <[level].mul[0.001]>
+        - if <[level]> < 50
+            - stop
+        - if <[level]> >= 1000
+            - define chance 1
+        - if <util.random_chance[<[chance]>]>:
+            - determine CAUGHT:Geode_Item
+            
+        on player right clicks block with:Geode_Item using:hand:
+        - determine passively cancelled
+        - take iteminhand quantity:1
+        - give to:<player.inventory> <script[Geode_Data].data_key[data.drops].if_null[<list>].random>
+        on player right clicks block with:Geode_Item using:off_hand:
+        - determine cancelled
+
+Geode_Item:
+    type: item
+    material: player_head
+    display name: <&gradient[from=#51414F,to=#3A5081]>Geode
+    mechanisms:
+      skull_skin: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjE0NmQ3YjJjZjlhMjE3ODRmMzZmNDU5MjE1MWRmYzU1YWE3YzZlZjlhZjRhNDMwYWJkODZkZTBmMDhiMjI0ZCJ9fX0=
+
+Geode_Data:
+    type: data
+    data:
+      drops:
+      - coal
+      - coal
+      - coal
+      - coal
+      - copper_ingot
+      - copper_ingot
+      - copper_ingot
+      - copper_ingot
+      - iron_ingot
+      - iron_ingot
+      - iron_ingot
+      - iron_ingot
+      - gold_ingot
+      - gold_ingot
+      - gold_ingot
+      - gold_ingot
+      - lapis_lazuli
+      - lapis_lazuli
+      - lapis_lazuli
+      - redstone
+      - redstone
+      - redstone
+      - emerald
+      - emerald
+      - diamond
+      - diamond
+      - amethyst_shard
+      - amethyst_shard
+      - echo_shard
+      - echo_shard
+      - netherite_scrap
+      - slime_ball
