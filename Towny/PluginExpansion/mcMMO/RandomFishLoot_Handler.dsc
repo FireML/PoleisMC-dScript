@@ -22,7 +22,7 @@ RandomFishLoot_Handler:
 RandomFishLoot_Item:
     type: item
     material: player_head
-    display name: <&d>Halieus Cache
+    display name: <&d>Halieus' Catch
     mechanisms:
       skull_skin: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjg3YjM1ZDE5ZTcxMjNhMzMzMzg0YmNmMmY2NGZhMTM2ZTY0ZDE2OGIwNGE5YmRkZmZlZThmM2IzNTQ5NzJiMSJ9fX0=
 
@@ -31,8 +31,11 @@ RandomFishLoot_Data:
     data:
       drops:
       - netherite_ingot
+      - tide_armor_trim_smithing_template
       - RarePet_Cache
       - musicdisc_cache
+      - ResetToken_Item
+      - PlayerHead_Item
       - CommonPet_Cache
       - CommonPet_Cache
       - trident
