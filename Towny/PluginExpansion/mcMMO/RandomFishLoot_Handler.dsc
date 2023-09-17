@@ -3,8 +3,15 @@ RandomFishLoot_Handler:
     debug: false
     events:
         on player fishes while CAUGHT_FISH:
-        - if <util.random_chance[<placeholder[ecoskills_halieus].player[<player>].mul[0.1]>]>:
+        - define level <placeholder[mcmmo_level_Fishing].player[<player>]>
+        - define chance <[level].mul[0.001]>
+        - if <[level]> < 50
+            - stop
+        - if <[level]> >= 1000
+            - define chance 1
+        - if <util.random_chance[<[chance]>]>:
             - determine CAUGHT:RandomFishLoot_Item
+            
         on player right clicks block with:RandomFishLoot_Item using:hand:
         - determine passively cancelled
         - take iteminhand quantity:1
