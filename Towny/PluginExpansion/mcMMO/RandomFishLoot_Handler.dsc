@@ -3,7 +3,7 @@ RandomFishLoot_Handler:
     debug: false
     events:
         on player fishes while CAUGHT_FISH:
-        - define level <placeholder[mcmmo_level_skill].player[<player>]>
+        - define level <placeholder[mcmmo_level_Fishing].player[<player>]>
         - define chance <[level].mul[0.001]>
         - if <[level]> < 50
             - stop
