@@ -9,7 +9,7 @@ DolphinFin_Item:
     mechanisms:
       custom_model_data: 101
       
-BatWing_Handler:
+DolphinFin_Handler:
     type: world
     debug: false
     events:
