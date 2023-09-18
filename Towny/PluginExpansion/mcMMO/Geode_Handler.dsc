@@ -10,7 +10,7 @@ Geode_Handler:
         - if <[level]> >= 1000:
             - define chance 1
         - if <util.random_chance[<[chance]>]>:
-            - determine CAUGHT:Geode_Item
+            - give Geode_Item to:<player.inventory>
             
         on player right clicks block with:Geode_Item using:hand:
         - determine passively cancelled
@@ -22,7 +22,10 @@ Geode_Handler:
 Geode_Item:
     type: item
     material: player_head
-    display name: <&gradient[from=#51414F,to=#3A5081]>Geode
+    display name: <&gradient[from=#51414F;to=#3A5081]>Geode
+    lore:
+    - <empty>
+    - <&d>Right Click to Open
     mechanisms:
       skull_skin: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjE0NmQ3YjJjZjlhMjE3ODRmMzZmNDU5MjE1MWRmYzU1YWE3YzZlZjlhZjRhNDMwYWJkODZkZTBmMDhiMjI0ZCJ9fX0=
 
