@@ -5,9 +5,9 @@ RandomFishLoot_Handler:
         on player fishes while CAUGHT_FISH:
         - define level <placeholder[mcmmo_level_Fishing].player[<player>]>
         - define chance <[level].mul[0.001]>
-        - if <[level]> < 50:
+        - if <[level]> < 50
             - stop
-        - if <[level]> >= 1000:
+        - if <[level]> >= 1000
             - define chance 1
         - if <util.random_chance[<[chance]>]>:
             - determine CAUGHT:RandomFishLoot_Item
@@ -23,6 +23,9 @@ RandomFishLoot_Item:
     type: item
     material: player_head
     display name: <&d>Halieus' Catch
+    lore:
+    - <empty>
+    - <&d>Right Click to Open
     mechanisms:
       skull_skin: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjg3YjM1ZDE5ZTcxMjNhMzMzMzg0YmNmMmY2NGZhMTM2ZTY0ZDE2OGIwNGE5YmRkZmZlZThmM2IzNTQ5NzJiMSJ9fX0=
 
