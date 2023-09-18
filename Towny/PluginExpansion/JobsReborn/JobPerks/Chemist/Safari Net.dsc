@@ -7,6 +7,9 @@ Chemist_SafariNet_Item:
     - <&color[#87ceeb]>Right Click to Capture
     - <&color[#87ceeb]>Shift + Right Click to Release
     - Remaining Uses: 10 / 10
+    - <&empty>
+    - <&color[#0de2e8]>Capturing & releasing entities
+    - <&color[#0de2e8]>will remove all their stats!
     flags:
       entity: none
       PreventPlace: true
