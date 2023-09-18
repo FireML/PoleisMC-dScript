@@ -5,12 +5,12 @@ BuriedTreasure_Handler:
         on player breaks vanilla_tagged:MINEABLE/SHOVEL:
         - define level <placeholder[mcmmo_level_Excavation].player[<player>]>
         - define chance <[level].mul[0.001]>
-        - if <[level]> < 50:
+        - if <[level]> < 50
             - stop
-        - if <[level]> >= 1000:
+        - if <[level]> >= 1000
             - define chance 1
         - if <util.random_chance[<[chance]>]>:
-            - determine CAUGHT:BuriedTreasure_Item
+            - determine vanilla_tagged:MINEABLE/SHOVEL:BuriedTreasure_Item
             
         on player right clicks block with:BuriedTreasure_Item using:hand:
         - determine passively cancelled
@@ -23,6 +23,9 @@ BuriedTreasure_Item:
     type: item
     material: player_head
     display name: <&6>Treasure Chest Cache
+    lore:
+    - <empty>
+    - <&d>Right Click to Open
     mechanisms:
       skull_skin: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTM1YzE2NTUxYWYzOTI4MWQ4MzA3ODAwZjg1NGMxOGRiNTg3NDdhMWNiYjAxMTYyODY1OGZjYzI1NWExM2M3YyJ9fX0=
 
