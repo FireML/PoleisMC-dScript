@@ -1,7 +1,7 @@
 HorseArmor_Cache:
     type: item
     debug: false
-    material: jukebox
+    material: player_head
     display name: <&b>Horse Armor Cache
     lore:
     - <empty>
@@ -26,6 +26,8 @@ HorseArmor_Cache_Handler:
 HorseArmor_Cache_Items:
     type: data
     debug: false
+    mechanisms:
+      skull_skin: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjQ1YzI1OWViMjEzNTIxZmU2MTM1NjBkZGFlNzRlOWU2MmFhZGE3NTZhZTRjNjVhYTcyY2Y5MjY4M2EwNjI4MCJ9fX0=
     items:
     - IRON_HORSE_ARMOR
     - IRON_HORSE_ARMOR

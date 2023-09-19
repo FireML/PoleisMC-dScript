@@ -54,6 +54,10 @@ Chemist_GUI_Recipe:
     - <&b>╾⊰ on naturally spawning
     - <&b>╾⊰ mobs.
     - <empty>
+    - <&b>╾⊰ Catching and releasing an entity
+    - <&b>╾⊰ with the safari net will reset all
+    - <&b>╾⊰ the mob's data & information.
+    - <empty>
     - <&b>╾⊰ Use a Crafting Table to craft
     - <&b>╾⊰ /recipe string
     - <empty>
