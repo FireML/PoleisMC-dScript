@@ -23,5 +23,5 @@ BeetrootSeedsBundle_Uncraft:
     recipes:
         1:
             type: shapeless
-            input: BeetrootBundle_Item
+            input: BeetrootSeedsBundle_Item
             output_quantity: 9
