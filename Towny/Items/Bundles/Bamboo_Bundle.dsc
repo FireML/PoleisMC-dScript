@@ -6,7 +6,7 @@ BambooBundle_Item:
     flags:
       PreventPlace: true
     mechanisms:
-      skull_skin: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODIxMTdmN2U5MWRlMmFjNjk4MGU5NDlmMGY4NGFhMmZkMTMwMTY0N2JmYzM5ZDE4MTIzODUzNDcwMGQ4NDcxZCJ9fX0=
+      skull_skin: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzJkMDNjODc2YjllYTIwY2ExZWIzMGVhNjMxZDkwMTNiNWMzNDdkNDRlNjZjZTc3YmQ2OTUyNTkyMzVlMTg4YSJ9fX0=
     recipes:
         1:
             type: shaped
