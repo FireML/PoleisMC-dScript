@@ -11,14 +11,14 @@ MelonBundle_Item:
         1:
             type: shaped
             input:
-            - melon_slice|melon_slice|melon_slice
-            - melon_slice|melon_slice|melon_slice
-            - melon_slice|melon_slice|melon_slice
+            - melon|melon|melon
+            - melon|melon|melon
+            - melon|melon|melon
 
 MelonBundle_Uncraft:
     type: item
     debug: false
-    material: melon_slice
+    material: melon
     no_id: true
     recipes:
         1:
