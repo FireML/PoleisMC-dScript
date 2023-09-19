@@ -6,7 +6,7 @@ GlowLichenBundle_Item:
     flags:
       PreventPlace: true
     mechanisms:
-      skull_skin: xxx
+      skull_skin: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDBlNjhlYWVkYTc4NDhjMjQxYzg4NTU3NTdlMTc2Y2U1NTVmMDIwMGYyZTljNTg0MzYwOGI3NDBkZWRmZWRkMyJ9fX0=
     recipes:
         1:
             type: shaped
