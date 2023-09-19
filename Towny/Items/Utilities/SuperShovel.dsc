@@ -18,29 +18,8 @@ SuperShovel_Handler:
             - define cuboid <[location].add[-1,-1,0].to_cuboid[<[location].add[1,1,0]>]>
         - define blocks <[cuboid].blocks[<server.vanilla_tagged_materials[MINEABLE/SHOVEL].parse[name].separated_by[|]>].exclude[<[location]>]>
         - modifyblock <[blocks]> air naturally:<player.item_in_hand> source:<player>
-        - run supershovel_durability_helper def.item:<player.item_in_hand> def.durability:<[blocks].size>
         on player left clicks !*air with:SuperShovel_Item:
         - flag <player> supershovel.vector:<context.location.sub[<context.relative>].xyz>
-        
-        # SuperShovel Core
-        on player breaks block with:SuperShovelCore_Item:
-        - narrate "<&c>This item is not strong enough to act as a super shovel!"
-        - narrate "<&7><&o>Netherite will make it stronger!"
-        - determine cancelled
-
-SuperShovel_Durability_Helper:
-    type: task
-    debug: false
-    definitions: item|durability
-    script:
-    - if <player.gamemode> == creative:
-        - stop
-    - if <[item].durability.add[<[durability]>]> >= <[item].max_durability>:
-        - take iteminhand
-        - playeffect effect:ITEM_CRACK at:<player.location.above[0.5].forward[0.4]> special_data:<[item].material.name> offset:0.2 quantity:15
-        - playsound <player.location> sound:ENTITY_ITEM_BREAK
-    - else:
-        - inventory adjust slot:hand durability:<[item].durability.add[<[durability]>]>
 
 SuperShovel_Item:
     type: item
@@ -76,44 +55,8 @@ SuperShovel_Item:
                     slot: hand
     recipes:
         1:
-            type: smithing
-            template: netherite_upgrade_smithing_template
-            base: SuperShovelCore_Item
-            retain: enchantments
-            upgrade: netherite_ingot
-
-SuperShovelCore_Item:
-    type: item
-    material: diamond_shovel
-    display name: <&b>Diamond Super Shovel
-    mechanisms:
-        custom_model_data: 1
-    lore:
-    - <empty>
-    - <&color[#87ceeb]>A super shovel that looks like
-    - <&color[#87ceeb]>it could mine in a 3x3 area
-    - <&7><&o>Needs to be upgraded with Netherite to work.
-    - <empty>
-    - <&8><&l>Super Shovel
-    recipes:
-        1:
             type: shaped
             input:
-            - air|diamond|diamond
-            - air|diamond|diamond
-            - stick|air|air
-        2:
-            type: shaped
-            input:
-            - diamond|diamond|air
-            - diamond|diamond|air
-            - air|air|stick
-
-SuperShovelCore_Handler:
-    type: world
-    debug: false
-    events:
-        on player breaks block with:SuperShovelCore_Item:
-        - narrate "<&c>This item is not strong enough to act as a super shovel!"
-        - narrate "<&7><&o>Maybe it can be made stronger?"
-        - determine cancelled
+            - air|netherite_block|air
+            - air|diamond_shovel|air
+            - air|echo_shard|air
