@@ -18,7 +18,7 @@ WheatSeedsBundle_Item:
 WheatSeedsBundle_Uncraft:
     type: item
     debug: false
-    material: WheatSeeds
+    material: Wheat_Seeds
     no_id: true
     recipes:
         1:
