@@ -23,5 +23,5 @@ MelonSeedBundle_Uncraft:
     recipes:
         1:
             type: shapeless
-            input: MelonSeedBundle_Item
+            input: MelonSeedsBundle_Item
             output_quantity: 9
