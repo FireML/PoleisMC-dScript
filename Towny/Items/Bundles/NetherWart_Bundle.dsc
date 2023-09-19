@@ -11,9 +11,8 @@ NetherWartBundle_Item:
         1:
             type: shaped
             input:
-            - nether_wart|nether_wart|nether_wart
-            - nether_wart|nether_wart|nether_wart
-            - nether_wart|nether_wart|nether_wart
+            - nether_wart|nether_wart
+            - nether_wart|nether_wart
 
 NetherWartBundle_Uncraft:
     type: item
@@ -24,4 +23,4 @@ NetherWartBundle_Uncraft:
         1:
             type: shapeless
             input: NetherWartBundle_Item
-            output_quantity: 9
+            output_quantity: 4
