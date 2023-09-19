@@ -11,9 +11,8 @@ BambooBundle_Item:
         1:
             type: shaped
             input:
-            - bamboo|bamboo|bamboo
-            - bamboo|bamboo|bamboo
-            - bamboo|bamboo|bamboo
+            - bamboo|bamboo
+            - bamboo|bamboo
 
 BambooBundle_Uncraft:
     type: item
@@ -24,4 +23,4 @@ BambooBundle_Uncraft:
         1:
             type: shapeless
             input: BambooBundle_Item
-            output_quantity: 9
+            output_quantity: 4
