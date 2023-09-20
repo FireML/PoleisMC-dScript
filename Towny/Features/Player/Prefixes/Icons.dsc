@@ -68,7 +68,7 @@ Item_LegacyDonator_Suffix:
     type: item
     debug: false
     material: emerald
-    display name: <&6>Legacy Donator Suffix
+    display name: <&6>Legacy Donator Icon
     lore:
     - <empty>
     - <&a>✵
@@ -78,6 +78,126 @@ Item_LegacyDonator_Suffix:
     flags:
         Suffix: <&a>✵
         permission: poleis.suffix.legacydonator
+
+Item_Agesander_Suffix:
+    type: item
+    debug: false
+    material: glowstone
+    display name: <&6>Agesander 100 Icon
+    lore:
+    - <empty>
+    - <&color[#f0551a]>🔥
+    - <&f>Received by reaching Agesander Level 100
+    - <empty>
+    - <proc[Suffix_Menu_ItemProc].context[poleis.suffix.agesander100]>
+    flags:
+        Suffix: <&color[#f0551a]>🔥
+        permission: poleis.suffix.agesander100
+
+Item_Archaeologist_Suffix:
+    type: item
+    debug: false
+    material: diamond_shovel
+    display name: <&6>Archaeologist 100 Icon
+    lore:
+    - <empty>
+    - <&color[#b56e28]>⛰️
+    - <&f>Received by reaching Archaeologist Level 100
+    - <empty>
+    - <proc[Suffix_Menu_ItemProc].context[poleis.suffix.archaeologist100]>
+    flags:
+        Suffix: <&color[#b56e28]>⛰️
+        permission: poleis.suffix.archaeologist100
+
+Item_Architect_Suffix:
+    type: item
+    debug: false
+    material: brick_stairs
+    display name: <&6>Architect 100 Icon
+    lore:
+    - <empty>
+    - <&color[#9c17a6]>🏗️
+    - <&f>Received by reaching Architect Level 100
+    - <empty>
+    - <proc[Suffix_Menu_ItemProc].context[poleis.suffix.architect100]>
+    flags:
+        Suffix: <&color[#9c17a6]>🏗️
+        permission: poleis.suffix.architect100
+
+Item_Aristos_Suffix:
+    type: item
+    debug: false
+    material: beehive
+    display name: <&6>Aristos 100 Icon
+    lore:
+    - <empty>
+    - <&color[#eba937]>🐝
+    - <&f>Received by reaching Aristos Level 100
+    - <empty>
+    - <proc[Suffix_Menu_ItemProc].context[poleis.suffix.aristos100]>
+    flags:
+        Suffix: <&color[#eba937]>🐝
+        permission: poleis.suffix.aristos100
+
+Item_Blacksmith_Suffix:
+    type: item
+    debug: false
+    material: furnace
+    display name: <&6>Blacksmith 100 Icon
+    lore:
+    - <empty>
+    - <&color[#c4a602]>🐝
+    - <&f>Received by reaching Blacksmith Level 100
+    - <empty>
+    - <proc[Suffix_Menu_ItemProc].context[poleis.suffix.blacksmith100]>
+    flags:
+        Suffix: <&color[#c4a602]>🐝
+        permission: poleis.suffix.blacksmith100
+
+Item_Chef_Suffix:
+    type: item
+    debug: false
+    material: cooked_beef
+    display name: <&6>Chef 100 Icon
+    lore:
+    - <empty>
+    - <&color[#b09f71]>🍴
+    - <&f>Received by reaching Chef Level 100
+    - <empty>
+    - <proc[Suffix_Menu_ItemProc].context[poleis.suffix.chef100]>
+    flags:
+        Suffix: <&color[#b09f71]>🍴
+        permission: poleis.suffix.chef100
+
+Item_Chemist_Suffix:
+    type: item
+    debug: false
+    material: brewing_stand
+    display name: <&6>Chemist 100 Icon
+    lore:
+    - <empty>
+    - <&color[#de5273]>🧪
+    - <&f>Received by reaching Chemist Level 100
+    - <empty>
+    - <proc[Suffix_Menu_ItemProc].context[poleis.suffix.chemist100]>
+    flags:
+        Suffix: <&color[#de5273]>🧪
+        permission: poleis.suffix.chemist100
+
+Item_Explorer_Suffix:
+    type: item
+    debug: false
+    material: leather_boots
+    display name: <&6>Explorer 100 Icon
+    lore:
+    - <empty>
+    - <&color[#1e8005]>🏹
+    - <&f>Received by reaching Explorer Level 100
+    - <empty>
+    - <proc[Suffix_Menu_ItemProc].context[poleis.suffix.explorer100]>
+    flags:
+        Suffix: <&color[#1e8005]>🏹
+        permission: poleis.suffix.explorer100
 
 # Event Handling
 Suffix_Menu_Handler:
