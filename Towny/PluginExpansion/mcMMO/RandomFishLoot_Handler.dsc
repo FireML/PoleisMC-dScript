@@ -10,8 +10,7 @@ RandomFishLoot_Handler:
         - if <[level]> >= 1000:
             - define chance 5
         - if <util.random_chance[<[chance]>]>:
-            - determine CAUGHT:RandomFishLoot_Item
-            
+            - determine CAUGHT:RandomFishLoot_Item 
         on player right clicks block with:RandomFishLoot_Item using:hand:
         - determine passively cancelled
         - take iteminhand quantity:1
