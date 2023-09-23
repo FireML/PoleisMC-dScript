@@ -5,6 +5,10 @@ DolphinFin_Item:
     display name: <&9>Dolphin Fin
     lore:
     - <empty>
+    - <&color[#87ceeb]>The magestic Dolphin
+    - <&color[#87ceeb]>has graced you with one
+    - <&color[#87ceeb]>of its fins!
+    - <empty>
     - <&8>Brew Ingredient
     mechanisms:
       custom_model_data: 101
