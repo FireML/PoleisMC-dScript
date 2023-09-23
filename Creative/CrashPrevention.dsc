@@ -10,3 +10,7 @@ CrashPrevention_Handler:
         - determine cancelled
         on block dispenses *minecart:
         - determine cancelled
+        on player dies:
+        - determine cancelled
+        on player potion effects added:
+        - determine cancelled
