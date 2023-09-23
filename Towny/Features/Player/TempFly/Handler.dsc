@@ -15,12 +15,6 @@ TempFly_Handler:
         - determine cancelled
         on player death flagged:tempfly.nodamage:
         - flag <player> tempfly.nodamage:!
-        after player join:
-        - define oldTime <placeholder[cmi_user_flightcharge].player[<player>].round_down>
-        - stop if:<[oldTime].equals[0]>
-        - stop if:<[oldTime].equals[]>
-        - execute as_server "cmi flightcharge set <player.name> 0 -s"
-        - flag <player> tempfly.time:<[oldTime]>
 
 ## Check to remove time
 ## This needs to be injected or it will not work
