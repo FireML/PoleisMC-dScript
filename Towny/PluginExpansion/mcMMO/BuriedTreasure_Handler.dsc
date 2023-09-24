@@ -10,7 +10,7 @@ BuriedTreasure_Handler:
         - if <[level]> >= 1000:
             - define chance 1
         - if <util.random_chance[<[chance]>]>:
-            - determine vanilla_tagged:MINEABLE/SHOVEL:BuriedTreasure_Item
+            - give BuriedTreasure_Item to:<player.inventory>
 
         on player right clicks block with:BuriedTreasure_Item using:hand:
         - determine passively cancelled
@@ -166,3 +166,4 @@ BuriedTreasure_Data:
       - snort_pottery_sherd
       - snort_pottery_sherd
       - snort_pottery_sherd
+
