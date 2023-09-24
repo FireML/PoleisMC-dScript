@@ -18,7 +18,7 @@ ChorusFruit_Item:
 ChorusFruit_Uncraft:
     type: item
     debug: false
-    material: Chorus Fruit
+    material: Chorus_Fruit
     no_id: true
     recipes:
         1:
