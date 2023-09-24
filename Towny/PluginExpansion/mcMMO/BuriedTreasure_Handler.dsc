@@ -3,7 +3,7 @@ BuriedTreasure_Handler:
     debug: false
     events:
         on player breaks vanilla_tagged:MINEABLE/SHOVEL:
-        - define level <placeholder[mcmmo_level_Excavation].player[<player>]>
+        - define level <placeholder[mcmmo_level_excavation].player[<player>]>
         - define chance <[level].mul[0.001]>
         - if <[level]> < 50:
             - stop
