@@ -68,6 +68,8 @@ Item_LegacyDonator_Suffix:
     type: item
     debug: false
     material: emerald
+    mechanisms:
+        hides: all
     display name: <&6>Legacy Donator Icon
     lore:
     - <empty>
@@ -83,6 +85,8 @@ Item_Agesander_Suffix:
     type: item
     debug: false
     material: glowstone
+    mechanisms:
+        hides: all
     display name: <&6>Agesander Level 100 Icon
     lore:
     - <empty>
@@ -98,36 +102,42 @@ Item_Archaeologist_Suffix:
     type: item
     debug: false
     material: diamond_shovel
+    mechanisms:
+        hides: all
     display name: <&6>Archaeologist Level 100 Icon
     lore:
     - <empty>
-    - <&color[#b56e28]>⛰️
+    - <&color[#b56e28]>⛰
     - <&f>Received by reaching Archaeologist Level 100
     - <empty>
     - <proc[Suffix_Menu_ItemProc].context[poleis.suffix.archaeologist100]>
     flags:
-        Suffix: <&color[#b56e28]>⛰️
+        Suffix: <&color[#b56e28]>⛰
         permission: poleis.suffix.archaeologist100
 
 Item_Architect_Suffix:
     type: item
     debug: false
     material: brick_stairs
+    mechanisms:
+        hides: all
     display name: <&6>Architect Level 100 Icon
     lore:
     - <empty>
-    - <&color[#9c17a6]>🏗️
+    - <&color[#9c17a6]>🏗
     - <&f>Received by reaching Architect Level 100
     - <empty>
     - <proc[Suffix_Menu_ItemProc].context[poleis.suffix.architect100]>
     flags:
-        Suffix: <&color[#9c17a6]>🏗️
+        Suffix: <&color[#9c17a6]>🏗
         permission: poleis.suffix.architect100
 
 Item_Aristos_Suffix:
     type: item
     debug: false
     material: beehive
+    mechanisms:
+        hides: all
     display name: <&6>Aristos Level 100 Icon
     lore:
     - <empty>
@@ -143,21 +153,25 @@ Item_Blacksmith_Suffix:
     type: item
     debug: false
     material: furnace
+    mechanisms:
+        hides: all
     display name: <&6>Blacksmith Level 100 Icon
     lore:
     - <empty>
-    - <&color[#c4a602]>🐝
+    - <&color[#c4a602]>🛠
     - <&f>Received by reaching Blacksmith Level 100
     - <empty>
     - <proc[Suffix_Menu_ItemProc].context[poleis.suffix.blacksmith100]>
     flags:
-        Suffix: <&color[#c4a602]>🐝
+        Suffix: <&color[#c4a602]>🛠
         permission: poleis.suffix.blacksmith100
 
 Item_Chef_Suffix:
     type: item
     debug: false
     material: cooked_beef
+    mechanisms:
+        hides: all
     display name: <&6>Chef Level 100 Icon
     lore:
     - <empty>
@@ -173,6 +187,8 @@ Item_Chemist_Suffix:
     type: item
     debug: false
     material: brewing_stand
+    mechanisms:
+        hides: all
     display name: <&6>Chemist Level 100 Icon
     lore:
     - <empty>
@@ -188,6 +204,8 @@ Item_Explorer_Suffix:
     type: item
     debug: false
     material: leather_boots
+    mechanisms:
+        hides: all
     display name: <&6>Explorer Level 100 Icon
     lore:
     - <empty>
@@ -203,6 +221,8 @@ Item_Farmer_Suffix:
     type: item
     debug: false
     material: composter
+    mechanisms:
+        hides: all
     display name: <&6>Farmer Level 100 Icon
     lore:
     - <empty>
@@ -219,6 +239,8 @@ Item_Miner_Suffix:
     type: item
     debug: false
     material: diamond_pickaxe
+    mechanisms:
+        hides: all
     display name: <&6>Miner Level 100 Icon
     lore:
     - <empty>
@@ -234,11 +256,13 @@ Item_Seafarer_Suffix:
     type: item
     debug: false
     material: fishing_rod
+    mechanisms:
+        hides: all
     display name: <&6>Seafarer Level 100 Icon
     lore:
     - <empty>
     - <&color[#0cfafa]>🎣
-    - <&f>Received by reaching Miner Level 100
+    - <&f>Received by reaching Seafarer Level 100
     - <empty>
     - <proc[Suffix_Menu_ItemProc].context[poleis.suffix.seafarer100]>
     flags:
@@ -249,6 +273,8 @@ Item_Tekton_Suffix:
     type: item
     debug: false
     material: birch_log
+    mechanisms:
+        hides: all
     display name: <&6>Tekton Level 100 Icon
     lore:
     - <empty>
@@ -264,6 +290,8 @@ Item_Voidkhaos_Suffix:
     type: item
     debug: false
     material: dragon_breath
+    mechanisms:
+        hides: all
     display name: <&6>VoidKhaos Level 100 Icon
     lore:
     - <empty>
