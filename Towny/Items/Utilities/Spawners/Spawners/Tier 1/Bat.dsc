@@ -28,63 +28,63 @@ PT_Spawner_Bat:
         Cost:
           1:
           - deepslate_cobblestone[quantity=3]
-          - bat_wing_item[quantity=3]
+          - batwing_item[quantity=3]
           - glow_berries[quantity=4]
           2:
           - deepslate_cobblestone[quantity=5]
-          - bat_wing_item[quantity=4]
+          - batwing_item[quantity=4]
           - glow_berries[quantity=7]
           3:
           - deepslate_cobblestone[quantity=7]
-          - bat_wing_item[quantity=6]
+          - batwing_item[quantity=6]
           - glow_berries[quantity=10]
           4:
           - deepslate_cobblestone[quantity=10]
-          - bat_wing_item[quantity=8]
+          - batwing_item[quantity=8]
           - glow_berries[quantity=14]
           5:
           - deepslate_cobblestone[quantity=14]
-          - bat_wing_item[quantity=10]
+          - batwing_item[quantity=10]
           - glow_berries[quantity=20]
           6:
           - deepslate_cobblestone[quantity=21]
-          - bat_wing_item[quantity=13]
+          - batwing_item[quantity=13]
           - glow_berries[quantity=27]
           7:
           - deepslate_cobblestone[quantity=29]
-          - bat_wing_item[quantity=16]
+          - batwing_item[quantity=16]
           - glow_berries[quantity=35]
           8:
           - deepslate_cobblestone[quantity=41]
-          - bat_wing_item[quantity=19]
+          - batwing_item[quantity=19]
           - glow_berries[quantity=45]
           9:
           - deepslate_cobblestone[quantity=57]
-          - bat_wing_item[quantity=23]
+          - batwing_item[quantity=23]
           - glow_berries[quantity=58]
           10:
           - deepslate_cobblestone[quantity=80]
-          - bat_wing_item[quantity=27]
+          - batwing_item[quantity=27]
           - glow_berries[quantity=74]
           11:
           - deepslate_cobblestone[quantity=112]
-          - bat_wing_item[quantity=32]
+          - batwing_item[quantity=32]
           - glow_berries[quantity=94]
           12:
           - deepslate_cobblestone[quantity=157]
-          - bat_wing_item[quantity=38]
+          - batwing_item[quantity=38]
           - glow_berries[quantity=119]
           13:
           - deepslate_cobblestone[quantity=220]
-          - bat_wing_item[quantity=45]
+          - batwing_item[quantity=45]
           - glow_berries[quantity=150]
           14:
           - deepslate_cobblestone[quantity=308]
-          - bat_wing_item[quantity=53]
+          - batwing_item[quantity=53]
           - glow_berries[quantity=189]
           15:
           - deepslate_cobblestone[quantity=431]
-          - bat_wing_item[quantity=61]
+          - batwing_item[quantity=61]
           - glow_berries[quantity=239]
       # Activation range increases required player distance by one block
       ActivationRange:
