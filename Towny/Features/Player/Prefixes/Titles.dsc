@@ -50,7 +50,7 @@ Item_Title_Clear:
 #    - <&f>Lore Line 3
 #    - <&f>Lore Line 4
 #    - <empty>
-#    - <proc[Prefix_Menu_ItemProc].context[poleis.title.example]>
+#    - <proc[Title_Menu_ItemProc].context[poleis.title.example]>
 #    flags:
 #        title: <&b>Example
 #        permission: poleis.title.example
@@ -67,7 +67,7 @@ Item_Builder_Title:
     - <&f>Received by official PoleisMC
     - <&f>Build Team members
     - <empty>
-    - <proc[Prefix_Menu_ItemProc].context[poleis.title.builder]>
+    - <proc[Title_Menu_ItemProc].context[poleis.title.builder]>
     flags:
         title: <&a>Builder
         permission: poleis.title.builder
@@ -83,7 +83,7 @@ Item_CCEM_Title:
     - <&f>Received by official PoleisMC
     - <&f>CCEM Team Members
     - <empty>
-    - <proc[Prefix_Menu_ItemProc].context[poleis.title.ccem]>
+    - <proc[Title_Menu_ItemProc].context[poleis.title.ccem]>
     flags:
         title: <&3>CCEM
         permission: poleis.title.ccem
@@ -99,7 +99,7 @@ Item_Tester_Title:
     - <&f>Received by people who helped
     - <&f>test PoleisMC before launch
     - <empty>
-    - <proc[Prefix_Menu_ItemProc].context[poleis.title.tester]>
+    - <proc[Title_Menu_ItemProc].context[poleis.title.tester]>
     flags:
         title: <&color[#e67e22]>Tester
         permission: poleis.title.tester
@@ -114,7 +114,7 @@ Item_Daily1_Title:
     - <&6>Unlocked after
     - <&6>169 Hours of Playtime.
     - <empty>
-    - <proc[Prefix_Menu_ItemProc].context[poleis.title.daily1]>
+    - <proc[Title_Menu_ItemProc].context[poleis.title.daily1]>
     flags:
         title: <&3>Sisyphus
         permission: poleis.title.daily1
@@ -129,7 +129,7 @@ Item_Trader_Title:
     - <&a>Secret Title
     - <&b>Obtained by Trading with Villagers
     - <empty>
-    - <proc[Prefix_Menu_ItemProc].context[poleis.title.trader]>
+    - <proc[Title_Menu_ItemProc].context[poleis.title.trader]>
     flags:
         title: §x§5§5§f§f§5§5T§x§4§4§e§e§4§4r§x§3§3§d§d§3§3a§x§2§2§c§c§2§2d§x§1§1§b§b§1§1e§x§0§0§a§a§0§0r
         permission: poleis.title.trader
