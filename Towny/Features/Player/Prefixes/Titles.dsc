@@ -5,7 +5,7 @@ Titles_Menu:
     title: Title: <player.flag[target_player].as[player].name>
     size: 45
     procedural items:
-    - define items <list[Item_Builder_Title|Item_CCEM_Title|Item_Tester_Title|Item_Daily1_Title]>
+    - define items <list[Item_Builder_Title|Item_CCEM_Title|Item_Tester_Title|Item_Daily1_Title|Item_Daily2_Title]>
     - define hiddenitems <list[Item_Trader_Title]>
     - foreach <[hiddenitems]>:
         - if <player.flag[target_player].as[player].has_permission[<[value].as[item].flag[permission]>]>:
@@ -118,6 +118,22 @@ Item_Daily1_Title:
     flags:
         title: <&3>Sisyphus
         permission: poleis.title.daily1
+
+Item_Daily2_Title:
+    type: item
+    debug: false
+    material: cobblestone
+    display name: <&7>Boulder
+    lore:
+    - <&6><&o>The legendary boulder  that will return to the start. 
+    - <empty>
+    - <&f>Received from having over
+    - <&f>13 days of playtime
+    - <empty>
+    - <proc[Title_Menu_ItemProc].context[poleis.title.daily1]>
+    flags:
+        title: <&7>Boulder
+        permission: poleis.title.daily2
 
 Item_Trader_Title:
     type: item
