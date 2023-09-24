@@ -5,7 +5,7 @@ Icons_Menu:
     title: Suffix: <player.flag[target_player].name>
     size: 45
     procedural items:
-        - define items <list[Item_LegacyDonator_Suffix]>
+        - define items <list[Item_LegacyDonator_Suffix|Item_Agesander_Suffix|Item_Archaeologist_Suffix|Item_Architect_Suffix|Item_Aristos_Suffix|Item_Blacksmith_Suffix|Item_Chef_Suffix|Item_Chemist_Suffix|Item_Explorer_Suffix|Item_Farmer_Suffix|Item_Miner_Suffix|Item_Seafarer_Suffix|Item_Tekton_Suffix|Item_Voidkhaos_Suffix]>
         - determine <[items]>
     slots:
     - [Item_Suffix_Nothing] [Item_Suffix_Nothing] [Item_Suffix_Nothing] [Item_Suffix_Nothing] [Item_Suffix_Nametag] [Item_Suffix_Nothing] [Item_Suffix_Nothing] [Item_Suffix_Nothing] [Item_Suffix_Nothing]
@@ -83,7 +83,7 @@ Item_Agesander_Suffix:
     type: item
     debug: false
     material: glowstone
-    display name: <&6>Agesander 100 Icon
+    display name: <&6>Agesander Level 100 Icon
     lore:
     - <empty>
     - <&color[#f0551a]>🔥
@@ -98,7 +98,7 @@ Item_Archaeologist_Suffix:
     type: item
     debug: false
     material: diamond_shovel
-    display name: <&6>Archaeologist 100 Icon
+    display name: <&6>Archaeologist Level 100 Icon
     lore:
     - <empty>
     - <&color[#b56e28]>⛰️
@@ -113,7 +113,7 @@ Item_Architect_Suffix:
     type: item
     debug: false
     material: brick_stairs
-    display name: <&6>Architect 100 Icon
+    display name: <&6>Architect Level 100 Icon
     lore:
     - <empty>
     - <&color[#9c17a6]>🏗️
@@ -128,7 +128,7 @@ Item_Aristos_Suffix:
     type: item
     debug: false
     material: beehive
-    display name: <&6>Aristos 100 Icon
+    display name: <&6>Aristos Level 100 Icon
     lore:
     - <empty>
     - <&color[#eba937]>🐝
@@ -143,7 +143,7 @@ Item_Blacksmith_Suffix:
     type: item
     debug: false
     material: furnace
-    display name: <&6>Blacksmith 100 Icon
+    display name: <&6>Blacksmith Level 100 Icon
     lore:
     - <empty>
     - <&color[#c4a602]>🐝
@@ -158,7 +158,7 @@ Item_Chef_Suffix:
     type: item
     debug: false
     material: cooked_beef
-    display name: <&6>Chef 100 Icon
+    display name: <&6>Chef Level 100 Icon
     lore:
     - <empty>
     - <&color[#b09f71]>🍴
@@ -173,7 +173,7 @@ Item_Chemist_Suffix:
     type: item
     debug: false
     material: brewing_stand
-    display name: <&6>Chemist 100 Icon
+    display name: <&6>Chemist Level 100 Icon
     lore:
     - <empty>
     - <&color[#de5273]>🧪
@@ -188,7 +188,7 @@ Item_Explorer_Suffix:
     type: item
     debug: false
     material: leather_boots
-    display name: <&6>Explorer 100 Icon
+    display name: <&6>Explorer Level 100 Icon
     lore:
     - <empty>
     - <&color[#1e8005]>🏹
@@ -198,6 +198,82 @@ Item_Explorer_Suffix:
     flags:
         Suffix: <&color[#1e8005]>🏹
         permission: poleis.suffix.explorer100
+
+Item_Farmer_Suffix:
+    type: item
+    debug: false
+    material: composter
+    display name: <&6>Farmer Level 100 Icon
+    lore:
+    - <empty>
+    - <&color[#07ab80]>🐔
+    - <&f>Received by reaching Farmer Level 100
+    - <empty>
+    - <proc[Suffix_Menu_ItemProc].context[poleis.suffix.farmer100]>
+    flags:
+        Suffix: <&color[#07ab80]>🐔
+        permission: poleis.suffix.farmer100
+
+
+Item_Miner_Suffix:
+    type: item
+    debug: false
+    material: diamond_pickaxe
+    display name: <&6>Miner Level 100 Icon
+    lore:
+    - <empty>
+    - <&color[#858177]>⛏
+    - <&f>Received by reaching Miner Level 100
+    - <empty>
+    - <proc[Suffix_Menu_ItemProc].context[poleis.suffix.miner100]>
+    flags:
+        Suffix: <&color[#858177]>⛏
+        permission: poleis.suffix.miner100
+
+Item_Seafarer_Suffix:
+    type: item
+    debug: false
+    material: fishing_rod
+    display name: <&6>Seafarer Level 100 Icon
+    lore:
+    - <empty>
+    - <&color[#0cfafa]>🎣
+    - <&f>Received by reaching Miner Level 100
+    - <empty>
+    - <proc[Suffix_Menu_ItemProc].context[poleis.suffix.seafarer100]>
+    flags:
+        Suffix: <&color[#0cfafa]>🎣
+        permission: poleis.suffix.seafarer100
+
+Item_Tekton_Suffix:
+    type: item
+    debug: false
+    material: birch_log
+    display name: <&6>Tekton Level 100 Icon
+    lore:
+    - <empty>
+    - <&color[#69522c]>🪓
+    - <&f>Received by reaching Tekton Level 100
+    - <empty>
+    - <proc[Suffix_Menu_ItemProc].context[poleis.suffix.tekton100]>
+    flags:
+        Suffix: <&color[#69522c]>🪓
+        permission: poleis.suffix.tekton100
+
+Item_Voidkhaos_Suffix:
+    type: item
+    debug: false
+    material: dragon_breath
+    display name: <&6>VoidKhaos Level 100 Icon
+    lore:
+    - <empty>
+    - <&color[#72017a]>✨
+    - <&f>Received by reaching VoidKhaos Level 100
+    - <empty>
+    - <proc[Suffix_Menu_ItemProc].context[poleis.suffix.voidkhaos100]>
+    flags:
+        Suffix: <&color[#72017a]>✨
+        permission: poleis.suffix.voidkhaos100
 
 # Event Handling
 Suffix_Menu_Handler:
