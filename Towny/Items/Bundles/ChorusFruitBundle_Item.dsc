@@ -11,9 +11,9 @@ ChorusFruit_Item:
         1:
             type: shaped
             input:
-            - Chorus Fruit|Chorus Fruit|Chorus Fruit
-            - Chorus Fruit|Chorus Fruit|Chorus Fruit
-            - Chorus Fruit|Chorus Fruit|Chorus Fruit
+            - Chorus_Fruit|Chorus_Fruit|Chorus_Fruit
+            - Chorus_Fruit|Chorus_Fruit|Chorus_Fruit
+            - Chorus_Fruit|Chorus_Fruit|Chorus_Fruit
 
 ChorusFruit_Uncraft:
     type: item
