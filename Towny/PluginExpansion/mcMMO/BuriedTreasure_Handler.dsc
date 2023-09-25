@@ -22,6 +22,13 @@ BuriedTreasure_Handler:
         on player right clicks block with:BuriedTreasure_Item using:off_hand:
         - determine cancelled
 
+SurpriseCake_Item:
+    type: item
+    material: cake
+    lore:
+    - <empty>
+    - <&color[#E67700]>Rotorz Surprise Cake
+
 BuriedTreasure_Item:
     type: item
     debug: false
@@ -43,7 +50,7 @@ BuriedTreasure_Data:
       - BannerPattern_Cache
       - dragon_egg
       - host_armor_trim_smithing_template
-      - cake[lore=<list[<empty>|<&color[#E67700]>Rotorz Surprise Cake]>]
+      - SurpriseCake_Item
       - ResetToken_Item
       - PlayerHead_Item
       - CommonPet_Cache
