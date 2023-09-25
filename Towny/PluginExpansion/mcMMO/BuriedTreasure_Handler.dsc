@@ -11,16 +11,20 @@ BuriedTreasure_Handler:
             - define chance 1
         - if <util.random_chance[<[chance]>]>:
             - give BuriedTreasure_Item to:<player.inventory>
-
         on player right clicks block with:BuriedTreasure_Item using:hand:
         - determine passively cancelled
         - take iteminhand quantity:1
-        - give to:<player.inventory> <script[BuriedTreasure_Data].data_key[data.drops].if_null[<list>].random>
+        - define reward <script[BuriedTreasure_Data].data_key[data.drops].if_null[<list>].random>
+        - if <[reward].starts_with[command<&co>]>:
+            - execute as_server "<[reward].after[command<&co>].after[<&dq>].before[<&dq>].replace[{player}].with[<player.name>]>"
+        - else:
+            - give to:<player.inventory> <[reward]>
         on player right clicks block with:BuriedTreasure_Item using:off_hand:
         - determine cancelled
 
 BuriedTreasure_Item:
     type: item
+    debug: false
     material: player_head
     display name: <&6>Treasure Chest Cache
     lore:
@@ -31,6 +35,7 @@ BuriedTreasure_Item:
 
 BuriedTreasure_Data:
     type: data
+    debug: false
     data:
       drops:
       - netherite_ingot

@@ -11,16 +11,20 @@ Geode_Handler:
             - define chance 1
         - if <util.random_chance[<[chance]>]>:
             - give Geode_Item to:<player.inventory>
-            
         on player right clicks block with:Geode_Item using:hand:
         - determine passively cancelled
         - take iteminhand quantity:1
-        - give to:<player.inventory> <script[Geode_Data].data_key[data.drops].if_null[<list>].random>
+        - define reward <script[Geode_Data].data_key[data.drops].if_null[<list>].random>
+        - if <[reward].starts_with[command<&co>]>:
+            - execute as_server "<[reward].after[command<&co>].after[<&dq>].before[<&dq>].replace[{player}].with[<player.name>]>"
+        - else:
+            - give to:<player.inventory> <[reward]>
         on player right clicks block with:Geode_Item using:off_hand:
         - determine cancelled
 
 Geode_Item:
     type: item
+    debug: false
     material: player_head
     display name: <&gradient[from=#51414F;to=#3A5081]>Geode
     lore:
@@ -31,6 +35,7 @@ Geode_Item:
 
 Geode_Data:
     type: data
+    debug: false
     data:
       drops:
       - coal
