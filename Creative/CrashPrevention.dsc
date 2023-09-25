@@ -13,4 +13,5 @@ CrashPrevention_Handler:
         on player dies:
         - determine cancelled
         on player potion effects added:
+        - stop if:<context.effect_type.equals[NIGHT_VISION]>
         - determine cancelled
