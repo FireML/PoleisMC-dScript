@@ -24,6 +24,7 @@ BuriedTreasure_Handler:
 
 SurpriseCake_Item:
     type: item
+    debug: false
     material: cake
     lore:
     - <empty>
