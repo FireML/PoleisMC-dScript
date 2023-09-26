@@ -6,7 +6,7 @@ CompressedGranite_Item:
     flags:
       PreventPlace: true
     mechanisms:
-      skull_skin: Blank
+      skull_skin: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWViM2IxMmI4MzkwYjg0YmU0YWI5MDhiNTE0YmVhYjdlMGU3ZTQ2MWE3M2EyY2U0ZDRhNjU1YzYyNWJkOTRjIn19fQ==
     recipes:
         1:
             type: shaped
@@ -34,7 +34,7 @@ DoubleCompressedGranite_Item:
     flags:
       PreventPlace: true
     mechanisms:
-      skull_skin: Blank
+      skull_skin: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzU5NjFjNThjMTg4ZmU2NzQzNTZlNWQ1NmEzNTY2MzU2ZThlZTBlM2YxMDMzNjA2M2MwOGQ4NjVmYjk2ZWYyNiJ9fX0=
     recipes:
         1:
             type: shaped
