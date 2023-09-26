@@ -2,7 +2,7 @@ CompressedNetherrack_Item:
     type: item
     debug: false
     material: player_head
-    display name: <&f>Compressed Netherrack
+    display name: <&f> Compressed Netherrack
     flags:
       PreventPlace: true
     mechanisms:
@@ -39,14 +39,14 @@ DoubleCompressedNetherrack_Item:
         1:
             type: shaped
             input:
-            - Compressed_Netherrack|Compressed_Netherrack|Compressed_Netherrack
-            - Compressed_Netherrack|Compressed_Netherrack|Compressed_Netherrack
-            - Compressed_Netherrack|Compressed_Netherrack|Compressed_Netherrack
+            - CompressedNetherrack_Item|CompressedNetherrack_Item|CompressedNetherrack_Item
+            - CompressedNetherrack_Item|CompressedNetherrack_Item|CompressedNetherrack_Item
+            - CompressedNetherrack_Item|CompressedNetherrack_Item|CompressedNetherrack_Item
 
 DoubleCompressedNetherrack_Uncraft:
     type: item
     debug: false
-    material: Compressed_Netherrack
+    material: CompressedNetherrack_Item
     no_id: true
     recipes:
         1:
@@ -67,14 +67,14 @@ TripleCompressedNetherrack_Item:
         1:
             type: shaped
             input:
-            - DoubleCompressed_Netherrack|DoubleCompressed_Netherrack|DoubleCompressed_Netherrack|
-            - DoubleCompressed_Netherrack|DoubleCompressed_Netherrack|DoubleCompressed_Netherrack|
-            - DoubleCompressed_Netherrack|DoubleCompressed_Netherrack|DoubleCompressed_Netherrack|
+            - DoubleCompressedNetherrack_Item|DoubleCompressedNetherrack_Item|DoubleCompressedNetherrack_Item|
+            - DoubleCompressedNetherrack_Item|DoubleCompressedNetherrack_Item|DoubleCompressedNetherrack_Item|
+            - DoubleCompressedNetherrack_Item|DoubleCompressedNetherrack_Item|DoubleCompressedNetherrack_Item|
 
 TripleCompressedNetherrack_Uncraft:
     type: item
     debug: false
-    material: Compressed_Netherrack
+    material: TripleCompressedNetherrack_Item
     no_id: true
     recipes:
         1:
