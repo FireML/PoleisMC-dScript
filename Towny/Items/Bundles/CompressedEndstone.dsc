@@ -1,0 +1,27 @@
+CompressedEndstone_Item:
+    type: item
+    debug: false
+    material: player_head
+    display name: <&f> Compressed Endstone
+    flags:
+      PreventPlace: true
+    mechanisms:
+      skull_skin: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTYzODhmNzQ2ZTZjNTMxNWYzNDQ3MWM2ZTVmMWNmOTRhZDc2OTY3ZGIzNjAwYWUxMjEyZmYzMDVmODI0MmE3MiJ9fX0=
+    recipes:
+        1:
+            type: shaped
+            input:
+            - Endstone|Endstone|Endstone
+            - Endstone|Endstone|Endstone
+            - Endstone|Endstone|Endstone
+
+CompressedEndstone_Uncraft:
+    type: item
+    debug: false
+    material: Endstone
+    no_id: true
+    recipes:
+        1:
+            type: shapeless
+            input: CompressedEndstone_Item
+            output_quantity: 9
