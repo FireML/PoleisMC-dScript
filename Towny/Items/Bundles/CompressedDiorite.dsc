@@ -6,7 +6,7 @@ CompressedDiorite_Item:
     flags:
       PreventPlace: true
     mechanisms:
-      skull_skin: Blank
+      skull_skin: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjZlZmY2YjExMDNkNjYyNjM4ZTEwMzBkNDk5Y2MxMDIwNDA5NjAyMzMwM2FkM2FlYmUzNjQ0MTQyYWZmNTBmMCJ9fX0=
     recipes:
         1:
             type: shaped
@@ -34,7 +34,7 @@ DoubleCompressedDiorite_Item:
     flags:
       PreventPlace: true
     mechanisms:
-      skull_skin: Blank
+      skull_skin: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGM4NjM3YmMwNjI4ZjU3MTBmODViOGQwNjc5Y2MyYzE5YWZlMGUxMDg5YjI0OGI2ZmRiNjdmNjg3YWU4MWRjMiJ9fX0=
     recipes:
         1:
             type: shaped
