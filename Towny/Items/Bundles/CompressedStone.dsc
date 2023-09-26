@@ -39,14 +39,14 @@ DoubleCompressedStone_Item:
         1:
             type: shaped
             input:
-            - DoubleCompressedStone_Item|DoubleCompressedStone_Item|DoubleCompressedStone_Item
-            - DoubleCompressedStone_Item|DoubleCompressedStone_Item|DoubleCompressedStone_Item
-            - DoubleCompressedStone_Item|DoubleCompressedStone_Item|DoubleCompressedStone_Item
+            - CompressedStone_Item|CompressedStone_Item|CompressedStone_Item
+            - CompressedStone_Item|CompressedStone_Item|CompressedStone_Item
+            - CompressedStone_Item|CompressedStone_Item|CompressedStone_Item
 
 DoubleCompressedStone_Uncraft:
     type: item
     debug: false
-    material: DoubleCompressedStone_Item
+    material: CompressedStone_Item
     no_id: true
     recipes:
         1:
