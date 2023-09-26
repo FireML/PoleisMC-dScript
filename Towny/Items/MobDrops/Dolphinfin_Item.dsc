@@ -12,10 +12,14 @@ DolphinFin_Item:
     - <&8>Brew Ingredient
     mechanisms:
       custom_model_data: 101
+    flags:
+      permission: poleis.jobperk.Seafarer.0
       
 DolphinFin_Handler:
     type: world
     debug: false
     events:
         on player kills dolphin chance:7.143:
+        - if <player.has_permission[poleis.jobperk.Seafarer.0].not>
+            - stop
         - drop DolphinFin_Item <context.entity.location>

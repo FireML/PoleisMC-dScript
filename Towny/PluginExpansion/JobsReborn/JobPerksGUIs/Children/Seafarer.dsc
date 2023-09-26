@@ -46,9 +46,10 @@ Seafarer_GUI_Recipe:
     material: lectern
     display name: <&color[#0cfafa]>Seafarer Level 25
     lore:
-    -    <&f><&n>Level 25 Perk: Double Coral
-    - <&b>╾⊰ A 33% chance for double
-    - <&b>╾⊰ drops from coral
+    -    <&f><&n>Level 25 Perk: Dolphin Fin drops
+    - <&b>╾⊰ A chance for Dolphins to drop
+    - <&b>╾⊰ a fin. You may use these in the
+    - <&b>╾⊰ Sailor Solice brew!
     - <empty>
     - <&b>╾⊰ This is a passive perk
     - <empty>
