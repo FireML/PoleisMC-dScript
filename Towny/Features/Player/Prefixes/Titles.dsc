@@ -5,7 +5,7 @@ Titles_Menu:
     title: Title: <player.flag[target_player].as[player].name>
     size: 45
     procedural items:
-    - define items <list[Item_Builder_Title|Item_CCEM_Title|Item_Tester_Title|Item_Daily1_Title|Item_Daily2_Title]>
+    - define items <list[Item_Builder_Title|Item_CCEM_Title|Item_Tester_Title|Item_Daily1_Title|Item_Daily2_Title|Item_Voter_Title]>
     - define hiddenitems <list[Item_Trader_Title]>
     - foreach <[hiddenitems]>:
         - if <player.flag[target_player].as[player].has_permission[<[value].as[item].flag[permission]>]>:
@@ -149,6 +149,21 @@ Item_Trader_Title:
     flags:
         title: §x§5§5§f§f§5§5T§x§4§4§e§e§4§4r§x§3§3§d§d§3§3a§x§2§2§c§c§2§2d§x§1§1§b§b§1§1e§x§0§0§a§a§0§0r
         permission: poleis.title.trader
+
+Item_Voter_Title:
+    type: item
+    debug: false
+    material: diamond_block
+    display name: <&gradient[from=#0ea4da;to=#6ec8e8]>Voter
+    lore:
+    - <empty>
+    - <&b>Voter Title
+    - <&f>Obtained from Voting
+    - <empty>
+    - <proc[Title_Menu_ItemProc].context[poleis.title.voter]>
+    flags:
+        title: <&gradient[from=#0ea4da;to=#6ec8e8]>Voter
+        permission: poleis.title.voter
 
 # Event Handling
 Title_Menu_Handler:
