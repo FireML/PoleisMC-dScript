@@ -39,14 +39,14 @@ DoubleCompressedCobblestone_Item:
         1:
             type: shaped
             input:
-            - Compressed_Cobblestone|Compressed_Cobblestone|Compressed_Cobblestone
-            - Compressed_Cobblestone|Compressed_Cobblestone|Compressed_Cobblestone
-            - Compressed_Cobblestone|Compressed_Cobblestone|Compressed_Cobblestone
+            - CompressedCobblestone_Item|CompressedCobblestone_Item|CompressedCobblestone_Item
+            - CompressedCobblestone_Item|CompressedCobblestone_Item|CompressedCobblestone_Item
+            - CompressedCobblestone_Item|CompressedCobblestone_Item|CompressedCobblestone_Item
 
 DoubleCompressedCobblestone_Uncraft:
     type: item
     debug: false
-    material: Compressed Cobblestone
+    material: CompressedCobblestone_Item
     no_id: true
     recipes:
         1:
@@ -67,14 +67,14 @@ TrippleCompressedCobblestone_Item:
         1:
             type: shaped
             input:
-            - Double_compressed_cobblestone|Double_compressed_cobblestone|Double_compressed_cobblestone
-            - Double_compressed_cobblestone|Double_compressed_cobblestone|Double_compressed_cobblestone
-            - Double_compressed_cobblestone|Double_compressed_cobblestone|Double_compressed_cobblestone
+            - DoubleCompressedCobblestone_Item|DoubleCompressedCobblestone_Item|DoubleCompressedCobblestone_Item
+            - DoubleCompressedCobblestone_Item|DoubleCompressedCobblestone_Item|DoubleCompressedCobblestone_Item
+            - DoubleCompressedCobblestone_Item|DoubleCompressedCobblestone_Item|DoubleCompressedCobblestone_Item
 
 CompressedItem_Uncraft:
     type: item
     debug: false
-    material: Double_compressed_cobblestone
+    material: DoubleCompressedCobblestone_Item
     no_id: true
     recipes:
         1:
