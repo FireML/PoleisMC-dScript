@@ -125,12 +125,12 @@ Item_Daily2_Title:
     material: cobblestone
     display name: <&7>Boulder
     lore:
-    - <&6><&o>The legendary boulder  that will return to the start. 
+    - <&6><&o>The legendary boulder that will return to the start.
     - <empty>
     - <&f>Received from having over
     - <&f>13 days of playtime
     - <empty>
-    - <proc[Title_Menu_ItemProc].context[poleis.title.daily1]>
+    - <proc[Title_Menu_ItemProc].context[poleis.title.daily2]>
     flags:
         title: <&7>Boulder
         permission: poleis.title.daily2
@@ -147,7 +147,7 @@ Item_Trader_Title:
     - <empty>
     - <proc[Title_Menu_ItemProc].context[poleis.title.trader]>
     flags:
-        title: §x§5§5§f§f§5§5T§x§4§4§e§e§4§4r§x§3§3§d§d§3§3a§x§2§2§c§c§2§2d§x§1§1§b§b§1§1e§x§0§0§a§a§0§0r
+        title: <&color[#55ff55]>T<&color[#44ee44]>r<&color[#33dd33]>a<&color[#22cc22]>d<&color[#11bb11]>e<&color[#00aa00]>r
         permission: poleis.title.trader
 
 Item_Voter_Title:
@@ -162,7 +162,7 @@ Item_Voter_Title:
     - <empty>
     - <proc[Title_Menu_ItemProc].context[poleis.title.voter]>
     flags:
-        title: <&gradient[from=#0ea4da;to=#6ec8e8]>Voter
+        title: <&color[#0ea4da]>V<&color[#26adde]>o<&color[#3eb6e1]>t<&color[#56bfe5]>e<&color[#6ec8e8]>r
         permission: poleis.title.voter
 
 # Event Handling
