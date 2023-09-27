@@ -6,7 +6,7 @@ Chemist_SafariNet_Item:
     lore:
     - <&color[#87ceeb]>Right Click to Capture
     - <&color[#87ceeb]>Shift + Right Click to Release
-    - Remaining Uses: 10 / 10
+    - <&a>Remaining Uses: 10 / 10
     - <empty>
     - <&color[#0de2e8]>Capturing & releasing entities
     - <&color[#0de2e8]>will remove all their stats!
@@ -35,7 +35,7 @@ Chemist_SafariNet_Handler:
     events:
         # Crafting
         on player crafts Chemist_SafariNet_Item:
-        - if <context.click_type> = SHIFT_LEFT:
+        - if <context.click_type> != LEFT:
           - determine cancelled
         # Capture
         on player right clicks entity with:Chemist_SafariNet_Item:
@@ -54,7 +54,7 @@ Chemist_SafariNet_Handler:
         - inventory flag slot:hand mob_color:<context.entity.color.if_null[]>
         - inventory flag slot:hand uses:++
         - inventory adjust slot:hand custom_model_data:202
-        - inventory adjust slot:hand "lore:<&color[#87ceeb]>Right Click to Capture|<&color[#87ceeb]>Shift + Right Click to Release|Remaining Uses: <element[9].sub[<context.item.flag[uses].if_null[0]>]> / 10"
+        - inventory adjust slot:hand "lore:<&color[#87ceeb]>Right Click to Capture|<&color[#87ceeb]>Shift + Right Click to Release|<&a>Remaining Uses: <element[9].sub[<context.item.flag[uses].if_null[0]>]> / 10"
         - inventory adjust slot:hand "display:<&color[#65e645]>Safari Net <&7>(<context.entity.translated_name>)"
         - narrate "<&color[#65e645]>Safari Net <&7>» <&color[#87CEEB]>Captured a <context.entity.translated_name>."
         - remove <context.entity>
@@ -78,7 +78,8 @@ Chemist_SafariNet_Handler:
         - narrate "<&color[#65e645]>Safari Net <&7>» <&color[#87CEEB]>Released the <entity[<context.item.flag[entity]>].translated_name>"
         - if <context.item.flag[uses].if_null[0]> >= 10:
             - take iteminhand
-            - narrate "<&color[#65e645]>Safari Net <&7>» <&c>Your Safari Net broke!
+            - narrate "<&color[#65e645]>Safari Net <&7>» <&c>Your Safari Net broke!"
+
 Chemist_SafariNet_Blacklist:
     type: data
     debug: false
