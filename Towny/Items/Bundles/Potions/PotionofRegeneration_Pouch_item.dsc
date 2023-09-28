@@ -1,6 +1,6 @@
   PotionofRegeneration_Pouch_item:
     type: item
-    debug: true
+    debug: false
     material: player_head
     display name: <&color[#CD5CAB]>Potion of Regeneration Pouch
     lore:
