@@ -50,9 +50,9 @@ Chemist_GUI_Recipe:
     - <&b>╾⊰ A tool that will help
     - <&b>╾⊰ you transport mobs!
     - <empty>
-    - <&b>╾⊰ This will work only
-    - <&b>╾⊰ on naturally spawning
-    - <&b>╾⊰ mobs.
+    - <&b>╾⊰ This will work only on naturally
+    - <&b>╾⊰ spawning mobs and for those who
+    - <&b>╾⊰ have reached level 25 in Chemist.
     - <empty>
     - <&b>╾⊰ Catching and releasing an entity
     - <&b>╾⊰ with the safari net will reset all
