@@ -1,6 +1,6 @@
 PotionofHealing_Pouch_item:
     type: item
-    debug: true
+    debug: false
     material: player_head
     display name: <&color[#F82423]>Potion of Healing Pouch
     lore:
