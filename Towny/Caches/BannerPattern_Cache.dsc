@@ -2,6 +2,8 @@ BannerPattern_Cache:
     type: item
     debug: false
     material: player_head
+    mechanisms:
+      skull_skin: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzYxODQ2MTBjNTBjMmVmYjcyODViYzJkMjBmMzk0MzY0ZTgzNjdiYjMxNDg0MWMyMzhhNmE1MjFhMWVlMTJiZiJ9fX0=
     display name: <&f>Banner Pattern Cache
     lore:
     - <empty>
@@ -26,8 +28,6 @@ BannerPattern_Cache_Handler:
 BannerPattern_Cache_Items:
     type: data
     debug: false
-    mechanisms:
-      skull_skin: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzYxODQ2MTBjNTBjMmVmYjcyODViYzJkMjBmMzk0MzY0ZTgzNjdiYjMxNDg0MWMyMzhhNmE1MjFhMWVlMTJiZiJ9fX0=
     items:
     - FLOWER_BANNER_PATTERN
     - GLOBE_BANNER_PATTERN
