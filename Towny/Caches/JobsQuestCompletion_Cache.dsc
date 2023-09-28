@@ -1,5 +1,5 @@
 JobsQuestCompletion_Cache:
-    type: world
+    type: item
     debug: false
     material: player_head
     mechanisms:
