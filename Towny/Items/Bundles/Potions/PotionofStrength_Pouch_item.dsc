@@ -19,14 +19,14 @@ PotionofStrength_Pouch_item:
         1:
             type: shaped
             input:
-            - potion[potion_effects=<map[type=INCREASE_DAMAGE;upgraded=false;extended=false]>]|potion[potion_effects=<map[type=INCREASE_DAMAGE;upgraded=false;extended=false]>]|potion[potion_effects=<map[type=INCREASE_DAMAGE;upgraded=false;extended=false]>]
-            - potion[potion_effects=<map[type=INCREASE_DAMAGE;upgraded=false;extended=false]>]|potion[potion_effects=<map[type=INCREASE_DAMAGE;upgraded=false;extended=false]>]|potion[potion_effects=<map[type=INCREASE_DAMAGE;upgraded=false;extended=false]>]
-            - potion[potion_effects=<map[type=INCREASE_DAMAGE;upgraded=false;extended=false]>]|potion[potion_effects=<map[type=INCREASE_DAMAGE;upgraded=false;extended=false]>]|potion[potion_effects=<map[type=INCREASE_DAMAGE;upgraded=false;extended=false]>]
+            - potion[potion_effects=<map[type=STRENGTH;upgraded=false;extended=false]>]|potion[potion_effects=<map[type=STRENGTH;upgraded=false;extended=false]>]|potion[potion_effects=<map[type=STRENGTH;upgraded=false;extended=false]>]
+            - potion[potion_effects=<map[type=STRENGTH;upgraded=false;extended=false]>]|potion[potion_effects=<map[type=STRENGTH;upgraded=false;extended=false]>]|potion[potion_effects=<map[type=STRENGTH;upgraded=false;extended=false]>]
+            - potion[potion_effects=<map[type=STRENGTH;upgraded=false;extended=false]>]|potion[potion_effects=<map[type=STRENGTH;upgraded=false;extended=false]>]|potion[potion_effects=<map[type=STRENGTH;upgraded=false;extended=false]>]
 
 PotionofStrength_Pouch_Uncraft:
     type: item
     debug: false
-    material: potion[potion_effects=<map[type=INCREASE_DAMAGE;upgraded=false;extended=false]>]
+    material: potion[potion_effects=<map[type=STRENGTH;upgraded=false;extended=false]>]
     no_id: true
     recipes:
         1:
@@ -39,8 +39,8 @@ PotionofStrength_Pouch_Handler:
   events:
     on player crafts potion:
     - determine cancelled if:<context.click_type.equals[LEFT].not>
-    - if <context.item.with[quantity=1]> == <item[potion[potion_effects=<map[type=INCREASE_DAMAGE;upgraded=false;extended=false]>]]>:
+    - if <context.item.with[quantity=1]> == <item[potion[potion_effects=<map[type=STRENGTH;upgraded=false;extended=false]>]]>:
       - determine passively cancelled
       - take item:PotionofStrength_Pouch_item quantity:1 from:<context.inventory>
       - repeat 9:
-        - give to:<player.inventory> <item[potion[potion_effects=<map[type=INCREASE_DAMAGE;upgraded=false;extended=false]>]]>
+        - give to:<player.inventory> <item[potion[potion_effects=<map[type=STRENGTH;upgraded=false;extended=false]>]]>
