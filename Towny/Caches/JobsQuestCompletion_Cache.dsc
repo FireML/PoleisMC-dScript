@@ -1,0 +1,316 @@
+JobsQuestCompletion_Cache:
+    type: world
+    debug: false
+    material: player_head
+    mechanisms:
+        skull_skin: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODQ0NDk4YTBmZTI3ODk1NmUzZDA0MTM1ZWY0YjEzNDNkMDU0OGE3ZTIwOGM2MWIxZmI2ZjNiNGRiYzI0MGRhOCJ9fX0=
+    display name: <&color[#FFD700]>Ponos' Cache
+    lore:
+    - <empty>
+    - <&a>Right Click to Open
+    flags:
+      PreventPlace: true
+      preventequip: true
+
+JobsQuestCompletion_Cache_Handler:
+    type: world
+    debug: false
+    events:
+        on player right clicks block with:JobsQuestCompletion_Cache using:hand:
+        - determine passively cancelled
+        - take iteminhand quantity:1
+        - define reward <script[JobsQuestCompletion_Cache_Items].data_key[items].random>
+        - if <[reward].starts_with[command<&co>]>:
+            - execute as_server "<[reward].after[command<&co>].after[<&dq>].before[<&dq>].replace[{player}].with[<player.name>]>"
+        - else:
+            - give <[reward]>
+
+JobsQuestCompletion_Cache_Items:
+    type: data
+    debug: false
+    data:
+      drops:
+      - netherite_ingot
+      - LegendaryPet_Cache
+      - BannerPattern_Cache
+      - dragon_egg
+      - host_armor_trim_smithing_template
+      - netherite_scrap
+      - slime_ball
+      - tide_armor_trim_smithing_template
+      - musicdisc_cache
+      - ResetToken_Item
+      - PlayerHead_Item
+      - SurpriseCake_Item
+      - command:"cc give p DivineCrate 1 {player}"
+      - RepairToken_Item
+      - RepairToken_Item
+      - emerald
+      - emerald
+      - diamond
+      - diamond
+      - amethyst_shard
+      - amethyst_shard
+      - echo_shard
+      - echo_shard
+      - nether_star
+      - nether_star
+      - sniffer_egg
+      - sniffer_egg
+      - totem_of_undying
+      - totem_of_undying
+      - enchanted_golden_apple
+      - enchanted_golden_apple
+      - ghast_tear
+      - ghast_tear
+      - RarePet_Cache
+      - RarePet_Cache
+      - command:"cc give p LegendaryCrate 1 {player}"
+      - command:"cc give p LegendaryCrate 1 {player}"
+      - trident
+      - trident
+      - heart_of_the_sea
+      - heart_of_the_sea
+      - nautilus_shell
+      - nautilus_shell
+      - seagrass
+      - seagrass
+      - sea_pickle
+      - sea_pickle
+      - kelp
+      - kelp
+      - command:"cc give p RareCrate 1 {player}"
+      - command:"cc give p RareCrate 1 {player}"
+      - command:"cc give p RareCrate 1 {player}"
+      - UnommonPet_Cache
+      - UnommonPet_Cache
+      - UnommonPet_Cache
+      - HorseArmor_Cache
+      - HorseArmor_Cache
+      - HorseArmor_Cache
+      - chorus_flower
+      - chorus_flower
+      - chorus_flower
+      - name_tag
+      - name_tag
+      - name_tag
+      - blaze_rod
+      - blaze_rod
+      - blaze_rod
+      - carrot
+      - carrot
+      - carrot
+      - potato
+      - potato
+      - potato
+      - glowstone_dust
+      - glowstone_dust
+      - glowstone_dust
+      - ender_pearl
+      - ender_pearl
+      - ender_pearl
+      - string
+      - string
+      - string
+      - gunpowder
+      - gunpowder
+      - gunpowder
+      - lapis_lazuli
+      - lapis_lazuli
+      - lapis_lazuli
+      - redstone
+      - redstone
+      - redstone
+      - brain_coral
+      - brain_coral
+      - brain_coral
+      - brain_coral_block
+      - brain_coral_block
+      - brain_coral_block
+      - brain_coral_wall_fan
+      - brain_coral_wall_fan
+      - brain_coral_wall_fan
+      - brain_coral_fan
+      - brain_coral_fan
+      - brain_coral_fan
+      - bubble_coral
+      - bubble_coral
+      - bubble_coral
+      - bubble_coral_block
+      - bubble_coral_block
+      - bubble_coral_block
+      - bubble_coral_wall_fan
+      - bubble_coral_wall_fan
+      - bubble_coral_wall_fan
+      - bubble_coral_fan
+      - bubble_coral_fan
+      - bubble_coral_fan
+      - fire_coral
+      - fire_coral
+      - fire_coral
+      - fire_coral_block
+      - fire_coral_block
+      - fire_coral_block
+      - fire_coral_wall_fan
+      - fire_coral_wall_fan
+      - fire_coral_wall_fan
+      - fire_coral_fan
+      - fire_coral_fan
+      - fire_coral_fan
+      - horn_coral
+      - horn_coral
+      - horn_coral
+      - horn_coral_block
+      - horn_coral_block
+      - horn_coral_block
+      - horn_coral_wall_fan
+      - horn_coral_wall_fan
+      - horn_coral_wall_fan
+      - horn_coral_fan
+      - horn_coral_fan
+      - horn_coral_fan
+      - angler_pottery_sherd
+      - angler_pottery_sherd
+      - angler_pottery_sherd
+      - archer_pottery_sherd
+      - archer_pottery_sherd
+      - archer_pottery_sherd
+      - arms_up_pottery_sherd
+      - arms_up_pottery_sherd
+      - arms_up_pottery_sherd
+      - blade_pottery_sherd
+      - blade_pottery_sherd
+      - blade_pottery_sherd
+      - brewer_pottery_sherd
+      - brewer_pottery_sherd
+      - brewer_pottery_sherd
+      - burn_pottery_sherd
+      - burn_pottery_sherd
+      - burn_pottery_sherd
+      - danger_pottery_sherd
+      - danger_pottery_sherd
+      - danger_pottery_sherd
+      - explorer_pottery_sherd
+      - explorer_pottery_sherd
+      - explorer_pottery_sherd
+      - friend_pottery_sherd
+      - friend_pottery_sherd
+      - friend_pottery_sherd
+      - heart_pottery_sherd
+      - heart_pottery_sherd
+      - heart_pottery_sherd
+      - heartbreak_pottery_sherd
+      - heartbreak_pottery_sherd
+      - heartbreak_pottery_sherd
+      - howl_pottery_sherd
+      - howl_pottery_sherd
+      - howl_pottery_sherd
+      - miner_pottery_sherd
+      - miner_pottery_sherd
+      - miner_pottery_sherd
+      - mourner_pottery_sherd
+      - mourner_pottery_sherd
+      - mourner_pottery_sherd
+      - plenty_pottery_sherd
+      - plenty_pottery_sherd
+      - plenty_pottery_sherd
+      - prize_pottery_sherd
+      - prize_pottery_sherd
+      - prize_pottery_sherd
+      - sheaf_pottery_sherd
+      - sheaf_pottery_sherd
+      - sheaf_pottery_sherd
+      - skull_pottery_sherd
+      - skull_pottery_sherd
+      - skull_pottery_sherd
+      - snort_pottery_sherd
+      - snort_pottery_sherd
+      - snort_pottery_sherd
+      - command:"cc give p CommonCrate 1 {player}"
+      - command:"cc give p CommonCrate 1 {player}"
+      - command:"cc give p CommonCrate 1 {player}"
+      - command:"cc give p CommonCrate 1 {player}"
+      - CommonPet_Cache
+      - CommonPet_Cache
+      - CommonPet_Cache
+      - CommonPet_Cache
+      - coal
+      - coal
+      - coal
+      - coal
+      - copper_ingot
+      - copper_ingot
+      - copper_ingot
+      - copper_ingot
+      - iron_ingot
+      - iron_ingot
+      - iron_ingot
+      - iron_ingot
+      - gold_ingot
+      - gold_ingot
+      - gold_ingot
+      - gold_ingot
+      - dead_horn_coral
+      - dead_horn_coral
+      - dead_horn_coral
+      - dead_horn_coral
+      - dead_horn_coral_block
+      - dead_horn_coral_block
+      - dead_horn_coral_block
+      - dead_horn_coral_block
+      - dead_horn_coral_wall_fan
+      - dead_horn_coral_wall_fan
+      - dead_horn_coral_wall_fan
+      - dead_horn_coral_wall_fan
+      - dead_horn_coral_fan
+      - dead_horn_coral_fan
+      - dead_horn_coral_fan
+      - dead_horn_coral_fan
+      - dead_brain_coral
+      - dead_brain_coral
+      - dead_brain_coral
+      - dead_brain_coral
+      - dead_brain_coral_block
+      - dead_brain_coral_block
+      - dead_brain_coral_block
+      - dead_brain_coral_block
+      - dead_brain_coral_wall_fan
+      - dead_brain_coral_wall_fan
+      - dead_brain_coral_wall_fan
+      - dead_brain_coral_wall_fan
+      - dead_brain_coral_fan
+      - dead_brain_coral_fan
+      - dead_brain_coral_fan
+      - dead_brain_coral_fan
+      - dead_bubble_coral
+      - dead_bubble_coral
+      - dead_bubble_coral
+      - dead_bubble_coral
+      - dead_bubble_coral_block
+      - dead_bubble_coral_block
+      - dead_bubble_coral_block
+      - dead_bubble_coral_block
+      - dead_bubble_coral_wall_fan
+      - dead_bubble_coral_wall_fan
+      - dead_bubble_coral_wall_fan
+      - dead_bubble_coral_wall_fan
+      - dead_bubble_coral_fan
+      - dead_bubble_coral_fan
+      - dead_bubble_coral_fan
+      - dead_bubble_coral_fan
+      - dead_fire_coral
+      - dead_fire_coral
+      - dead_fire_coral
+      - dead_fire_coral
+      - dead_fire_coral_block
+      - dead_fire_coral_block
+      - dead_fire_coral_block
+      - dead_fire_coral_block
+      - dead_fire_coral_wall_fan
+      - dead_fire_coral_wall_fan
+      - dead_fire_coral_wall_fan
+      - dead_fire_coral_wall_fan
+      - dead_fire_coral_fan
+      - dead_fire_coral_fan
+      - dead_fire_coral_fan
+      - dead_fire_coral_fan
