@@ -38,7 +38,7 @@ Chemist_SafariNet_Handler:
         - if <context.click_type> != LEFT:
           - determine cancelled
         # Capture
-        on player right clicks entity with:Chemist_SafariNet_Item:
+        on player right clicks entity with:Chemist_SafariNet_Item permission:poleis.jobperk.chemist.0:
         - ratelimit <player> 5t
         - stop if:<context.hand.equals[offhand]>
         - determine passively cancelled
@@ -59,7 +59,7 @@ Chemist_SafariNet_Handler:
         - narrate "<&color[#65e645]>Safari Net <&7>» <&color[#87CEEB]>Captured a <context.entity.translated_name>."
         - remove <context.entity>
         # Release
-        on player right clicks block with:Chemist_SafariNet_Item using:hand flagged:!safarinet.norepeats:
+        on player right clicks block with:Chemist_SafariNet_Item using:hand flagged:!safarinet.norepeats permission:poleis.jobperk.chemist.0:
         - ratelimit <player> 5t
         - stop if:<player.is_sneaking.not>
         - stop if:<context.location.exists.not>
