@@ -15,7 +15,9 @@ DiscordVerifyHandler:
         # If the player exists
         - if <[player]> != null:
             # Check if the player is already verified
-            - stop if:<[player].has_flag[DiscordAccount]>
+            - if <[player].has_flag[DiscordAccount]>:
+                - ~discordinteraction reply interaction:<context.interaction> ephemeral "This minecraft user is already verified."
+                - stop
             # Apply flags for reference in the command
             - flag <[player]> Verification:<context.new_message.author> expire:30s
             - flag <[player]> VerificationUsername:<context.new_message.author.name> expire:30s
@@ -26,6 +28,28 @@ DiscordVerifyHandler:
         - else:
             # Message the discord user
             - ~discordmessage id:Assistant user:<context.new_message.author.id> "The player you specified isn't online"
+        on discord slash command for:Assistant channel:1031901318501122058 name:verify:
+        # Stop if the server isn't live
+        - stop if:<server.port.equals[31566].not>
+        # Define the player for easy reference
+        - define player <server.match_offline_player[<context.options.get[username]>].if_null[null]>
+        # If the player exists
+        - if <[player]> != null:
+            # Check if the player is already verified
+            - if <[player].has_flag[DiscordAccount]>:
+                - ~discordinteraction reply interaction:<context.interaction> ephemeral "This minecraft user is already verified."
+                - stop
+            # Apply flags for reference in the command
+            - flag <[player]> Verification:<context.interaction.user> expire:30s
+            - flag <[player]> VerificationUsername:<context.interaction.user.name> expire:30s
+            # Tell the player and link to the command
+            - ~discordinteraction reply interaction:<context.interaction> ephemeral "Request has been sent to your Minecraft User."
+            - narrate "<proc[ServerName]> <&6><context.interaction.user.name> <&color[#87CEEB]>is trying to verify with your username." targets:<[player]>
+            - narrate "<&a><element[Confirm this is you by clicking <&n>here].on_click[/discordverify confirm]>" targets:<[player]>
+        # If the player doesn't exist
+        - else:
+            # Message the discord user
+            - ~discordinteraction reply interaction:<context.interaction> ephemeral "The player you specified isn't online"
         # Reverify a player if they rejoin the discord server
         on discord user joins group:995362137339858944 for:Assistant:
         # Stop if the server isn't live
@@ -110,7 +134,7 @@ DiscordVerifyCommand:
             - flag <player> DiscordAccountName:!
         - case resend:
             - stop if:<player.is_op.not>
-            - ~discordmessage id:Assistant channel:1031901318501122058 <discord_embed[title=How to Verify;description=To verify your account, please type your minecraft username in this channel.<n><n>You must then enter the towny server and type `/discordverify confirm` in-game.<n><n>To unverify, type `/discordverify reset` on the towny server.]>
+            - ~discordmessage id:Assistant channel:1031901318501122058 <discord_embed[title=How to Verify;description=To verify your account, please type your minecraft username in this channel.<n>If this does not work, you can also use `/verify` in this channel.<n><n>You must then enter the towny server and type `/discordverify confirm` in-game.<n><n>To unverify, type `/discordverify reset` on the towny server.]>
         # If arg isn't confirm or reset
         - default:
             # Tell the player how to use the command
