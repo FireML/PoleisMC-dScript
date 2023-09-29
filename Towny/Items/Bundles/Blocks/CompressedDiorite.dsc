@@ -2,7 +2,7 @@ CompressedDiorite_Item:
     type: item
     debug: false
     material: player_head
-    display name: <&f> Compressed Diorite
+    display name: <&f>Compressed Diorite
     flags:
       PreventPlace: true
     mechanisms:
@@ -30,7 +30,7 @@ DoubleCompressedDiorite_Item:
     type: item
     debug: false
     material: player_head
-    display name: <&f> Double Compressed Diorite
+    display name: <&f>Double Compressed Diorite
     flags:
       PreventPlace: true
     mechanisms:

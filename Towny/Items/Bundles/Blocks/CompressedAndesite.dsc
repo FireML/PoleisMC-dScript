@@ -2,7 +2,7 @@ CompressedAndesite_Item:
     type: item
     debug: false
     material: player_head
-    display name: <&f> Compressed Andesite
+    display name: <&f>Compressed Andesite
     flags:
       PreventPlace: true
     mechanisms:
@@ -30,7 +30,7 @@ DoubleCompressedAndesite_Item:
     type: item
     debug: false
     material: player_head
-    display name: <&f> Double Compressed Andesite
+    display name: <&f>Double Compressed Andesite
     flags:
       PreventPlace: true
     mechanisms:

@@ -2,7 +2,7 @@ CompressedStone_Item:
     type: item
     debug: false
     material: player_head
-    display name: <&f> Compressed Stone
+    display name: <&f>Compressed Stone
     flags:
       PreventPlace: true
     mechanisms:
@@ -30,7 +30,7 @@ DoubleCompressedStone_Item:
     type: item
     debug: false
     material: player_head
-    display name: <&f> Double Compressed Stone
+    display name: <&f>Double Compressed Stone
     flags:
       PreventPlace: true
     mechanisms:
@@ -58,7 +58,7 @@ TripleCompressedStone_Item:
     type: item
     debug: false
     material: player_head
-    display name: <&f> Tripple Compressed Stone
+    display name: <&f>Triple Compressed Stone
     flags:
       PreventPlace: true
     mechanisms:

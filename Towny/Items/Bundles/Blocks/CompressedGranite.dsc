@@ -2,7 +2,7 @@ CompressedGranite_Item:
     type: item
     debug: false
     material: player_head
-    display name: <&f> Compressed Granite
+    display name: <&f>Compressed Granite
     flags:
       PreventPlace: true
     mechanisms:
@@ -30,7 +30,7 @@ DoubleCompressedGranite_Item:
     type: item
     debug: false
     material: player_head
-    display name: <&f> Double Compressed Granite
+    display name: <&f>Double Compressed Granite
     flags:
       PreventPlace: true
     mechanisms:

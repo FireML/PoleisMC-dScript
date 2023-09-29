@@ -54,7 +54,7 @@ DoubleCompressedCobblestone_Uncraft:
             input: DoubleCompressedCobblestone_Item
             output_quantity: 9
 
-TrippleCompressedCobblestone_Item:
+TripleCompressedCobblestone_Item:
     type: item
     debug: false
     material: player_head
@@ -71,7 +71,7 @@ TrippleCompressedCobblestone_Item:
             - DoubleCompressedCobblestone_Item|DoubleCompressedCobblestone_Item|DoubleCompressedCobblestone_Item
             - DoubleCompressedCobblestone_Item|DoubleCompressedCobblestone_Item|DoubleCompressedCobblestone_Item
 
-CompressedItem_Uncraft:
+TripleCompressedCobblestone_Uncraft:
     type: item
     debug: false
     material: DoubleCompressedCobblestone_Item
@@ -79,5 +79,5 @@ CompressedItem_Uncraft:
     recipes:
         1:
             type: shapeless
-            input: TripleCompressedCoblestone_Item
+            input: TripleCompressedCobblestone_Item
             output_quantity: 9

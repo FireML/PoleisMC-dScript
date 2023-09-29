@@ -2,7 +2,7 @@ CompressedSand_Item:
     type: item
     debug: false
     material: player_head
-    display name: <&f> Compressed Sand
+    display name: <&f>Compressed Sand
     flags:
       PreventPlace: true
     mechanisms:

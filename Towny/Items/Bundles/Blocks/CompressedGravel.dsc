@@ -2,7 +2,7 @@ CompressedGravel_Item:
     type: item
     debug: false
     material: player_head
-    display name: <&f> Compressed Gravel
+    display name: <&f>Compressed Gravel
     flags:
       PreventPlace: true
     mechanisms:

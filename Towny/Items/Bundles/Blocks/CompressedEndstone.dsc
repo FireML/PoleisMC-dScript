@@ -2,7 +2,7 @@ CompressedEndstone_Item:
     type: item
     debug: false
     material: player_head
-    display name: <&f> Compressed Endstone
+    display name: <&f>Compressed Endstone
     flags:
       PreventPlace: true
     mechanisms:
@@ -11,14 +11,14 @@ CompressedEndstone_Item:
         1:
             type: shaped
             input:
-            - Endstone|Endstone|Endstone
-            - Endstone|Endstone|Endstone
-            - Endstone|Endstone|Endstone
+            - End_stone|End_stone|End_stone
+            - End_stone|End_stone|End_stone
+            - End_stone|End_stone|End_stone
 
 CompressedEndstone_Uncraft:
     type: item
     debug: false
-    material: Endstone
+    material: End_stone
     no_id: true
     recipes:
         1:
