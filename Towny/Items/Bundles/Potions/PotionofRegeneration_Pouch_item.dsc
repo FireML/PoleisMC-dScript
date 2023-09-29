@@ -1,4 +1,4 @@
-PotionofRegeneration_Pouch_item:
+  PotionofRegeneration_Pouch_item:
     type: item
     debug: false
     material: player_head
@@ -14,19 +14,19 @@ PotionofRegeneration_Pouch_item:
     flags:
       PreventPlace: true
     mechanisms:
-      skull_skin: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjNkMzU2Yjg2MTE4ZmY4YzQ4YzExOWVmM2QyYWM5MGMxYWQxMzkyODkzMDIyZjgwYjlkYzE2OGMzNmRiMmE1NiJ9fX0=
+      skull_skin: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTBhMTRhOGNmMDkyZDBjZDE2OTMzYmUyZGM5ZDQ0MGZiMzBiNTE1OTIxZmM2YjY4Y2RjYzE5YWJmODY0NmZjZiJ9fX0=
     recipes:
         1:
             type: shaped
             input:
-            - potion[potion_effects=<map[type=REGENERATION;upgraded=false;extended=false]>]|potion[potion_effects=<map[type=REGENERATION;upgraded=false;extended=false]>]|potion[potion_effects=<map[type=REGENERATION;upgraded=false;extended=false]>]
-            - potion[potion_effects=<map[type=REGENERATION;upgraded=false;extended=false]>]|potion[potion_effects=<map[type=REGENERATION;upgraded=false;extended=false]>]|potion[potion_effects=<map[type=REGENERATION;upgraded=false;extended=false]>]
-            - potion[potion_effects=<map[type=REGENERATION;upgraded=false;extended=false]>]|potion[potion_effects=<map[type=REGENERATION;upgraded=false;extended=false]>]|potion[potion_effects=<map[type=REGENERATION;upgraded=false;extended=false]>]
+            - potion[potion_effects=<map[type=REGEN;upgraded=false;extended=false]>]|potion[potion_effects=<map[type=REGEN;upgraded=false;extended=false]>]|potion[potion_effects=<map[type=REGEN;upgraded=false;extended=false]>]
+            - potion[potion_effects=<map[type=REGEN;upgraded=false;extended=false]>]|potion[potion_effects=<map[type=REGEN;upgraded=false;extended=false]>]|potion[potion_effects=<map[type=REGEN;upgraded=false;extended=false]>]
+            - potion[potion_effects=<map[type=REGEN;upgraded=false;extended=false]>]|potion[potion_effects=<map[type=REGEN;upgraded=false;extended=false]>]|potion[potion_effects=<map[type=REGEN;upgraded=false;extended=false]>]
 
 PotionofRegeneration_Pouch_Uncraft:
     type: item
     debug: false
-    material: potion[potion_effects=<map[type=REGENERATION;upgraded=false;extended=false]>]
+    material: potion[potion_effects=<map[type=REGEN;upgraded=false;extended=false]>]
     no_id: true
     recipes:
         1:
@@ -39,8 +39,8 @@ PotionofRegeneration_Pouch_Handler:
   events:
     on player crafts potion:
     - determine cancelled if:<context.click_type.equals[LEFT].not>
-    - if <context.item.with[quantity=1]> == <item[potion[potion_effects=<map[type=REGENERATION;upgraded=false;extended=false]>]]>:
+    - if <context.item.with[quantity=1]> == <item[potion[potion_effects=<map[type=REGEN;upgraded=false;extended=false]>]]>:
       - determine passively cancelled
       - take item:PotionofRegeneration_Pouch_item quantity:1 from:<context.inventory>
       - repeat 9:
-        - give to:<player.inventory> <item[potion[potion_effects=<map[type=REGENERATION;upgraded=false;extended=false]>]]>
+        - give to:<player.inventory> <item[potion[potion_effects=<map[type=REGEN;upgraded=false;extended=false]>]]>

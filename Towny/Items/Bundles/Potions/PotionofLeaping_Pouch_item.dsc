@@ -14,19 +14,19 @@ PotionofLeaping_Pouch_item:
     flags:
       PreventPlace: true
     mechanisms:
-      skull_skin: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjVlZDcwYWJjNWM4NjI0MmQzMGQ2NDRiYWMxMTM4MDY3YWQ4N2RjMjk4NjBmNjhkZjZjMjg0ODgwNDJkZiJ9fX0=
+      skull_skin: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTlmNGM5YzkzNDI4NmY0YWQzNTg4NzJiNjQyN2Y0Y2I3NDM1MzJkYTcwOWVkMzY5OGU5YzI2OWM4NzU3YzYzMiJ9fX0=
     recipes:
         1:
             type: shaped
             input:
-            - potion[potion_effects=<map[type=JUMP_BOOST;upgraded=false;extended=false]>]|potion[potion_effects=<map[type=JUMP_BOOST;upgraded=false;extended=false]>]|potion[potion_effects=<map[type=JUMP_BOOST;upgraded=false;extended=false]>]
-            - potion[potion_effects=<map[type=JUMP_BOOST;upgraded=false;extended=false]>]|potion[potion_effects=<map[type=JUMP_BOOST;upgraded=false;extended=false]>]|potion[potion_effects=<map[type=JUMP_BOOST;upgraded=false;extended=false]>]
-            - potion[potion_effects=<map[type=JUMP_BOOST;upgraded=false;extended=false]>]|potion[potion_effects=<map[type=JUMP_BOOST;upgraded=false;extended=false]>]|potion[potion_effects=<map[type=JUMP_BOOST;upgraded=false;extended=false]>]
+            - potion[potion_effects=<map[type=JUMP;upgraded=false;extended=false]>]|potion[potion_effects=<map[type=JUMP;upgraded=false;extended=false]>]|potion[potion_effects=<map[type=JUMP;upgraded=false;extended=false]>]
+            - potion[potion_effects=<map[type=JUMP;upgraded=false;extended=false]>]|potion[potion_effects=<map[type=JUMP;upgraded=false;extended=false]>]|potion[potion_effects=<map[type=JUMP;upgraded=false;extended=false]>]
+            - potion[potion_effects=<map[type=JUMP;upgraded=false;extended=false]>]|potion[potion_effects=<map[type=JUMP;upgraded=false;extended=false]>]|potion[potion_effects=<map[type=JUMP;upgraded=false;extended=false]>]
 
 PotionofLeaping_Pouch_Uncraft:
     type: item
     debug: false
-    material: potion[potion_effects=<map[type=JUMP_BOOST;upgraded=false;extended=false]>]
+    material: potion[potion_effects=<map[type=JUMP;upgraded=false;extended=false]>]
     no_id: true
     recipes:
         1:
@@ -39,8 +39,8 @@ PotionofLeaping_Pouch_Handler:
   events:
     on player crafts potion:
     - determine cancelled if:<context.click_type.equals[LEFT].not>
-    - if <context.item.with[quantity=1]> == <item[potion[potion_effects=<map[type=JUMP_BOOST;upgraded=false;extended=false]>]]>:
+    - if <context.item.with[quantity=1]> == <item[potion[potion_effects=<map[type=JUMP;upgraded=false;extended=false]>]]>:
       - determine passively cancelled
       - take item:PotionofLeaping_Pouch_item quantity:1 from:<context.inventory>
       - repeat 9:
-        - give to:<player.inventory> <item[potion[potion_effects=<map[type=JUMP_BOOST;upgraded=false;extended=false]>]]>
+        - give to:<player.inventory> <item[potion[potion_effects=<map[type=JUMP;upgraded=false;extended=false]>]]>
