@@ -35,6 +35,6 @@ PT_SpawnerCore_Enderman_Register:
         - foreach <server.flag[spawners.endermanNerf].if_null[<list>]> as:cube:
             - if <[cube].contains[<[loc]>]>:
                 - stop
-        - flag server spawners.endermanNerf:->:<[cuboid]> expire:10m
+        - flag server spawners.endermanNerf:->:<[cuboid]> expire:15m
         - flag server SpawnerDrops.Cores.Enderman:++
         - drop PT_SpawnerCore_Enderman <context.entity.location>
