@@ -200,7 +200,7 @@ Prefix_Menu_Handler:
         - define player <player.flag[target_player]>
         - define playername <[player].name>
         - if <context.item.has_flag[prefix]> && <[player].has_permission[<context.item.flag[permission]>]>:
-            - if <player.has_permission[group.helper]>:
+            - if <player.has_permission[poleis.staff]>:
                 - execute as_server "lp user <[playername]> meta setprefix <&b>*<context.item.flag[prefix]>" silent
                 - narrate "<&color[#87CEEB]>Set <[playername]>'s prefix to <&b>*<context.item.flag[prefix].parse_color>"
             - else:
