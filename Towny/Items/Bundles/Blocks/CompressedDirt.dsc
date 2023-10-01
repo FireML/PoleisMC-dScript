@@ -6,7 +6,7 @@ CompressedDirt_Item:
     flags:
       PreventPlace: true
     mechanisms:
-      skull_skin: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDQ5YzJhODE5ZmRkZTQwMWQ4YWFiMjhkM2FlOGRhZWI3NzNjNDdmZGM2NTEyZGY0YWMzOWI5NTM1ZTliZGMwOCJ9fX0==
+      skull_skin: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNWE3NzBhYTU3NTgzNWU0ZTgwMGUzYjNjZjY2MTY1OWYyNTQwZmNlY2Q1YmE0YWRkMzUyYzU1MmYyN2ExNjIxZiJ9fX0=
     recipes:
         1:
             type: shaped
