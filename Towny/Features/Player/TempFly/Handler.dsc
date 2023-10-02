@@ -26,6 +26,7 @@ TempFly_RemovalCheck:
     - stop if:<player.has_permission[poleis.user.tempfly.bypass]>
     - stop if:<player.gamemode.equals[survival].not>
     - stop if:<player.is_cmi_vanished>
+    - stop if:<player.is_inside_vehicle>
     - flag <player> tempfly.time:--
     - if <player.flag[tempfly.time].if_null[0]> <= 0:
         - flag <player> tempfly.nodamage if:<player.is_flying>
