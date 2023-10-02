@@ -45,12 +45,12 @@ Chunk_GUI_ItemFrames-ArmorStands:
     type: item
     debug: false
     material: player_head
-    mechanism:
-        skull_skin: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTVkOWI2ZDQ3ZTk3MzYyZjljNGJiY2Y5ZTJhN2FiMzEyMzgzZGU2ZTYzNTQ5Y2YwNWUyY2UzYjEzYmMxMTMyMCJ9fX0=
+    mechanisms:
+      skull_skin: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTVkOWI2ZDQ3ZTk3MzYyZjljNGJiY2Y5ZTJhN2FiMzEyMzgzZGU2ZTYzNTQ5Y2YwNWUyY2UzYjEzYmMxMTMyMCJ9fX0=
     display name: <&color[#87CEEB]>Display Entities
     lore:
     - <empty>
-    - <&f><player.location.chunk.flag[limits.itemframes-armorstands].if_null[0]>/<script[BlockLimiter_Handler].data_key[data.itemframes-armorstands]>
+    - <&f><player.location.chunk.flag[limits.itemframes-armorstands].if_null[0]>/<script[BlockLimiter_Handler].data_key[data.display_entities]>
 
 Chunk_GUI_Exit:
     type: item
