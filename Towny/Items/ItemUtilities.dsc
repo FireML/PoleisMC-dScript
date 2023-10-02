@@ -49,7 +49,7 @@ ItemUtilities_Handler:
             - stop
         # Determine whether the item is in the danger zone
         - define threshold <player.flag[DurabilityAlert].if_null[10]>
-        - define durability <context.item.max_durability.sub_int[<context.item.durability>]>
+        - define durability <context.item.max_durability.sub[<context.item.durability>]>
         - define percent <[durability].div[<context.item.max_durability>].mul[100]>
         - if <[percent]> < <[threshold]> && <player.has_flag[DurabilityAlertCooldown.<context.slot>].not>:
             # Add a flag on this slot limiting notifications to 5 minute intervals so we don't spam the player with notifications
