@@ -24,4 +24,4 @@ CompressedTuff_Uncraft:
         1:
             type: shapeless
             input: CompressedTuff_Item
-            output_quantity: 
+            output_quantity: 9
