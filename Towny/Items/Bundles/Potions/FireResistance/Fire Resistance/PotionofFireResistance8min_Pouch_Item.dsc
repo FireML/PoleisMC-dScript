@@ -47,4 +47,4 @@ PotionofFireResistance8min_Pouch_Handler:
       - determine passively cancelled
       - take item:PotionofFireResistance8min_Pouch_item quantity:1 from:<context.inventory>
       - repeat 9:
-        - give to:<player.inventory> <item[potion[potion_effects=<map[type=FIRE_RESISTANCE;upgraded=false;extended=false]>]]>
+        - give to:<player.inventory> <item[potion[potion_effects=<map[type=FIRE_RESISTANCE;upgraded=false;extended=true]>]]>
