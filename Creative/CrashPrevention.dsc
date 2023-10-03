@@ -3,9 +3,11 @@ CrashPrevention_Handler:
     debug: false
     events:
         on item spawns:
-        - determine cancelled
+        - if <context.item.material> != <material[armor_stand]> && <context.item.material> != <material[item_frame]> && <context.item.material> != <material[glow_item_frame]>:
+            - determine cancelled
         on entity spawns:
-        - determine cancelled
+        - if <context.entity.entity_type> != armor_stand && <context.entity.entity_type> != item_frame && <context.entity.entity_type> != glow_item_frame:
+            - determine cancelled
         on player right clicks block with:*minecart:
         - determine cancelled
         on block dispenses *minecart:
