@@ -4,7 +4,7 @@ TempFly_Handler:
     events:
         on delta time secondly:
         - foreach <server.online_players> as:__player:
-            - if <player.is_flying.not> || <player.gamemode.equals[survival].not> || <player.is_cmi_vanished>:
+            - if <player.is_flying.not> || <player.gamemode.equals[survival].not> || <player.is_cmi_vanished> || <player.is_inside_vehicle>:
                 - if <server.current_bossbars.contains[tempfly-<player.uuid>]>:
                     - bossbar remove tempfly-<player.uuid>
             - inject tempfly_removalcheck if:<player.is_flying>
