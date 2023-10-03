@@ -27,6 +27,7 @@ FarmerHopper_Handler:
     debug: false
     events:
         on player right clicks block with:FarmerHopper_Item using:hand:
+        - determine passively cancelled
         - take iteminhand quantity:1
         - execute as_server "uh admin give <player.name> farmerchunk 1"
         on player right clicks block with:FarmerHopper_Item using:off_hand:
