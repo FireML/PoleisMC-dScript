@@ -4,6 +4,7 @@ DiscordPunishCommands:
     events:
         ## Ban Command
         on discord slash command for:Assistant channel:1036364849195790357 name:ban:
+        - stop if:<server.port.equals[31567].not>
         - inject DefineUser
         - define reason <context.options.get[reason]>
         - define silent <context.options.get[silent]>
@@ -16,6 +17,7 @@ DiscordPunishCommands:
 
         ## Unban Command
         on discord slash command for:Assistant channel:1036364849195790357 name:unban:
+        - stop if:<server.port.equals[31567].not>
         - inject DefineUser
         - define reason <context.options.get[reason]>
         - define silent <context.options.get[silent]>
@@ -28,6 +30,7 @@ DiscordPunishCommands:
 
         ## Warn Command
         on discord slash command for:Assistant channel:1036364849195790357 name:warn:
+        - stop if:<server.port.equals[31567].not>
         - inject DefineUser
         - define reason <context.options.get[reason]>
         - define silent <context.options.get[silent]>
@@ -40,6 +43,7 @@ DiscordPunishCommands:
 
         ## Mute Command
         on discord slash command for:Assistant channel:1036364849195790357 name:mute:
+        - stop if:<server.port.equals[31567].not>
         - inject DefineUser
         - define reason <context.options.get[reason]>
         - define silent <context.options.get[silent]>
@@ -52,6 +56,7 @@ DiscordPunishCommands:
 
         ## Unmute Command
         on discord slash command for:Assistant channel:1036364849195790357 name:unmute:
+        - stop if:<server.port.equals[31567].not>
         - inject DefineUser
         - define reason <context.options.get[reason]>
         - define silent <context.options.get[silent]>
@@ -64,6 +69,7 @@ DiscordPunishCommands:
 
         ## Kick Command
         on discord slash command for:Assistant channel:1036364849195790357 name:kick:
+        - stop if:<server.port.equals[31567].not>
         - inject DefineUser
         - define reason <context.options.get[reason]>
         - define silent <context.options.get[silent]>
@@ -76,6 +82,7 @@ DiscordPunishCommands:
 
         ## Tempban Command
         on discord slash command for:Assistant channel:1036364849195790357 name:tempban:
+        - stop if:<server.port.equals[31567].not>
         - inject DefineUser
         - define reason <context.options.get[reason]>
         - define silent <context.options.get[silent]>
@@ -89,6 +96,7 @@ DiscordPunishCommands:
 
         ## Tempmute Command
         on discord slash command for:Assistant channel:1036364849195790357 name:tempmute:
+        - stop if:<server.port.equals[31567].not>
         - inject DefineUser
         - define reason <context.options.get[reason]>
         - define silent <context.options.get[silent]>
@@ -102,6 +110,7 @@ DiscordPunishCommands:
 
         ## Mutechat Command
         on discord slash command for:Assistant channel:1036364849195790357 name:mutechat:
+        - stop if:<server.port.equals[31567].not>
         - bungeeexecute mutechat
         - if <server.has_flag[ChatMuted]>:
             - ~discordinteraction reply interaction:<context.interaction> "Chat has been unmuted"
@@ -112,6 +121,7 @@ DiscordPunishCommands:
 
         ## Playerlist Command
         on discord slash command for:Assistant channel:1036364849195790357 name:playerlist:
+        - stop if:<server.port.equals[31567].not>
         - define players <list>
         - foreach <bungee.list_servers> as:server:
             - ~bungeetag server:<[server]> <server.online_players> save:online
