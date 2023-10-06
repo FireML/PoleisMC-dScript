@@ -19,8 +19,9 @@ Instabreak_Handler:
     type: world
     debug: false
     events:
-        on player damages !bedrock|!barrier flagged:instabreak in:Mapart:
-        - determine instabreak
+        on player damages block flagged:instabreak in:Mapart:
+        - if <context.material> != <material[bedrock]> && <context.material> != <material[barrier]>:
+            - determine instabreak
         on player changes world from Mapart flagged:instabreak:
         - flag <player> instabreak:!
         - flag <player> instabreak_autoenable
