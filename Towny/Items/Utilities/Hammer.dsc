@@ -16,7 +16,10 @@ Hammer_Handler:
             - define cuboid <[location].add[-1,0,-1].to_cuboid[<[location].add[1,0,1]>]>
         - else if <[vector]> == 0,0,1 || <[vector]> == 0,0,-1:
             - define cuboid <[location].add[-1,-1,0].to_cuboid[<[location].add[1,1,0]>]>
-        - define blocks <[cuboid].blocks[<server.vanilla_tagged_materials[MINEABLE/PICKAXE].parse[name].separated_by[|]>].exclude[<[location]>]>
+        - if <context.material> == <material[obsidian]>:
+            - define blocks <[cuboid].blocks[<server.vanilla_tagged_materials[MINEABLE/PICKAXE].parse[name].separated_by[|]>].exclude[<[location]>]>
+        - else:
+            - define blocks <[cuboid].blocks[<server.vanilla_tagged_materials[MINEABLE/PICKAXE].parse[name].exclude[obsidian].separated_by[|]>].exclude[<[location]>]>
         - modifyblock <[blocks]> air naturally:<player.item_in_hand> source:<player>
         on player left clicks !*air with:Hammer_Item:
         - flag <player> hammer.vector:<context.location.sub[<context.relative>].xyz>
