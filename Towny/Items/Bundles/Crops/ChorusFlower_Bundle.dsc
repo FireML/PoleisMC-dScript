@@ -23,5 +23,5 @@ ChorusFlowerBundle_Uncraft:
     recipes:
         1:
             type: shapeless
-            input: script:ChorusFlowerBundle_Item
+            input: ChorusFlowerBundle_Item
             output_quantity: 9
