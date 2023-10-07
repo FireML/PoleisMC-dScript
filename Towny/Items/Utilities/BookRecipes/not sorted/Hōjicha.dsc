@@ -1,6 +1,0 @@
-x_brewbook_Hojicha:
-  type: book
-  title: Hōjicha Recipe
-  author: PoleisMC
-  text:
-  - Hōjicha

@@ -1,6 +1,0 @@
-x_brewbook_Irish_Whiskey:
-  type: book
-  title: Irish Whiskey Recipe
-  author: PoleisMC
-  text:
-  - Irish Whiskey

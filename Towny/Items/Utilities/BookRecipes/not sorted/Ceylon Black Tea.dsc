@@ -1,6 +1,0 @@
-x_brewbook_Ceylon_Black_Tea:
-  type: book
-  title: Ceylon Black Tea Recipe
-  author: PoleisMC
-  text:
-  - Ceylon Black Tea

@@ -1,6 +1,0 @@
-x_brewbook_Butter_Tea:
-  type: book
-  title: Butter Tea Recipe
-  author: PoleisMC
-  text:
-  - Butter Tea

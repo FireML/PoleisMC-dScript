@@ -1,6 +1,0 @@
-x_brewbook_Champagne:
-  type: book
-  title: Champagne Recipe
-  author: PoleisMC
-  text:
-  - Champagne

@@ -1,6 +1,0 @@
-x_brewbook_Iced_Water:
-  type: book
-  title: Iced Water Recipe
-  author: PoleisMC
-  text:
-  - Iced Water

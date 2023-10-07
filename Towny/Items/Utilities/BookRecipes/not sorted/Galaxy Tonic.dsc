@@ -1,6 +1,0 @@
-x_brewbook_Galaxy_Tonic:
-  type: book
-  title: Galaxy Tonic Recipe
-  author: PoleisMC
-  text:
-  - Galaxy Tonic

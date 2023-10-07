@@ -1,6 +1,0 @@
-x_brewbook_Burbom:
-  type: book
-  title: Burbom Recipe
-  author: PoleisMC
-  text:
-  - Burbom
