@@ -4,5 +4,5 @@ GriefPrevention_Handler:
     type: world
     debug: false
     events:
-        on player changes farmland:
+        on entity changes farmland:
         - determine cancelled
