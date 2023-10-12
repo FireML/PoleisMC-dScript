@@ -93,10 +93,10 @@ Item_Agesander_Suffix:
     - <&color[#f0551a]>🔥
     - <&f>Received by reaching Agesander Level 100
     - <empty>
-    - <proc[Suffix_Menu_ItemProc].context[poleis.suffix.agesander100]>
+    - <proc[Suffix_Menu_ItemProc].context[poleis.jobperk.agesander.3]>
     flags:
         Suffix: <&color[#f0551a]>🔥
-        permission: poleis.suffix.agesander100
+        permission: poleis.jobperk.agesander.3
 
 Item_Archaeologist_Suffix:
     type: item
@@ -110,10 +110,10 @@ Item_Archaeologist_Suffix:
     - <&color[#b56e28]>⛰
     - <&f>Received by reaching Archaeologist Level 100
     - <empty>
-    - <proc[Suffix_Menu_ItemProc].context[poleis.suffix.archaeologist100]>
+    - <proc[Suffix_Menu_ItemProc].context[poleis.jobperk.archaeologist.3]>
     flags:
         Suffix: <&color[#b56e28]>⛰
-        permission: poleis.suffix.archaeologist100
+        permission: poleis.jobperk.archaeologist.3
 
 Item_Architect_Suffix:
     type: item
@@ -127,10 +127,10 @@ Item_Architect_Suffix:
     - <&color[#9c17a6]>🏗
     - <&f>Received by reaching Architect Level 100
     - <empty>
-    - <proc[Suffix_Menu_ItemProc].context[poleis.suffix.architect100]>
+    - <proc[Suffix_Menu_ItemProc].context[poleis.jobperk.architect.3]>
     flags:
         Suffix: <&color[#9c17a6]>🏗
-        permission: poleis.suffix.architect100
+        permission: poleis.jobperk.architect.3
 
 Item_Aristos_Suffix:
     type: item
@@ -144,10 +144,10 @@ Item_Aristos_Suffix:
     - <&color[#eba937]>🐝
     - <&f>Received by reaching Aristos Level 100
     - <empty>
-    - <proc[Suffix_Menu_ItemProc].context[poleis.suffix.aristos100]>
+    - <proc[Suffix_Menu_ItemProc].context[poleis.jobperk.aristos.3]>
     flags:
         Suffix: <&color[#eba937]>🐝
-        permission: poleis.suffix.aristos100
+        permission: poleis.jobperk.aristos.3
 
 Item_Blacksmith_Suffix:
     type: item
@@ -161,10 +161,10 @@ Item_Blacksmith_Suffix:
     - <&color[#c4a602]>🛠
     - <&f>Received by reaching Blacksmith Level 100
     - <empty>
-    - <proc[Suffix_Menu_ItemProc].context[poleis.suffix.blacksmith100]>
+    - <proc[Suffix_Menu_ItemProc].context[poleis.jobperk.blacksmith.3]>
     flags:
         Suffix: <&color[#c4a602]>🛠
-        permission: poleis.suffix.blacksmith100
+        permission: poleis.jobperk.blacksmith.3
 
 Item_Chef_Suffix:
     type: item
@@ -178,10 +178,10 @@ Item_Chef_Suffix:
     - <&color[#b09f71]>🍴
     - <&f>Received by reaching Chef Level 100
     - <empty>
-    - <proc[Suffix_Menu_ItemProc].context[poleis.suffix.chef100]>
+    - <proc[Suffix_Menu_ItemProc].context[poleis.jobperk.chef.3]>
     flags:
         Suffix: <&color[#b09f71]>🍴
-        permission: poleis.suffix.chef100
+        permission: poleis.jobperk.chef.3
 
 Item_Chemist_Suffix:
     type: item
@@ -195,10 +195,10 @@ Item_Chemist_Suffix:
     - <&color[#de5273]>🧪
     - <&f>Received by reaching Chemist Level 100
     - <empty>
-    - <proc[Suffix_Menu_ItemProc].context[poleis.suffix.chemist100]>
+    - <proc[Suffix_Menu_ItemProc].context[poleis.jobperk.chemist.3]>
     flags:
         Suffix: <&color[#de5273]>🧪
-        permission: poleis.suffix.chemist100
+        permission: poleis.jobperk.chemist.3
 
 Item_Explorer_Suffix:
     type: item
@@ -212,10 +212,10 @@ Item_Explorer_Suffix:
     - <&color[#1e8005]>🏹
     - <&f>Received by reaching Explorer Level 100
     - <empty>
-    - <proc[Suffix_Menu_ItemProc].context[poleis.suffix.explorer100]>
+    - <proc[Suffix_Menu_ItemProc].context[poleis.jobperk.explorer.3]>
     flags:
         Suffix: <&color[#1e8005]>🏹
-        permission: poleis.suffix.explorer100
+        permission: poleis.jobperk.explorer.3
 
 Item_Farmer_Suffix:
     type: item
@@ -229,10 +229,10 @@ Item_Farmer_Suffix:
     - <&color[#07ab80]>🐔
     - <&f>Received by reaching Farmer Level 100
     - <empty>
-    - <proc[Suffix_Menu_ItemProc].context[poleis.suffix.farmer100]>
+    - <proc[Suffix_Menu_ItemProc].context[poleis.jobperk.farmer.3]>
     flags:
         Suffix: <&color[#07ab80]>🐔
-        permission: poleis.suffix.farmer100
+        permission: poleis.jobperk.farmer.3
 
 
 Item_Miner_Suffix:
@@ -247,10 +247,10 @@ Item_Miner_Suffix:
     - <&color[#858177]>⛏
     - <&f>Received by reaching Miner Level 100
     - <empty>
-    - <proc[Suffix_Menu_ItemProc].context[poleis.suffix.miner100]>
+    - <proc[Suffix_Menu_ItemProc].context[poleis.jobperk.miner.3]>
     flags:
         Suffix: <&color[#858177]>⛏
-        permission: poleis.suffix.miner100
+        permission: poleis.jobperk.miner.3
 
 Item_Seafarer_Suffix:
     type: item
@@ -264,10 +264,10 @@ Item_Seafarer_Suffix:
     - <&color[#0cfafa]>🎣
     - <&f>Received by reaching Seafarer Level 100
     - <empty>
-    - <proc[Suffix_Menu_ItemProc].context[poleis.suffix.seafarer100]>
+    - <proc[Suffix_Menu_ItemProc].context[poleis.jobperk.seafarer.3]>
     flags:
         Suffix: <&color[#0cfafa]>🎣
-        permission: poleis.suffix.seafarer100
+        permission: poleis.jobperk.seafarer.3
 
 Item_Tekton_Suffix:
     type: item
@@ -281,12 +281,12 @@ Item_Tekton_Suffix:
     - <&color[#69522c]>🪓
     - <&f>Received by reaching Tekton Level 100
     - <empty>
-    - <proc[Suffix_Menu_ItemProc].context[poleis.suffix.tekton100]>
+    - <proc[Suffix_Menu_ItemProc].context[poleis.jobperk.tekton.3]>
     flags:
         Suffix: <&color[#69522c]>🪓
-        permission: poleis.suffix.tekton100
+        permission: poleis.jobperk.tekton.3
 
-Item_Voidkhaos_Suffix:
+Item_VoidKhaos_Suffix:
     type: item
     debug: false
     material: dragon_breath
@@ -298,10 +298,10 @@ Item_Voidkhaos_Suffix:
     - <&color[#72017a]>✨
     - <&f>Received by reaching VoidKhaos Level 100
     - <empty>
-    - <proc[Suffix_Menu_ItemProc].context[poleis.suffix.voidkhaos100]>
+    - <proc[Suffix_Menu_ItemProc].context[poleis.jobperk.voidkhaos.3]>
     flags:
         Suffix: <&color[#72017a]>✨
-        permission: poleis.suffix.voidkhaos100
+        permission: poleis.jobperk.voidkhaos.3
 
 # Event Handling
 Suffix_Menu_Handler:
