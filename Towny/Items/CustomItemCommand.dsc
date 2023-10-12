@@ -29,7 +29,11 @@ CustomItemCommand:
     - define target <server.match_offline_player[<context.args.get[3].if_null[<player.name>]>]>
     - stop if:<[target].exists.not>
     - stop if:<[target].name.equals[<context.args.get[3].if_null[<player.name>]>].not>
-    - give <[item]> quantity:<[quantity]> to:<[target].inventory>
+    - repeat <[quantity]>:
+        - if <[target].inventory.can_fit[<[item]>]>:
+            - give <[item]> to:<[target].inventory>
+        - else:
+            - drop <[item]> <player.location>
     - if <context.args.get[4].if_null[null]> != -s:
         - define newitem <item[<[item]>]>
         - narrate "<proc[ServerName]> <&color[#87CEEB]>Given <&6><[target].name> <&b><[quantity]>x <[newitem].display.if_null[<[newitem].material.name>].hover_item[<[newitem]>]>"
