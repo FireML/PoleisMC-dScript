@@ -21,7 +21,10 @@ Potion_Cache_Handler:
         - if <[reward].starts_with[command<&co>]>:
             - execute as_server "<[reward].after[command<&co>].after[<&dq>].before[<&dq>].replace[{player}].with[<player.name>]>"
         - else:
-            - give <[reward]>
+            - if <player.inventory.can_fit[<[reward]>]>:
+                - give <[reward]>
+            - else:
+                - drop <[reward]> <player.location>
 
 Potion_Cache_Items:
     type: data
