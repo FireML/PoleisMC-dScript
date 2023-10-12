@@ -37,9 +37,8 @@ JobIncomeProgression:
     debug: false
     definitions: value|job
     script:
-    # ((joblevel*(baseincome/100))+baseincome)
-    # baseincome/100 *joblevel +baseincome
-    - define formula <[value].div[100].mul[<player.job[<[job]>].level.if_null[1]>].add[<[value]>]>
+    # (((joblevel-1)*(baseincome/100))+baseincome)
+    - define formula <player.job[<[job]>].level.if_null[1].sub[1].mul[<[value].div[100]>].add[<[value]>]>
     - define boosts <proc[JobBoostProc].context[<[job]>|money]>
     - determine <[formula].mul[<[boosts].add[1]>]>
 
