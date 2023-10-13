@@ -33,6 +33,9 @@ ChunkLoad_Command:
         - if <script[ChunkLoad_Data].data_key[Disabled_Worlds].contains[<[chunk].world.name>]>:
             - narrate "<proc[ServerName]> <&c>You cannot use this command in this world!"
             - stop
+        - if <proc[isresidentofsettlement_proc].context[<player.location>|<player>].not>:
+            - narrate "<proc[ServerName]> <&c>You cannot use this command here!"
+            - stop
         - if <server.flag[LoadedChunks].if_null[<list>].contains[<[chunk]>]>:
             - narrate "<proc[ServerName]> <&c>This command has already been used on this chunk!"
             - stop

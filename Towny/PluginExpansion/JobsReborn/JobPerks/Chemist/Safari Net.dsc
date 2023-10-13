@@ -43,7 +43,7 @@ Chemist_SafariNet_Handler:
         - stop if:<context.hand.equals[offhand]>
         - determine passively cancelled
         - flag <player> safarinet.norepeats expire:5t
-        - if <context.entity.is_mob.not> || <context.entity.has_flag[from_spawner]> || <context.entity.is_aware.not> || <context.entity.has_ai.not> || <script[Chemist_SafariNet_Blacklist].data_key[blocked].contains[<context.entity.entity_type>]>:
+        - if <proc[isresidentofsettlement_proc].context[<context.entity.location>|<player>].not> || <context.entity.is_mob.not> || <context.entity.has_flag[from_spawner]> || <context.entity.is_aware.not> || <context.entity.has_ai.not> || <script[Chemist_SafariNet_Blacklist].data_key[blocked].contains[<context.entity.entity_type>]>:
             - narrate "<&color[#65e645]>Safari Net <&7>» <&c>This entity cannot be captured"
             - stop
         - if <player.item_in_hand.flag[entity].exists.not> || <player.item_in_hand.flag[entity]> != none:
@@ -68,6 +68,9 @@ Chemist_SafariNet_Handler:
         - determine passively cancelled
         - if <player.item_in_hand.flag[entity].if_null[null]> matches none|null:
             - narrate "<&color[#65e645]>Safari Net <&7>» <&c>Your Safari Net has no captured entity"
+            - stop
+        - if <proc[isresidentofsettlement_proc].context[<context.location>|<player>].not>:
+            - narrate "<&color[#65e645]>Safari Net <&7>» <&c>You cannot release an entity here!"
             - stop
         - spawn <player.item_in_hand.flag[entity]> <context.relative.center> save:sn_mob
         - adjust <entry[sn_mob].spawned_entity> custom_name:<player.item_in_hand.flag[mob_name]>

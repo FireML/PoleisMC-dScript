@@ -3,7 +3,7 @@ GetOwnedLand_Proc:
     type: procedure
     definitions: chunk
     script:
-    - determine <land[<[chunk].x>,<[chunk].z>,<[chunk].world.name>]>
+    - determine <[chunk].land>
 
 IsOwnedLand_Proc:
     type: procedure
@@ -13,14 +13,15 @@ IsOwnedLand_Proc:
     - if <[chunk].exists.not>:
         - determine true
     # If it exists
-    - determine <land[<[chunk].x>,<[chunk].z>,<[chunk].world.name>].exists>
+    - determine <[chunk].land.exists>
 
-IsResidentOfLand_Proc:
+IsResidentOfSettlement_Proc:
     type: procedure
-    definitions: land|resident
+    definitions: location|player
     script:
     # To be safe
-    - if <[land].exists.not> || <[resident].exists.not> || <[land].settlement.exists.not>:
+    - if <[location].exists.not> || <[player].exists.not>:
         - determine false
     # If they exist
-    - determine <[land].settlement.residents.contains[<[resident]>]>
+    - determine true if:<[location].land.exists.not>
+    - determine <[location].land.settlement.is_resident[<[player].resident>]>
