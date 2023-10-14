@@ -10,7 +10,7 @@ SpecializationCommand:
     usage: /specialization [add/remove] [job]
     tab completions:
       1: add|remove
-      2: <context.args.get[1].equals[add].if_true[<jobs.parse[name]>].if_false[<context.args.get[1].equals[remove].if_true[<player.flag[Specializations].if_null[<empty>]>].if_false[<empty>]>]>
+      2: <context.args.get[1].equals[add].if_true[<jobs.parse[name].exclude[<player.flag[Specializations].if_null[<empty>]>]>].if_false[<context.args.get[1].equals[remove].if_true[<player.flag[Specializations].if_null[<empty>]>].if_false[<empty>]>]>
     script:
     # Check if nothing was specified
     - if <context.args.size> == 0:
@@ -34,26 +34,10 @@ SpecializationCommand:
     - choose <context.args.first>:
         # If it is "add", run this
         - case add:
-            # Check if player is at the maximum specializations
-            - if <player.flag[Specializations].if_null[<list>].size> == 3:
-                - narrate "<proc[servername]> <&c>You have reached the maximum Specializations (3)"
-                - stop
-            # Check if the player is already specialized in this job
-            - if <player.flag[Specializations].if_null[<list>].contains[<[job]>]>:
-                - narrate "<proc[servername]> <&c>You are already specialized in this job"
-                - stop
-            # Add the job to the player's specializations
-            - flag <player> Specializations:->:<[job]>
-            - narrate "<proc[servername]> <&color[#87CEEB]>You are now specialized in <&6><[job]>"
+            - inject specializationadd_task
         # If it is "remove", run this
         - case remove:
-            # Check if the player has the specialization, if they don't, tell them
-            - if <player.flag[Specializations].if_null[<list>].contains[<[job]>].not>:
-                - narrate "<proc[servername]> <&c>You are not specialized in this job"
-                - stop
-            # Remove the job from the player's specializations
-            - flag <player> Specializations:<-:<[job]>
-            - narrate "<proc[servername]> <&color[#87CEEB]>You are no longer specialized in <&6><[job]>"
+            - inject specializationremove_task
 
 SpecializationGUI:
     type: inventory
@@ -73,18 +57,18 @@ SpecializationAdd_Task:
     debug: false
     script:
     - if <player.flag[Specializations].if_null[<list>].size> == 3:
-        - narrate "<&c>You have reached the maximum Specializations (3)"
+        - narrate "<proc[servername]> <&c>You have reached the maximum Specializations (3)"
         - inventory close
         - stop
     # Check if the player is already specialized in this job
     - if <player.flag[Specializations].if_null[<list>].contains[<[job]>]>:
-        - narrate "<&c>You are already specialized in this job"
+        - narrate "<proc[servername]> <&c>You are already specialized in this job"
         - inventory close
         - stop
     # Add the job to the player's specializations
-    - inject specialization_permissiongiver
     - flag <player> Specializations:->:<[job]>
-    - narrate "<&color[#87CEEB]>You are now specialized in <&6><[job]>"
+    - inject specialization_permissiongiver
+    - narrate "<proc[servername]> <&color[#87CEEB]>You are now specialized in <&6><[job]>"
 
 SpecializationRemove_Task:
     type: task
@@ -92,13 +76,13 @@ SpecializationRemove_Task:
     script:
     # Check if the player has the specialization, if they don't, tell them
     - if <player.flag[Specializations].if_null[<list>].contains[<[job]>].not>:
-        - narrate "<&c>You are not specialized in this job"
+        - narrate "<proc[servername]> <&c>You are not specialized in this job"
         - inventory close
         - stop
     # Remove the job from the player's specializations
     - inject specialization_permissionremover
     - flag <player> Specializations:<-:<[job]>
-    - narrate "<&color[#87CEEB]>You are no longer specialized in <&6><[job]>"
+    - narrate "<proc[servername]> <&color[#87CEEB]>You are no longer specialized in <&6><[job]>"
 
 JobSpecializationHandler:
     type: world
@@ -109,13 +93,13 @@ JobSpecializationHandler:
         - if <player.flag[Specializations].if_null[<list>].contains[<context.job.name>]>:
             - inject specialization_permissionremover
             - flag <player> Specializations:<-:<context.job.name>
-            - narrate "<&color[#87CEEB]>You are no longer specialized in <&6><context.job.name>"
+            - narrate "<proc[servername]> <&color[#87CEEB]>You are no longer specialized in <&6><context.job.name>"
         ## Add Specialization for Job
         on player left clicks item in SpecializationGUI:
         - ratelimit <player> 5t
         - stop if:<context.item.has_flag[Job].not>
         - if <player.current_jobs.parse[name].contains[<context.item.flag[Job]>].not>:
-            - narrate "<&c>You must be in this job to specialize"
+            - narrate "<proc[servername]> <&c>You must be in this job to specialize"
             - stop
         - define job <context.item.flag[Job]>
         - inject SpecializationAdd_Task
@@ -125,7 +109,7 @@ JobSpecializationHandler:
         - ratelimit <player> 5t
         - stop if:<context.item.has_flag[Job].not>
         - if <player.current_jobs.parse[name].contains[<context.item.flag[Job]>].not>:
-            - narrate "<&c>You must be in this job to specialize"
+            - narrate "<proc[servername]> <&c>You must be in this job to specialize"
             - stop
         - define job <context.item.flag[Job]>
         - inject SpecializationRemove_Task
@@ -139,32 +123,35 @@ JobSpecializationHandler:
 
 Specialization_PermissionGiver:
     type: task
-    debug: false
+    debug: true
     script:
+    - stop if:<player.exists.not>
+    - stop if:<[job].exists.not>
+    - stop if:<jobs.parse[name].contains[<[job]>].not>
     - if <player.flag[specializations].if_null[<list>].contains[<[job]>]>:
         - if <player.job[<[job]>].level.if_null[1]> < 25:
-            - execute as_server "lp user <player.name> permission set jobs.boost.<[job]>.all.0.02 server=towny"
+            - inject specialization_permissionremover
+            - permission add jobs.boost.<[job]>.all.0.02
         - else if <player.job[<[job]>].level.if_null[1]> < 50:
-            - execute as_server "lp user <player.name> permission unset jobs.boost.<[job]>.all.0.02 server=towny"
-            - execute as_server "lp user <player.name> permission set jobs.boost.<[job]>.all.0.03 server=towny"
+            - inject specialization_permissionremover
+            - permission add jobs.boost.<[job]>.all.0.03
         - else if <player.job[<[job]>].level.if_null[1]> < 75:
-            - execute as_server "lp user <player.name> permission unset jobs.boost.<[job]>.all.0.02 server=towny"
-            - execute as_server "lp user <player.name> permission unset jobs.boost.<[job]>.all.0.03 server=towny"
-            - execute as_server "lp user <player.name> permission set jobs.boost.<[job]>.all.0.04 server=towny"
+            - inject specialization_permissionremover
+            - permission add jobs.boost.<[job]>.all.0.04
         - else if <player.job[<[job]>].level.if_null[1]> >= 75:
-            - execute as_server "lp user <player.name> permission unset jobs.boost.<[job]>.all.0.02 server=towny"
-            - execute as_server "lp user <player.name> permission unset jobs.boost.<[job]>.all.0.03 server=towny"
-            - execute as_server "lp user <player.name> permission unset jobs.boost.<[job]>.all.0.04 server=towny"
-            - execute as_server "lp user <player.name> permission set jobs.boost.<[job]>.all.0.05 server=towny"
+            - inject specialization_permissionremover
+            - permission add jobs.boost.<[job]>.all.0.05
 
 Specialization_PermissionRemover:
     type: task
     debug: false
     script:
-    - execute as_server "lp user <player.name> permission unset jobs.boost.<[job]>.all.0.02 server=towny"
-    - execute as_server "lp user <player.name> permission unset jobs.boost.<[job]>.all.0.03 server=towny"
-    - execute as_server "lp user <player.name> permission unset jobs.boost.<[job]>.all.0.04 server=towny"
-    - execute as_server "lp user <player.name> permission unset jobs.boost.<[job]>.all.0.05 server=towny"
+    - stop if:<player.exists.not>
+    - stop if:<[job].exists.not>
+    - permission remove jobs.boost.<[job]>.all.0.02
+    - permission remove jobs.boost.<[job]>.all.0.03
+    - permission remove jobs.boost.<[job]>.all.0.04
+    - permission remove jobs.boost.<[job]>.all.0.05
 
 SpecializationChecker:
     type: procedure
