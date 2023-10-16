@@ -11,6 +11,7 @@ RandomFishLoot_Handler:
             - define chance 10
         - if <util.random_chance[<[chance]>]>:
             - give RandomFishLoot_Item to:<player.inventory>
+            - determine cancelled
         on player right clicks block with:RandomFishLoot_Item using:hand:
         - determine passively cancelled
         - take iteminhand quantity:1
