@@ -4,13 +4,13 @@ RandomFishLoot_Handler:
     events:
         on player fishes while CAUGHT_FISH:
         - define level <placeholder[mcmmo_level_Fishing].player[<player>]>
-        - define chance <[level].mul[0.16]>
+        - define chance <[level].mul[0.01]>
         - if <[level]> < 50:
             - stop
         - if <[level]> >= 1000:
-            - define chance 16
+            - define chance 10
         - if <util.random_chance[<[chance]>]>:
-            - determine CAUGHT:RandomFishLoot_Item 
+            - give RandomFishLoot_Item to:<player.inventory>
         on player right clicks block with:RandomFishLoot_Item using:hand:
         - determine passively cancelled
         - take iteminhand quantity:1
