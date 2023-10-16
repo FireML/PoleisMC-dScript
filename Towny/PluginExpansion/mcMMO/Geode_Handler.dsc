@@ -5,11 +5,11 @@ Geode_Handler:
         on player breaks vanilla_tagged:MINEABLE/PICKAXE:
         - stop if:<context.location.is_player_placed>
         - define level <placeholder[mcmmo_level_Mining].player[<player>]>
-        - define chance <[level].mul[0.0005]>
+        - define chance <[level].mul[0.0006910]>
         - if <[level]> < 50:
             - stop
         - if <[level]> >= 1000:
-            - define chance 0.5
+            - define chance 0.6910
         - if <util.random_chance[<[chance]>]>:
             - give Geode_Item to:<player.inventory>
         on player right clicks block with:Geode_Item using:hand:
