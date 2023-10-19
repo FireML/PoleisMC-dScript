@@ -47,5 +47,5 @@ Compressed_SmoothStone_Block_Item:
         1:
             type: shapeless
             input:
-            - CompressedSmooth_Stone_Item|CompressedSmooth_Stone_Item
-            - CompressedSmooth_Stone_Item|CompressedSmooth_Stone_Item
+            - CompressedSmoothStone_Item|CompressedSmoothStone_Item
+            - CompressedSmoothStone_Item|CompressedSmoothStone_Item
