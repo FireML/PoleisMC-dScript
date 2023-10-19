@@ -34,6 +34,14 @@ RandomFishLoot_Item:
     mechanisms:
       skull_skin: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjg3YjM1ZDE5ZTcxMjNhMzMzMzg0YmNmMmY2NGZhMTM2ZTY0ZDE2OGIwNGE5YmRkZmZlZThmM2IzNTQ5NzJiMSJ9fX0=
 
+SurpriseSalmon_Item:
+    type: item
+    debug: false
+    material: cooked_salmon
+    lore:
+    - <empty>
+    - <&color[#90fe90]>Pengin Food
+
 RandomFishLoot_Data:
     type: data
     debug: false
@@ -44,62 +52,658 @@ RandomFishLoot_Data:
       - RarePet_Cache
       - musicdisc_cache
       - ResetToken_Item
+      - RepairToken_Item
       - PlayerHead_Item
+      - SurpriseSalmon_Item
+      - nether_star
+      - CommonPet_Cache
+      - CommonPet_Cache
+      - CommonPet_Cache
+      - CommonPet_Cache
+      - CommonPet_Cache
+      - CommonPet_Cache
+      - CommonPet_Cache
       - CommonPet_Cache
       - CommonPet_Cache
       - trident
       - trident
+      - trident
+      - trident
+      - trident
+      - trident
+      - trident
+      - trident
+      - trident
+      - heart_of_the_sea
+      - heart_of_the_sea
+      - heart_of_the_sea
+      - heart_of_the_sea
+      - heart_of_the_sea
+      - heart_of_the_sea
+      - heart_of_the_sea
       - heart_of_the_sea
       - heart_of_the_sea
       - nautilus_shell
       - nautilus_shell
+      - nautilus_shell
+      - nautilus_shell
+      - nautilus_shell
+      - nautilus_shell
+      - nautilus_shell
+      - nautilus_shell
+      - nautilus_shell
+      - PT_SpawnerShard_2
+      - PT_SpawnerShard_2
+      - PT_SpawnerShard_2
+      - PT_SpawnerShard_2
+      - PT_SpawnerShard_2
+      - PT_SpawnerShard_2
+      - PT_SpawnerShard_2
+      - PT_SpawnerShard_2
+      - PT_SpawnerShard_2
+      - command:"cc give p RareCrate 1 {player}"
+      - command:"cc give p RareCrate 1 {player}"
+      - command:"cc give p RareCrate 1 {player}"
+      - command:"cc give p RareCrate 1 {player}"
+      - command:"cc give p RareCrate 1 {player}"
+      - command:"cc give p RareCrate 1 {player}"
+      - command:"cc give p RareCrate 1 {player}"
+      - command:"cc give p RareCrate 1 {player}"
+      - command:"cc give p RareCrate 1 {player}"
+      - sea_lantern
+      - sea_lantern
+      - sea_lantern
+      - sea_lantern
+      - sea_lantern
+      - sea_lantern
+      - sea_lantern
+      - sea_lantern
+      - sea_lantern
+      - turtle_egg
+      - turtle_egg
+      - turtle_egg
+      - turtle_egg
+      - turtle_egg
+      - turtle_egg
+      - turtle_egg
+      - turtle_egg
+      - turtle_egg
+      - command:"cc give p CommonCrate 1 {player}"
+      - command:"cc give p CommonCrate 1 {player}"
+      - command:"cc give p CommonCrate 1 {player}"
+      - command:"cc give p CommonCrate 1 {player}"
+      - command:"cc give p CommonCrate 1 {player}"
+      - command:"cc give p CommonCrate 1 {player}"
+      - command:"cc give p CommonCrate 1 {player}"
+      - command:"cc give p CommonCrate 1 {player}"
+      - command:"cc give p CommonCrate 1 {player}"
+      - command:"cc give p CommonCrate 1 {player}"
+      - command:"cc give p CommonCrate 1 {player}"
+      - command:"cc give p CommonCrate 1 {player}"
+      - command:"cc give p CommonCrate 1 {player}"
+      - command:"cc give p CommonCrate 1 {player}"
+      - command:"cc give p CommonCrate 1 {player}"
+      - command:"cc give p CommonCrate 1 {player}"
+      - command:"cc give p CommonCrate 1 {player}"
+      - seagrass
+      - seagrass
+      - seagrass
+      - seagrass
+      - seagrass
+      - seagrass
+      - seagrass
+      - seagrass
+      - seagrass
+      - seagrass
+      - seagrass
+      - seagrass
+      - seagrass
+      - seagrass
+      - seagrass
       - seagrass
       - seagrass
       - sea_pickle
       - sea_pickle
+      - sea_pickle
+      - sea_pickle
+      - sea_pickle
+      - sea_pickle
+      - sea_pickle
+      - sea_pickle
+      - sea_pickle
+      - sea_pickle
+      - sea_pickle
+      - sea_pickle
+      - sea_pickle
+      - sea_pickle
+      - sea_pickle
+      - sea_pickle
+      - sea_pickle
       - kelp
       - kelp
-      - command:"cc give p RareCrate 1 {player}"
-      - command:"cc give p RareCrate 1 {player}"
-      - command:"cc give p CommonCrate 1 {player}"
-      - command:"cc give p CommonCrate 1 {player}"
-      - command:"cc give p CommonCrate 1 {player}"
+      - kelp
+      - kelp
+      - kelp
+      - kelp
+      - kelp
+      - kelp
+      - kelp
+      - kelp
+      - kelp
+      - kelp
+      - kelp
+      - kelp
+      - kelp
+      - kelp
+      - kelp
+      - glowstone_dust
+      - glowstone_dust
+      - glowstone_dust
+      - glowstone_dust
+      - glowstone_dust
+      - glowstone_dust
+      - glowstone_dust
+      - glowstone_dust
+      - glowstone_dust
+      - glowstone_dust
+      - glowstone_dust
+      - glowstone_dust
+      - glowstone_dust
+      - glowstone_dust
+      - glowstone_dust
+      - glowstone_dust
+      - glowstone_dust
+      - suspicious_gravel
+      - suspicious_gravel
+      - suspicious_gravel
+      - suspicious_gravel
+      - suspicious_gravel
+      - suspicious_gravel
+      - suspicious_gravel
+      - suspicious_gravel
+      - suspicious_gravel
+      - suspicious_gravel
+      - suspicious_gravel
+      - suspicious_gravel
+      - suspicious_gravel
+      - suspicious_gravel
+      - suspicious_gravel
+      - suspicious_gravel
+      - suspicious_gravel
+      - magma_block
+      - magma_block
+      - magma_block
+      - magma_block
+      - magma_block
+      - magma_block
+      - magma_block
+      - magma_block
+      - magma_block
+      - magma_block
+      - magma_block
+      - magma_block
+      - magma_block
+      - magma_block
+      - magma_block
+      - magma_block
+      - magma_block
+      - sponge
+      - sponge
+      - sponge
+      - sponge
+      - sponge
+      - sponge
+      - sponge
+      - sponge
+      - sponge
+      - sponge
+      - sponge
+      - sponge
+      - sponge
+      - sponge
+      - sponge
+      - sponge
+      - sponge
+      - prismarine_shard
+      - prismarine_shard
+      - prismarine_shard
+      - prismarine_shard
+      - prismarine_shard
+      - prismarine_shard
+      - prismarine_shard
+      - prismarine_shard
+      - prismarine_shard
+      - prismarine_shard
+      - prismarine_shard
+      - prismarine_shard
+      - prismarine_shard
+      - prismarine_shard
+      - prismarine_shard
+      - prismarine_shard
+      - prismarine_shard
+      - prismarine_crystal
+      - prismarine_crystal
+      - prismarine_crystal
+      - prismarine_crystal
+      - prismarine_crystal
+      - prismarine_crystal
+      - prismarine_crystal
+      - prismarine_crystal
+      - prismarine_crystal
+      - prismarine_crystal
+      - prismarine_crystal
+      - prismarine_crystal
+      - prismarine_crystal
+      - prismarine_crystal
+      - prismarine_crystal
+      - prismarine_crystal
+      - prismarine_crystal
+      - ice
+      - ice
+      - ice
+      - ice
+      - ice
+      - ice
+      - ice
+      - ice
+      - ice
+      - ice
+      - ice
+      - ice
+      - ice
+      - ice
+      - ice
+      - ice
+      - ice
+      - packed_ice
+      - packed_ice
+      - packed_ice
+      - packed_ice
+      - packed_ice
+      - packed_ice
+      - packed_ice
+      - packed_ice
+      - packed_ice
+      - packed_ice
+      - packed_ice
+      - packed_ice
+      - packed_ice
+      - packed_ice
+      - packed_ice
+      - packed_ice
+      - packed_ice
+      - blue_ice
+      - blue_ice
+      - blue_ice
+      - blue_ice
+      - blue_ice
+      - blue_ice
+      - blue_ice
+      - blue_ice
+      - blue_ice
+      - blue_ice
+      - blue_ice
+      - blue_ice
+      - blue_ice
+      - blue_ice
+      - blue_ice
+      - blue_ice
+      - blue_ice
+      - ink_sac
+      - ink_sac
+      - ink_sac
+      - ink_sac
+      - ink_sac
+      - ink_sac
+      - ink_sac
+      - ink_sac
+      - ink_sac
+      - ink_sac
+      - ink_sac
+      - ink_sac
+      - ink_sac
+      - ink_sac
+      - ink_sac
+      - ink_sac
+      - ink_sac
+      - scute
+      - scute
+      - scute
+      - scute
+      - scute
+      - scute
+      - scute
+      - scute
+      - scute
+      - scute
+      - scute
+      - scute
+      - scute
+      - scute
+      - scute
+      - scute
+      - scute
+      - brain_coral
+      - brain_coral
+      - brain_coral
+      - brain_coral
+      - brain_coral
+      - brain_coral
+      - brain_coral
+      - brain_coral
+      - brain_coral
+      - brain_coral
+      - brain_coral
+      - brain_coral
+      - brain_coral
+      - brain_coral
+      - brain_coral
+      - brain_coral
+      - brain_coral
+      - brain_coral
+      - brain_coral
+      - brain_coral
+      - brain_coral
+      - brain_coral
       - brain_coral
       - brain_coral
       - brain_coral
       - brain_coral_block
       - brain_coral_block
       - brain_coral_block
+      - brain_coral_block
+      - brain_coral_block
+      - brain_coral_block
+      - brain_coral_block
+      - brain_coral_block
+      - brain_coral_block
+      - brain_coral_block
+      - brain_coral_block
+      - brain_coral_block
+      - brain_coral_block
+      - brain_coral_block
+      - brain_coral_block
+      - brain_coral_block
+      - brain_coral_block
+      - brain_coral_block
+      - brain_coral_block
+      - brain_coral_block
+      - brain_coral_block
+      - brain_coral_block
+      - brain_coral_block
+      - brain_coral_block
+      - brain_coral_block
+      - brain_coral_fan
+      - brain_coral_fan
+      - brain_coral_fan
+      - brain_coral_fan
+      - brain_coral_fan
+      - brain_coral_fan
+      - brain_coral_fan
+      - brain_coral_fan
+      - brain_coral_fan
+      - brain_coral_fan
+      - brain_coral_fan
+      - brain_coral_fan
+      - brain_coral_fan
+      - brain_coral_fan
+      - brain_coral_fan
+      - brain_coral_fan
+      - brain_coral_fan
+      - brain_coral_fan
+      - brain_coral_fan
+      - brain_coral_fan
+      - brain_coral_fan
+      - brain_coral_fan
       - brain_coral_fan
       - brain_coral_fan
       - brain_coral_fan
       - bubble_coral
       - bubble_coral
       - bubble_coral
+      - bubble_coral
+      - bubble_coral
+      - bubble_coral
+      - bubble_coral
+      - bubble_coral
+      - bubble_coral
+      - bubble_coral
+      - bubble_coral
+      - bubble_coral
+      - bubble_coral
+      - bubble_coral
+      - bubble_coral
+      - bubble_coral
+      - bubble_coral
+      - bubble_coral
+      - bubble_coral
+      - bubble_coral
+      - bubble_coral
+      - bubble_coral
+      - bubble_coral
+      - bubble_coral
+      - bubble_coral
+      - bubble_coral_block
+      - bubble_coral_block
+      - bubble_coral_block
+      - bubble_coral_block
+      - bubble_coral_block
+      - bubble_coral_block
+      - bubble_coral_block
+      - bubble_coral_block
+      - bubble_coral_block
+      - bubble_coral_block
+      - bubble_coral_block
+      - bubble_coral_block
+      - bubble_coral_block
+      - bubble_coral_block
+      - bubble_coral_block
+      - bubble_coral_block
+      - bubble_coral_block
+      - bubble_coral_block
+      - bubble_coral_block
+      - bubble_coral_block
+      - bubble_coral_block
+      - bubble_coral_block
       - bubble_coral_block
       - bubble_coral_block
       - bubble_coral_block
       - bubble_coral_fan
       - bubble_coral_fan
       - bubble_coral_fan
+      - bubble_coral_fan
+      - bubble_coral_fan
+      - bubble_coral_fan
+      - bubble_coral_fan
+      - bubble_coral_fan
+      - bubble_coral_fan
+      - bubble_coral_fan
+      - bubble_coral_fan
+      - bubble_coral_fan
+      - bubble_coral_fan
+      - bubble_coral_fan
+      - bubble_coral_fan
+      - bubble_coral_fan
+      - bubble_coral_fan
+      - bubble_coral_fan
+      - bubble_coral_fan
+      - bubble_coral_fan
+      - bubble_coral_fan
+      - bubble_coral_fan
+      - bubble_coral_fan
+      - bubble_coral_fan
+      - bubble_coral_fan
+      - fire_coral
+      - fire_coral
+      - fire_coral
+      - fire_coral
+      - fire_coral
+      - fire_coral
+      - fire_coral
+      - fire_coral
+      - fire_coral
+      - fire_coral
+      - fire_coral
+      - fire_coral
+      - fire_coral
+      - fire_coral
+      - fire_coral
+      - fire_coral
+      - fire_coral
+      - fire_coral
+      - fire_coral
+      - fire_coral
+      - fire_coral
+      - fire_coral
       - fire_coral
       - fire_coral
       - fire_coral
       - fire_coral_block
       - fire_coral_block
       - fire_coral_block
+      - fire_coral_block
+      - fire_coral_block
+      - fire_coral_block
+      - fire_coral_block
+      - fire_coral_block
+      - fire_coral_block
+      - fire_coral_block
+      - fire_coral_block
+      - fire_coral_block
+      - fire_coral_block
+      - fire_coral_block
+      - fire_coral_block
+      - fire_coral_block
+      - fire_coral_block
+      - fire_coral_block
+      - fire_coral_block
+      - fire_coral_block
+      - fire_coral_block
+      - fire_coral_block
+      - fire_coral_block
+      - fire_coral_block
+      - fire_coral_block
+      - fire_coral_fan
+      - fire_coral_fan
+      - fire_coral_fan
+      - fire_coral_fan
+      - fire_coral_fan
+      - fire_coral_fan
+      - fire_coral_fan
+      - fire_coral_fan
+      - fire_coral_fan
+      - fire_coral_fan
+      - fire_coral_fan
+      - fire_coral_fan
+      - fire_coral_fan
+      - fire_coral_fan
+      - fire_coral_fan
+      - fire_coral_fan
+      - fire_coral_fan
+      - fire_coral_fan
+      - fire_coral_fan
+      - fire_coral_fan
+      - fire_coral_fan
+      - fire_coral_fan
       - fire_coral_fan
       - fire_coral_fan
       - fire_coral_fan
       - horn_coral
       - horn_coral
       - horn_coral
+      - horn_coral
+      - horn_coral
+      - horn_coral
+      - horn_coral
+      - horn_coral
+      - horn_coral
+      - horn_coral
+      - horn_coral
+      - horn_coral
+      - horn_coral
+      - horn_coral
+      - horn_coral
+      - horn_coral
+      - horn_coral
+      - horn_coral
+      - horn_coral
+      - horn_coral
+      - horn_coral
+      - horn_coral
+      - horn_coral
+      - horn_coral
+      - horn_coral
+      - horn_coral_block
+      - horn_coral_block
+      - horn_coral_block
+      - horn_coral_block
+      - horn_coral_block
+      - horn_coral_block
+      - horn_coral_block
+      - horn_coral_block
+      - horn_coral_block
+      - horn_coral_block
+      - horn_coral_block
+      - horn_coral_block
+      - horn_coral_block
+      - horn_coral_block
+      - horn_coral_block
+      - horn_coral_block
+      - horn_coral_block
+      - horn_coral_block
+      - horn_coral_block
+      - horn_coral_block
+      - horn_coral_block
+      - horn_coral_block
       - horn_coral_block
       - horn_coral_block
       - horn_coral_block
       - horn_coral_fan
       - horn_coral_fan
       - horn_coral_fan
+      - horn_coral_fan
+      - horn_coral_fan
+      - horn_coral_fan
+      - horn_coral_fan
+      - horn_coral_fan
+      - horn_coral_fan
+      - horn_coral_fan
+      - horn_coral_fan
+      - horn_coral_fan
+      - horn_coral_fan
+      - horn_coral_fan
+      - horn_coral_fan
+      - horn_coral_fan
+      - horn_coral_fan
+      - horn_coral_fan
+      - horn_coral_fan
+      - horn_coral_fan
+      - horn_coral_fan
+      - horn_coral_fan
+      - horn_coral_fan
+      - horn_coral_fan
+      - horn_coral_fan
+      - dead_horn_coral
+      - dead_horn_coral
+      - dead_horn_coral
+      - dead_horn_coral
+      - dead_horn_coral
+      - dead_horn_coral
+      - dead_horn_coral
+      - dead_horn_coral
+      - dead_horn_coral
+      - dead_horn_coral
+      - dead_horn_coral
+      - dead_horn_coral
+      - dead_horn_coral
+      - dead_horn_coral
+      - dead_horn_coral
+      - dead_horn_coral
+      - dead_horn_coral
+      - dead_horn_coral
+      - dead_horn_coral
+      - dead_horn_coral
+      - dead_horn_coral
       - dead_horn_coral
       - dead_horn_coral
       - dead_horn_coral
@@ -108,6 +712,48 @@ RandomFishLoot_Data:
       - dead_horn_coral_block
       - dead_horn_coral_block
       - dead_horn_coral_block
+      - dead_horn_coral_block
+      - dead_horn_coral_block
+      - dead_horn_coral_block
+      - dead_horn_coral_block
+      - dead_horn_coral_block
+      - dead_horn_coral_block
+      - dead_horn_coral_block
+      - dead_horn_coral_block
+      - dead_horn_coral_block
+      - dead_horn_coral_block
+      - dead_horn_coral_block
+      - dead_horn_coral_block
+      - dead_horn_coral_block
+      - dead_horn_coral_block
+      - dead_horn_coral_block
+      - dead_horn_coral_block
+      - dead_horn_coral_block
+      - dead_horn_coral_block
+      - dead_horn_coral_block
+      - dead_horn_coral_block
+      - dead_horn_coral_block
+      - dead_horn_coral_fan
+      - dead_horn_coral_fan
+      - dead_horn_coral_fan
+      - dead_horn_coral_fan
+      - dead_horn_coral_fan
+      - dead_horn_coral_fan
+      - dead_horn_coral_fan
+      - dead_horn_coral_fan
+      - dead_horn_coral_fan
+      - dead_horn_coral_fan
+      - dead_horn_coral_fan
+      - dead_horn_coral_fan
+      - dead_horn_coral_fan
+      - dead_horn_coral_fan
+      - dead_horn_coral_fan
+      - dead_horn_coral_fan
+      - dead_horn_coral_fan
+      - dead_horn_coral_fan
+      - dead_horn_coral_fan
+      - dead_horn_coral_fan
+      - dead_horn_coral_fan
       - dead_horn_coral_fan
       - dead_horn_coral_fan
       - dead_horn_coral_fan
@@ -116,6 +762,48 @@ RandomFishLoot_Data:
       - dead_brain_coral
       - dead_brain_coral
       - dead_brain_coral
+      - dead_brain_coral
+      - dead_brain_coral
+      - dead_brain_coral
+      - dead_brain_coral
+      - dead_brain_coral
+      - dead_brain_coral
+      - dead_brain_coral
+      - dead_brain_coral
+      - dead_brain_coral
+      - dead_brain_coral
+      - dead_brain_coral
+      - dead_brain_coral
+      - dead_brain_coral
+      - dead_brain_coral
+      - dead_brain_coral
+      - dead_brain_coral
+      - dead_brain_coral
+      - dead_brain_coral
+      - dead_brain_coral
+      - dead_brain_coral
+      - dead_brain_coral
+      - dead_brain_coral_block
+      - dead_brain_coral_block
+      - dead_brain_coral_block
+      - dead_brain_coral_block
+      - dead_brain_coral_block
+      - dead_brain_coral_block
+      - dead_brain_coral_block
+      - dead_brain_coral_block
+      - dead_brain_coral_block
+      - dead_brain_coral_block
+      - dead_brain_coral_block
+      - dead_brain_coral_block
+      - dead_brain_coral_block
+      - dead_brain_coral_block
+      - dead_brain_coral_block
+      - dead_brain_coral_block
+      - dead_brain_coral_block
+      - dead_brain_coral_block
+      - dead_brain_coral_block
+      - dead_brain_coral_block
+      - dead_brain_coral_block
       - dead_brain_coral_block
       - dead_brain_coral_block
       - dead_brain_coral_block
@@ -124,6 +812,48 @@ RandomFishLoot_Data:
       - dead_brain_coral_fan
       - dead_brain_coral_fan
       - dead_brain_coral_fan
+      - dead_brain_coral_fan
+      - dead_brain_coral_fan
+      - dead_brain_coral_fan
+      - dead_brain_coral_fan
+      - dead_brain_coral_fan
+      - dead_brain_coral_fan
+      - dead_brain_coral_fan
+      - dead_brain_coral_fan
+      - dead_brain_coral_fan
+      - dead_brain_coral_fan
+      - dead_brain_coral_fan
+      - dead_brain_coral_fan
+      - dead_brain_coral_fan
+      - dead_brain_coral_fan
+      - dead_brain_coral_fan
+      - dead_brain_coral_fan
+      - dead_brain_coral_fan
+      - dead_brain_coral_fan
+      - dead_brain_coral_fan
+      - dead_brain_coral_fan
+      - dead_brain_coral_fan
+      - dead_bubble_coral
+      - dead_bubble_coral
+      - dead_bubble_coral
+      - dead_bubble_coral
+      - dead_bubble_coral
+      - dead_bubble_coral
+      - dead_bubble_coral
+      - dead_bubble_coral
+      - dead_bubble_coral
+      - dead_bubble_coral
+      - dead_bubble_coral
+      - dead_bubble_coral
+      - dead_bubble_coral
+      - dead_bubble_coral
+      - dead_bubble_coral
+      - dead_bubble_coral
+      - dead_bubble_coral
+      - dead_bubble_coral
+      - dead_bubble_coral
+      - dead_bubble_coral
+      - dead_bubble_coral
       - dead_bubble_coral
       - dead_bubble_coral
       - dead_bubble_coral
@@ -132,6 +862,48 @@ RandomFishLoot_Data:
       - dead_bubble_coral_block
       - dead_bubble_coral_block
       - dead_bubble_coral_block
+      - dead_bubble_coral_block
+      - dead_bubble_coral_block
+      - dead_bubble_coral_block
+      - dead_bubble_coral_block
+      - dead_bubble_coral_block
+      - dead_bubble_coral_block
+      - dead_bubble_coral_block
+      - dead_bubble_coral_block
+      - dead_bubble_coral_block
+      - dead_bubble_coral_block
+      - dead_bubble_coral_block
+      - dead_bubble_coral_block
+      - dead_bubble_coral_block
+      - dead_bubble_coral_block
+      - dead_bubble_coral_block
+      - dead_bubble_coral_block
+      - dead_bubble_coral_block
+      - dead_bubble_coral_block
+      - dead_bubble_coral_block
+      - dead_bubble_coral_block
+      - dead_bubble_coral_block
+      - dead_bubble_coral_fan
+      - dead_bubble_coral_fan
+      - dead_bubble_coral_fan
+      - dead_bubble_coral_fan
+      - dead_bubble_coral_fan
+      - dead_bubble_coral_fan
+      - dead_bubble_coral_fan
+      - dead_bubble_coral_fan
+      - dead_bubble_coral_fan
+      - dead_bubble_coral_fan
+      - dead_bubble_coral_fan
+      - dead_bubble_coral_fan
+      - dead_bubble_coral_fan
+      - dead_bubble_coral_fan
+      - dead_bubble_coral_fan
+      - dead_bubble_coral_fan
+      - dead_bubble_coral_fan
+      - dead_bubble_coral_fan
+      - dead_bubble_coral_fan
+      - dead_bubble_coral_fan
+      - dead_bubble_coral_fan
       - dead_bubble_coral_fan
       - dead_bubble_coral_fan
       - dead_bubble_coral_fan
@@ -140,10 +912,73 @@ RandomFishLoot_Data:
       - dead_fire_coral
       - dead_fire_coral
       - dead_fire_coral
+      - dead_fire_coral
+      - dead_fire_coral
+      - dead_fire_coral
+      - dead_fire_coral
+      - dead_fire_coral
+      - dead_fire_coral
+      - dead_fire_coral
+      - dead_fire_coral
+      - dead_fire_coral
+      - dead_fire_coral
+      - dead_fire_coral
+      - dead_fire_coral
+      - dead_fire_coral
+      - dead_fire_coral
+      - dead_fire_coral
+      - dead_fire_coral
+      - dead_fire_coral
+      - dead_fire_coral
+      - dead_fire_coral
+      - dead_fire_coral
+      - dead_fire_coral
       - dead_fire_coral_block
       - dead_fire_coral_block
       - dead_fire_coral_block
       - dead_fire_coral_block
+      - dead_fire_coral_block
+      - dead_fire_coral_block
+      - dead_fire_coral_block
+      - dead_fire_coral_block
+      - dead_fire_coral_block
+      - dead_fire_coral_block
+      - dead_fire_coral_block
+      - dead_fire_coral_block
+      - dead_fire_coral_block
+      - dead_fire_coral_block
+      - dead_fire_coral_block
+      - dead_fire_coral_block
+      - dead_fire_coral_block
+      - dead_fire_coral_block
+      - dead_fire_coral_block
+      - dead_fire_coral_block
+      - dead_fire_coral_block
+      - dead_fire_coral_block
+      - dead_fire_coral_block
+      - dead_fire_coral_block
+      - dead_fire_coral_block
+      - dead_fire_coral_fan
+      - dead_fire_coral_fan
+      - dead_fire_coral_fan
+      - dead_fire_coral_fan
+      - dead_fire_coral_fan
+      - dead_fire_coral_fan
+      - dead_fire_coral_fan
+      - dead_fire_coral_fan
+      - dead_fire_coral_fan
+      - dead_fire_coral_fan
+      - dead_fire_coral_fan
+      - dead_fire_coral_fan
+      - dead_fire_coral_fan
+      - dead_fire_coral_fan
+      - dead_fire_coral_fan
+      - dead_fire_coral_fan
+      - dead_fire_coral_fan
+      - dead_fire_coral_fan
+      - dead_fire_coral_fan
+      - dead_fire_coral_fan
+      - dead_fire_coral_fan
       - dead_fire_coral_fan
       - dead_fire_coral_fan
       - dead_fire_coral_fan

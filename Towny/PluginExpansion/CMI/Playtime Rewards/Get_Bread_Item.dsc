@@ -1,0 +1,29 @@
+Get_Bread_Item:
+  debug: false
+  type: item
+  material: grindstone
+  display name: <&6>Get this bread!
+  lore:
+  - <empty>
+  - <&6>Let's gooo!!
+  - <&6>Over 12 days of
+  - <&6>playtime, congrats! •ᴗ•
+  - <empty>
+  enchantments:
+  - unbreaking:2
+  mechanisms:
+    custom_model_data: 1
+
+Get_Bread_Handler:
+    type: world
+    debug: true
+    events:
+      on player holds item item:Get_Bread_Item:
+        - cast slow duration:infinite amplifier:2
+      on player holds item item:!Get_Bread_Item:
+        - cast slow remove <player>
+      on player inventory slot changes:
+      - if <player.item_in_hand> != <item[Get_Bread_Item]> && <player.item_in_offhand> != <item[Get_Bread_Item]>::
+        - cast slow remove <player>
+      - if <player.item_in_hand> == <item[Get_Bread_Item]> || <player.item_in_offhand> == <item[Get_Bread_Item]>:
+        - cast slow duration:infinite amplifier:2
