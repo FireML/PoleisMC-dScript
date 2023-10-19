@@ -1,4 +1,4 @@
-CompressedAmethyst_Block_Item:
+CompressedAmethystBlock_Item:
     type: item
     debug: false
     material: player_head
@@ -15,7 +15,7 @@ CompressedAmethyst_Block_Item:
             - Amethyst_Block|Amethyst_Block|Amethyst_Block
             - Amethyst_Block|Amethyst_Block|Amethyst_Block
 
-CompressedAmethyst_Block_Uncraft:
+CompressedAmethystBlock_Uncraft:
     type: item
     debug: false
     material: Amethyst_Block
@@ -23,5 +23,5 @@ CompressedAmethyst_Block_Uncraft:
     recipes:
         1:
             type: shapeless
-            input: CompressedAmethyst_Block_Item
+            input: CompressedAmethystBlock_Item
             output_quantity: 9

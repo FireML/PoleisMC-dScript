@@ -1,4 +1,4 @@
-CompressedSmooth_Basalt_Item:
+CompressedSmoothBasalt_Item:
     type: item
     debug: false
     material: player_head
@@ -15,7 +15,7 @@ CompressedSmooth_Basalt_Item:
             - Smooth_Basalt|Smooth_Basalt|Smooth_Basalt
             - Smooth_Basalt|Smooth_Basalt|Smooth_Basalt
 
-CompressedSmooth_Basalt_Uncraft:
+CompressedSmoothBasalt_Uncraft:
     type: item
     debug: false
     material: Smooth_Basalt
@@ -23,5 +23,5 @@ CompressedSmooth_Basalt_Uncraft:
     recipes:
         1:
             type: shapeless
-            input: CompressedSmooth_Basalt_Item
+            input: CompressedSmoothBasalt_Item
             output_quantity: 9
