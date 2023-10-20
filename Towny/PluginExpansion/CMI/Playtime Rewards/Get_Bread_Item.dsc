@@ -16,7 +16,7 @@ Get_Bread_Item:
 
 Get_Bread_Handler:
     type: world
-    debug: true
+    debug: false
     events:
       on player holds item item:Get_Bread_Item:
         - stop if:<player.inventory.contains_item[Get_Bread_Item].not>
