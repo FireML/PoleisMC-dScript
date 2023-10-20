@@ -15,7 +15,7 @@ CompressedSmoothStone_Item:
             - Smooth_Stone|Smooth_Stone|Smooth_Stone
             - Smooth_Stone|Smooth_Stone|Smooth_Stone
 
-CompressedSmoothStone_Uncraft:
+CompressedSmoothStone_Item_Uncraft:
     type: item
     debug: false
     material: Smooth_Stone
@@ -23,5 +23,5 @@ CompressedSmoothStone_Uncraft:
     recipes:
         1:
             type: shapeless
-            input: CompressedSmooth_Stone_Item
+            input: CompressedSmoothStone_Item
             output_quantity: 9
