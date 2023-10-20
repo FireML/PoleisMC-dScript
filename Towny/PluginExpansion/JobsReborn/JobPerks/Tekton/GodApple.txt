@@ -1,8 +1,6 @@
 God_Apple_Item:
     type: item
     debug: false
-    permission: poleis.jobperk.Tekton.0
-    permission message: <&c>Sorry, you can't use this item until you reach <&e>Tekton Level 25.
     material: enchanted_golden_apple
     allow in material recipes: false
     display name: <&f>Enchanted Golden Apple
@@ -15,19 +13,26 @@ God_Apple_Item:
     - unbreaking:1
     flags:
       PreventPlace: true
+      permission: poleis.jobperk.Tekton.0
     mechanisms:
       hides:
       - ENCHANTS
     recipes:
         1:
             type: shaped
-            permission: poleis.jobperk.Tekton.0
-            permission message: <&c>Sorry, you can't craft this until you reach <&e>Tekton Level 25.
             input:
             - CopperBlockBundle_Item|Compressed_SmoothStone_Block_Item|CopperBlockBundle_Item
             - EchoShardBundle_Item|Apple|EchoShardBundle_Item
             - CopperBlockBundle_Item|Beacon|CopperBlockBundle_Item
 
+God_Apple_Item_Eating:
+    type: world
+    debug: true
+    events:
+      on player consumes God_Apple_Item:
+        - if <player.has_permission[poleis.jobperk.Tekton.0].not>:
+          - narrate "<&c>You must be a level 25 <&color[#69522c]>Tekton <&c>to eat this!"
+        - determine cancelled if:<player.has_permission[poleis.jobperk.Tekton.0].not>
 
 Compressed_SmoothStone_Block_Item:
     type: item
