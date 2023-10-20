@@ -1,6 +1,8 @@
 God_Apple_Item:
     type: item
     debug: false
+    permission: poleis.jobperk.Tekton.0
+    permission message: <&c>Sorry, you can't use this command until you are <&e>Tekton Level 25.
     material: enchanted_golden_apple
     allow in material recipes: false
     display name: <&f>Enchanted Golden Apple
