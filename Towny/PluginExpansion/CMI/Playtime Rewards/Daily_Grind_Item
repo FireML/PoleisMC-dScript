@@ -18,8 +18,10 @@ Daily_Grind_Handler:
     debug: true
     events:
       on player holds item item:Daily_Grind_Item:
+        - stop if:<player.inventory.contains_item[Daily_Grind_Item].not>
         - cast slow duration:infinite amplifier:2
       on player holds item item:!Daily_Grind_Item:
+        - stop if:<player.inventory.contains_item[Daily_Grind_Item].not>
         - cast slow remove <player>
       on player inventory slot changes:
       - stop if:<player.inventory.contains_item[Daily_Grind_Item].not>
