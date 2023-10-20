@@ -2,7 +2,7 @@ God_Apple_Item:
     type: item
     debug: false
     permission: poleis.jobperk.Tekton.0
-    permission message: <&c>Sorry, you can't use this command until you are <&e>Tekton Level 25.
+    permission message: <&c>Sorry, you can't use this item until you reach <&e>Tekton Level 25.
     material: enchanted_golden_apple
     allow in material recipes: false
     display name: <&f>Enchanted Golden Apple
@@ -21,6 +21,8 @@ God_Apple_Item:
     recipes:
         1:
             type: shaped
+            permission: poleis.jobperk.Tekton.0
+            permission message: <&c>Sorry, you can't craft this until you reach <&e>Tekton Level 25.
             input:
             - CopperBlockBundle_Item|Compressed_SmoothStone_Block_Item|CopperBlockBundle_Item
             - EchoShardBundle_Item|Apple|EchoShardBundle_Item
