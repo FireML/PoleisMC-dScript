@@ -48,6 +48,4 @@ Compressed_SmoothStone_Block_Item:
     recipes:
         1:
             type: shapeless
-            input:
-            - CompressedSmoothStone_Item|CompressedSmoothStone_Item
-            - CompressedSmoothStone_Item|CompressedSmoothStone_Item
+            input: CompressedSmoothStone_Item|CompressedSmoothStone_Item|CompressedSmoothStone_Item|CompressedSmoothStone_Item
