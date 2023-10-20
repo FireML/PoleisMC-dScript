@@ -19,10 +19,13 @@ Get_Bread_Handler:
     debug: true
     events:
       on player holds item item:Get_Bread_Item:
+        - stop if:<player.inventory.contains_item[Get_Bread_Item].not>
         - cast slow duration:infinite amplifier:2
       on player holds item item:!Get_Bread_Item:
         - cast slow remove <player>
+        - stop if:<player.inventory.contains_item[Get_Bread_Item].not>
       on player inventory slot changes:
+      - stop if:<player.inventory.contains_item[Get_Bread_Item].not>
       - if <player.item_in_hand> != <item[Get_Bread_Item]> && <player.item_in_offhand> != <item[Get_Bread_Item]>::
         - cast slow remove <player>
       - if <player.item_in_hand> == <item[Get_Bread_Item]> || <player.item_in_offhand> == <item[Get_Bread_Item]>:
