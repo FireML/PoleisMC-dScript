@@ -15,7 +15,7 @@ Daily_Grind_Item:
 
 Daily_Grind_Handler:
     type: world
-    debug: true
+    debug: false
     events:
       on player holds item item:Daily_Grind_Item:
         - stop if:<player.inventory.contains_item[Daily_Grind_Item].not>
