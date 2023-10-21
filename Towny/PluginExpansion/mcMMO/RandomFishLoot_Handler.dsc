@@ -281,23 +281,23 @@ RandomFishLoot_Data:
       - prismarine_shard
       - prismarine_shard
       - prismarine_shard
-      - prismarine_crystal
-      - prismarine_crystal
-      - prismarine_crystal
-      - prismarine_crystal
-      - prismarine_crystal
-      - prismarine_crystal
-      - prismarine_crystal
-      - prismarine_crystal
-      - prismarine_crystal
-      - prismarine_crystal
-      - prismarine_crystal
-      - prismarine_crystal
-      - prismarine_crystal
-      - prismarine_crystal
-      - prismarine_crystal
-      - prismarine_crystal
-      - prismarine_crystal
+      - prismarine_crystals
+      - prismarine_crystals
+      - prismarine_crystals
+      - prismarine_crystals
+      - prismarine_crystals
+      - prismarine_crystals
+      - prismarine_crystals
+      - prismarine_crystals
+      - prismarine_crystals
+      - prismarine_crystals
+      - prismarine_crystals
+      - prismarine_crystals
+      - prismarine_crystals
+      - prismarine_crystals
+      - prismarine_crystals
+      - prismarine_crystals
+      - prismarine_crystals
       - ice
       - ice
       - ice
