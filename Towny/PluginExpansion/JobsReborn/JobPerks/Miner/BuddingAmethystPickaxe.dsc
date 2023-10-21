@@ -27,7 +27,8 @@ BuddingAmethystPickaxe_Handler:
     events:
         on player breaks block with:BuddingAmethystPickaxe_Item:
         - determine cancelled if:<context.material.equals[<material[budding_amethyst]>].not>
-        - determine cancelled if:<player.has_permission[poleis.jobperk.miner.0].not>:
+        - if <player.has_permission[poleis.jobperk.miner.0].not>:
+          - determine cancelled
         - drop budding_amethyst <context.location> quantity:1
         - inventory flag slot:hand uses:<player.item_in_hand.flag[uses].if_null[0].sub[1]>
         - inventory adjust slot:hand durability:<player.item_in_hand.max_durability.div[3].mul[<element[3].sub[<player.item_in_hand.flag[uses].if_null[0]>]>]>
