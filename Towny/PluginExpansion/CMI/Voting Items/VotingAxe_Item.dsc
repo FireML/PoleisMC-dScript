@@ -11,9 +11,9 @@ VotingAxe_Item:
       PreventAnvil: true
       PreventEnchant: true
     enchantments:
-    - unbreaking:4
     - efficiency:5
     - sharpness:5
+    - unbreaking:4
     allow in material recipes: false
 
 VotingAxe_Handler:
