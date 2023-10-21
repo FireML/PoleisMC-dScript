@@ -25,7 +25,7 @@ Daily_Grind_Handler:
         - cast slow remove <player>
       on player inventory slot changes:
       - stop if:<player.inventory.contains_item[Daily_Grind_Item].not>
-      - if <player.item_in_hand> != <item[Daily_Grind_Item]> && <player.item_in_offhand> != <item[Daily_Grind_Item]>::
+      - if <player.item_in_hand.script.name.if_null[null]> != Daily_Grind_Item || <player.item_in_offhand.script.name.if_null[null]> != Daily_Grind_Item:
         - cast slow remove <player>
-      - if <player.item_in_hand> == <item[Daily_Grind_Item]> || <player.item_in_offhand> == <item[Daily_Grind_Item]>:
+      - if <player.item_in_hand.script.name.if_null[null]> == Daily_Grind_Item || <player.item_in_offhand.script.name.if_null[null]> == Daily_Grind_Item:
         - cast slow duration:infinite amplifier:2

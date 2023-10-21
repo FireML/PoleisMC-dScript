@@ -13,14 +13,3 @@ VotingPickaxe_Item:
     enchantments:
     - efficiency:5
     - unbreaking:4
-    allow in material recipes: false
-
-VotingPickaxe_Handler:
-    type: world
-    debug: false
-    events:
-        on VotingPickaxe_Item enchanted:
-        - determine cancelled
-        on player prepares anvil craft item:
-        - if <context.item.script.exists> && <context.item.script.name> == VotingPickaxe_Item:
-            - determine AIR

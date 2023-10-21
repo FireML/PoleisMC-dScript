@@ -3,7 +3,6 @@ RottenFleshLeather_Item:
     debug: false
     material: leather
     display name: <&c>Rotten Flesh Leather
-    no_id: true
     recipes:
         1:
             type: shaped
@@ -13,3 +12,4 @@ RottenFleshLeather_Item:
             - rotten_flesh|rotten_flesh|rotten_flesh
     mechanisms:
       custom_model_data: 1
+    allow in material recipes: true

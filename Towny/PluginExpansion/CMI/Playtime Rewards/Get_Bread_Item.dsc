@@ -1,7 +1,7 @@
 Get_Bread_Item:
   debug: false
   type: item
-  material: grindstone
+  material: bread
   display name: <&6>Get this bread!
   lore:
   - <empty>

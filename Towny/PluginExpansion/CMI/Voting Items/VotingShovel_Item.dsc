@@ -13,14 +13,3 @@ VotingShovel_Item:
     enchantments:
     - efficiency:5
     - unbreaking:4
-    allow in material recipes: false
-
-VotingShovel_Handler:
-    type: world
-    debug: false
-    events:
-        on VotingShovel_Item enchanted:
-        - determine cancelled
-        on player prepares anvil craft item:
-        - if <context.item.script.exists> && <context.item.script.name> == VotingShovel_Item:
-            - determine AIR
