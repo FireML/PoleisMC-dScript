@@ -60,12 +60,14 @@ EnderHelmet_Item:
     - <&color[#de7afa]>The helmet for the Armor.
     - <&color[#de7afa]>Requires full set to be worn.
     - <empty>
-    - <&color[#c800fa]>Tier: Base
+    - <&color[#c800fa]>Tier: None
     flags:
       permission: poleis.jobperk.VoidKhaos.0
       PreventAnvil: true
       PreventEnchant: true
       set: Ender
+      tier: None
+      armorpiece: Ender_Helmet
     recipes:
       1:
         type: shaped
@@ -91,12 +93,14 @@ EnderChestplate_Item:
     - <&color[#de7afa]>The Chestplate for the Armor.
     - <&color[#de7afa]>Requires full set to be worn.
     - <empty>
-    - <&color[#c800fa]>Tier: Base
+    - <&color[#c800fa]>Tier: None
     flags:
       permission: poleis.jobperk.VoidKhaos.0
       PreventAnvil: true
       PreventEnchant: true
       set: Ender
+      tier: None
+      armorpiece: Ender_Chestplate
     recipes:
       1:
         type: shaped
@@ -122,12 +126,14 @@ EnderLeggings_Item:
     - <&color[#de7afa]>The Leggings for the Armor.
     - <&color[#de7afa]>Requires full set to be worn.
     - <empty>
-    - <&color[#c800fa]>Tier: Base
+    - <&color[#c800fa]>Tier: None
     flags:
       permission: poleis.jobperk.VoidKhaos.0
       PreventAnvil: true
       PreventEnchant: true
       set: Ender
+      tier: None
+      armorpiece: Ender_Leggings
     recipes:
       1:
         type: shaped
@@ -153,12 +159,14 @@ EnderBoots_Item:
     - <&color[#de7afa]>The Boots for the Armor.
     - <&color[#de7afa]>Requires full set to be worn.
     - <empty>
-    - <&color[#c800fa]>Tier: Base
+    - <&color[#c800fa]>Tier: None
     flags:
       permission: poleis.jobperk.VoidKhaos.0
       PreventAnvil: true
       PreventEnchant: true
       set: Ender
+      tier: None
+      armorpiece: Ender_Boots
     recipes:
       1:
         type: shaped
