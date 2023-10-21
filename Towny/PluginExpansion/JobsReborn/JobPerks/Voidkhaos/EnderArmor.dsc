@@ -198,4 +198,4 @@ EnderArmor_Handler:
             - adjust <player> enderman_angry:false
         on player damaged by enderman:
         - determine passively cancelled if:<proc[HasFullArmorSet_Proc].context[<player>|Ender]>
-        - adjust <context.damager> enderman_angry:1t
+        - adjust <context.damager> enderman_angry:false
