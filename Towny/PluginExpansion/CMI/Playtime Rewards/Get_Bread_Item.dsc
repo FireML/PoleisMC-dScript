@@ -26,7 +26,7 @@ Get_Bread_Handler:
         - stop if:<player.inventory.contains_item[Get_Bread_Item].not>
       on player inventory slot changes:
       - stop if:<player.inventory.contains_item[Get_Bread_Item].not>
-      - if <player.item_in_hand> != <item[Get_Bread_Item]> && <player.item_in_offhand> != <item[Get_Bread_Item]>::
+      - if <player.item_in_hand.script.name.if_null[null]> != Get_Bread_Item && <player.item_in_offhand.script.name.if_null[null]> != Get_Bread_Item:
         - cast slow remove <player>
-      - if <player.item_in_hand> == <item[Get_Bread_Item]> || <player.item_in_offhand> == <item[Get_Bread_Item]>:
+      - if <player.item_in_hand.script.name.if_null[null]> == Get_Bread_Item && <player.item_in_offhand.script.name.if_null[null]> == Get_Bread_Item:
         - cast slow duration:infinite amplifier:2
