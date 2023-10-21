@@ -30,3 +30,6 @@ Get_Bread_Handler:
         - cast slow remove <player>
       - if <player.item_in_hand.script.name.if_null[null]> == Get_Bread_Item && <player.item_in_offhand.script.name.if_null[null]> == Get_Bread_Item:
         - cast slow duration:infinite amplifier:2
+      on player joins:
+        - if <player.inventory.contains_item[Get_Bread_Item].not>:
+          - cast slow remove <player>
