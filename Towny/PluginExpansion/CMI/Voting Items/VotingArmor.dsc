@@ -109,10 +109,6 @@ VotingArmor_Handler:
     debug: false
     events:
         on player damages entity:
-        - determine passively cancelled if:<proc[HasFullArmorSet_Proc].context[<player>|Voting]>
-        - if <proc[HasFullArmorSet_Proc].context[<player>|Voting]>:
-          - adjust <player> damage:1.05
+        - determine <context.damage.mul[1.05]> if:<proc[HasFullArmorSet_Proc].context[<player>|Voting]>
         on entity damages player:
-        - determine passively cancelled if:<proc[HasFullArmorSet_Proc].context[<player>|Voting]>
-        - if <proc[HasFullArmorSet_Proc].context[<player>|Voting]>:
-          - adjust <player> damage:0.95
+        - determine <context.damage.mul[0.95]> if:<proc[HasFullArmorSet_Proc].context[<player>|Voting]>
