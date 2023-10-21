@@ -29,6 +29,7 @@ BuddingAmethystPickaxe_Handler:
         - determine cancelled if:<context.material.equals[<material[budding_amethyst]>].not>
         - if <player.has_permission[poleis.jobperk.miner.0].not>:
           - determine cancelled
+          - narrate "<&c>You must be a level 25 <&color[#858177]>Miner <&c>to use this!"
         - drop budding_amethyst <context.location> quantity:1
         - inventory flag slot:hand uses:<player.item_in_hand.flag[uses].if_null[0].sub[1]>
         - inventory adjust slot:hand durability:<player.item_in_hand.max_durability.div[3].mul[<element[3].sub[<player.item_in_hand.flag[uses].if_null[0]>]>]>
