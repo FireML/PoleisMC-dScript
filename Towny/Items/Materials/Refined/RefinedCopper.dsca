@@ -22,7 +22,7 @@ Compact_RefinedCopper_Item:
     type: item
     debug: false
     material: player_head
-    display name: <&color[B87333]>Compact Refined Copper
+    display name: <&color[#B87333]>Compact Refined Copper
     flags:
       PreventPlace: true
     mechanisms:
