@@ -2,11 +2,10 @@ God_Apple_Item:
     type: item
     debug: false
     material: enchanted_golden_apple
-    display name: <&f>Enchanted Golden Apple
+    display name: <&d>Enchanted Golden Apple
     lore:
     - <empty>
-    - <&f>An Enchanted
-    - <&f>Golden Apple.
+    - <&d>Crafted to perfection.
     - <empty>
     enchantments:
     - unbreaking:1
