@@ -103,7 +103,7 @@ BeekeeperHelmet_Item:
     - <&color[#ead1a8]>The helmet for the suit.
     - <&color[#ead1a8]>Requires full set to be worn.
     - <empty>
-    - <&color[#EBA937]>Tier: Base
+    - <&color[#EBA937]>Tier: None
     flags:
       permission: poleis.jobperk.aristos.0
       PreventAnvil: true
@@ -136,7 +136,7 @@ BeekeeperChestplate_Item:
     - <&color[#ead1a8]>The Chestplate for the suit.
     - <&color[#ead1a8]>Requires full set to be worn.
     - <empty>
-    - <&color[#EBA937]>Tier: Base
+    - <&color[#EBA937]>Tier: None
     flags:
       permission: poleis.jobperk.aristos.0
       PreventAnvil: true
@@ -169,7 +169,7 @@ BeekeeperLeggings_Item:
     - <&color[#ead1a8]>The Leggings for the suit.
     - <&color[#ead1a8]>Requires full set to be worn.
     - <empty>
-    - <&color[#EBA937]>Tier: Base
+    - <&color[#EBA937]>Tier: None
     flags:
       permission: poleis.jobperk.aristos.0
       PreventAnvil: true
@@ -202,7 +202,7 @@ BeekeeperBoots_Item:
     - <&color[#ead1a8]>The Boots for the suit.
     - <&color[#ead1a8]>Requires full set to be worn.
     - <empty>
-    - <&color[#EBA937]>Tier: Base
+    - <&color[#EBA937]>Tier: None
     flags:
       permission: poleis.jobperk.aristos.0
       PreventAnvil: true
