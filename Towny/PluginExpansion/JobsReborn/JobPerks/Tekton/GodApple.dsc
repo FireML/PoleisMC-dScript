@@ -20,7 +20,7 @@ God_Apple_Item:
         1:
             type: shaped
             input:
-            - CopperBlockBundle_Item|Compressed_SmoothStone_Block_Item|CopperBlockBundle_Item
+            - CopperBlockBundle_Item|Consolidated_SmoothStone_Block_Item|CopperBlockBundle_Item
             - EchoShardBundle_Item|Apple|EchoShardBundle_Item
             - CopperBlockBundle_Item|Beacon|CopperBlockBundle_Item
 
