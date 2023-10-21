@@ -12,14 +12,14 @@ BuddingAmethystPickaxe_Item:
       permission: poleis.jobperk.miner.0
       PreventAnvil: true
       PreventEnchant: true
-      recipes:
-        1:
-          type: shaped
-          output_quantity: 1
-          input:
-          - AmethystClusterBundle_Item|AmethystClusterBundle_Item|AmethystClusterBundle_Item
-          - CompressedAmethystBlock_Item|netherite_pickaxe|budding_amethyst
-          - AmethystShardBundle_Item|AmethystShardBundle_Item|AmethystShardBundle_Item
+    recipes:
+      1:
+        type: shaped
+        output_quantity: 1
+        input:
+        - AmethystClusterBundle_Item|AmethystClusterBundle_Item|AmethystClusterBundle_Item
+        - CompressedAmethystBlock_Item|netherite_pickaxe|budding_amethyst
+        - AmethystShardBundle_Item|AmethystShardBundle_Item|AmethystShardBundle_Item
 
 BuddingAmethystPickaxe_Handler:
     type: world
