@@ -12,11 +12,13 @@ VotingHelmet_Item:
     - <&color[#ffd191]>The voting helmet for the set.
     - <&color[#ffd191]>Requires a full set to be worn.
     - <empty>
-    - <&color[#FFA500]>Tier: Base
+    - <&color[#FFA500]>Tier: None
     flags:
       PreventAnvil: true
       PreventEnchant: true
       set: Voting
+      tier: None
+      armorpiece: Voting_Helmet
 
 VotingChestplate_Item:
     type: item
@@ -31,11 +33,13 @@ VotingChestplate_Item:
     - <&color[#ffd191]>The voting Chestplate for the set.
     - <&color[#ffd191]>Requires a full set to be worn.
     - <empty>
-    - <&color[#FFA500]>Tier: Base
+    - <&color[#FFA500]>Tier: None
     flags:
       PreventAnvil: true
       PreventEnchant: true
       set: Voting
+      tier: None
+      armorpiece: Voting_Chestplate
 
 VotingElytra_Item:
     type: item
@@ -49,11 +53,13 @@ VotingElytra_Item:
     - <&color[#ffd191]>The voting Elytra for the set.
     - <&color[#ffd191]>Requires a full set to be worn.
     - <empty>
-    - <&color[#FFA500]>Tier: Base
+    - <&color[#FFA500]>Tier: None
     flags:
       PreventAnvil: true
       PreventEnchant: true
       set: Voting
+      tier: None
+      armorpiece: Voting_Elytra
 
 VotingLeggings_Item:
     type: item
@@ -68,11 +74,13 @@ VotingLeggings_Item:
     - <&color[#ffd191]>The voting Leggings for the set.
     - <&color[#ffd191]>Requires a full set to be worn.
     - <empty>
-    - <&color[#FFA500]>Tier: Base
+    - <&color[#FFA500]>Tier: None
     flags:
       PreventAnvil: true
       PreventEnchant: true
       set: Voting
+      tier: None
+      armorpiece: Voting_Leggings
 
 VotingBoots_Item:
     type: item
@@ -88,11 +96,13 @@ VotingBoots_Item:
     - <&color[#ffd191]>The voting Boots for the set.
     - <&color[#ffd191]>Requires a full set to be worn.
     - <empty>
-    - <&color[#FFA500]>Tier: Base
+    - <&color[#FFA500]>Tier: None
     flags:
       PreventAnvil: true
       PreventEnchant: true
       set: Voting
+      tier: None
+      armorpiece: Voting_Boots
 
 VotingArmor_Handler:
     type: world
