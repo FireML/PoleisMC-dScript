@@ -5,7 +5,7 @@ BrewRecipe_Command:
     description: Shows a brewing recipe
     usage: /brewrecipe [recipe]
     tab completions:
-      1: <script.data_key[data.brews].if_null[<list>]>
+      1: <script.data_key[data.brews].if_null[<list>].alphabetical>
     aliases:
     - brewingrecipe
     - brecipe
@@ -26,6 +26,7 @@ BrewRecipe_Command:
         - PepperupPotion
         - RainbowCocktail
         - RillEssence
+        - SailorSolace
         - TemporalTincture
         - TickTonick
         - TitansGoblet
