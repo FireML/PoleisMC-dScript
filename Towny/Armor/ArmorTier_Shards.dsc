@@ -18,6 +18,7 @@ CopperTier_Shard_Item:
     flags:
       PreventAnvil: true
       PreventEnchant: true
+      tier: Copper
     recipes:
       1:
         type: shaped
@@ -47,6 +48,7 @@ GoldTier_Shard_Item:
     flags:
       PreventAnvil: true
       PreventEnchant: true
+      tier: Gold
     recipes:
       1:
         type: shaped
@@ -76,6 +78,7 @@ LapisTier_Shard_Item:
     flags:
       PreventAnvil: true
       PreventEnchant: true
+      tier: Lapis
     recipes:
       1:
         type: shaped
@@ -105,6 +108,7 @@ RedstoneTier_Shard_Item:
     flags:
       PreventAnvil: true
       PreventEnchant: true
+      tier: Redstone
     recipes:
       1:
         type: shaped
@@ -130,11 +134,12 @@ IronTier_Shard_Item:
     - <&color[#A19D94]>armor in a crafting table to
     - <&color[#A19D94]>upgrade the piece to Iron.
     - <empty>
-    - <&color[#32CD32]>Iron tier is max tier..
-    - <&color[#32CD32]>or is it?...
+    - <&color[#9966CC]>Iron tier is max tier..
+    - <&color[#9966CC]>or is it?...
     flags:
       PreventAnvil: true
       PreventEnchant: true
+      tier: Iron
     recipes:
       1:
         type: shaped
