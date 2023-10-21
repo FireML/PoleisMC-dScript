@@ -2,7 +2,7 @@ VotingShovel_Item:
     type: item
     debug: false
     material: Diamond_Shovel
-    display name: <&gradient[from=#FFA500;to=#ffffff]>Voting Shovel
+    display name: <&gradient[from=#FFFFFF;to=#FFA500]>Voting Shovel
     lore:
     - <empty>
     - <&color[#FFA500]>A Shovel obtained only

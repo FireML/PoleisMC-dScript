@@ -2,7 +2,7 @@ VotingShield_Item:
     type: item
     debug: false
     material: Shield
-    display name: <&gradient[from=#FFA500;to=#ffffff]>Voting Shield
+    display name: <&gradient[from=#FFFFFF;to=#FFA500]>Voting Shield
     lore:
     - <empty>
     - <&color[#FFA500]>A Shield obtained only

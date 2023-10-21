@@ -2,7 +2,7 @@ VotingBow_Item:
     type: item
     debug: false
     material: Bow
-    display name: <&gradient[from=#FFA500;to=#ffffff]>Voting Bow
+    display name: <&gradient[from=#FFFFFF;to=#FFA500]>Voting Bow
     lore:
     - <empty>
     - <&color[#FFA500]>A Bow obtained only

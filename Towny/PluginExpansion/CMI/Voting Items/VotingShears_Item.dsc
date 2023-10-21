@@ -2,7 +2,7 @@ VotingShears_Item:
     type: item
     debug: false
     material: Shears
-    display name: <&gradient[from=#FFA500;to=#ffffff]>Voting Shears
+    display name: <&gradient[from=#FFFFFF;to=#FFA500]>Voting Shears
     lore:
     - <empty>
     - <&color[#FFA500]>A set of Shears obtained

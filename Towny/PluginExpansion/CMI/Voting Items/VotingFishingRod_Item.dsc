@@ -2,7 +2,7 @@ VotingFishingRod_Item:
     type: item
     debug: false
     material: Fishing_Rod
-    display name: <&gradient[from=#FFA500;to=#ffffff]>Voting Fishing Rod
+    display name: <&gradient[from=#FFFFFF;to=#FFA500]>Voting Fishing Rod
     lore:
     - <empty>
     - <&color[#FFA500]>A Fishing Rod obtained

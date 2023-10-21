@@ -2,7 +2,7 @@ VotingTrident_Item:
     type: item
     debug: false
     material: Trident
-    display name: <&gradient[from=#FFA500;to=#ffffff]>Voting Trident
+    display name: <&gradient[from=#FFFFFF;to=#FFA500]>Voting Trident
     lore:
     - <empty>
     - <&color[#FFA500]>A Trident obtained only

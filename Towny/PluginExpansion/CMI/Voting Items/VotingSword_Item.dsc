@@ -2,7 +2,7 @@ VotingSword_Item:
     type: item
     debug: false
     material: Diamond_Sword
-    display name: <&gradient[from=#FFA500;to=#ffffff]>Voting Sword
+    display name: <&gradient[from=#FFFFFF;to=#FFA500]>Voting Sword
     lore:
     - <empty>
     - <&color[#FFA500]>A Sword obtained only

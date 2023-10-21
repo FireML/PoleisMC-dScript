@@ -2,7 +2,7 @@ VotingCrossbow_Item:
     type: item
     debug: false
     material: Crossbow
-    display name: <&gradient[from=#FFA500;to=#ffffff]>Voting Crossbow
+    display name: <&gradient[from=#FFFFFF;to=#FFA500]>Voting Crossbow
     lore:
     - <empty>
     - <&color[#FFA500]>A Crossbow obtained only

@@ -2,7 +2,7 @@ VotingPickaxe_Item:
     type: item
     debug: false
     material: Diamond_Pickaxe
-    display name: <&gradient[from=#FFA500;to=#ffffff]>Voting Pickaxe
+    display name: <&gradient[from=#FFFFFF;to=#FFA500]>Voting Pickaxe
     lore:
     - <empty>
     - <&color[#FFA500]>A Pickaxe obtained only
