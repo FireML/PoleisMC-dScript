@@ -2,7 +2,6 @@ God_Apple_Item:
     type: item
     debug: false
     material: enchanted_golden_apple
-    allow in material recipes: false
     display name: <&f>Enchanted Golden Apple
     lore:
     - <empty>
@@ -40,7 +39,6 @@ Compressed_SmoothStone_Block_Item:
     material: player_head
     mechanisms:
         skull_skin: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDMwNjdhOTMzM2VjMjE5ODc2ZTY1ZmM3MWQzNWU2NmVhNWVmNDBjMzYzN2NmNTA4YzhkNGQ2ODgwYzhlMDQzNyJ9fX0=
-    allow in material recipes: true
     display name: <&color[#C0C0C0]>Compressed Smooth Stone Block
     lore:
     - <empty>
