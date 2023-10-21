@@ -33,17 +33,17 @@ God_Apple_Item_Eating:
           - narrate "<proc[servername]> <&c>You must be a level 25 <&color[#69522c]>Tekton <&c>to eat this!"
         - determine cancelled if:<player.has_permission[poleis.jobperk.Tekton.0].not>
 
-Compressed_SmoothStone_Block_Item:
+Consolidated_SmoothStone_Block_Item:
     type: item
     debug: false
     material: player_head
     mechanisms:
         skull_skin: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDMwNjdhOTMzM2VjMjE5ODc2ZTY1ZmM3MWQzNWU2NmVhNWVmNDBjMzYzN2NmNTA4YzhkNGQ2ODgwYzhlMDQzNyJ9fX0=
-    display name: <&color[#C0C0C0]>Compressed Smooth Stone Block
+    display name: <&color[#C0C0C0]>Consolidated Smooth Stone Block
     lore:
     - <empty>
     - <&color[#BCC6CC]>A placeless block of
-    - <&color[#BCC6CC]>compressed smooth stone.
+    - <&color[#BCC6CC]>Consolidated smooth stone.
     - <empty>
     - <&color[#BCC6CC]>Used in the enchanted
     - <&color[#BCC6CC]>golden apple recipe.
