@@ -62,6 +62,9 @@ BuriedTreasure_Data:
       - sniffer_egg
       - sniffer_egg
       - sniffer_egg
+      - sniffer_egg
+      - sniffer_egg
+      - sniffer_egg
       - CommonPet_Cache
       - CommonPet_Cache
       - CommonPet_Cache
