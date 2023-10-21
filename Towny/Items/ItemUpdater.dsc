@@ -1,0 +1,44 @@
+ItemUpdater_Handler:
+    type: world
+    events:
+        on player opens inventory:
+        - define inv <context.inventory>
+        - define tempInv <inventory[generic]>
+        - define itemMap <[inv].map_slots>
+        - foreach <[itemMap].keys> as:slot:
+            - define item <[itemMap].get[<[slot]>]>
+            - define qty <[item].quantity>
+            - define name <[item].display.if_null[<[item].material.name>]>
+            - define enchantments <[item].enchantment_map.if_null[<map>]>
+            - define durability <[item].durability>
+            - choose <[item].raw_nbt.get[PublicBukkitValues].get[ecoitems:item].if_null[]>:
+                - case string:voting_sword:
+                    - give to:<[tempInv]> votingsword_item slot:1
+                - case string:voting_pickaxe:
+                    - define enchantments <[enchantments].exclude[sharpness]>
+                    - give to:<[tempInv]> votingpickaxe_item slot:1
+                - case string:voting_axe:
+                    - give to:<[tempInv]> votingaxe_item slot:1
+                - case string:voting_bow:
+                    - give to:<[tempInv]> votingbow_item slot:1
+                - case string:voting_crossbow:
+                    - give to:<[tempInv]> votingcrossbow_item slot:1
+                - case string:voting_fishing_rod:
+                    - give to:<[tempInv]> votingfishingrod_item slot:1
+                - case string:voting_hoe:
+                    - give to:<[tempInv]> votinghoe_item slot:1
+                - case string:voting_shears:
+                    - give to:<[tempInv]> votingshears_item slot:1
+                - case string:voting_shield:
+                    - give to:<[tempInv]> votingshield_item slot:1
+                - case string:voting_shovel:
+                    - define enchantments <[enchantments].exclude[sharpness]>
+                    - give to:<[tempInv]> votingshovel_item slot:1
+                - case string:voting_trident:
+                    - give to:<[tempInv]> votingtrident_item slot:1
+                - default:
+                    - stop
+            - inventory adjust slot:1 durability:<[durability]> destination:<[tempInv]>
+            - inventory adjust slot:1 display:<[name]>
+            - inventory adjust slot:1 enchantments:<[tempInv].slot[1].enchantment_map.include[<[enchantments]>]>
+            - inventory set slot:<[slot]> origin:<[tempInv].slot[1]> destination:<[inv]>
