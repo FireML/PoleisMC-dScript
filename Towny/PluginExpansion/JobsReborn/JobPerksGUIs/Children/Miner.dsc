@@ -47,15 +47,14 @@ Miner_GUI_Recipe:
     display name: <&color[#858177]>Miner Level 25
     lore:
     -         <&f><&n>Level 25 Recipe<&co>
-    -    <&f><&n>Budding Amethyst Shard
-    - <&b>╾⊰ Craft a shard that
-    - <&b>╾⊰ will give you a budding
-    - <&b>╾⊰ amethyst when you right
-    - <&b>╾⊰ click with it so you can
-    - <&b>╾⊰ build a custom farm!
+    -    <&f><&n>Budding Amethyst Pickaxe
+    - <&b>╾⊰ Craft a pickaxe that will
+    - <&b>╾⊰ allow you to mine up to
+    - <&b>╾⊰ hree budding amethyst blocks
+    - <&b>╾⊰ to drop at your feet!
     - <empty>
     - <&b>╾⊰ Use a Crafting Table to craft
-    - <&b>╾⊰ /recipe amethystshard
+    - <&b>╾⊰ /recipe netheritepickaxe
     - <empty>
     flags:
       permission: poleis.jobperk.miner.0

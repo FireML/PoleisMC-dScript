@@ -2,24 +2,24 @@ BuddingAmethystPickaxe_Item:
     type: item
     debug: false
     material: netherite_pickaxe
-    display name: <&d>Budding Amethyst Pickaxe
+    display name: <&5>Budding Amethyst Pickaxe
     lore:
     - <empty>
-    - <&color[#87ceeb]>Mining Budding Amethyst will drop it.
-    - <empty>
+    - <&d>Only breaks Budding Amethyst
+    - <&d>Can break 3 blocks total
     flags:
       uses: 3
       permission: poleis.jobperk.miner.0
       PreventAnvil: true
       PreventEnchant: true
-      recipes:
-        1:
-          type: shaped
-          output_quantity: 1
-          input:
-          - AmethystClusterBundle_Item|AmethystClusterBundle_Item|AmethystClusterBundle_Item
-          - CompressedAmethystBlock_Item|netherite_pickaxe|CompressedAmethystBlock_Item
-          - AmethystShardBundle_Item|AmethystShardBundle_Item|AmethystShardBundle_Item
+    recipes:
+      1:
+        type: shaped
+        output_quantity: 1
+        input:
+        - AmethystClusterBundle_Item|AmethystClusterBundle_Item|AmethystClusterBundle_Item
+        - CompressedAmethystBlock_Item|netherite_pickaxe|budding_amethyst
+        - AmethystShardBundle_Item|AmethystShardBundle_Item|AmethystShardBundle_Item
 
 BuddingAmethystPickaxe_Handler:
     type: world
