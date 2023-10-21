@@ -27,11 +27,11 @@ God_Apple_Item:
 
 God_Apple_Item_Eating:
     type: world
-    debug: true
+    debug: false
     events:
       on player consumes God_Apple_Item:
         - if <player.has_permission[poleis.jobperk.Tekton.0].not>:
-          - narrate "<&c>You must be a level 25 <&color[#69522c]>Tekton <&c>to eat this!"
+          - narrate "<proc[servername]> <&c>You must be a level 25 <&color[#69522c]>Tekton <&c>to eat this!"
         - determine cancelled if:<player.has_permission[poleis.jobperk.Tekton.0].not>
 
 Compressed_SmoothStone_Block_Item:

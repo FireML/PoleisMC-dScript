@@ -171,7 +171,7 @@ JobPerks_GUI_Blacksmith:
     mechanisms:
       hides:
       - enchants
-  
+
 JobPerks_GUI_Architect:
     type: item
     debug: false

@@ -28,15 +28,10 @@ BuddingAmethystPickaxe_Handler:
         on player breaks block with:BuddingAmethystPickaxe_Item:
         - determine cancelled if:<context.material.equals[<material[budding_amethyst]>].not>
         - if <player.has_permission[poleis.jobperk.miner.0].not>:
-          - narrate "<&c>You must be a level 25 <&color[#858177]>Miner <&c>to use this!"
+          - narrate "<proc[servername]> <&c>You must be a level 25 <&color[#858177]>Miner <&c>to use this!"
           - determine cancelled
         - drop budding_amethyst <context.location> quantity:1
         - inventory flag slot:hand uses:<player.item_in_hand.flag[uses].if_null[0].sub[1]>
-        - inventory adjust slot:hand durability:<player.item_in_hand.max_durability.div[3].mul[<element[3].sub[<player.item_in_hand.flag[uses].if_null[0]>]>]>
         - if <player.item_in_hand.flag[uses].if_null[0]> <= 0:
             - take iteminhand quantity:1
-        on BuddingAmethystPickaxe_Item enchanted:
-        - determine cancelled
-        on player prepares anvil craft item:
-        - if <context.item.script.exists> && <context.item.script.name> == BuddingAmethystPickaxe_Item:
-            - determine AIR
+            - narrate "<proc[servername]> <&c>Your budding amethyst pickaxe broke!"

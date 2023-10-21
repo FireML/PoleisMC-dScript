@@ -3,6 +3,7 @@
 
 Tekton_LogStrip_Command:
     type: command
+    debug: false
     name: logstrip
     description: Strips all logs inside your inventory
     usage: /logstrip

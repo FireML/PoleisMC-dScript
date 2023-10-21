@@ -19,7 +19,7 @@ Head_Cache_Handler:
         - take iteminhand quantity:1
         - define reward <script[Head_Cache_Items].data_key[items].random>
         - if <[reward].starts_with[command<&co>]>:
-            - execute as_server "<[reward].after[command<&co>].after[<&dq>].before[<&dq>].replace[{player}].with[<player.name>]>"
+            - execute as_server <[reward].after[command<&co>].after[<&dq>].before[<&dq>].replace[{player}].with[<player.name>]>
         - else:
             - if <player.inventory.can_fit[<[reward]>]>:
                 - give <[reward]>
