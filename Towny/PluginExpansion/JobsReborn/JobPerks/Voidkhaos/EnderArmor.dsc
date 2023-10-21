@@ -1,0 +1,201 @@
+CondensedPurpurBlock_Item:
+    type: item
+    debug: false
+    material: player_head
+    display name: <&color[#7353BA]>Condensed Purpur Block
+    lore:
+    - <empty>
+    - <&color[#de7afa]>To be used in the
+    - <&color[#de7afa]>Ender Armor recipes.
+    flags:
+      PreventAnvil: true
+      permission: poleis.jobperk.VoidKhaos.0
+      set: Ender
+    mechanisms:
+      skull_skin: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWRiZjczNDU3YjUzOWRjODFjMzAzOTRiNmY3MmY1N2ExMTNiNDBiOWNiZTliMGFhMDQyZTQ4ZjFjOTE1NWJjNiJ9fX0=
+    recipes:
+        1:
+            type: shaped
+            input:
+            - Purpur_Block|Purpur_Block|Purpur_Block
+            - Purpur_Block|Purpur_Block|Purpur_Block
+            - Purpur_Block|Purpur_Block|Purpur_Block
+
+LargeEnderPearl_Item:
+    type: item
+    debug: false
+    material: player_head
+    display name: <&color[#7353BA]>Large Ender Pearl
+    lore:
+    - <empty>
+    - <&color[#de7afa]>To be used in the
+    - <&color[#de7afa]>Ender Armor recipes.
+    flags:
+      PreventPlace: true
+      permission: poleis.jobperk.VoidKhaos.0
+    mechanisms:
+      skull_skin: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNWNiN2MyMWNjNDNkYzE3Njc4ZWU2ZjE2NTkxZmZhYWIxZjYzN2MzN2Y0ZjZiYmQ4Y2VhNDk3NDUxZDc2ZGI2ZCJ9fX0=
+    recipes:
+        1:
+            type: shaped
+            input:
+            - Ender_Pearl|Ender_Pearl|Ender_Pearl
+            - Ender_Pearl|Ender_Pearl|Ender_Pearl
+            - Ender_Pearl|Ender_Pearl|Ender_Pearl
+
+
+EnderHelmet_Item:
+    type: item
+    debug: false
+    material: leather_helmet
+    enchantments:
+    - unbreaking:4
+    mechanisms:
+      hides:
+      - dye
+      color: <&color[#7353BA]>
+    display name: <&gradient[from=#de7afa;to=#c800fa]>Ender Helmet
+    lore:
+    - <empty>
+    - <&color[#de7afa]>The helmet for the Armor.
+    - <&color[#de7afa]>Requires full set to be worn.
+    - <empty>
+    - <&color[#c800fa]>Tier: Base
+    flags:
+      permission: poleis.jobperk.VoidKhaos.0
+      PreventAnvil: true
+      PreventEnchant: true
+      set: Ender
+    recipes:
+      1:
+        type: shaped
+        output_quantity: 1
+        input:
+        - LargeEnderPearl_Item|ChorusFlowerBundle_Item|LargeEnderPearl_Item
+        - CompressedObsidian_Item|Leather_Helmet|CompressedObsidian_Item
+        - LargeEnderPearl_Item|CondensedPurpurBlock_Item|LargeEnderPearl_Item
+
+EnderChestplate_Item:
+    type: item
+    debug: false
+    material: leather_Chestplate
+    enchantments:
+    - unbreaking:4
+    mechanisms:
+      hides:
+      - dye
+      color: <&color[#7353BA]>
+    display name: <&gradient[from=#de7afa;to=#c800fa]>Ender Chestplate
+    lore:
+    - <empty>
+    - <&color[#de7afa]>The Chestplate for the Armor.
+    - <&color[#de7afa]>Requires full set to be worn.
+    - <empty>
+    - <&color[#c800fa]>Tier: Base
+    flags:
+      permission: poleis.jobperk.VoidKhaos.0
+      PreventAnvil: true
+      PreventEnchant: true
+      set: Ender
+    recipes:
+      1:
+        type: shaped
+        output_quantity: 1
+        input:
+        - LargeEnderPearl_Item|ChorusFlowerBundle_Item|LargeEnderPearl_Item
+        - CompressedObsidian_Item|Leather_Chestplate|CompressedObsidian_Item
+        - LargeEnderPearl_Item|CondensedPurpurBlock_Item|LargeEnderPearl_Item
+
+EnderLeggings_Item:
+    type: item
+    debug: false
+    material: leather_Leggings
+    enchantments:
+    - unbreaking:4
+    mechanisms:
+      hides:
+      - dye
+      color: <&color[#7353BA]>
+    display name: <&gradient[from=#de7afa;to=#c800fa]>Ender Leggings
+    lore:
+    - <empty>
+    - <&color[#de7afa]>The Leggings for the Armor.
+    - <&color[#de7afa]>Requires full set to be worn.
+    - <empty>
+    - <&color[#c800fa]>Tier: Base
+    flags:
+      permission: poleis.jobperk.VoidKhaos.0
+      PreventAnvil: true
+      PreventEnchant: true
+      set: Ender
+    recipes:
+      1:
+        type: shaped
+        output_quantity: 1
+        input:
+        - LargeEnderPearl_Item|ChorusFlowerBundle_Item|LargeEnderPearl_Item
+        - CompressedObsidian_Item|Leather_Leggings|CompressedObsidian_Item
+        - LargeEnderPearl_Item|CondensedPurpurBlock_Item|LargeEnderPearl_Item
+
+EnderBoots_Item:
+    type: item
+    debug: false
+    material: leather_Boots
+    enchantments:
+    - unbreaking:4
+    mechanisms:
+      hides:
+      - dye
+      color: <&color[#7353BA]>
+    display name: <&gradient[from=#de7afa;to=#c800fa]>Ender Boots
+    lore:
+    - <empty>
+    - <&color[#de7afa]>The Boots for the Armor.
+    - <&color[#de7afa]>Requires full set to be worn.
+    - <empty>
+    - <&color[#c800fa]>Tier: Base
+    flags:
+      permission: poleis.jobperk.VoidKhaos.0
+      PreventAnvil: true
+      PreventEnchant: true
+      set: Ender
+    recipes:
+      1:
+        type: shaped
+        output_quantity: 1
+        input:
+        - LargeEnderPearl_Item|ChorusFlowerBundle_Item|LargeEnderPearl_Item
+        - CompressedObsidian_Item|Leather_Boots|CompressedObsidian_Item
+        - LargeEnderPearl_Item|CondensedPurpurBlock_Item|LargeEnderPearl_Item
+
+EnderArmor_Handler:
+    type: world
+    debug: false
+    events:
+        on player equips EnderHelmet_Item:
+        - if <player.has_permission[poleis.jobperk.VoidKhaos.0].not>:
+          - narrate "<proc[servername]> <&c>You must be a level 25 <&color[#c800fa]>VoidKhaos <&c>to equip the <&gradient[from=#de7afa;to=#c800fa]>Ender Helmet<&c>!"
+          - equip head:air
+          - give to:<player.inventory> EnderHelmet_Item
+        on player equips EnderChestplate_Item:
+        - if <player.has_permission[poleis.jobperk.VoidKhaos.0].not>:
+          - narrate "<proc[servername]> <&c>You must be a level 25 <&color[#c800fa]>VoidKhaos <&c>to equip the <&gradient[from=#de7afa;to=#c800fa]>Ender Chestplate<&c>!"
+          - equip chest:air
+          - give to:<player.inventory> EnderChestplate_Item
+        on player equips EnderLeggings_Item:
+        - if <player.has_permission[poleis.jobperk.VoidKhaos.0].not>:
+          - narrate "<proc[servername]> <&c>You must be a level 25 <&color[#c800fa]>VoidKhaos <&c>to equip the <&gradient[from=#de7afa;to=#c800fa]>Ender Leggings<&c>!"
+          - equip legs:air
+          - give to:<player.inventory> EnderLeggings_Item
+        on player equips EnderBoots_Item:
+        - if <player.has_permission[poleis.jobperk.VoidKhaos.0].not>:
+          - narrate "<proc[servername]> <&c>You must be a level 25 <&color[#c800fa]>VoidKhaos <&c>to equip the <&gradient[from=#de7afa;to=#c800fa]>Ender Boots<&c>!"
+          - equip boots:air
+          - give to:<player.inventory> EnderBoots_Item
+        on enderman targets player:
+        - determine passively cancelled if:<proc[HasFullArmorSet_Proc].context[<player>|Ender]>
+        - if <proc[HasFullArmorSet_Proc].context[<player>|Ender]>:
+            - adjust <player> enderman_angry:false
+        on player damaged by enderman:
+        - determine passively cancelled if:<proc[HasFullArmorSet_Proc].context[<player>|Ender]>
+        - adjust <context.damager> angry:1t
