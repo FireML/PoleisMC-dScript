@@ -12,7 +12,7 @@ VotingCrossbow_Item:
       PreventEnchant: true
     enchantments:
     - multishot:1
-    - piercing:2
+    - piercing:4
     - quick_charge:3
     - unbreaking:4
     allow in material recipes: false
