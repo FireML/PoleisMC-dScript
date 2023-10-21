@@ -56,6 +56,12 @@ BuriedTreasure_Data:
       - RepairToken_Item
       - ResetToken_Item
       - PlayerHead_Item
+      - sniffer_egg
+      - sniffer_egg
+      - sniffer_egg
+      - sniffer_egg
+      - sniffer_egg
+      - sniffer_egg
       - CommonPet_Cache
       - CommonPet_Cache
       - CommonPet_Cache
@@ -65,15 +71,6 @@ BuriedTreasure_Data:
       - CommonPet_Cache
       - CommonPet_Cache
       - CommonPet_Cache
-      - sniffer_egg
-      - sniffer_egg
-      - sniffer_egg
-      - sniffer_egg
-      - sniffer_egg
-      - sniffer_egg
-      - sniffer_egg
-      - sniffer_egg
-      - sniffer_egg
       - totem_of_undying
       - totem_of_undying
       - totem_of_undying
