@@ -37,7 +37,7 @@ ItemUpdater_Handler:
                 - case string:voting_trident:
                     - give to:<[tempInv]> votingtrident_item slot:1
                 - default:
-                    - stop
+                    - foreach next
             - inventory adjust slot:1 durability:<[durability]> destination:<[tempInv]>
             - inventory adjust slot:1 display:<[name]>
             - inventory adjust slot:1 enchantments:<[tempInv].slot[1].enchantment_map.include[<[enchantments]>]>
