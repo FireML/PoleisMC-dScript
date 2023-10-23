@@ -1,10 +1,10 @@
 TachyonDrive_Item:
     type: item
-	debug: false
+    debug: false
     material: diamond
     display name: <&b>T<&7>achyon <&b>D<&7>rive
     lore:
-	- <empty>
+    - <empty>
     - <&8>Brew Ingredient
     - <&7>A strange device that randomly
     - <&7>vibrates at high speeds. It appears
@@ -12,14 +12,14 @@ TachyonDrive_Item:
     flags:
         PreventPlace: true
         PreventEntityUse: true
-	enchantments:
+    enchantments:
     - unbreaking:10
     mechanisms:
         hides: enchants
-  
+
 TachyonDrive_Handler:
     type: world
-	debug: false
+    debug: false
     events:
         on loot generates for:chest chance:25:
         - if <context.loot_table_id> == minecraft:chests/end_city_treasure:
