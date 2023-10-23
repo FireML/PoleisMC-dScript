@@ -1,8 +1,32 @@
 Elevators_Handler:
     type: world
-    debug: false
+    debug: true
     events:
         ## Show Bossbar when the player steps on an elevator
+        on player steps on *_carpet:
+        - define loc <context.location.below>
+        - stop if:<[loc].has_flag[elevator].not>
+        # Gather Definitions
+        - define allElevators <[loc].chunk.flag[Elevators.<[loc].center.x>-<[loc].center.z>].alphanumeric.if_null[<list>]>
+        - define index <[allElevators].find[<[loc].center.y>]>
+        - define standingMaterial <[loc].material.name>
+        - define elevatorMaterial <[loc].flag[Elevator.Material].if_null[bone_block]>
+
+        # Remove Elevator if it doesn't match the server data
+        - if <[standingMaterial]> != <[elevatorMaterial]>:
+            - define drop true
+            - inject Elevator_Remove
+            - stop
+
+        # Handle Bossbar
+        - if <player.bossbar_ids.contains[ElevatorBB-<player.uuid>]>:
+            - bossbar update ElevatorBB-<player.uuid> "title:<&e>Floor <[index]> of <[allElevators].size>" color:RED progress:<[index].div[<[allElevators].size>].if_null[1]>
+        - else:
+            - bossbar create ElevatorBB-<player.uuid> "title:<&e>Floor <[index]> of <[allElevators].size>" color:RED progress:<[index].div[<[allElevators].size>].if_null[1]>
+
+        # Track Player
+        - flag <player> ElevatorUser
+
         on player steps on block location_flagged:Elevator:
         # Gather Definitions
         - define allElevators <context.location.chunk.flag[Elevators.<context.location.center.x>-<context.location.center.z>].alphanumeric.if_null[<list>]>
@@ -28,6 +52,7 @@ Elevators_Handler:
 
         ## Remove Bossbar when the player steps off of an elevator
         on player steps on block flagged:ElevatorUser location_flagged:!Elevator:
+        - stop if:<context.location.material.advanced_matches[*_carpet]>
         - if <server.current_bossbars.contains[ElevatorBB-<player.uuid>]>:
             - bossbar remove ElevatorBB-<player.uuid>
         - flag <player> ElevatorUser:!
@@ -44,11 +69,11 @@ Elevators_Handler:
         - stop if:<[standing].equals[null]>
         - if <[standing].has_flag[Elevator]>:
             - define sourceElevator <[standing].center>
-        - else if <[standing].is_spawnable>:
+        - else if (<[standing].is_spawnable> || <[standing].material.advanced_matches[vanilla_tagged:wool_carpets|moss_carpet]>) && <[standing].below.has_flag[Elevator]>:
             - define sourceElevator <[standing].below.center>
         - else:
             - stop
-        
+
         # If there is only one elevator in the stack, don't do anything
         - stop if:<[sourceElevator].chunk.flag[Elevators.<[sourceElevator].x>-<[sourceElevator].z>].size.if_null[1].equals[1]>
 
@@ -62,7 +87,7 @@ Elevators_Handler:
         - if <[currentIndex]> != <[stack].size>:
             # Store the previous location so we can check that it's clear
             - define targetLocation <player.location.center.with_y[<[stack].get[<[currentIndex].add[1]>]>].above[0.5]>
-            - if <[targetLocation].is_spawnable>:
+            - if <[targetLocation].is_spawnable> || <[targetLocation].material.advanced_matches[vanilla_tagged:wool_carpets|moss_carpet]>:
                 - flag <player> Elevators.lastloc:<player.cmi_last_location>
                 - teleport <player> <[targetLocation].with_pose[<player>]>
             - else:
@@ -75,11 +100,11 @@ Elevators_Handler:
         - stop if:<[standing].equals[null]>
         - if <[standing].has_flag[Elevator]>:
             - define sourceElevator <[standing].center>
-        - else if <[standing].is_spawnable> && <[standing].below.has_flag[Elevator]>:
+        - else if (<[standing].is_spawnable> || <[standing].material.advanced_matches[vanilla_tagged:wool_carpets|moss_carpet]>) && <[standing].below.has_flag[Elevator]>:
             - define sourceElevator <[standing].below.center>
         - else:
             - stop
-        
+
         # If there is only one elevator in the stack, don't do anything
         - stop if:<[sourceElevator].chunk.flag[Elevators.<[sourceElevator].x>-<[sourceElevator].z>].size.if_null[1].equals[1]>
 
@@ -93,7 +118,7 @@ Elevators_Handler:
         - if <[currentIndex]> != 1:
             # Store the previous location so we can check that it's clear
             - define targetLocation <player.location.center.with_y[<[stack].get[<[currentIndex].sub[1]>]>].above[0.5]>
-            - if <[targetLocation].is_spawnable>:
+            - if <[targetLocation].is_spawnable> || <[targetLocation].material.advanced_matches[vanilla_tagged:wool_carpets|moss_carpet]>:
                 - flag <player> Elevators.lastloc:<player.cmi_last_location>
                 - teleport <player> <[targetLocation].with_pose[<player>]>
             - else:
