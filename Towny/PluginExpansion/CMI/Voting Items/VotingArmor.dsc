@@ -3,7 +3,7 @@ VotingHelmet_Item:
     debug: false
     material: Chainmail_helmet
     enchantments:
-    - aqua_affinity
+    - aqua_affinity:1
     - protection:4
     - unbreaking:4
     display name: <&gradient[from=#FFFFFF;to=#FFA500]>Voting Helmet
