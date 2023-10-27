@@ -25,5 +25,7 @@ PT_SpawnerCore_GlowSquid_Register:
     on player kills glow_squid:
       - stop if:<context.entity.has_flag[from_spawner]>
       - if <util.random.int[1].to[512]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
+        - define entityType glow_squid
+        - inject pt_spawners_applycorecooldown
         - flag server SpawnerDrops.Cores.GlowSquid:++
         - drop PT_SpawnerCore_GlowSquid <context.entity.location>

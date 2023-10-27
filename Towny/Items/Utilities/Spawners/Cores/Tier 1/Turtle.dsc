@@ -26,5 +26,7 @@ PT_SpawnerCore_Turtle_Register:
     on player kills turtle:
       - stop if:<context.entity.has_flag[from_spawner]>
       - if <util.random.int[1].to[256]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
+        - define entityType turtle
+        - inject pt_spawners_applycorecooldown
         - flag server SpawnerDrops.Cores.Turtle:++
         - drop PT_SpawnerCore_Turtle <context.entity.location>

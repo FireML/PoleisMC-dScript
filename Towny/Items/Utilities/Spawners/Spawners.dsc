@@ -105,6 +105,7 @@ PT_SpawnerConfig:
       - announce to_console "<script[PT_SpawnerConfig].parsed_key[data.Prefix]>Registered <server.flag[Spawners.SubModules.Spawner].size.if_null[0]> spawners"
     after server start:
       - flag server Spawners.SubModules:!
+      - flag <server.players_flagged[coreCooldown]> coreCooldown:!
       - customevent id:PT_register_spawner_modules
       - announce to_console "<script[PT_SpawnerConfig].parsed_key[data.Prefix]>Registered <server.flag[Spawners.SubModules.Shards].size.if_null[0]> spawner shards"
       - announce to_console "<script[PT_SpawnerConfig].parsed_key[data.Prefix]>Registered <server.flag[Spawners.SubModules.Core].size.if_null[0]> spawner cores"
@@ -443,3 +444,14 @@ PT_Spawners_registerCore:
   #- else:
     #- announce to_console "<script[PT_SpawnerConfig].parsed_key[data.Prefix]>Registered spawner core for entity <[entitytype].to_uppercase> with item <[scriptname]>"
   - flag server Spawners.SubModules.Core.<[entitytype].to_uppercase>:<[scriptname]>
+
+PT_Spawners_ApplyCoreCooldown:
+  type: task
+  debug: false
+  script:
+  - stop if:<player.exists.not>
+  - stop if:<[entityType].exists.not>
+  - stop if:<player.has_flag[coreCooldown.<[entityType]>]>
+  - flag <player> coreCooldown.<[entityType]>
+  - wait 15m
+  - flag <player> coreCooldown.<[entityType]>:!

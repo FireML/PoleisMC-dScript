@@ -28,13 +28,7 @@ PT_SpawnerCore_Enderman_Register:
     on player kills ENDERMAN:
       - stop if:<context.entity.has_flag[from_spawner]>
       - if <util.random.int[1].to[1024]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
-        - define loc <context.entity.location>
-        - define loc1 <[loc].add[15,1000,15]>
-        - define loc2 <[loc].add[-15,-1000,-15]>
-        - define cuboid <[loc1].to_cuboid[<[loc2]>]>
-        - foreach <server.flag[spawners.endermanNerf].if_null[<list>]> as:cube:
-            - if <[cube].contains[<[loc]>]>:
-                - stop
-        - flag server spawners.endermanNerf:->:<[cuboid]> expire:15m
+        - define entityType enderman
+        - inject pt_spawners_applycorecooldown
         - flag server SpawnerDrops.Cores.Enderman:++
         - drop PT_SpawnerCore_Enderman <context.entity.location>

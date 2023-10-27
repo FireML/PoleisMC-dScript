@@ -27,5 +27,7 @@ PT_SpawnerCore_Bat_Register:
     on player kills BAT:
       - stop if:<context.entity.has_flag[from_spawner]>
       - if <util.random.int[1].to[256]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
+        - define entityType bat
+        - inject pt_spawners_applycorecooldown
         - flag server SpawnerDrops.Cores.Bat:++
         - drop PT_SpawnerCore_Bat <context.entity.location>

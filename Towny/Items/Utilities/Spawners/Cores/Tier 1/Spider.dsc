@@ -29,11 +29,15 @@ PT_SpawnerCore_Spider_Register:
     on player kills SPIDER:
       - stop if:<context.entity.has_flag[from_spawner]>
       - if <util.random.int[1].to[256]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
+        - define entityType spider
+        - inject pt_spawners_applycorecooldown
         - flag server SpawnerDrops.Cores.Spider:++
         - drop PT_SpawnerCore_Spider <context.entity.location>
     on player breaks spawner:
       - stop if:<context.location.has_flag[spawner]>
       - stop if:<context.location.spawner_type.advanced_matches[SPIDER|CAVE_SPIDER].not>
       - if <util.random.int[1].to[256]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
+        - define entityType spider
+        - inject pt_spawners_applycorecooldown
         - flag server SpawnerDrops.Cores.Spider:++
         - drop PT_SpawnerCore_Spider <context.location>

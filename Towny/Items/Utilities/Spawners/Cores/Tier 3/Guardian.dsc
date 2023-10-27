@@ -26,10 +26,14 @@ PT_SpawnerCore_Guardian_Register:
     on player kills ELDER_GUARDIAN:
       - stop if:<context.entity.has_flag[from_spawner]>
       - if <util.random.int[1].to[512]>  <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
+        - define entityType guardian
+        - inject pt_spawners_applycorecooldown
         - flag server SpawnerDrops.Cores.Guardian:++
         - drop PT_SpawnerCore_Guardian <context.entity.location>
     on player kills GUARDIAN:
       - stop if:<context.entity.has_flag[from_spawner]>
       - if <util.random.int[1].to[1024]>  <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
+        - define entityType guardian
+        - inject pt_spawners_applycorecooldown
         - flag server SpawnerDrops.Cores.Guardian:++
         - drop PT_SpawnerCore_Guardian <context.entity.location>

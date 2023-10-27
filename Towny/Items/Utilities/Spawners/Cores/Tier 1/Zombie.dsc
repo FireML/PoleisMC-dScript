@@ -30,10 +30,14 @@ PT_SpawnerCore_Zombie_Register:
       - stop if:<context.location.has_flag[spawner]>
       - stop if:<context.location.spawner_type.advanced_matches[ZOMBIE].not>
       - if <util.random.int[1].to[256]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
+        - define entityType zombie
+        - inject pt_spawners_applycorecooldown
         - flag server SpawnerDrops.Cores.Zombie:++
         - drop PT_SpawnerCore_Zombie <context.location>
     on player kills ZOMBIE|HUSK|ZOMBIE_VILLAGER:
       - stop if:<context.entity.has_flag[from_spawner]>
       - if <util.random.int[1].to[256]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
+        - define entityType zombie
+        - inject pt_spawners_applycorecooldown
         - flag server SpawnerDrops.Cores.Zombie:++
         - drop PT_SpawnerCore_Zombie <context.entity.location>

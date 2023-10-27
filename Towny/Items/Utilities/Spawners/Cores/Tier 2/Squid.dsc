@@ -25,5 +25,7 @@ PT_SpawnerCore_Squid_Register:
     on player kills squid:
       - stop if:<context.entity.has_flag[from_spawner]>
       - if <util.random.int[1].to[512]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
+        - define entityType squid
+        - inject pt_spawners_applycorecooldown
         - flag server SpawnerDrops.Cores.Squid:++
         - drop PT_SpawnerCore_Squid <context.entity.location>

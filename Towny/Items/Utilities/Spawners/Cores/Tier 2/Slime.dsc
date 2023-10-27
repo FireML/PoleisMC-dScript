@@ -28,5 +28,7 @@ PT_SpawnerCore_Slime_Register:
     on player kills SLIME:
       - stop if:<context.entity.has_flag[from_spawner]>
       - if <util.random.int[1].to[512]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
+        - define entityType slime
+        - inject pt_spawners_applycorecooldown
         - flag server SpawnerDrops.Cores.Slime:++
         - drop PT_SpawnerCore_Slime <context.entity.location>

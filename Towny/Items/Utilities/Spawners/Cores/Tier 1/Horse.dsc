@@ -29,11 +29,15 @@ PT_SpawnerCore_Horse_Register:
     on player tames HORSE:
       - stop if:<context.entity.has_flag[from_spawner]>
       - if <util.random.int[1].to[256]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
+        - define entityType horse
+        - inject pt_spawners_applycorecooldown
         - flag server SpawnerDrops.Cores.Horse:++
         - drop PT_SpawnerCore_Horse <context.entity.location>
     on player kills HORSE:
       - stop if:<context.entity.has_flag[from_spawner]>
       - if <util.random.int[1].to[256]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
+        - define entityType horse
+        - inject pt_spawners_applycorecooldown
         - flag server SpawnerDrops.Cores.Horse:++
         - drop PT_SpawnerCore_Horse <context.entity.location>
     on HORSE spawns because BREEDING:

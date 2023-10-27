@@ -26,10 +26,14 @@ PT_SpawnerCore_Cod_Register:
       - run PT_Spawners_registerCore def:COD|PT_SpawnerCore_Cod
     on player fishes COD while CAUGHT_FISH:
       - if <util.random.int[1].to[768]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
+        - define entityType cod
+        - inject pt_spawners_applycorecooldown
         - flag server SpawnerDrops.Cores.Cod:++
         - determine CAUGHT:PT_SpawnerCore_Cod
     on player kills cod:
       - stop if:<context.entity.has_flag[from_spawner]>
       - if <util.random.int[1].to[512]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
+        - define entityType cod
+        - inject pt_spawners_applycorecooldown
         - flag server SpawnerDrops.Cores.Cod:++
         - drop PT_SpawnerCore_Cod <context.entity.location>

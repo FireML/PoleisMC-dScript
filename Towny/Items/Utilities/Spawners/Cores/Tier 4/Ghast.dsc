@@ -26,6 +26,8 @@ PT_SpawnerCore_Ghast_Register:
     on player kills ghast:
       - stop if:<context.entity.has_flag[from_spawner]>
       - if <util.random.int[1].to[2048]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
+        - define entityType ghast
+        - inject pt_spawners_applycorecooldown
         - flag server SpawnerDrops.Cores.Ghast:++
         - if <player.is_online>:
           - give PT_SpawnerCore_Ghast to:<player.inventory>

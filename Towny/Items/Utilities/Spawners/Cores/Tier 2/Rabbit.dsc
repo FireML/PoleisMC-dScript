@@ -25,6 +25,8 @@ PT_SpawnerCore_Rabbit_Register:
     on player kills rabbit:
       - stop if:<context.entity.has_flag[from_spawner]>
       - if <util.random.int[1].to[512]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
+        - define entityType rabbit
+        - inject pt_spawners_applycorecooldown
         - flag server SpawnerDrops.Cores.Rabbit:++
         - drop PT_SpawnerCore_Rabbit <context.entity.location>
     on rabbit spawns because BREEDING:

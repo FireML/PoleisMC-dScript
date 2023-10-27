@@ -28,11 +28,15 @@ PT_SpawnerCore_MagmaCube_Register:
     on player kills magma_cube:
       - stop if:<context.entity.has_flag[from_spawner]>
       - if <util.random.int[1].to[512]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
+        - define entityType magma_cube
+        - inject pt_spawners_applycorecooldown
         - flag server SpawnerDrops.Cores.MagmaCube:++
         - drop PT_SpawnerCore_MagmaCube <context.entity.location>
     on player breaks spawner:
       - stop if:<context.location.has_flag[spawner]>
       - stop if:<context.location.spawner_type.advanced_matches[MAGMA_CUBE].not>
       - if <util.random.int[1].to[512]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
+        - define entityType magma_cube
+        - inject pt_spawners_applycorecooldown
         - flag server SpawnerDrops.Cores.MagmaCube:++
         - drop PT_SpawnerCore_MagmaCube <context.location>

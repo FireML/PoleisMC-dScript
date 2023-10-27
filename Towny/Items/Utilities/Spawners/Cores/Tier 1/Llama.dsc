@@ -28,11 +28,15 @@ PT_SpawnerCore_Llama_Register:
     on player tames LLAMA:
       - stop if:<context.entity.has_flag[from_spawner]>
       - if <util.random.int[1].to[256]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
+        - define entityType llama
+        - inject pt_spawners_applycorecooldown
         - flag server SpawnerDrops.Cores.Llama:++
         - drop PT_SpawnerCore_Llama <context.entity.location>
     on player kills LLAMA|TRADER_LLAMA:
       - stop if:<context.entity.has_flag[from_spawner]>
       - if <util.random.int[1].to[256]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
+        - define entityType llama
+        - inject pt_spawners_applycorecooldown
         - flag server SpawnerDrops.Cores.Llama:++
         - drop PT_SpawnerCore_Llama <context.entity.location>
     on LLAMA spawns because BREEDING:

@@ -28,6 +28,8 @@ PT_SpawnerCore_Pig_Register:
     on player kills PIG:
       - stop if:<context.entity.has_flag[from_spawner]>
       - if <util.random.int[1].to[256]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
+        - define entityType pig
+        - inject pt_spawners_applycorecooldown
         - flag server SpawnerDrops.Cores.Pig:++
         - drop PT_SpawnerCore_Pig <context.entity.location>
     on PIG spawns because BREEDING:

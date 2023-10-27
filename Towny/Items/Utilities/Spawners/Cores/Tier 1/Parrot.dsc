@@ -28,14 +28,17 @@ PT_SpawnerCore_Parrot_Register:
       - run PT_Spawners_registerCore def:PARROT|PT_SpawnerCore_Parrot
     on player right clicks PARROT with:COOKIE:
       - flag <context.entity> cookied:<player>
-    on PARROT dies:
+    on player kills PARROT:
       - stop if:<context.entity.has_flag[from_spawner]>
-      - stop if:<context.entity.has_flag[cookied].not>
-      - if <util.random.int[1].to[256]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<context.entity.flag[cookied]>]>:
+      - if <util.random.int[1].to[256]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
+        - define entityType parrot
+        - inject pt_spawners_applycorecooldown
         - flag server SpawnerDrops.Cores.Parrot:++
-        - determine <context.drops.include_single[PT_SpawnerCore_Parrot]>
+        - drop PT_SpawnerCore_Parrot <context.entity.location>
     on player tames PARROT:
       - stop if:<context.entity.has_flag[from_spawner]>
       - if <util.random.int[1].to[256]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
+        - define entityType parrot
+        - inject pt_spawners_applycorecooldown
         - flag server SpawnerDrops.Cores.Parrot:++
         - drop PT_SpawnerCore_Parrot <context.entity.location>

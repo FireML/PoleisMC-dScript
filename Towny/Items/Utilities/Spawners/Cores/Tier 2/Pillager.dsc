@@ -27,5 +27,7 @@ PT_SpawnerCore_Pillager_Register:
     on player kills pillager:
       - stop if:<context.entity.has_flag[from_spawner]>
       - if <util.random.int[1].to[512]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
+        - define entityType pillager
+        - inject pt_spawners_applycorecooldown
         - flag server SpawnerDrops.Cores.Pillager:++
         - drop PT_SpawnerCore_Pillager <context.entity.location>

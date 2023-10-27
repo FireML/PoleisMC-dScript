@@ -25,5 +25,7 @@ PT_SpawnerCore_Vindicator_Register:
     on player kills Vindicator:
       - stop if:<context.entity.has_flag[from_spawner]>
       - if <util.random.int[1].to[1024]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
+        - define entityType vindicator
+        - inject pt_spawners_applycorecooldown
         - flag server SpawnerDrops.Cores.Vindicator:++
         - drop PT_SpawnerCore_Vindicator <context.entity.location>

@@ -30,6 +30,8 @@ PT_SpawnerCore_Panda_Register:
     on player kills PANDA:
       - stop if:<context.entity.has_flag[from_spawner]>
       - if <util.random.int[1].to[256]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
+        - define entityType panda
+        - inject pt_spawners_applycorecooldown
         - flag server SpawnerDrops.Cores.Panda:++
         - drop PT_SpawnerCore_Panda <context.entity.location>
     on PANDA breeds:
@@ -37,6 +39,10 @@ PT_SpawnerCore_Panda_Register:
       - stop if:<context.mother.has_flag[from_spawner]>
       - stop if:<context.father.has_flag[from_spawner]>
       - if <util.random.int[1].to[256]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<entity[panda]>]>:
+        - define entityType panda
+        - if <context.breeder.is_player>:
+          - define __player <context.breeder>
+        - inject pt_spawners_applycorecooldown
         - flag server SpawnerDrops.Cores.Panda:++
         - drop PT_SpawnerCore_Panda <context.child.location>
 

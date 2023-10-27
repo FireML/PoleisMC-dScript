@@ -27,5 +27,7 @@ PT_SpawnerCore_Stray_Register:
     on player kills Stray:
     - stop if:<context.entity.has_flag[from_spawner]>
     - if <util.random.int[1].to[1024]> <= <proc[PT_Spawners_BoostThreshold].context[1|Cores|<player>]>:
+      - define entityType stray
+      - inject pt_spawners_applycorecooldown
       - flag server SpawnerDrops.Cores.Stray:++
       - drop PT_SpawnerCore_Stray <context.entity.location>
