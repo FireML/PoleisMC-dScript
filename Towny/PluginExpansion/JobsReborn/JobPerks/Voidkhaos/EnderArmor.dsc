@@ -57,10 +57,15 @@ EnderHelmet_Item:
     display name: <&gradient[from=#de7afa;to=#c800fa]>Ender Helmet
     lore:
     - <empty>
-    - <&color[#de7afa]>The helmet for the Armor.
-    - <&color[#de7afa]>Requires full set to be worn.
+    - <&color[#de7afa]>Ender Set - Helmet
     - <empty>
-    - <&color[#c800fa]>Tier: None
+    - <&color[#87ceeb]><&n>Wearing Full Set Bonus
+    - <&color[#87ceeb]>Prevents enderman from
+    - <&color[#87ceeb]>being angry with you.
+    - <empty>
+    - <&color[#c800fa]>Requires level 25 VoidKhaos to wear
+    - <empty>
+    - <&color[#FFA500]>Tier: None
     flags:
       permission: poleis.jobperk.VoidKhaos.0
       PreventAnvil: true
@@ -90,10 +95,15 @@ EnderChestplate_Item:
     display name: <&gradient[from=#de7afa;to=#c800fa]>Ender Chestplate
     lore:
     - <empty>
-    - <&color[#de7afa]>The Chestplate for the Armor.
-    - <&color[#de7afa]>Requires full set to be worn.
+    - <&color[#de7afa]>Ender Set - Chestplate
     - <empty>
-    - <&color[#c800fa]>Tier: None
+    - <&color[#87ceeb]><&n>Wearing Full Set Bonus
+    - <&color[#87ceeb]>Prevents enderman from
+    - <&color[#87ceeb]>being angry with you.
+    - <empty>
+    - <&color[#c800fa]>Requires level 25 VoidKhaos to wear
+    - <empty>
+    - <&color[#FFA500]>Tier: None
     flags:
       permission: poleis.jobperk.VoidKhaos.0
       PreventAnvil: true
@@ -123,10 +133,15 @@ EnderLeggings_Item:
     display name: <&gradient[from=#de7afa;to=#c800fa]>Ender Leggings
     lore:
     - <empty>
-    - <&color[#de7afa]>The Leggings for the Armor.
-    - <&color[#de7afa]>Requires full set to be worn.
+    - <&color[#de7afa]>Ender Set - Leggings
     - <empty>
-    - <&color[#c800fa]>Tier: None
+    - <&color[#87ceeb]><&n>Wearing Full Set Bonus
+    - <&color[#87ceeb]>Prevents enderman from
+    - <&color[#87ceeb]>being angry with you.
+    - <empty>
+    - <&color[#c800fa]>Requires level 25 VoidKhaos to wear
+    - <empty>
+    - <&color[#FFA500]>Tier: None
     flags:
       permission: poleis.jobperk.VoidKhaos.0
       PreventAnvil: true
@@ -156,10 +171,15 @@ EnderBoots_Item:
     display name: <&gradient[from=#de7afa;to=#c800fa]>Ender Boots
     lore:
     - <empty>
-    - <&color[#de7afa]>The Boots for the Armor.
-    - <&color[#de7afa]>Requires full set to be worn.
+    - <&color[#de7afa]>Ender Set - Boots
     - <empty>
-    - <&color[#c800fa]>Tier: None
+    - <&color[#87ceeb]><&n>Wearing Full Set Bonus
+    - <&color[#87ceeb]>Prevents enderman from
+    - <&color[#87ceeb]>being angry with you.
+    - <empty>
+    - <&color[#c800fa]>Requires level 25 VoidKhaos to wear
+    - <empty>
+    - <&color[#FFA500]>Tier: None
     flags:
       permission: poleis.jobperk.VoidKhaos.0
       PreventAnvil: true
