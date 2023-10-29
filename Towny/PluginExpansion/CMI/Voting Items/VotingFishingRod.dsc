@@ -10,6 +10,9 @@ VotingFishingRod_Item:
     flags:
       PreventAnvil: true
       PreventEnchant: true
+      set: Fishing
+      tier: None
+      votingpiece: Voting_Fishing
     enchantments:
     - luck_of_the_sea:3
     - lure:4
