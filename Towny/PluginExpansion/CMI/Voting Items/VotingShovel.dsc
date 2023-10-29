@@ -10,6 +10,9 @@ VotingShovel_Item:
     flags:
       PreventAnvil: true
       PreventEnchant: true
+      set: Shovel
+      tier: None
+      votingpiece: Voting_Shovel
     enchantments:
     - efficiency:5
     - unbreaking:4
