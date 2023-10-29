@@ -14,7 +14,7 @@ VotingHelmet_Item:
     - <empty>
     - <&color[#ffc500]><&n>Full set
     - <&color[#ffc500]>Increase damage dealt by 5%
-    - <&color[#ffc500]>Decrease damage taken by 2%
+    - <&color[#ffc500]>Decrease damage taken by 5%
     - <empty>
     - <&color[#FFA500]>Tier: None
     flags:
@@ -39,7 +39,7 @@ VotingChestplate_Item:
     - <empty>
     - <&color[#ffc500]><&n>Full set
     - <&color[#ffc500]>Increase damage dealt by 5%
-    - <&color[#ffc500]>Decrease damage taken by 2%
+    - <&color[#ffc500]>Decrease damage taken by 5%
     - <empty>
     - <&color[#FFA500]>Tier: None
     flags:
@@ -63,7 +63,7 @@ VotingElytra_Item:
     - <empty>
     - <&color[#ffc500]><&n>Full set
     - <&color[#ffc500]>Increase damage dealt by 5%
-    - <&color[#ffc500]>Decrease damage taken by 2%
+    - <&color[#ffc500]>Decrease damage taken by 5%
     - <empty>
     - <&color[#FFA500]>Tier: None
     flags:
@@ -88,7 +88,7 @@ VotingLeggings_Item:
     - <empty>
     - <&color[#ffc500]><&n>Full set
     - <&color[#ffc500]>Increase damage dealt by 5%
-    - <&color[#ffc500]>Decrease damage taken by 2%
+    - <&color[#ffc500]>Decrease damage taken by 5%
     - <empty>
     - <&color[#FFA500]>Tier: None
     flags:
@@ -114,7 +114,7 @@ VotingBoots_Item:
     - <empty>
     - <&color[#ffc500]><&n>Full set
     - <&color[#ffc500]>Increase damage dealt by 5%
-    - <&color[#ffc500]>Decrease damage taken by 2%
+    - <&color[#ffc500]>Decrease damage taken by 5%
     - <empty>
     - <&color[#FFA500]>Tier: None
     flags:
@@ -129,6 +129,8 @@ VotingArmor_Handler:
     debug: false
     events:
         on player damages entity:
-        - determine <context.damage.mul[1.05]> if:<proc[HasFullArmorSet_Proc].context[<player>|Voting]>
+        - determine <context.final_damage.mul[1.05]> if:<proc[HasFullArmorSet_Proc].context[<player>|Voting]>
         on entity damages player:
-        - determine <context.final_damage.mul[0.98]> if:<proc[HasFullArmorSet_Proc].context[<player>|Voting]>
+        - if <context.was_critical> && <proc[HasFullArmorSet_Proc].context[<player>|Voting]>:
+          - health <player> 2
+        - determine <context.final_damage.mul[0.95]> if:<proc[HasFullArmorSet_Proc].context[<player>|Voting]>
