@@ -15,7 +15,7 @@ PhilosopherHelmet_Item:
     display name: <&gradient[from=#ff8c00;to=#ffd700]>Philosopher Helmet
     lore:
     - <empty>
-    - <&color[#00b5f5]>Philosopher Set - Helmet
+    - <&color[#ffb200]>Philosopher Set - Helmet
     - <empty>
     - <&color[#87ceeb]><&n>Wearing Full Set Bonus
     - <&color[#87ceeb]>
@@ -47,7 +47,7 @@ PhilosopherChestplate_Item:
     display name: <&gradient[from=#ff8c00;to=#ffd700]>Philosopher Chestplate
     lore:
     - <empty>
-    - <&color[#00b5f5]>Philosopher Set - Chestplate
+    - <&color[#ffb200]>Philosopher Set - Chestplate
     - <empty>
     - <&color[#87ceeb]><&n>Wearing Full Set Bonus
     - <&color[#87ceeb]>
@@ -79,7 +79,7 @@ PhilosopherLeggings_Item:
     display name: <&gradient[from=#ff8c00;to=#ffd700]>Philosopher Leggings
     lore:
     - <empty>
-    - <&color[#00b5f5]>Philosopher Set - Leggings
+    - <&color[#ffb200]>Philosopher Set - Leggings
     - <empty>
     - <&color[#87ceeb]><&n>Wearing Full Set Bonus
     - <&color[#87ceeb]>
@@ -111,7 +111,7 @@ PhilosopherBoots_Item:
     display name: <&gradient[from=#ff8c00;to=#ffd700]>Philosopher Boots
     lore:
     - <empty>
-    - <&color[#00b5f5]>Philosopher Set - Boots
+    - <&color[#ffb200]>Philosopher Set - Boots
     - <empty>
     - <&color[#87ceeb]><&n>Wearing Full Set Bonus
     - <&color[#87ceeb]>
