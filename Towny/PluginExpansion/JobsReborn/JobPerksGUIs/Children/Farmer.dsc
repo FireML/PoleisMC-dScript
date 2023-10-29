@@ -118,9 +118,7 @@ Farmer_GUI_Perk3:
     - <&b>╾⊰ with farming in mind
     - <empty>
     - <&b>╾⊰ Use a Crafting Table to craft
-    - <&b>╾⊰ /recipe hopper
-    - <&b>╾⊰ hopper with diamond and
-    - <&b>╾⊰ beetroots
+    - <&b>╾⊰ /recipe farmland
     - <empty>
     flags:
       permission: poleis.jobperk.farmer.3
