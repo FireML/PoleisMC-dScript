@@ -10,6 +10,9 @@ VotingTrident_Item:
     flags:
       PreventAnvil: true
       PreventEnchant: true
+      set: Trident
+      tier: None
+      votingpiece: Voting_Trident
     enchantments:
     - channeling:1
     - impaling:5
