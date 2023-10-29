@@ -100,10 +100,15 @@ BeekeeperHelmet_Item:
     display name: <&gradient[from=#ead1a8;to=#eba937]>Beekeeper Helmet
     lore:
     - <empty>
-    - <&color[#ead1a8]>The helmet for the suit.
-    - <&color[#ead1a8]>Requires full set to be worn.
+    - <&color[#ead1a8]>Beekeeper Set - Helmet
     - <empty>
-    - <&color[#EBA937]>Tier: None
+    - <&color[#87ceeb]><&n>Wearing Full Set Bonus
+    - <&color[#87ceeb]>Prevents bees from
+    - <&color[#87ceeb]>being angry with you.
+    - <empty>
+    - <&color[#eba937]>Requires level 25 Aristos to wear
+    - <empty>
+    - <&color[#FFA500]>Tier: None
     flags:
       permission: poleis.jobperk.aristos.0
       PreventAnvil: true
@@ -133,10 +138,15 @@ BeekeeperChestplate_Item:
     display name: <&gradient[from=#ead1a8;to=#eba937]>Beekeeper Chestplate
     lore:
     - <empty>
-    - <&color[#ead1a8]>The Chestplate for the suit.
-    - <&color[#ead1a8]>Requires full set to be worn.
+    - <&color[#ead1a8]>Beekeeper Set - Chestplate
     - <empty>
-    - <&color[#EBA937]>Tier: None
+    - <&color[#87ceeb]><&n>Wearing Full Set Bonus
+    - <&color[#87ceeb]>Prevents bees from
+    - <&color[#87ceeb]>being angry with you.
+    - <empty>
+    - <&color[#eba937]>Requires level 25 Aristos to wear
+    - <empty>
+    - <&color[#FFA500]>Tier: None
     flags:
       permission: poleis.jobperk.aristos.0
       PreventAnvil: true
@@ -166,10 +176,15 @@ BeekeeperLeggings_Item:
     display name: <&gradient[from=#ead1a8;to=#eba937]>Beekeeper Leggings
     lore:
     - <empty>
-    - <&color[#ead1a8]>The Leggings for the suit.
-    - <&color[#ead1a8]>Requires full set to be worn.
+    - <&color[#ead1a8]>Beekeeper Set - Leggings
     - <empty>
-    - <&color[#EBA937]>Tier: None
+    - <&color[#87ceeb]><&n>Wearing Full Set Bonus
+    - <&color[#87ceeb]>Prevents bees from
+    - <&color[#87ceeb]>being angry with you.
+    - <empty>
+    - <&color[#eba937]>Requires level 25 Aristos to wear
+    - <empty>
+    - <&color[#FFA500]>Tier: None
     flags:
       permission: poleis.jobperk.aristos.0
       PreventAnvil: true
@@ -199,10 +214,15 @@ BeekeeperBoots_Item:
     display name: <&gradient[from=#ead1a8;to=#eba937]>Beekeeper Boots
     lore:
     - <empty>
-    - <&color[#ead1a8]>The Boots for the suit.
-    - <&color[#ead1a8]>Requires full set to be worn.
+    - <&color[#ead1a8]>Beekeeper Set - Boots
     - <empty>
-    - <&color[#EBA937]>Tier: None
+    - <&color[#87ceeb]><&n>Wearing Full Set Bonus
+    - <&color[#87ceeb]>Prevents bees from
+    - <&color[#87ceeb]>being angry with you.
+    - <empty>
+    - <&color[#eba937]>Requires level 25 Aristos to wear
+    - <empty>
+    - <&color[#FFA500]>Tier: None
     flags:
       permission: poleis.jobperk.aristos.0
       PreventAnvil: true
