@@ -10,6 +10,9 @@ VotingCrossbow_Item:
     flags:
       PreventAnvil: true
       PreventEnchant: true
+      set: Crossbow
+      tier: None
+      votingpiece: Voting_Crossbow
     enchantments:
     - multishot:1
     - piercing:4
