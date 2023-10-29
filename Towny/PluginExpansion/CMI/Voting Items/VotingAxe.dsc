@@ -12,7 +12,7 @@ VotingAxe_Item:
       PreventEnchant: true
       set: Axe
       tier: None
-      armorpiece: Voting_Axe
+      votingpiece: Voting_Axe
     enchantments:
     - efficiency:5
     - sharpness:5
