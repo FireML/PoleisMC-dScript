@@ -52,10 +52,10 @@ Aristos_GUI_Recipe:
     - <&b>╾⊰ affect you!
     - <empty>
     - <&b>╾⊰ Use a Crafting Table to craft
-    - <&b>╾⊰ /recipe goldenhelmet
-    - <&b>╾⊰ /recipe goldenchestplate
-    - <&b>╾⊰ /recipe goldenleggings
-    - <&b>╾⊰ /recipe goldenboots
+    - <&b>╾⊰ /recipe leatherhelmet
+    - <&b>╾⊰ /recipe leatherchestplate
+    - <&b>╾⊰ /recipe leatherleggings
+    - <&b>╾⊰ /recipe leatherboots
     - <empty>
     flags:
       permission: poleis.jobperk.Aristos.0
