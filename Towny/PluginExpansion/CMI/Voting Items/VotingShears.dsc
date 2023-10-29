@@ -10,5 +10,8 @@ VotingShears_Item:
     flags:
       PreventAnvil: true
       PreventEnchant: true
+      set: Shears
+      tier: None
+      votingpiece: Voting_Shears
     enchantments:
     - unbreaking:4
