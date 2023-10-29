@@ -51,7 +51,7 @@ Architect_GUI_Recipe:
     - <&b>╾⊰ cheaper to upgrade
     - <empty>
     - <&b>╾⊰ Use a Crafting Table to craft
-    - <&b>╾⊰ Hopper surrounded by gold ingots
+    - <&b>╾⊰ /recipe goldnugget
     - <empty>
     flags:
       permission: poleis.jobperk.Architect.0
