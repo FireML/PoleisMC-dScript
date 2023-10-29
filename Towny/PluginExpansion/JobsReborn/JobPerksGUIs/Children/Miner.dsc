@@ -50,7 +50,7 @@ Miner_GUI_Recipe:
     -    <&f><&n>Budding Amethyst Pickaxe
     - <&b>╾⊰ Craft a pickaxe that will
     - <&b>╾⊰ allow you to mine up to
-    - <&b>╾⊰ hree budding amethyst blocks
+    - <&b>╾⊰ three budding amethyst blocks
     - <&b>╾⊰ to drop at your feet!
     - <empty>
     - <&b>╾⊰ Use a Crafting Table to craft
