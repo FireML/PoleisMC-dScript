@@ -10,6 +10,9 @@ VotingBow_Item:
     flags:
       PreventAnvil: true
       PreventEnchant: true
+      set: Axe
+      tier: None
+      votingpiece: Voting_Bow
     enchantments:
     - flame:1
     - infinity:1
