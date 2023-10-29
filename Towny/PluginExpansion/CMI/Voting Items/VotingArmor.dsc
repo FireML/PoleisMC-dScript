@@ -12,9 +12,9 @@ VotingHelmet_Item:
     - <&color[#ffd191]>The voting helmet for the set.
     - <&color[#ffd191]>Requires a full set to be worn.
     - <empty>
-    - <&color[#ffc500]><&n>Full set
-    - <&color[#ffc500]>Increase damage dealt by 5%
-    - <&color[#ffc500]>Decrease damage taken by 5%
+    - <&color[#87ceeb]><&n>Full set
+    - <&color[#87ceeb]>Increase damage dealt by 5%
+    - <&color[#87ceeb]>Decrease damage taken by 5%
     - <empty>
     - <&color[#FFA500]>Tier: None
     flags:
@@ -37,9 +37,9 @@ VotingChestplate_Item:
     - <&color[#ffd191]>The voting Chestplate for the set.
     - <&color[#ffd191]>Requires a full set to be worn.
     - <empty>
-    - <&color[#ffc500]><&n>Full set
-    - <&color[#ffc500]>Increase damage dealt by 5%
-    - <&color[#ffc500]>Decrease damage taken by 5%
+    - <&color[#87ceeb]><&n>Full set
+    - <&color[#87ceeb]>Increase damage dealt by 5%
+    - <&color[#87ceeb]>Decrease damage taken by 5%
     - <empty>
     - <&color[#FFA500]>Tier: None
     flags:
@@ -61,9 +61,9 @@ VotingElytra_Item:
     - <&color[#ffd191]>The voting Elytra for the set.
     - <&color[#ffd191]>Requires a full set to be worn.
     - <empty>
-    - <&color[#ffc500]><&n>Full set
-    - <&color[#ffc500]>Increase damage dealt by 5%
-    - <&color[#ffc500]>Decrease damage taken by 5%
+    - <&color[#87ceeb]><&n>Full set
+    - <&color[#87ceeb]>Increase damage dealt by 5%
+    - <&color[#87ceeb]>Decrease damage taken by 5%
     - <empty>
     - <&color[#FFA500]>Tier: None
     flags:
@@ -86,9 +86,9 @@ VotingLeggings_Item:
     - <&color[#ffd191]>The voting Leggings for the set.
     - <&color[#ffd191]>Requires a full set to be worn.
     - <empty>
-    - <&color[#ffc500]><&n>Full set
-    - <&color[#ffc500]>Increase damage dealt by 5%
-    - <&color[#ffc500]>Decrease damage taken by 5%
+    - <&color[#87ceeb]><&n>Full set
+    - <&color[#87ceeb]>Increase damage dealt by 5%
+    - <&color[#87ceeb]>Decrease damage taken by 5%
     - <empty>
     - <&color[#FFA500]>Tier: None
     flags:
@@ -112,9 +112,9 @@ VotingBoots_Item:
     - <&color[#ffd191]>The voting Boots for the set.
     - <&color[#ffd191]>Requires a full set to be worn.
     - <empty>
-    - <&color[#ffc500]><&n>Full set
-    - <&color[#ffc500]>Increase damage dealt by 5%
-    - <&color[#ffc500]>Decrease damage taken by 5%
+    - <&color[#87ceeb]><&n>Full set
+    - <&color[#87ceeb]>Increase damage dealt by 5%
+    - <&color[#87ceeb]>Decrease damage taken by 5%
     - <empty>
     - <&color[#FFA500]>Tier: None
     flags:
