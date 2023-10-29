@@ -10,6 +10,9 @@ VotingSword_Item:
     flags:
       PreventAnvil: true
       PreventEnchant: true
+      set: Sword
+      tier: None
+      votingpiece: Voting_Shovel
     enchantments:
     - looting:3
     - sharpness:5
