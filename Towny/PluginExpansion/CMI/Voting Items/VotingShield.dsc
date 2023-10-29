@@ -10,6 +10,9 @@ VotingShield_Item:
     flags:
       PreventAnvil: true
       PreventEnchant: true
+      set: Shield
+      tier: None
+      votingpiece: Voting_Shield
     enchantments:
     - mending:1
     - unbreaking:4
