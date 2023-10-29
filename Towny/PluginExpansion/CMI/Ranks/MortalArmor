@@ -1,0 +1,127 @@
+MortalHelmet_Item:
+    type: item
+    debug: false
+    material: leather_helmet
+    enchantments:
+    - blast_protection:2
+    - projectile_protection:2
+    - thorns:1
+    - unbreaking:4
+    mechanisms:
+      hides:
+      - dye
+      color: <&color[#0de2e8]>
+    display name: <&gradient[from=#8b0000;to=#ff6347]>Mortal Helmet
+    lore:
+    - <empty>
+    - <&color[#c43824]>Mortal Set - Helmet
+    - <empty>
+    - <&color[#87ceeb]><&n>Wearing Full Set Bonus
+    - <&color[#87ceeb]>Food provides 25% more hunger
+    - <&color[#87ceeb]>and saturation when you eat.
+    - <empty>
+    - <&color[#FFA500]>Tier: None
+    flags:
+      PreventAnvil: true
+      PreventEnchant: true
+      set: Mortal
+      tier: None
+      armorpiece: Mortal_Helmet
+
+MortalChestplate_Item:
+    type: item
+    debug: false
+    material: leather_Chestplate
+    enchantments:
+    - blast_protection:2
+    - projectile_protection:2
+    - thorns:1
+    - unbreaking:4
+    mechanisms:
+      hides:
+      - dye
+      color: <&color[#0de2e8]>
+    display name: <&gradient[from=#8b0000;to=#ff6347]>Mortal Chestplate
+    lore:
+    - <empty>
+    - <&color[#c43824]>Mortal Set - Chestplate
+    - <empty>
+    - <&color[#87ceeb]><&n>Wearing Full Set Bonus
+    - <&color[#87ceeb]>Food provides 25% more hunger
+    - <&color[#87ceeb]>and saturation when you eat.
+    - <empty>
+    - <&color[#FFA500]>Tier: None
+    flags:
+      PreventAnvil: true
+      PreventEnchant: true
+      set: Mortal
+      tier: None
+      armorpiece: Mortal_Chestplate
+
+MortalLeggings_Item:
+    type: item
+    debug: false
+    material: leather_Leggings
+    enchantments:
+    - blast_protection:2
+    - projectile_protection:2
+    - thorns:1
+    - unbreaking:4
+    mechanisms:
+      hides:
+      - dye
+      color: <&color[#0de2e8]>
+    display name: <&gradient[from=#8b0000;to=#ff6347]>Mortal Leggings
+    lore:
+    - <empty>
+    - <&color[#c43824]>Mortal Set - Leggings
+    - <empty>
+    - <&color[#87ceeb]><&n>Wearing Full Set Bonus
+    - <&color[#87ceeb]>Food provides 25% more hunger
+    - <&color[#87ceeb]>and saturation when you eat.
+    - <empty>
+    - <&color[#FFA500]>Tier: None
+    flags:
+      PreventAnvil: true
+      PreventEnchant: true
+      set: Mortal
+      tier: None
+      armorpiece: Mortal_Leggings
+
+MortalBoots_Item:
+    type: item
+    debug: false
+    material: leather_Boots
+    enchantments:
+    - blast_protection:2
+    - projectile_protection:2
+    - thorns:1
+    - unbreaking:4
+    mechanisms:
+      hides:
+      - dye
+      color: <&color[#0de2e8]>
+    display name: <&gradient[from=#8b0000;to=#ff6347]>Mortal Boots
+    lore:
+    - <empty>
+    - <&color[#c43824]>Mortal Set - Boots
+    - <empty>
+    - <&color[#87ceeb]><&n>Wearing Full Set Bonus
+    - <&color[#87ceeb]>Food provides 25% more hunger
+    - <&color[#87ceeb]>and saturation when you eat.
+    - <empty>
+    - <&color[#FFA500]>Tier: None
+    flags:
+      PreventAnvil: true
+      PreventEnchant: true
+      set: Mortal
+      tier: None
+      armorpiece: Mortal_Boots
+
+MortalArmor_Handler:
+    type: world
+    debug: false
+    events:
+        on player changes food level:
+        - determine <context.food.mul[1.25]> if:<proc[HasFullArmorSet_Proc].context[<player>|Mortal]>
+        - determine <player.saturation.mul[1.25]> if:<proc[HasFullArmorSet_Proc].context[<player>|Mortal]>
