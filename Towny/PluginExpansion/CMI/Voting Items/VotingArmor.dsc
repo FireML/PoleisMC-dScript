@@ -9,10 +9,9 @@ VotingHelmet_Item:
     display name: <&gradient[from=#FFFFFF;to=#FFA500]>Voting Helmet
     lore:
     - <empty>
-    - <&color[#ffd191]>The voting helmet for the set.
-    - <&color[#ffd191]>Requires a full set to be worn.
+    - <&color[#ffd191]>Voting Set - Helmet
     - <empty>
-    - <&color[#87ceeb]><&n>Full set
+    - <&color[#87ceeb]><&n>Wearing Full Set Bonus
     - <&color[#87ceeb]>Increase damage dealt by 5%
     - <&color[#87ceeb]>Decrease damage taken by 5%
     - <empty>
@@ -34,10 +33,9 @@ VotingChestplate_Item:
     display name: <&gradient[from=#FFFFFF;to=#FFA500]>Voting Chestplate
     lore:
     - <empty>
-    - <&color[#ffd191]>The voting Chestplate for the set.
-    - <&color[#ffd191]>Requires a full set to be worn.
+    - <&color[#ffd191]>Voting Set - Chestplate
     - <empty>
-    - <&color[#87ceeb]><&n>Full set
+    - <&color[#87ceeb]><&n>Wearing Full Set Bonus
     - <&color[#87ceeb]>Increase damage dealt by 5%
     - <&color[#87ceeb]>Decrease damage taken by 5%
     - <empty>
@@ -58,10 +56,9 @@ VotingElytra_Item:
     display name: <&gradient[from=#FFFFFF;to=#FFA500]>Voting Elytra
     lore:
     - <empty>
-    - <&color[#ffd191]>The voting Elytra for the set.
-    - <&color[#ffd191]>Requires a full set to be worn.
+    - <&color[#ffd191]>Voting Set - Elytra
     - <empty>
-    - <&color[#87ceeb]><&n>Full set
+    - <&color[#87ceeb]><&n>Wearing Full Set Bonus
     - <&color[#87ceeb]>Increase damage dealt by 5%
     - <&color[#87ceeb]>Decrease damage taken by 5%
     - <empty>
@@ -83,10 +80,9 @@ VotingLeggings_Item:
     display name: <&gradient[from=#FFFFFF;to=#FFA500]>Voting Leggings
     lore:
     - <empty>
-    - <&color[#ffd191]>The voting Leggings for the set.
-    - <&color[#ffd191]>Requires a full set to be worn.
+    - <&color[#ffd191]>Voting Set - Leggings
     - <empty>
-    - <&color[#87ceeb]><&n>Full set
+    - <&color[#87ceeb]><&n>Wearing Full Set Bonus
     - <&color[#87ceeb]>Increase damage dealt by 5%
     - <&color[#87ceeb]>Decrease damage taken by 5%
     - <empty>
@@ -109,10 +105,9 @@ VotingBoots_Item:
     display name: <&gradient[from=#FFFFFF;to=#FFA500]>Voting Boots
     lore:
     - <empty>
-    - <&color[#ffd191]>The voting Boots for the set.
-    - <&color[#ffd191]>Requires a full set to be worn.
+    - <&color[#ffd191]>Voting Set - Boots
     - <empty>
-    - <&color[#87ceeb]><&n>Full set
+    - <&color[#87ceeb]><&n>Wearing Full Set Bonus
     - <&color[#87ceeb]>Increase damage dealt by 5%
     - <&color[#87ceeb]>Decrease damage taken by 5%
     - <empty>
