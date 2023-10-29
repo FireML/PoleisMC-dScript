@@ -10,6 +10,9 @@ VotingAxe_Item:
     flags:
       PreventAnvil: true
       PreventEnchant: true
+      set: Axe
+      tier: None
+      armorpiece: Voting_Axe
     enchantments:
     - efficiency:5
     - sharpness:5
