@@ -10,6 +10,9 @@ VotingPickaxe_Item:
     flags:
       PreventAnvil: true
       PreventEnchant: true
+      set: Pickaxe
+      tier: None
+      votingpiece: Voting_Pickaxe
     enchantments:
     - efficiency:5
     - unbreaking:4
