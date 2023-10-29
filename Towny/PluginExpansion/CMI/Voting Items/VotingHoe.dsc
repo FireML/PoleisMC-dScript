@@ -10,6 +10,9 @@ VotingHoe_Item:
     flags:
       PreventAnvil: true
       PreventEnchant: true
+      set: Hoe
+      tier: None
+      votingpiece: Voting_Hoe
     enchantments:
     - efficiency:5
     - fortune:3
