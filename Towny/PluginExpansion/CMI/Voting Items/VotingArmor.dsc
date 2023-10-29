@@ -109,6 +109,6 @@ VotingArmor_Handler:
     debug: false
     events:
         on player damages entity:
-        - determine <context.damage.mul[1.05]> if:<proc[HasFullArmorSet_Proc].context[<player>|Voting]>
+        - determine <context.damage.mul[1.02]> if:<proc[HasFullArmorSet_Proc].context[<player>|Voting]>
         on entity damages player:
-        - determine <context.damage.mul[0.95]> if:<proc[HasFullArmorSet_Proc].context[<player>|Voting]>
+        - determine <context.damage.mul[0.98]> if:<proc[HasFullArmorSet_Proc].context[<player>|Voting]>
