@@ -131,6 +131,4 @@ VotingArmor_Handler:
         on player damages entity:
         - determine <context.final_damage.mul[1.05]> if:<proc[HasFullArmorSet_Proc].context[<player>|Voting]>
         on entity damages player:
-        - if <context.was_critical> && <proc[HasFullArmorSet_Proc].context[<player>|Voting]>:
-          - health <player> 2
         - determine <context.final_damage.mul[0.95]> if:<proc[HasFullArmorSet_Proc].context[<player>|Voting]>
