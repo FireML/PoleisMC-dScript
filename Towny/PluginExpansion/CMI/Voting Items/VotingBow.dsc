@@ -10,7 +10,7 @@ VotingBow_Item:
     flags:
       PreventAnvil: true
       PreventEnchant: true
-      set: Axe
+      set: Bow
       tier: None
       votingpiece: Voting_Bow
     enchantments:
