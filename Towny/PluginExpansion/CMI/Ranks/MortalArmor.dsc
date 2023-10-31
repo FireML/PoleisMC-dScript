@@ -122,6 +122,6 @@ MortalArmor_Handler:
     type: world
     debug: false
     events:
-        on player changes food level:
-        - determine <context.food.mul[1.25]> if:<proc[HasFullArmorSet_Proc].context[<player>|Mortal]>
+        on player consumes item:
+        - determine <player.food.mul[1.25]> if:<proc[HasFullArmorSet_Proc].context[<player>|Mortal]>
         - determine <player.saturation.mul[1.25]> if:<proc[HasFullArmorSet_Proc].context[<player>|Mortal]>
