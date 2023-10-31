@@ -3,10 +3,12 @@ SeerHelmet_Item:
     debug: false
     material: leather_helmet
     enchantments:
-    - aqua_affinity:2
-    - blast_protection:4
-    - projectile_protection:4
-    - protection:2
+    - aqua_affinity:1
+    - blast_protection:3
+    - fire_protection:3
+    - projectile_protection:3
+    - protection:3
+    - respiration:2
     - thorns:2
     - unbreaking:4
     mechanisms:
@@ -38,11 +40,11 @@ SeerChestplate_Item:
     debug: false
     material: leather_Chestplate
     enchantments:
-    - blast_protection:4
+    - blast_protection:3
     - fire_protection:3
-    - projectile_protection:4
-    - protection:2
-    - thorns:2
+    - projectile_protection:3
+    - protection:3
+    - thorns:3
     - unbreaking:4
     mechanisms:
       hides:
@@ -73,9 +75,10 @@ SeerLeggings_Item:
     debug: false
     material: leather_Leggings
     enchantments:
-    - blast_protection:4
-    - projectile_protection:4
-    - protection:2
+    - blast_protection:3
+    - fire_protection:3
+    - projectile_protection:3
+    - protection:3
     - swift_sneak:2
     - thorns:2
     - unbreaking:4
@@ -108,10 +111,11 @@ SeerBoots_Item:
     debug: false
     material: leather_Boots
     enchantments:
-    - blast_protection:4
-    - depth_strider:2
-    - projectile_protection:4
-    - protection:2
+    - blast_protection:3
+    - fire_protection:3
+    - projectile_protection:3
+    - protection:3
+    - soul_speed:3
     - thorns:2
     - unbreaking:4
     mechanisms:
