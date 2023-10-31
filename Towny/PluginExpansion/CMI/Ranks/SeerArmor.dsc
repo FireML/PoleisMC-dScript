@@ -166,7 +166,7 @@ SeerArmor_Handler:
                 1:
                     operation: ADD_NUMBER
                     amount: 0.5
-                    slot: head
+                    slot: chest
         - inventory adjust slot:head add_attribute_modifiers:<[toughness]>
         on player equips SeerLeggings_Item:
         - if <player.has_permission[prefix.60.{color}Seer].not>:
@@ -179,7 +179,7 @@ SeerArmor_Handler:
                 1:
                     operation: ADD_NUMBER
                     amount: 0.5
-                    slot: head
+                    slot: legs
         - inventory adjust slot:head add_attribute_modifiers:<[toughness]>
         on player equips SeerBoots_Item:
         - if <player.has_permission[prefix.60.{color}Seer].not>:
@@ -192,5 +192,5 @@ SeerArmor_Handler:
                 1:
                     operation: ADD_NUMBER
                     amount: 0.5
-                    slot: head
+                    slot: feet
         - inventory adjust slot:head add_attribute_modifiers:<[toughness]>
