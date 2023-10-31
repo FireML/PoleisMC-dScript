@@ -3,8 +3,11 @@ MortalHelmet_Item:
     debug: false
     material: leather_helmet
     enchantments:
-    - blast_protection:2
-    - projectile_protection:2
+    - blast_protection:1
+    - fire_protection:1
+    - projectile_protection:1
+    - protection:1
+    - respiration:1
     - thorns:1
     - unbreaking:4
     mechanisms:
@@ -33,8 +36,10 @@ MortalChestplate_Item:
     debug: false
     material: leather_Chestplate
     enchantments:
-    - blast_protection:2
-    - projectile_protection:2
+    - blast_protection:1
+    - fire_protection:1
+    - projectile_protection:1
+    - protection:1
     - thorns:1
     - unbreaking:4
     mechanisms:
@@ -63,8 +68,10 @@ MortalLeggings_Item:
     debug: false
     material: leather_Leggings
     enchantments:
-    - blast_protection:2
-    - projectile_protection:2
+    - blast_protection:1
+    - fire_protection:1
+    - projectile_protection:1
+    - protection:1
     - thorns:1
     - unbreaking:4
     mechanisms:
@@ -93,9 +100,11 @@ MortalBoots_Item:
     debug: false
     material: leather_Boots
     enchantments:
-    - blast_protection:2
-    - projectile_protection:2
-    - thorns:1
+    - blast_protection:1
+    - fire_protection:1
+    - projectile_protection:1
+    - protection:1
+    - soul_speed:1
     - unbreaking:4
     mechanisms:
       hides:
