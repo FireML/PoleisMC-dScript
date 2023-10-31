@@ -18,8 +18,9 @@ PhilosopherHelmet_Item:
     - <&color[#ffb200]>Philosopher Set - Helmet
     - <empty>
     - <&color[#87ceeb]><&n>Wearing Full Set Bonus
-    - <&color[#87ceeb]>
-    - <&color[#87ceeb]>
+    - <&color[#87ceeb]>Food provides +25% to hunger and
+    - <&color[#87ceeb]>saturation plus 10% increase to
+    - <&color[#87ceeb]>knockback resistance and attack speed.
     - <empty>
     - <&color[#FFA500]>Tier: None
     flags:
@@ -50,8 +51,9 @@ PhilosopherChestplate_Item:
     - <&color[#ffb200]>Philosopher Set - Chestplate
     - <empty>
     - <&color[#87ceeb]><&n>Wearing Full Set Bonus
-    - <&color[#87ceeb]>
-    - <&color[#87ceeb]>
+    - <&color[#87ceeb]>Food provides +25% to hunger and
+    - <&color[#87ceeb]>saturation plus 10% increase to
+    - <&color[#87ceeb]>knockback resistance and attack speed.
     - <empty>
     - <&color[#FFA500]>Tier: None
     flags:
@@ -82,8 +84,9 @@ PhilosopherLeggings_Item:
     - <&color[#ffb200]>Philosopher Set - Leggings
     - <empty>
     - <&color[#87ceeb]><&n>Wearing Full Set Bonus
-    - <&color[#87ceeb]>
-    - <&color[#87ceeb]>
+    - <&color[#87ceeb]>Food provides +25% to hunger and
+    - <&color[#87ceeb]>saturation plus 10% increase to
+    - <&color[#87ceeb]>knockback resistance and attack speed.
     - <empty>
     - <&color[#FFA500]>Tier: None
     flags:
@@ -114,8 +117,9 @@ PhilosopherBoots_Item:
     - <&color[#ffb200]>Philosopher Set - Boots
     - <empty>
     - <&color[#87ceeb]><&n>Wearing Full Set Bonus
-    - <&color[#87ceeb]>
-    - <&color[#87ceeb]>
+    - <&color[#87ceeb]>Food provides +25% to hunger and
+    - <&color[#87ceeb]>saturation plus 10% increase to
+    - <&color[#87ceeb]>knockback resistance and attack speed.
     - <empty>
     - <&color[#FFA500]>Tier: None
     flags:
@@ -150,3 +154,7 @@ PhilosopherArmor_Handler:
           - narrate "<proc[servername]> <&c>You must be the <&color[#ff8c00]>Philosopher <&c>rank to equip the <&gradient[from=#ff8c00;to=#ffd700]>Philosopher Boots<&c>!"
           - equip boots:air
           - give to:<player.inventory> PhilosopherBoots_Item
+        on entity knocks back player:
+        - determine <player.knockback.mul[0.90]> if:<proc[HasFullArmorSet_Proc].context[<player>|Philosopher]>
+        on entity damaged by player:
+        - determine <player.attack_cooldown_percent.mul[0.90]> if:<proc[HasFullArmorSet_Proc].context[<player>|Philosopher]>
