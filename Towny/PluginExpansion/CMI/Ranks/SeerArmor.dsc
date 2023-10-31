@@ -19,8 +19,10 @@ SeerHelmet_Item:
     - <&color[#00b5f5]>Seer Set - Helmet
     - <empty>
     - <&color[#87ceeb]><&n>Wearing Full Set Bonus
-    - <&color[#87ceeb]>
-    - <&color[#87ceeb]>
+    - <&color[#87ceeb]>Food provides +25% to hunger and
+    - <&color[#87ceeb]>saturation, 10% increase to knockback
+    - <&color[#87ceeb]>resistance and attack speed, and +2 to
+    - <&color[#87ceeb]>max health and armor toughness.
     - <empty>
     - <&color[#FFA500]>Tier: None
     flags:
@@ -52,8 +54,10 @@ SeerChestplate_Item:
     - <&color[#00b5f5]>Seer Set - Chestplate
     - <empty>
     - <&color[#87ceeb]><&n>Wearing Full Set Bonus
-    - <&color[#87ceeb]>
-    - <&color[#87ceeb]>
+    - <&color[#87ceeb]>Food provides +25% to hunger and
+    - <&color[#87ceeb]>saturation, 10% increase to knockback
+    - <&color[#87ceeb]>resistance and attack speed, and +2 to
+    - <&color[#87ceeb]>max health and armor toughness.
     - <empty>
     - <&color[#FFA500]>Tier: None
     flags:
@@ -85,8 +89,10 @@ SeerLeggings_Item:
     - <&color[#00b5f5]>Seer Set - Leggings
     - <empty>
     - <&color[#87ceeb]><&n>Wearing Full Set Bonus
-    - <&color[#87ceeb]>
-    - <&color[#87ceeb]>
+    - <&color[#87ceeb]>Food provides +25% to hunger and
+    - <&color[#87ceeb]>saturation, 10% increase to knockback
+    - <&color[#87ceeb]>resistance and attack speed, and +2 to
+    - <&color[#87ceeb]>max health and armor toughness.
     - <empty>
     - <&color[#FFA500]>Tier: None
     flags:
@@ -118,8 +124,10 @@ SeerBoots_Item:
     - <&color[#00b5f5]>Seer Set - Boots
     - <empty>
     - <&color[#87ceeb]><&n>Wearing Full Set Bonus
-    - <&color[#87ceeb]>
-    - <&color[#87ceeb]>
+    - <&color[#87ceeb]>Food provides +25% to hunger and
+    - <&color[#87ceeb]>saturation, 10% increase to knockback
+    - <&color[#87ceeb]>resistance and attack speed, and +2 to
+    - <&color[#87ceeb]>max health and armor toughness.
     - <empty>
     - <&color[#FFA500]>Tier: None
     flags:
@@ -139,18 +147,50 @@ SeerArmor_Handler:
           - narrate "<proc[servername]> <&c>You must be the <&color[#32cd32]>Seer <&c>rank to equip the <&gradient[from=#32cd32;to=#7868ee]>Seer Helmet<&c>!"
           - equip head:air
           - give to:<player.inventory> SeerHelmet_Item
+        - adjust <player> max_health:22 if:<proc[HasFullArmorSet_Proc].context[<player>|Seer]>
+        - definemap toughness if:<proc[HasFullArmorSet_Proc].context[<player>|Seer]>:
+            generic_armor_toughness:
+                1:
+                    operation: ADD_NUMBER
+                    amount: 0.5
+                    slot: head
+        - inventory adjust slot:head add_attribute_modifiers:<[toughness]>
         on player equips SeerChestplate_Item:
         - if <player.has_permission[prefix.60.{color}Seer].not>:
           - narrate "<proc[servername]> <&c>You must be the <&color[#32cd32]>Seer <&c>rank to equip the <&gradient[from=#32cd32;to=#7868ee]>Seer Chestplate<&c>!"
           - equip chest:air
           - give to:<player.inventory> SeerChestplate_Item
+        - adjust <player> max_health:22 if:<proc[HasFullArmorSet_Proc].context[<player>|Seer]>
+        - definemap toughness if:<proc[HasFullArmorSet_Proc].context[<player>|Seer]>:
+            generic_armor_toughness:
+                1:
+                    operation: ADD_NUMBER
+                    amount: 0.5
+                    slot: head
+        - inventory adjust slot:head add_attribute_modifiers:<[toughness]>
         on player equips SeerLeggings_Item:
         - if <player.has_permission[prefix.60.{color}Seer].not>:
           - narrate "<proc[servername]> <&c>You must be the <&color[#32cd32]>Seer <&c>rank to equip the <&gradient[from=#32cd32;to=#7868ee]>Seer Leggings<&c>!"
           - equip legs:air
           - give to:<player.inventory> SeerLeggings_Item
+        - adjust <player> max_health:22 if:<proc[HasFullArmorSet_Proc].context[<player>|Seer]>
+        - definemap toughness if:<proc[HasFullArmorSet_Proc].context[<player>|Seer]>:
+            generic_armor_toughness:
+                1:
+                    operation: ADD_NUMBER
+                    amount: 0.5
+                    slot: head
+        - inventory adjust slot:head add_attribute_modifiers:<[toughness]>
         on player equips SeerBoots_Item:
         - if <player.has_permission[prefix.60.{color}Seer].not>:
           - narrate "<proc[servername]> <&c>You must be the <&color[#32cd32]>Seer <&c>rank to equip the <&gradient[from=#32cd32;to=#7868ee]>Seer Boots<&c>!"
           - equip boots:air
           - give to:<player.inventory> SeerBoots_Item
+        - adjust <player> max_health:22 if:<proc[HasFullArmorSet_Proc].context[<player>|Seer]>
+        - definemap toughness if:<proc[HasFullArmorSet_Proc].context[<player>|Seer]>:
+            generic_armor_toughness:
+                1:
+                    operation: ADD_NUMBER
+                    amount: 0.5
+                    slot: head
+        - inventory adjust slot:head add_attribute_modifiers:<[toughness]>
