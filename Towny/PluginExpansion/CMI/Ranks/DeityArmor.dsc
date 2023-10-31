@@ -21,8 +21,11 @@ DeityHelmet_Item:
     - <&color[#ad27e2]>Deity Set - Helmet
     - <empty>
     - <&color[#87ceeb]><&n>Wearing Full Set Bonus
-    - <&color[#87ceeb]>
-    - <&color[#87ceeb]>
+    - <&color[#87ceeb]>Food provides +25% to hunger and
+    - <&color[#87ceeb]>saturation, 10% increase to knockback
+    - <&color[#87ceeb]>resistance and attack speed, +2 to
+    - <&color[#87ceeb]>max health and armor toughness, and
+    - <&color[#87ceeb]>+2 luck and 5% increased damage.
     - <empty>
     - <&color[#FFA500]>Tier: None
     flags:
@@ -54,8 +57,11 @@ DeityChestplate_Item:
     - <&color[#ad27e2]>Deity Set - Chestplate
     - <empty>
     - <&color[#87ceeb]><&n>Wearing Full Set Bonus
-    - <&color[#87ceeb]>
-    - <&color[#87ceeb]>
+    - <&color[#87ceeb]>Food provides +25% to hunger and
+    - <&color[#87ceeb]>saturation, 10% increase to knockback
+    - <&color[#87ceeb]>resistance and attack speed, +2 to
+    - <&color[#87ceeb]>max health and armor toughness, and
+    - <&color[#87ceeb]>+2 luck and 5% increased damage.
     - <empty>
     - <&color[#FFA500]>Tier: None
     flags:
@@ -88,8 +94,11 @@ DeityLeggings_Item:
     - <&color[#ad27e2]>Deity Set - Leggings
     - <empty>
     - <&color[#87ceeb]><&n>Wearing Full Set Bonus
-    - <&color[#87ceeb]>
-    - <&color[#87ceeb]>
+    - <&color[#87ceeb]>Food provides +25% to hunger and
+    - <&color[#87ceeb]>saturation, 10% increase to knockback
+    - <&color[#87ceeb]>resistance and attack speed, +2 to
+    - <&color[#87ceeb]>max health and armor toughness, and
+    - <&color[#87ceeb]>+2 luck and 5% increased damage.
     - <empty>
     - <&color[#FFA500]>Tier: None
     flags:
@@ -123,8 +132,11 @@ DeityBoots_Item:
     - <&color[#ad27e2]>Deity Set - Boots
     - <empty>
     - <&color[#87ceeb]><&n>Wearing Full Set Bonus
-    - <&color[#87ceeb]>
-    - <&color[#87ceeb]>
+    - <&color[#87ceeb]>Food provides +25% to hunger and
+    - <&color[#87ceeb]>saturation, 10% increase to knockback
+    - <&color[#87ceeb]>resistance and attack speed, +2 to
+    - <&color[#87ceeb]>max health and armor toughness, and
+    - <&color[#87ceeb]>+2 luck and 5% increased damage.
     - <empty>
     - <&color[#FFA500]>Tier: None
     flags:
@@ -144,18 +156,48 @@ DeityArmor_Handler:
           - narrate "<proc[servername]> <&c>You must be the <&color[#9932cc]>Deity <&c>rank to equip the <&gradient[from=#9932cc;to=#c30df7]>Deity Helmet<&c>!"
           - equip head:air
           - give to:<player.inventory> DeityHelmet_Item
+        - definemap luck if:<proc[HasFullArmorSet_Proc].context[<player>|Deity]>:
+            generic_luck:
+                1:
+                    operation: ADD_NUMBER
+                    amount: 0.5
+                    slot: head
+        - inventory adjust slot:head add_attribute_modifiers:<[attributes]>
         on player equips DeityChestplate_Item:
         - if <player.has_permission[prefix.90.{color}Deity].not>:
           - narrate "<proc[servername]> <&c>You must be the <&color[#9932cc]>Deity <&c>rank to equip the <&gradient[from=#9932cc;to=#c30df7]>Deity Chestplate<&c>!"
           - equip chest:air
           - give to:<player.inventory> DeityChestplate_Item
+        - definemap luck if:<proc[HasFullArmorSet_Proc].context[<player>|Deity]>:
+            generic_luck:
+                1:
+                    operation: ADD_NUMBER
+                    amount: 0.5
+                    slot: chest
+        - inventory adjust slot:head add_attribute_modifiers:<[attributes]>
         on player equips DeityLeggings_Item:
         - if <player.has_permission[prefix.90.{color}Deity].not>:
           - narrate "<proc[servername]> <&c>You must be the <&color[#9932cc]>Deity <&c>rank to equip the <&gradient[from=#9932cc;to=#c30df7]>Deity Leggings<&c>!"
           - equip legs:air
           - give to:<player.inventory> DeityLeggings_Item
+        - definemap luck if:<proc[HasFullArmorSet_Proc].context[<player>|Deity]>:
+            generic_luck:
+                1:
+                    operation: ADD_NUMBER
+                    amount: 0.5
+                    slot: legs
+        - inventory adjust slot:head add_attribute_modifiers:<[attributes]>
         on player equips DeityBoots_Item:
         - if <player.has_permission[prefix.90.{color}Deity].not>:
           - narrate "<proc[servername]> <&c>You must be the <&color[#9932cc]>Deity <&c>rank to equip the <&gradient[from=#9932cc;to=#c30df7]>Deity Boots<&c>!"
           - equip boots:air
           - give to:<player.inventory> DeityBoots_Item
+        - definemap luck if:<proc[HasFullArmorSet_Proc].context[<player>|Deity]>:
+            generic_luck:
+                1:
+                    operation: ADD_NUMBER
+                    amount: 0.5
+                    slot: feet
+        - inventory adjust slot:head add_attribute_modifiers:<[attributes]>
+        on player damages entity:
+        - determine <context.final_damage.mul[1.05]> if:<proc[HasFullArmorSet_Proc].context[<player>|Deity]>
