@@ -4,8 +4,11 @@ PhilosopherHelmet_Item:
     material: leather_helmet
     enchantments:
     - aqua_affinity:1
-    - blast_protection:3
-    - projectile_protection:3
+    - blast_protection:2
+    - fire_protection:2
+    - projectile_protection:2
+    - protection:2
+    - respiration:2
     - thorns:1
     - unbreaking:4
     mechanisms:
@@ -36,10 +39,11 @@ PhilosopherChestplate_Item:
     debug: false
     material: leather_Chestplate
     enchantments:
-    - blast_protection:3
+    - blast_protection:2
     - fire_protection:2
-    - projectile_protection:3
-    - thorns:1
+    - projectile_protection:2
+    - protection:2
+    - thorns:2
     - unbreaking:4
     mechanisms:
       hides:
@@ -69,8 +73,10 @@ PhilosopherLeggings_Item:
     debug: false
     material: leather_Leggings
     enchantments:
-    - blast_protection:3
-    - projectile_protection:3
+    - blast_protection:2
+    - fire_protection:2
+    - projectile_protection:2
+    - protection:2
     - swift_sneak:1
     - thorns:1
     - unbreaking:4
@@ -102,10 +108,12 @@ PhilosopherBoots_Item:
     debug: false
     material: leather_Boots
     enchantments:
-    - blast_protection:3
-    - depth_strider:1
-    - projectile_protection:3
-    - thorns:1
+    - blast_protection:2
+    - fire_protection:2
+    - projectile_protection:2
+    - protection:2
+    - soul_speed:2
+    - thorns:2
     - unbreaking:4
     mechanisms:
       hides:
