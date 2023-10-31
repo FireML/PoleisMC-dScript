@@ -3,13 +3,13 @@ DeityHelmet_Item:
     debug: false
     material: leather_helmet
     enchantments:
-    - aqua_affinity:2
+    - aqua_affinity:1
     - blast_protection:4
-    - fire_protection:2
+    - fire_protection:4
     - projectile_protection:4
-    - protection:2
-    - respiration:1
-    - thorns:2
+    - protection:4
+    - respiration:3
+    - thorns:3
     - unbreaking:4
     mechanisms:
       hides:
@@ -44,8 +44,8 @@ DeityChestplate_Item:
     - blast_protection:4
     - fire_protection:4
     - projectile_protection:4
-    - protection:3
-    - thorns:2
+    - protection:4
+    - thorns:3
     - unbreaking:4
     mechanisms:
       hides:
@@ -78,9 +78,9 @@ DeityLeggings_Item:
     material: leather_Leggings
     enchantments:
     - blast_protection:4
-    - fire_protection:2
+    - fire_protection:4
     - projectile_protection:4
-    - protection:3
+    - protection:4
     - swift_sneak:3
     - thorns:3
     - unbreaking:4
@@ -115,11 +115,10 @@ DeityBoots_Item:
     material: leather_Boots
     enchantments:
     - blast_protection:4
-    - depth_strider:3
-    - fire_protection: 2
+    - fire_protection:4
     - projectile_protection:4
-    - protection:3
-    - soul_speed:1
+    - protection:4
+    - soul_speed:3
     - thorns:3
     - unbreaking:4
     mechanisms:
