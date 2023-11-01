@@ -35,7 +35,7 @@ Compact_RefinedRedstone_Item:
             - RefinedRedstone_Item|RefinedRedstone_Item|RefinedRedstone_Item
             - RefinedRedstone_Item|RefinedRedstone_Item|RefinedRedstone_Item
 
-CompressedAmethystBlock_Uncraft:
+Compact_RefinedRedstone_Uncraft:
     type: item
     debug: false
     material: RefinedRedstone_Item
