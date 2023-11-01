@@ -35,7 +35,7 @@ Compact_RefinedCopper_Item:
             - RefinedCopper_Item|RefinedCopper_Item|RefinedCopper_Item
             - RefinedCopper_Item|RefinedCopper_Item|RefinedCopper_Item
 
-CompressedAmethystBlock_Uncraft:
+Compact_RefinedCopper_Uncraft:
     type: item
     debug: false
     material: RefinedCopper_Item
