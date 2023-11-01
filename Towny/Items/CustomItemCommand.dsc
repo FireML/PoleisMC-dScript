@@ -33,7 +33,7 @@ CustomItemCommand:
         - if <[target].inventory.can_fit[<[item]>]>:
             - give <[item]> to:<[target].inventory>
         - else:
-            - drop <[item]> <player.location>
+            - drop <[item]> <[target].location>
     - if <context.args.get[4].if_null[null]> != -s:
         - define newitem <item[<[item]>]>
         - narrate "<proc[ServerName]> <&color[#87CEEB]>Given <&6><[target].name> <&b><[quantity]>x <[newitem].display.if_null[<[newitem].material.name>].hover_item[<[newitem]>]>"
