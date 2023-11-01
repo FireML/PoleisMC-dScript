@@ -35,7 +35,7 @@ Compact_RefinedLapis_Item:
             - RefinedLapis_Item|RefinedLapis_Item|RefinedLapis_Item
             - RefinedLapis_Item|RefinedLapis_Item|RefinedLapis_Item
 
-CompressedAmethystBlock_Uncraft:
+Compact_RefinedLapis_Uncraft:
     type: item
     debug: false
     material: RefinedLapis_Item
