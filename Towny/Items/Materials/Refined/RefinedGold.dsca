@@ -35,7 +35,7 @@ Compact_RefinedGold_Item:
             - RefinedGold_Item|RefinedGold_Item|RefinedGold_Item
             - RefinedGold_Item|RefinedGold_Item|RefinedGold_Item
 
-CompressedAmethystBlock_Uncraft:
+Compact_RefinedGold_Uncraft:
     type: item
     debug: false
     material: RefinedGold_Item
