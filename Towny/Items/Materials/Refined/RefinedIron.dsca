@@ -35,7 +35,7 @@ Compact_RefinedIron_Item:
             - RefinedIron_Item|RefinedIron_Item|RefinedIron_Item
             - RefinedIron_Item|RefinedIron_Item|RefinedIron_Item
 
-CompressedAmethystBlock_Uncraft:
+Compact_RefinedIron_Uncraft:
     type: item
     debug: false
     material: RefinedIron_Item
