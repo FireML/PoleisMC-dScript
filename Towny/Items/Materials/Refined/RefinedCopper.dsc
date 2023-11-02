@@ -8,11 +8,10 @@ RefinedCopper_Item:
     - <&color[#B87333]>An improved form of Copper
     - <&7><&o>Used to make Tier Shards
     enchantments:
-    - unbreaking:1
+    - unbreaking:10
     mechanisms:
         hides: ENCHANTS
         custom_model_data: 1
-        unbreakable: true
     recipes:
         1:
            type: smithing
