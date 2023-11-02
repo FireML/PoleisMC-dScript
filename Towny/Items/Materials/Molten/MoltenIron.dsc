@@ -11,7 +11,7 @@ MoltenIron_Item:
     - unbreaking:10
     mechanisms:
         hides: ENCHANTS
-        custom_model_data: 3
+        custom_model_data: 103
     flags:
       PreventUse: true
       PreventFuel: true

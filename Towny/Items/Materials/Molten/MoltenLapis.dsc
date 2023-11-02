@@ -11,7 +11,7 @@ MoltenLapis_Item:
     - unbreaking:10
     mechanisms:
         hides: ENCHANTS
-        custom_model_data: 4
+        custom_model_data: 104
     flags:
       PreventUse: true
       PreventFuel: true

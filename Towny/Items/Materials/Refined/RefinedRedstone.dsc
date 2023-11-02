@@ -1,5 +1,3 @@
-           template: vex_armor_trim_smithing_template
-
 RefinedRedstone_Item:
     type: item
     debug: false
@@ -13,7 +11,7 @@ RefinedRedstone_Item:
     - unbreaking:10
     mechanisms:
         hides: ENCHANTS
-        custom_model_data: 1
+        custom_model_data: 101
     recipes:
         1:
            type: smithing

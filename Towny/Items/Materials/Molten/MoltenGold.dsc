@@ -11,7 +11,7 @@ MoltenGold_Item:
     - unbreaking:10
     mechanisms:
         hides: ENCHANTS
-        custom_model_data: 2
+        custom_model_data: 102
     flags:
       PreventUse: true
       PreventFuel: true

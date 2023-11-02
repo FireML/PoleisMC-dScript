@@ -11,7 +11,7 @@ MoltenDiamond_Item:
     - unbreaking:10
     mechanisms:
         hides: ENCHANTS
-        custom_model_data: 5
+        custom_model_data: 106
     flags:
       PreventUse: true
       PreventFuel: true
