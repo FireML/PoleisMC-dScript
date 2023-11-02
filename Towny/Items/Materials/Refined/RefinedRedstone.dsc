@@ -1,3 +1,5 @@
+           template: vex_armor_trim_smithing_template
+
 RefinedRedstone_Item:
     type: item
     debug: false
@@ -15,6 +17,7 @@ RefinedRedstone_Item:
     recipes:
         1:
            type: smithing
+           template: wayfinder_armor_trim_smithing_template
            base: MoltenRedstone_Item
            upgrade: potion[potion_effects=[type=water]]
 
