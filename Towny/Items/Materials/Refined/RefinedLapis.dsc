@@ -15,6 +15,7 @@ RefinedLapis_Item:
     recipes:
         1:
            type: smithing
+           template: eye_armor_trim_smithing_template
            base: MoltenLapis_Item
            upgrade: potion[potion_effects=[type=water]]
 
