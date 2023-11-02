@@ -19,7 +19,7 @@ Trader_Title_Handler:
         - take iteminhand quantity:1
         - permission add poleis.title.trader
         - narrate "<proc[ServerName]> <&color[#87CEEB]>You have been awarded the <&gradient[from=#55FF55;to=#00AA00]>Trader <&color[#87CEEB]>Title!"
-        - narrate "<&color[#87CEEB]>Equip it with <&f>/prefix -> Titles<&color[#87CEEB]>!"
+        - narrate "<&color[#87CEEB]>Equip it with <&f>/prefix -<&gt> Titles<&color[#87CEEB]>!"
         on player right clicks block with:Trader_Title_Voucher_Item using:off_hand:
         - determine cancelled
 

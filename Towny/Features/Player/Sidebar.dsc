@@ -25,7 +25,7 @@ SidebarFormat:
   - <&color[#87CEEB]>Bal <&6>☧ <&color[#dcdcdc]><[shortValue]>
   - <&color[#87CEEB]>Chat <&color[#dcdcdc]><placeholder[settlements_player_info_activechannel].player[<[player]>]>
   - <&7>/scoreboard
-  
+
 SidebarControl:
   debug: false
   type: procedure
@@ -35,11 +35,11 @@ SidebarControl:
   # If the player is in an empire, include the empire data
   - define empire <placeholder[settlements_player_info_empire].player[<[player]>]>
   - if <[empire].equals[none].not>:
-    - define "output:|:<script[SidebarFormat].parsed_key[empire]>
+    - define output:|:<script[SidebarFormat].parsed_key[empire]>
   # If the player is in a settlement, include settlement data
   - define settlement <placeholder[settlements_player_info_settlement].player[<[player]>]>
   - if <[settlement].equals[none].not>:
-    - define "output:|:<script[SidebarFormat].parsed_key[settlement]>
+    - define output:|:<script[SidebarFormat].parsed_key[settlement]>
   - define balance <[player].money>
   - if <[balance]> > 1000:
     - define suffixes <list[k|M|B|T]>
@@ -48,7 +48,7 @@ SidebarControl:
     - define shortValue <[shortValue].format_number[##0.00]><[suffixes].get[<[suffixIndex]>]>
   - else:
     - define shortValue <[balance].format_number[##0.00]>
-  - define "output:|:<script[SidebarFormat].parsed_key[personal]>
+  - define output:|:<script[SidebarFormat].parsed_key[personal]>
   - determine <[output]>
 
 SidebarControl_Events:
