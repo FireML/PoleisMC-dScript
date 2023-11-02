@@ -1,5 +1,3 @@
-           template: vex_armor_trim_smithing_template
-
 RefinedRedstone_Item:
     type: item
     debug: false
