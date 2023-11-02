@@ -8,13 +8,15 @@ RefinedCopper_Item:
     - <&color[#B87333]>An improved form of Copper
     - <&7><&o>Used to make Tier Shards
     enchantments:
-    - unbreaking:10
+    - unbreaking:1
     mechanisms:
         hides: ENCHANTS
         custom_model_data: 1
+        unbreakable: true
     recipes:
         1:
            type: smithing
+           template: vex_armor_trim_smithing_template
            base: MoltenCopper_Item
            upgrade: potion[potion_effects=[type=water]]
 
