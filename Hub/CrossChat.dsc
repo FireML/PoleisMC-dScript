@@ -12,6 +12,23 @@ ToggleChat_Command:
         - flag <player> chatdisabled
         - narrate "<&7>You have left Chat Channel General"
 
+MuteChat_Command:
+    type: command
+    debug: false
+    name: mutechat
+    description: Completely disables chat until toggled again
+    usage: /mutechat
+    permission: poleis.staff.mutechat
+    script:
+    - if <server.has_flag[chatmanager.muted]>:
+        - bungee <bungee.list_servers>:
+            - flag server chatmanager.muted:!
+            - announce "<&nl><proc[servername]> <&color[#87ceeb]>Chat has been unmuted.<&nl>"
+    - else:
+        - bungee <bungee.list_servers>:
+            - flag server chatmanager.muted
+            - announce "<&nl><proc[servername]> <&color[#87ceeb]>Chat has been muted.<&nl>"
+
 CrossChat_Handler:
     type: world
     debug: false
@@ -19,11 +36,15 @@ CrossChat_Handler:
         on player chats:
         - determine passively cancelled
         - if <server.flag[rulesaccepted].if_null[<list>].contains[<player>].not>:
-            - narrate "<&a>Please accept our rules first.
+            - narrate "<&a>Please accept our rules first."
             - narrate "<&color[#87CEEB]>/rules<&a>, then <&color[#87CEEB]>/rules accept"
             - narrate "<&c>Getting around these restrictions will count as acceptance."
             - stop
+        - if <server.has_flag[chatmanager.muted]> && <player.has_permission[poleis.staff.mutechat.bypass].not>:
+            - narrate "<proc[servername]> <&c>Chat is currently muted!"
+            - stop
         - if <player.has_flag[chatDisabled]>:
+            - narrate "<proc[servername]> <&c>You have chat disabled! Use <element[<&color[#87ceeb]>/togglechat].on_click[/togglechat].on_hover[<&color[#87ceeb]>/togglechat]> <&c>to enable it!"
             - stop
         - if <player.in_group[ccem]> || <player.in_group[helper]>:
             - define message <context.message.translate_cmi_colors>
@@ -78,7 +99,7 @@ CrossChat_Handler:
             - narrate "<&7><&lb><&c>-<&7><&rb> <[playername]>" targets:<server.online_players_flagged[!NoLeaveMSG].exclude[<player.if_null[null]>]>
         after server start:
         - wait 10s
-        - ~discordmessage id:Assistant channel:<proc[CrossChat_Channel]> "> Hub Server Online"
+        - ~discordmessage id:Assistant channel:<proc[CrossChat_Channel]> "<&gt> Hub Server Online"
 
         ## When a discord message is sent
         on discord message received for:Assistant:

@@ -12,13 +12,34 @@ ToggleChat_Command:
         - flag <player> chatdisabled
         - narrate "<&7>You have left Chat Channel General"
 
+MuteChat_Command:
+    type: command
+    debug: false
+    name: mutechat
+    description: Completely disables chat until toggled again
+    usage: /mutechat
+    permission: poleis.staff.mutechat
+    script:
+    - if <server.has_flag[chatmanager.muted]>:
+        - bungee <bungee.list_servers>:
+            - flag server chatmanager.muted:!
+            - announce "<&nl><proc[servername]> <&color[#87ceeb]>Chat has been unmuted.<&nl>"
+    - else:
+        - bungee <bungee.list_servers>:
+            - flag server chatmanager.muted
+            - announce "<&nl><proc[servername]> <&color[#87ceeb]>Chat has been muted.<&nl>"
+
 CrossChat_Handler:
     type: world
     debug: false
     events:
         on player chats:
         - determine passively cancelled
+        - if <server.has_flag[chatmanager.muted]> && <player.has_permission[poleis.staff.mutechat.bypass].not>:
+            - narrate "<proc[servername]> <&c>Chat is currently muted!"
+            - stop
         - if <player.has_flag[chatDisabled]>:
+            - narrate "<proc[servername]> <&c>You have chat disabled! Use <element[<&color[#87ceeb]>/togglechat].on_click[/togglechat].on_hover[<&color[#87ceeb]>/togglechat]> <&c>to enable it!"
             - stop
         - if <player.in_group[ccem]> || <player.in_group[helper]>:
             - define message <context.message.translate_cmi_colors>
@@ -48,7 +69,7 @@ CrossChat_Handler:
         - determine none
         after server start:
         - wait 10s
-        - ~discordmessage id:Assistant channel:<proc[CrossChat_Channel]> "> Creative Server Online"
+        - ~discordmessage id:Assistant channel:<proc[CrossChat_Channel]> "<&gt> Creative Server Online"
 
         ## When a discord message is sent
         on discord message received for:Assistant:

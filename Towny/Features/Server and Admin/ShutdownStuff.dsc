@@ -118,10 +118,10 @@ Shutdown_Handler:
     - flag server norestart:!
     - adjust <[players]> send_to:hub
     - if <[auto]>:
-        - ~discordmessage id:Assistant channel:<proc[CrossChat_Channel]> "> Towny Server Offline - Automatic Restart"
+        - ~discordmessage id:Assistant channel:<proc[CrossChat_Channel]> "<&gt> Towny Server Offline - Automatic Restart"
         - flag server startEMF
     - else:
-        - ~discordmessage id:Assistant channel:<proc[CrossChat_Channel]> "> Towny Server Offline"
+        - ~discordmessage id:Assistant channel:<proc[CrossChat_Channel]> "<&gt> Towny Server Offline"
     - customevent id:serverShutdown
     - wait 5t
     - adjust server shutdown
