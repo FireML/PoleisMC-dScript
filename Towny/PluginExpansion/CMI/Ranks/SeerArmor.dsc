@@ -21,12 +21,9 @@ SeerHelmet_Item:
     - <&color[#00b5f5]>Seer Set - Helmet
     - <empty>
     - <&color[#87ceeb]><&n>Wearing Full Set Bonus
-    - <&color[#87ceeb]>1. Positive saturation foods provide
-    - <&color[#87ceeb]>   ~25% more hunger and saturation.
-    - <&color[#87ceeb]>2. 10% Increase to your knockback
-    - <&color[#87ceeb]>   resistance and attack speed.
-    - <&color[#87ceeb]>3. +2 to your max health and armor toughness
-    - <&color[#87ceeb]>   +2 to armor toughness on the chestplate.
+    - <&color[#87ceeb]>1. + sat foods provide ~25% more hunger & saturation.
+    - <&color[#87ceeb]>2. 10% Increase to knockback resistance & attack speed.
+    - <&color[#87ceeb]>3. +2 to max health & +2 to armor toughness (chestplate).
     - <empty>
     - <&color[#FFA500]>Tier: None
     flags:
@@ -58,12 +55,9 @@ SeerChestplate_Item:
     - <&color[#00b5f5]>Seer Set - Chestplate
     - <empty>
     - <&color[#87ceeb]><&n>Wearing Full Set Bonus
-    - <&color[#87ceeb]>1. Positive saturation foods provide
-    - <&color[#87ceeb]>   ~25% more hunger and saturation.
-    - <&color[#87ceeb]>2. 10% Increase to your knockback
-    - <&color[#87ceeb]>   resistance and attack speed.
-    - <&color[#87ceeb]>3. +2 to your max health and armor toughness
-    - <&color[#87ceeb]>   +2 to armor toughness on the chestplate.
+    - <&color[#87ceeb]>1. + sat foods provide ~25% more hunger & saturation.
+    - <&color[#87ceeb]>2. 10% Increase to knockback resistance & attack speed.
+    - <&color[#87ceeb]>3. +2 to max health & +2 to armor toughness (chestplate).
     - <empty>
     - <&color[#FFA500]>Tier: None
     flags:
@@ -96,12 +90,9 @@ SeerLeggings_Item:
     - <&color[#00b5f5]>Seer Set - Leggings
     - <empty>
     - <&color[#87ceeb]><&n>Wearing Full Set Bonus
-    - <&color[#87ceeb]>1. Positive saturation foods provide
-    - <&color[#87ceeb]>   ~25% more hunger and saturation.
-    - <&color[#87ceeb]>2. 10% Increase to your knockback
-    - <&color[#87ceeb]>   resistance and attack speed.
-    - <&color[#87ceeb]>3. +2 to your max health and armor toughness
-    - <&color[#87ceeb]>   +2 to armor toughness on the chestplate.
+    - <&color[#87ceeb]>1. + sat foods provide ~25% more hunger & saturation.
+    - <&color[#87ceeb]>2. 10% Increase to knockback resistance & attack speed.
+    - <&color[#87ceeb]>3. +2 to max health & +2 to armor toughness (chestplate).
     - <empty>
     - <&color[#FFA500]>Tier: None
     flags:
@@ -134,12 +125,9 @@ SeerBoots_Item:
     - <&color[#00b5f5]>Seer Set - Boots
     - <empty>
     - <&color[#87ceeb]><&n>Wearing Full Set Bonus
-    - <&color[#87ceeb]>1. Positive saturation foods provide
-    - <&color[#87ceeb]>   ~25% more hunger and saturation.
-    - <&color[#87ceeb]>2. 10% Increase to your knockback
-    - <&color[#87ceeb]>   resistance and attack speed.
-    - <&color[#87ceeb]>3. +2 to your max health and armor toughness
-    - <&color[#87ceeb]>   +2 to armor toughness on the chestplate.
+    - <&color[#87ceeb]>1. + sat foods provide ~25% more hunger & saturation.
+    - <&color[#87ceeb]>2. 10% Increase to knockback resistance & attack speed.
+    - <&color[#87ceeb]>3. +2 to max health & +2 to armor toughness (chestplate).
     - <empty>
     - <&color[#FFA500]>Tier: None
     flags:
