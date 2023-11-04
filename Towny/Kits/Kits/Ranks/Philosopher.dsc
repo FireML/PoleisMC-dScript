@@ -4,10 +4,10 @@ Philosopher_Kit:
     material: light_blue_shulker_box
     display name: <&6><&l>Philosopher Kit
     contents:
-    - command:"ecoarmor give {player} set:philosopher helmet"
-    - command:"ecoarmor give {player} set:philosopher chestplate"
-    - command:"ecoarmor give {player} set:philosopher leggings"
-    - command:"ecoarmor give {player} set:philosopher boots"
+    - PhilosopherHelmet_Item
+    - PhilosopherChestplate_Item
+    - PhilosopherLeggings_Item
+    - PhilosopherBoots_Item
     lore:
     - <&e>Rewarded upon reaching Philosopher Rank
     - <empty>
