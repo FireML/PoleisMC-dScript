@@ -10,10 +10,10 @@ Mortal_Kit:
     - Stone_Axe[quantity=1]
     - Stone_Shovel[quantity=1]
     - FirstJoin_Book[quantity=1]
-    - command:"ecoarmor give {player} set:mortal helmet"
-    - command:"ecoarmor give {player} set:mortal chestplate"
-    - command:"ecoarmor give {player} set:mortal leggings"
-    - command:"ecoarmor give {player} set:mortal boots"
+    - MortalHelmet_Item
+    - MortalChestplate_Item
+    - MortalLeggings_Item
+    - MortalBoots_Item
     lore:
     - <&e>Welcome to the Server!
     - <empty>
