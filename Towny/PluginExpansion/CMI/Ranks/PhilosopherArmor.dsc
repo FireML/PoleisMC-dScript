@@ -21,9 +21,10 @@ PhilosopherHelmet_Item:
     - <&color[#ffb200]>Philosopher Set - Helmet
     - <empty>
     - <&color[#87ceeb]><&n>Wearing Full Set Bonus
-    - <&color[#87ceeb]>Food provides +25% to hunger and
-    - <&color[#87ceeb]>saturation plus 10% increase to
-    - <&color[#87ceeb]>knockback resistance and attack speed.
+    - <&color[#87ceeb]>1. Positive saturation foods provide
+    - <&color[#87ceeb]>   ~25% more hunger and saturation.
+    - <&color[#87ceeb]>2. 10% Increase to your knockback
+    - <&color[#87ceeb]>   resistance and attack speed.
     - <empty>
     - <&color[#FFA500]>Tier: None
     flags:
@@ -55,9 +56,10 @@ PhilosopherChestplate_Item:
     - <&color[#ffb200]>Philosopher Set - Chestplate
     - <empty>
     - <&color[#87ceeb]><&n>Wearing Full Set Bonus
-    - <&color[#87ceeb]>Food provides +25% to hunger and
-    - <&color[#87ceeb]>saturation plus 10% increase to
-    - <&color[#87ceeb]>knockback resistance and attack speed.
+    - <&color[#87ceeb]>1. Positive saturation foods provide
+    - <&color[#87ceeb]>   ~25% more hunger and saturation.
+    - <&color[#87ceeb]>2. 10% Increase to your knockback
+    - <&color[#87ceeb]>   resistance and attack speed.
     - <empty>
     - <&color[#FFA500]>Tier: None
     flags:
@@ -90,9 +92,10 @@ PhilosopherLeggings_Item:
     - <&color[#ffb200]>Philosopher Set - Leggings
     - <empty>
     - <&color[#87ceeb]><&n>Wearing Full Set Bonus
-    - <&color[#87ceeb]>Food provides +25% to hunger and
-    - <&color[#87ceeb]>saturation plus 10% increase to
-    - <&color[#87ceeb]>knockback resistance and attack speed.
+    - <&color[#87ceeb]>1. Positive saturation foods provide
+    - <&color[#87ceeb]>   ~25% more hunger and saturation.
+    - <&color[#87ceeb]>2. 10% Increase to your knockback
+    - <&color[#87ceeb]>   resistance and attack speed.
     - <empty>
     - <&color[#FFA500]>Tier: None
     flags:
@@ -125,9 +128,10 @@ PhilosopherBoots_Item:
     - <&color[#ffb200]>Philosopher Set - Boots
     - <empty>
     - <&color[#87ceeb]><&n>Wearing Full Set Bonus
-    - <&color[#87ceeb]>Food provides +25% to hunger and
-    - <&color[#87ceeb]>saturation plus 10% increase to
-    - <&color[#87ceeb]>knockback resistance and attack speed.
+    - <&color[#87ceeb]>1. Positive saturation foods provide
+    - <&color[#87ceeb]>   ~25% more hunger and saturation.
+    - <&color[#87ceeb]>2. 10% Increase to your knockback
+    - <&color[#87ceeb]>   resistance and attack speed.
     - <empty>
     - <&color[#FFA500]>Tier: None
     flags:
@@ -142,6 +146,11 @@ PhilosopherArmor_Handler:
     type: world
     debug: false
     events:
+        on player consumes item:
+        - if <proc[HasFullArmorSet_Proc].context[<player>|Philosopher]>:
+          - if <context.item> != potion && <context.item.script.name> != Chef_HungerApple_Item && <context.item> != pufferfish && <context.item> != spider_eye && <context.item> != rotten_flesh && <context.item> != raw_chicken:
+            - adjust <player> saturation:<player.saturation.add[<player.saturation.mul[0.25].round_to_precision[0.5]>]> if:<proc[HasFullArmorSet_Proc].context[<player>|Philosopher]>
+            - adjust <player> food_level:<player.food_level.add[<player.food_level.mul[0.25].round_to_precision[1]>]> if:<proc[HasFullArmorSet_Proc].context[<player>|Philosopher]>
         on player equips PhilosopherHelmet_Item:
         - if <player.has_permission[prefix.30.{color}Philosopher].not>:
           - narrate "<proc[servername]> <&c>You must be the <&color[#ff8c00]>Philosopher <&c>rank to equip the <&gradient[from=#ff8c00;to=#ffd700]>Philosopher Helmet<&c>!"
