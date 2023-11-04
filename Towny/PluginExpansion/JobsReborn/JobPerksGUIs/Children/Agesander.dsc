@@ -52,7 +52,7 @@ Agesander_GUI_Recipe:
     - <&b>╾⊰ a block. Has 20 uses
     - <empty>
     - <&b>╾⊰ Use a Crafting Table to craft
-    - <&b>╾⊰ /recipe stoneshovel
+    - <&b>╾⊰ /recipe blazerod
     - <empty>
     flags:
       permission: poleis.jobperk.Agesander.0
