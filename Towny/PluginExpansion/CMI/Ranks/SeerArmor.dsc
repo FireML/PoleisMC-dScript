@@ -21,10 +21,12 @@ SeerHelmet_Item:
     - <&color[#00b5f5]>Seer Set - Helmet
     - <empty>
     - <&color[#87ceeb]><&n>Wearing Full Set Bonus
-    - <&color[#87ceeb]>Food provides +25% to hunger and
-    - <&color[#87ceeb]>saturation, 10% increase to knockback
-    - <&color[#87ceeb]>resistance and attack speed, and +2 to
-    - <&color[#87ceeb]>max health and armor toughness.
+    - <&color[#87ceeb]>1. Positive saturation foods provide
+    - <&color[#87ceeb]>   ~25% more hunger and saturation.
+    - <&color[#87ceeb]>2. 10% Increase to your knockback
+    - <&color[#87ceeb]>   resistance and attack speed.
+    - <&color[#87ceeb]>3. +2 to your max health and armor toughness
+    - <&color[#87ceeb]>   +2 to armor toughness on the chestplate.
     - <empty>
     - <&color[#FFA500]>Tier: None
     flags:
@@ -56,10 +58,12 @@ SeerChestplate_Item:
     - <&color[#00b5f5]>Seer Set - Chestplate
     - <empty>
     - <&color[#87ceeb]><&n>Wearing Full Set Bonus
-    - <&color[#87ceeb]>Food provides +25% to hunger and
-    - <&color[#87ceeb]>saturation, 10% increase to knockback
-    - <&color[#87ceeb]>resistance and attack speed, and +2 to
-    - <&color[#87ceeb]>max health and armor toughness.
+    - <&color[#87ceeb]>1. Positive saturation foods provide
+    - <&color[#87ceeb]>   ~25% more hunger and saturation.
+    - <&color[#87ceeb]>2. 10% Increase to your knockback
+    - <&color[#87ceeb]>   resistance and attack speed.
+    - <&color[#87ceeb]>3. +2 to your max health and armor toughness
+    - <&color[#87ceeb]>   +2 to armor toughness on the chestplate.
     - <empty>
     - <&color[#FFA500]>Tier: None
     flags:
@@ -92,10 +96,12 @@ SeerLeggings_Item:
     - <&color[#00b5f5]>Seer Set - Leggings
     - <empty>
     - <&color[#87ceeb]><&n>Wearing Full Set Bonus
-    - <&color[#87ceeb]>Food provides +25% to hunger and
-    - <&color[#87ceeb]>saturation, 10% increase to knockback
-    - <&color[#87ceeb]>resistance and attack speed, and +2 to
-    - <&color[#87ceeb]>max health and armor toughness.
+    - <&color[#87ceeb]>1. Positive saturation foods provide
+    - <&color[#87ceeb]>   ~25% more hunger and saturation.
+    - <&color[#87ceeb]>2. 10% Increase to your knockback
+    - <&color[#87ceeb]>   resistance and attack speed.
+    - <&color[#87ceeb]>3. +2 to your max health and armor toughness
+    - <&color[#87ceeb]>   +2 to armor toughness on the chestplate.
     - <empty>
     - <&color[#FFA500]>Tier: None
     flags:
@@ -128,10 +134,12 @@ SeerBoots_Item:
     - <&color[#00b5f5]>Seer Set - Boots
     - <empty>
     - <&color[#87ceeb]><&n>Wearing Full Set Bonus
-    - <&color[#87ceeb]>Food provides +25% to hunger and
-    - <&color[#87ceeb]>saturation, 10% increase to knockback
-    - <&color[#87ceeb]>resistance and attack speed, and +2 to
-    - <&color[#87ceeb]>max health and armor toughness.
+    - <&color[#87ceeb]>1. Positive saturation foods provide
+    - <&color[#87ceeb]>   ~25% more hunger and saturation.
+    - <&color[#87ceeb]>2. 10% Increase to your knockback
+    - <&color[#87ceeb]>   resistance and attack speed.
+    - <&color[#87ceeb]>3. +2 to your max health and armor toughness
+    - <&color[#87ceeb]>   +2 to armor toughness on the chestplate.
     - <empty>
     - <&color[#FFA500]>Tier: None
     flags:
@@ -146,6 +154,15 @@ SeerArmor_Handler:
     type: world
     debug: false
     events:
+        on player consumes item:
+        - if <proc[HasFullArmorSet_Proc].context[<player>|Seer]>:
+          - if <context.item> != potion && <context.item.script.name> != Chef_HungerApple_Item && <context.item> != pufferfish && <context.item> != spider_eye && <context.item> != rotten_flesh && <context.item> != raw_chicken:
+            - adjust <player> saturation:<player.saturation.add[<player.saturation.mul[0.25].round_to_precision[0.5]>]> if:<proc[HasFullArmorSet_Proc].context[<player>|Seer]>
+            - adjust <player> food_level:<player.food_level.add[<player.food_level.mul[0.25].round_to_precision[1]>]> if:<proc[HasFullArmorSet_Proc].context[<player>|Seer]>
+        on entity knocks back player:
+        - determine <player.knockback.mul[0.90]> if:<proc[HasFullArmorSet_Proc].context[<player>|Seer]>
+        on entity damaged by player:
+        - determine <player.attack_cooldown_percent.mul[0.90]> if:<proc[HasFullArmorSet_Proc].context[<player>|Seer]>
         on player equips SeerHelmet_Item:
         - if <player.has_permission[prefix.60.{color}Seer].not>:
           - narrate "<proc[servername]> <&c>You must be the <&color[#32cd32]>Seer <&c>rank to equip the <&gradient[from=#32cd32;to=#7868ee]>Seer Helmet<&c>!"
