@@ -1,7 +1,7 @@
 RefinedCopper_Item:
     type: item
     debug: false
-    material: Copper_Ingot
+    material: Copper_ingot
     display name: <&color[#B87333]>Refined Copper
     lore:
     - <empty>
@@ -27,7 +27,7 @@ Compact_RefinedCopper_Item:
     flags:
       PreventPlace: true
     mechanisms:
-      skull_skin: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODc2NDA2MGI4MThlNGE2NzA2NzEzYzg1MWRmNTJhZmZiNzAwODM3MDE5Y2JkNzcxMjZlYTE1NGU3MGNkNjcxYyJ9fX0=
+      skull_skin: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTJhMDEwNjNlZDJhMmJlZjEzN2FmNGEyYWRmZTRhYTE1ZmFjYzY3YTlmNTFlYzdjNjRlYzEwMzZiNjRjMWEzMSJ9fX0=
     recipes:
         1:
             type: shaped
