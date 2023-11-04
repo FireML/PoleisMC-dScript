@@ -23,7 +23,7 @@ DiscordVerifyHandler:
             - flag <[player]> VerificationUsername:<context.new_message.author.name> expire:30s
             # Tell the player and link to the command
             - narrate "<proc[ServerName]> <&6><context.new_message.author.name> <&color[#87CEEB]>is trying to verify with your username." targets:<[player]>
-            - narrate "<&a><element[Confirm this is you by clicking <&n>here].on_click[/discordverify confirm]>" targets:<[player]>
+            - narrate <&a><element[Confirm this is you by clicking <&n>here].on_click[/discordverify confirm]> targets:<[player]>
         # If the player doesn't exist
         - else:
             # Message the discord user
@@ -45,7 +45,7 @@ DiscordVerifyHandler:
             # Tell the player and link to the command
             - ~discordinteraction reply interaction:<context.interaction> ephemeral "Request has been sent to your Minecraft User."
             - narrate "<proc[ServerName]> <&6><context.interaction.user.name> <&color[#87CEEB]>is trying to verify with your username." targets:<[player]>
-            - narrate "<&a><element[Confirm this is you by clicking <&n>here].on_click[/discordverify confirm]>" targets:<[player]>
+            - narrate <&a><element[Confirm this is you by clicking <&n>here].on_click[/discordverify confirm]> targets:<[player]>
         # If the player doesn't exist
         - else:
             # Message the discord user
@@ -58,7 +58,7 @@ DiscordVerifyHandler:
         - define username <context.user.name>
         - if <server.flag[VerifiedDiscordAccounts].if_null[<list>].contains[<[user]>]>:
             - ~discord id:Assistant add_role user:<[user]> role:995477090675724298 group:995362137339858944
-            - ~discordmessage id:Assistant channel:1031901017048109126 "<discord_embed[title=Verification Log;description=Reverified Discord User <[username]> as they are linked to a Minecraft User].with[color].as[<&a>]>"
+            - ~discordmessage id:Assistant channel:1031901017048109126 <discord_embed[title=Verification Log;description=Reverified Discord User <[username]> as they are linked to a Minecraft User].with[color].as[<&a>]>
 
 DiscordVerifyCommand:
     type: command
@@ -97,11 +97,11 @@ DiscordVerifyCommand:
             # Give the discord user the member role
             - ~discord id:Assistant add_role user:<player.flag[Verification]> role:995477090675724298 group:995362137339858944
             # Set the discord user's name to the member's name
-            - ~discord id:Assistant rename "<player.name>" user:<player.flag[Verification]> group:995362137339858944
+            - ~discord id:Assistant rename <player.name> user:<player.flag[Verification]> group:995362137339858944
             # Tell the player that the verification was successful
             - narrate "<proc[ServerName]> <&color[#87CEEB]>Successfully linked your account with <&b><player.flag[VerificationUsername]>"
             # Make a log in the correct discord channel
-            - ~discordmessage id:Assistant channel:1031901017048109126 "<discord_embed[title=Verification Log;description=Linked Minecraft User <player.name> and Discord User <player.flag[VerificationUsername]>].with[color].as[<&a>]>"
+            - ~discordmessage id:Assistant channel:1031901017048109126 <discord_embed[title=Verification Log;description=Linked Minecraft User <player.name> and Discord User <player.flag[VerificationUsername]>].with[color].as[<&a>]>
             # Remove Temporary Flags
             - flag <player> Verification:!
             - flag <player> VerificationUsername:!
@@ -111,7 +111,7 @@ DiscordVerifyCommand:
             - if <player.has_flag[DiscordAccount].not>:
                 - narrate "<proc[ServerName]> <&c>You are not verified."
                 - stop
-            - ~discord id:Assistant rename "<player.name>" user:<player.flag[DiscordAccount]> group:995362137339858944
+            - ~discord id:Assistant rename <player.name> user:<player.flag[DiscordAccount]> group:995362137339858944
             - narrate "<proc[ServerName]> <&color[#87ceeb]>Successfully updated your discord username."
         # If arg = reset
         - case reset:
@@ -127,7 +127,7 @@ DiscordVerifyCommand:
             # Tell the player that the unverification was successful
             - narrate "<proc[ServerName]> <&color[#87CEEB]>Successfully unlinked your account from <&b><player.flag[DiscordAccountName]>"
             # Make a log in the correct discord channel
-            - ~discordmessage id:Assistant channel:1031901017048109126 "<discord_embed[title=Verification Log;Description=Unlinked Minecraft User <player.name> and Discord User <player.flag[DiscordAccountName]>].with[color].as[<&c>]>"
+            - ~discordmessage id:Assistant channel:1031901017048109126 <discord_embed[title=Verification Log;Description=Unlinked Minecraft User <player.name> and Discord User <player.flag[DiscordAccountName]>].with[color].as[<&c>]>
             # Remove Reference Flags
             - flag server VerifiedDiscordAccounts:<-:<player.flag[DiscordAccountName]> if:<server.flag[VerifiedDiscordAccounts].contains[<player.flag[DiscordAccountName]>]>
             - flag <player> DiscordAccount:!

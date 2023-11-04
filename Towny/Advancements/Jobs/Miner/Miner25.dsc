@@ -3,7 +3,7 @@ Miner25_Advancement:
     debug: false
     events:
         on custom event id:MinerLoad25:
-        - advancement id:Miner25 icon:COPPER_BLOCK parent:MinerTree hidden:false frame:challenge "title:Miner" "description:<&color[#858177]>Reach Level 25" x:2 y:10
+        - advancement id:Miner25 icon:COPPER_BLOCK parent:MinerTree hidden:false frame:challenge title:Miner "description:<&color[#858177]>Reach Level 25" x:2 y:10
         on jobs player levels up Miner:
         - if <player.has_advancement[denizen:Miner25].not> && <context.job.level> >= 25:
             - advancement id:Miner25 grant:<player>

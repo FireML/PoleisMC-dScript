@@ -16,7 +16,7 @@ WhisperPearls_Item:
     - unbreaking:10
     mechanisms:
         hides: enchants
-  
+
 WhisperPearls_Handler:
     type: world
     debug: false

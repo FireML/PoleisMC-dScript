@@ -1,4 +1,4 @@
-GlobalChat-Discord:
+GlobalChat_Discord:
     type: world
     debug: false
     events:

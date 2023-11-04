@@ -17,7 +17,7 @@ Korblood_Item:
     mechanisms:
         hides: enchants
         color: red
-  
+
 Korblood_Handler:
     type: world
     debug: false

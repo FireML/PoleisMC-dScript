@@ -3,7 +3,7 @@ Blacksmith25_Advancement:
     debug: false
     events:
         on custom event id:BlacksmithLoad25:
-        - advancement id:Blacksmith25 icon:COPPER_BLOCK parent:BlacksmithTree hidden:false frame:challenge "title:Blacksmith" "description:<&color[#c4a602]>Reach Level 25" x:2 y:5
+        - advancement id:Blacksmith25 icon:COPPER_BLOCK parent:BlacksmithTree hidden:false frame:challenge title:Blacksmith "description:<&color[#c4a602]>Reach Level 25" x:2 y:5
         on jobs player levels up Blacksmith:
         - if <player.has_advancement[denizen:Blacksmith25].not> && <context.job.level> >= 25:
             - advancement id:Blacksmith25 grant:<player>

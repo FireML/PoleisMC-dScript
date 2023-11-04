@@ -3,7 +3,7 @@ Valuables_Kit:
    debug: false
    material: Purple_shulker_box
    display name: <&c><&l>Valuables Mapart Kit
-   
+
    contents:
    - Verdant_Froglight[Quantity=32]
    - Quartz_Block[Quantity=32]

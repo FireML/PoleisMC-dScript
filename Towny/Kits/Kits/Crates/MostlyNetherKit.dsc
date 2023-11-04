@@ -3,7 +3,7 @@ MostlyNether_Kit:
    debug: false
    material: yellow_shulker_box
    display name: <&c><&l>Mostly Nether Mapart Kit
-   
+
    contents:
    - Crimson_Hyphae[Quantity=32]
    - Crimson_Planks[Quantity=32]

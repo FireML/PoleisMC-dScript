@@ -16,7 +16,7 @@ Frogwart_Item:
     - unbreaking:10
     mechanisms:
         hides: enchants
-  
+
 Frogwart_Handler:
     type: world
     debug: false

@@ -3,7 +3,7 @@ Seafarer25_Advancement:
     debug: false
     events:
         on custom event id:SeafarerLoad25:
-        - advancement id:Seafarer25 icon:COPPER_BLOCK parent:SeafarerTree hidden:false frame:challenge "title:Seafarer" "description:<&color[#0cfafa]>Reach Level 25" x:2 y:11
+        - advancement id:Seafarer25 icon:COPPER_BLOCK parent:SeafarerTree hidden:false frame:challenge title:Seafarer "description:<&color[#0cfafa]>Reach Level 25" x:2 y:11
         on jobs player levels up Seafarer:
         - if <player.has_advancement[denizen:Seafarer25].not> && <context.job.level> >= 25:
             - advancement id:Seafarer25 grant:<player>

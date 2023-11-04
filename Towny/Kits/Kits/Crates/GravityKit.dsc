@@ -3,7 +3,7 @@ Gravity_Kit:
    debug: false
    material: yellow_shulker_box
    display name: <&c><&l>Gravity Mapart Kit
-   
+
    contents:
    - Terracotta[Quantity=64]
    - Gravel[Quantity=64]

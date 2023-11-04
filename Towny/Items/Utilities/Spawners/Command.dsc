@@ -358,7 +358,7 @@ PT_Spawners_BoostThreshold:
   script:
     - define multiplier <[player].flag[Spawners.Boosts.<[type]>].get[1].if_null[0].add[<server.flag[Spawners.ActiveBoosts.<[type]>].if_null[0]>].max[1]>
     - determine <[inputChance].mul[<[multiplier]>]>
-  
+
 PT_Spawners_Command_TabComplete:
   type: procedure
   debug: false

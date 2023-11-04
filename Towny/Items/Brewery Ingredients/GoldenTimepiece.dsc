@@ -16,7 +16,7 @@ GoldenTimepiece_Item:
     - unbreaking:10
     mechanisms:
         hides: enchants
-  
+
 GoldenTimepiece_Handler:
     type: world
     debug: false

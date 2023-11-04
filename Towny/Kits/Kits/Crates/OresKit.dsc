@@ -3,7 +3,7 @@ Ores_Kit:
    debug: false
    material: Purple_shulker_box
    display name: <&c><&l>Ores Mapart Kit
-   
+
    contents:
    - Iron_Block[Quantity=36]
    - Lapis_Block[Quantity=36]

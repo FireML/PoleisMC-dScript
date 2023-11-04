@@ -16,7 +16,7 @@ Solamber_Item:
     - unbreaking:10
     mechanisms:
         hides: enchants
-  
+
 Solamber_Handler:
     type: world
     debug: false

@@ -75,7 +75,7 @@ Item_Mortal_Prefix:
     - <empty>
     - <proc[Prefix_Menu_ItemProc].context[poleis.prefix.mortal]>
     flags:
-        prefix: &x&8&b&0&0&0&0Mo&x&a&7&2&0&1&2r&x&c&4&3&8&2&4t&x&e&1&4&d&3&5a&x&f&f&6&3&4&7l
+        prefix: <&color[#8b0000]>Mo<&color[#a72012]>r<&color[#c43824]>t<&color[#e14d35]>a<&color[#ff6347]>l
         permission: poleis.prefix.mortal
 
 Item_Scholar_Prefix:
@@ -89,7 +89,7 @@ Item_Scholar_Prefix:
     - <empty>
     - <proc[Prefix_Menu_ItemProc].context[poleis.prefix.scholar]>
     flags:
-        prefix: §x§f§f§6§3§4§7Sc§x§f§f§6§a§3§eh§x§f§f§7§2§3§4o§x§f§f§7§b§2§8l§x§f§f§8§3§1§aa§x§f§f§8§c§0§0r
+        prefix: <&color[#ff6347]>Sc<&color[#ff6a3e]>h<&color[#ff7234]>o<&color[#ff7b28]>l<&color[#ff831a]>a<&color[#ff8c00]>r
         permission: poleis.prefix.scholar
 
 Item_Philosopher_Prefix:
@@ -103,7 +103,7 @@ Item_Philosopher_Prefix:
     - <empty>
     - <proc[Prefix_Menu_ItemProc].context[poleis.prefix.philosopher]>
     flags:
-        prefix: §x§f§f§8§c§0§0Ph§x§f§f§9§4§0§0i§x§f§f§9§d§0§0l§x§f§f§a§5§0§0o§x§f§f§a§e§0§0s§x§f§f§b§6§0§0o§x§f§f§b§e§0§0p§x§f§f§c§7§0§0h§x§f§f§c§f§0§0e§x§f§f§d§7§0§0r
+        prefix: <&color[#ff8c00]>Ph<&color[#ff9400]>i<&color[#ff9d00]>l<&color[#ffa500]>o<&color[#ffae00]>s<&color[#ffb600]>o<&color[#ffbe00]>p<&color[#ffc700]>h<&color[#ffcf00]>e<&color[#ffd700]>r
         permission: poleis.prefix.philosopher
 
 Item_Shaman_Prefix:
@@ -117,7 +117,7 @@ Item_Shaman_Prefix:
     - <empty>
     - <proc[Prefix_Menu_ItemProc].context[poleis.prefix.shaman]>
     flags:
-        prefix: §x§f§f§d§7§0§0Sh§x§c§a§b§e§1§aa§x§9§d§a§3§2§7m§x§7§5§8§7§2§da§x§5§5§6§b§2§fn
+        prefix: <&color[#ffd700]>Sh<&color[#cabe1a]>a<&color[#9da327]>m<&color[#75872d]>a<&color[#556b2f]>n
         permission: poleis.prefix.shaman
 
 Item_Muse_Prefix:
@@ -131,7 +131,7 @@ Item_Muse_Prefix:
     - <empty>
     - <proc[Prefix_Menu_ItemProc].context[poleis.prefix.muse]>
     flags:
-        prefix: §x§5§5§6§b§2§fMu§x§5§8§9§a§2§bs§x§3§2§c§d§3§2e
+        prefix: <&color[#556b2f]>Mu<&color[#589a2b]>s<&color[#32cd32]>e
         permission: poleis.prefix.muse
 
 Item_Seer_Prefix:
@@ -145,7 +145,7 @@ Item_Seer_Prefix:
     - <empty>
     - <proc[Prefix_Menu_ItemProc].context[poleis.prefix.seer]>
     flags:
-        prefix: §x§3§1§c§a§3§1S§x§4§9§b§6§8§3e§x§5§b§a§0§a§de§x§6§a§8§8§c§fr
+        prefix: <&color[#31ca31]>S<&color[#49b683]>e<&color[#5ba0ad]>e<&color[#6a88cf]>r
         permission: poleis.prefix.seer
 
 Item_Oracle_Prefix:
@@ -159,7 +159,7 @@ Item_Oracle_Prefix:
     - <empty>
     - <proc[Prefix_Menu_ItemProc].context[poleis.prefix.oracle]>
     flags:
-        prefix: §x§7§8§6§8§e§eOr§x§4§d§8§3§f§da§x§0§4§9§a§f§fc§x§0§0§a§e§f§fl§x§0§0§b§f§f§fe
+        prefix: <&color[#7868ee]>Or<&color[#4d83fd]>a<&color[#049aff]>c<&color[#00aeff]>l<&color[#00bfff]>e
         permission: poleis.prefix.oracle
 
 Item_DemiDeity_Prefix:
@@ -173,7 +173,7 @@ Item_DemiDeity_Prefix:
     - <empty>
     - <proc[Prefix_Menu_ItemProc].context[poleis.prefix.demideity]>
     flags:
-        prefix: §x§0§0§b§f§f§fDe§x§0§0§b§2§f§fm§x§0§0§a§3§f§fi§x§0§0§9§3§f§fD§x§4§1§8§1§f§ce§x§6§4§6§c§f§1i§x§8§1§5§4§e§1t§x§9§9§3§2§c§cy
+        prefix: <&color[#00bfff]>De<&color[#00b2ff]>m<&color[#00a3ff]>i<&color[#0093ff]>D<&color[#4181fc]>e<&color[#646cf1]>i<&color[#8154e1]>t<&color[#9932cc]>y
         permission: poleis.prefix.demideity
 
 Item_Deity_Prefix:
@@ -187,7 +187,7 @@ Item_Deity_Prefix:
     - <empty>
     - <proc[Prefix_Menu_ItemProc].context[poleis.prefix.deity]>
     flags:
-        prefix: §x§9§9§3§2§c§cDe§x§a§6§2§c§d§bi§x§b§4§2§2§e§9t§x§c§3§0§d§f§7y
+        prefix: <&color[#9932cc]>De<&color[#a62cdb]>i<&color[#b422e9]>t<&color[#c30df7]>y
         permission: poleis.prefix.deity
 
 # Event Handling

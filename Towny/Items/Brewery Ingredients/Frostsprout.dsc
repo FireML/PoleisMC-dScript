@@ -16,7 +16,7 @@ Frostsprout_Item:
     - unbreaking:10
     mechanisms:
         hides: enchants
-  
+
 Frostsprout_Handler:
     type: world
     debug: false

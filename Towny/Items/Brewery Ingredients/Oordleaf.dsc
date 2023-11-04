@@ -16,7 +16,7 @@ Oordleaf_Item:
     - unbreaking:10
     mechanisms:
         hides: enchants
-  
+
 Oordleaf_Handler:
     type: world
     debug: false

@@ -95,7 +95,7 @@ HowTo_Command:
     - narrate <empty>
     - narrate "<&color[#87CEEB]>-------- <&6><[topic].get[title].if_null[<[topicname]>]> <&color[#87CEEB]>--------"
     - narrate <empty>
-    - narrate "<[topic].get[information].separated_by[<n>].if_null[<[topicname]>]>"
+    - narrate <[topic].get[information].separated_by[<n>].if_null[<[topicname]>]>
     - narrate <empty>
     - narrate "<&color[#87CEEB]>-------- <&6><[topic].get[title].if_null[<[topicname]>]> <&color[#87CEEB]>--------"
     - narrate <empty>

@@ -12,7 +12,7 @@ KitHandler:
         - if <[items].is_empty>:
             - narrate "<proc[ServerName]> <&c>This Kit does not have any contents. Please report this to a Staff Member."
             - stop
-        
+
         - define commands <[items].filter[starts_with[command<&co>]]>
         - define items <[items].filter[starts_with[command<&co>].not]>
 
@@ -52,7 +52,7 @@ KitHandler:
         ## Prevent Place
         on player places *Kit:
         - determine cancelled
-        
+
         ## Prevent Offhand
         on player right clicks block with:*Kit using:off_hand:
         - determine cancelled

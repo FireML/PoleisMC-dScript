@@ -16,7 +16,7 @@ Summerbloom_Item:
     - unbreaking:10
     mechanisms:
         hides: enchants
-  
+
 Summerbloom_Handler:
     type: world
     debug: false

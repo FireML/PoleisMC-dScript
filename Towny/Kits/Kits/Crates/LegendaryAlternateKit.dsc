@@ -3,7 +3,7 @@ LegendaryAlternate_Kit:
    debug: false
    material: yellow_shulker_box
    display name: <&c><&l>Legendary Alternate Block Mapart Kit
-   
+
    contents:
    - Melon[Quantity=24]
    - Acacia_Planks[Quantity=24]

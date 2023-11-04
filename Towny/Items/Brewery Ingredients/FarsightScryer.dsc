@@ -16,7 +16,7 @@ FarsightScryer_Item:
     - unbreaking:10
     mechanisms:
         hides: enchants
-  
+
 FarsightScryer_Handler:
     type: world
     debug: false

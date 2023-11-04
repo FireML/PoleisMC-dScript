@@ -15,7 +15,7 @@ VoidKhaos_ShulkerDefense_Command:
     - else:
         - flag <player> shulkerdefense
         - narrate "<&color[#72017a]>VoidKhaos <&7>» <&a>Enabled Shulker Defense"
-    
+
 VoidKhaos_ShulkerDefense_Handler:
     type: world
     events:

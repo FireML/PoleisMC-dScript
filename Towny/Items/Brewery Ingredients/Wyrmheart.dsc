@@ -16,7 +16,7 @@ Wyrmheart_Item:
     - unbreaking:10
     mechanisms:
         hides: enchants
-  
+
 Wyrmheart_Handler:
     type: world
     debug: false

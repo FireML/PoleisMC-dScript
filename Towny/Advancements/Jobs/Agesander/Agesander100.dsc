@@ -3,7 +3,7 @@ Agesander100_Advancement:
     debug: false
     events:
         on custom event id:AgesanderLoad100:
-        - advancement id:Agesander100 icon:DIAMOND_BLOCK parent:AgesanderTree hidden:false frame:challenge "title:Agesander" "description:<&color[#f0551a]>Reach Level 100" x:5 y:1
+        - advancement id:Agesander100 icon:DIAMOND_BLOCK parent:AgesanderTree hidden:false frame:challenge title:Agesander "description:<&color[#f0551a]>Reach Level 100" x:5 y:1
         on jobs player levels up Agesander:
         - if <player.has_advancement[denizen:Agesander100].not> && <context.job.level> >= 100:
             - advancement id:Agesander100 grant:<player>

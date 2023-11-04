@@ -16,7 +16,7 @@ Voidglass_Item:
     - unbreaking:10
     mechanisms:
         hides: enchants
-  
+
 Voidglass_Handler:
     type: world
     debug: false

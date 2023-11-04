@@ -5,7 +5,7 @@ BatWing_Item:
     display name: <&8>Bat Wing
     mechanisms:
       custom_model_data: 1
-      
+
 BatWing_Handler:
     type: world
     debug: false

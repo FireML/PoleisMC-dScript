@@ -18,7 +18,7 @@ Chunk_GUI:
     - [white_stained_glass_pane] [white_stained_glass_pane] [white_stained_glass_pane] [white_stained_glass_pane] [white_stained_glass_pane] [white_stained_glass_pane] [white_stained_glass_pane] [white_stained_glass_pane] [white_stained_glass_pane]
     - [white_stained_glass_pane] [Chunk_GUI_Containers] [] [Chest] [Trapped_Chest] [Ender_Chest] [Barrel] [] [white_stained_glass_pane]
     - [white_stained_glass_pane] [Chunk_GUI_Hoppers] [] [Hopper] [<item[Hopper].with[display=<&d>Chunk Hopper]>] [<item[Hopper].with[display=<&d>Cheaper Chunk]>] [<item[Hopper].with[display=<&d>Farmer Chunk]>] [] [white_stained_glass_pane]
-    - [white_stained_glass_pane] [Chunk_GUI_ItemFrames-ArmorStands] [] [Item_Frame] [Armor_Stand] [] [] [] [white_stained_glass_pane]
+    - [white_stained_glass_pane] [Chunk_GUI_ItemFrames_ArmorStands] [] [Item_Frame] [Armor_Stand] [] [] [] [white_stained_glass_pane]
     - [white_stained_glass_pane] [white_stained_glass_pane] [white_stained_glass_pane] [white_stained_glass_pane] [Chunk_GUI_Exit] [white_stained_glass_pane] [white_stained_glass_pane] [white_stained_glass_pane] [white_stained_glass_pane]
 
 Chunk_GUI_Containers:
@@ -41,7 +41,7 @@ Chunk_GUI_Hoppers:
     - <empty>
     - <&f><player.location.chunk.flag[limits.hoppers].if_null[0]>/<script[BlockLimiter_Handler].data_key[data.hoppers]>
 
-Chunk_GUI_ItemFrames-ArmorStands:
+Chunk_GUI_ItemFrames_ArmorStands:
     type: item
     debug: false
     material: player_head
@@ -66,4 +66,4 @@ Chunk_GUI_Handler:
     debug: false
     events:
         on player clicks Chunk_GUI_Exit in Chunk_GUI:
-        - execute as_player "menu"
+        - execute as_player menu

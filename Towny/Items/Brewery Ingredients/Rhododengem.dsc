@@ -16,7 +16,7 @@ Rhododengem_Item:
     - unbreaking:10
     mechanisms:
         hides: enchants
-  
+
 Rhododengem_Handler:
     type: world
     debug: false

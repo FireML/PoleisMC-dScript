@@ -8,7 +8,7 @@ PT_SpawnerCore_Ravager:
     hides:
     - ENCHANTS
   flags:
-    PreventUse: true  
+    PreventUse: true
   enchantments:
   - unbreaking:10
   lore:

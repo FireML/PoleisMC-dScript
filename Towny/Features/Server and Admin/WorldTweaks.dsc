@@ -11,7 +11,7 @@ WorldTweaks_Handler:
                 - adjust <[world]> view_distance:12
             - if <[world].name.starts_with[Kingdoms]>:
                 - gamerule <[world]> doInsomnia false
-        
+
         after script reload:
         - foreach <server.worlds> as:world:
             - gamerule <[world]> announceAdvancements false
@@ -24,17 +24,17 @@ WorldTweaks_Handler:
 
         after player changes world:
         - flag <player> godmode expire:3s
-        
+
         after player teleports:
         - flag <player> godmode expire:3s
-        
+
         on player damaged flagged:godmode:
         - determine cancelled
 
         on loot generates for:chest:
         - if <context.inventory.location.world.name> == Kingdoms_the_end:
             - determine cancelled
-        
+
         on shulker dies:
         - if <context.entity.world.name> == Kingdoms_the_end:
             - determine passively NO_DROPS
