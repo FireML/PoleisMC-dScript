@@ -27,7 +27,7 @@ Compact_RefinedRedstone_Item:
     flags:
       PreventPlace: true
     mechanisms:
-      skull_skin: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTcxZDhhM2I4Njg1Y2EzNzQ1YjkxYmZlODhmZTQxNTU4OTU0NDFmYmMyOGEzOTE0NjljMjc2N2EwNGM5YiJ9fX0=
+      skull_skin: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWVkYzUwZmYzNTExNTFiZjU0ZDFlYjIxMDVmZjQxNTg3YjA4YWM3MWNjOGIwZDUzMDk4ZTBkNTMxOWRlMDkyYyJ9fX0=
     recipes:
         1:
             type: shaped
