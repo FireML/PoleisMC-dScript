@@ -27,7 +27,7 @@ Compact_RefinedLapis_Item:
     flags:
       PreventPlace: true
     mechanisms:
-      skull_skin: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzM5OGE1OTQ2MjkxODNlYjFlOTkzNTE1NGYzNjI0MDMzOTY4ZjAzNDI1NGE1OTRjODgzY2ZiNTk2MzVjNjAifX19
+      skull_skin: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjI0YzdlYTVhYzhkNmM2MDE5NDZkZTFlYjVjMjUzMTU1NTU1YmQ1MTVkOWI2NWUzOTU0NzQ0ZmExOWI1ZTg4MiJ9fX0=
     recipes:
         1:
             type: shaped
