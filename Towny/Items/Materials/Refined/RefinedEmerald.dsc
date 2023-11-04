@@ -15,7 +15,7 @@ RefinedEmerald_Item:
     recipes:
         1:
            type: smithing
-           template: ward_armor_trim_smithing_template
+           template: EmeraldBlockBundle_Item
            base: MoltenEmerald_Item
            upgrade: potion[potion_effects=[type=water]]
 
