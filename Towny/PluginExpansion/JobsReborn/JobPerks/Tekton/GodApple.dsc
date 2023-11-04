@@ -22,6 +22,12 @@ God_Apple_Item:
             - CopperBlockBundle_Item|Consolidated_SmoothStone_Block_Item|CopperBlockBundle_Item
             - EchoShardBundle_Item|Apple|EchoShardBundle_Item
             - CopperBlockBundle_Item|Beacon|CopperBlockBundle_Item
+        2:
+            type: shaped
+            input:
+            - CopperBlockBundle_Item|Consolidated_SmoothStone_Block_Item|CopperBlockBundle_Item
+            - EchoShardBundle_Item|Chef_HungerApple_Item|EchoShardBundle_Item
+            - CopperBlockBundle_Item|Beacon|CopperBlockBundle_Item
 
 God_Apple_Item_Eating:
     type: world
