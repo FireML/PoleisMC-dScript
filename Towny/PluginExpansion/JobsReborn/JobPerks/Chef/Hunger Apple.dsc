@@ -23,7 +23,8 @@ Chef_HungerApple_Handler:
     debug: false
     events:
         on player consumes Chef_HungerApple_Item:
-        - determine cancelled if:<player.food_level.equals[0]>
+        - if <player.food_level.equals[0]> || <player.has_permission[poleis.jobperk.chef.0].not>
+        - determine cancelled
         - flag <player> NoGappleEffect expire:5t
         - adjust <player> food_level:<player.food_level.sub[6]>
         - adjust <player> health:<player.health.sub[2]>
