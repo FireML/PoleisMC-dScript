@@ -15,7 +15,7 @@ RefinedCopper_Item:
     recipes:
         1:
            type: smithing
-           template: vex_armor_trim_smithing_template
+           template: CopperBlockBundle_Item
            base: MoltenCopper_Item
            upgrade: potion[potion_effects=[type=water]]
 
