@@ -4,10 +4,10 @@ Seer_Kit:
     material: light_blue_shulker_box
     display name: <&6><&l>Seer Kit
     contents:
-    - command:"ecoarmor give {player} set:seer helmet"
-    - command:"ecoarmor give {player} set:seer chestplate"
-    - command:"ecoarmor give {player} set:seer leggings"
-    - command:"ecoarmor give {player} set:seer boots"
+    - SeerHelmet_Item
+    - SeerChestplate_Item
+    - SeerLeggings_Item
+    - SeerBoots_Item
     lore:
     - <&e>Rewarded upon reaching Seer Rank
     - <empty>
