@@ -180,6 +180,10 @@ SeerArmor_Handler:
           - adjust <player> max_health:20
         - if <proc[HasFullArmorSet_Proc].context[<player>|Seer].not> && <player.has_flag[seer_generic_armor_toughness]>:
           - flag <player> seer_generic_armor_toughness:!
+          - wait 3t
+          - waituntil <player.inventory.contains_item[SeerChestplate_Item]> && <player.has_equipped[SeerChestplate_Item].not>
+          - take item:SeerChestplate_Item
+          - give to:<player.inventory> SeerChestplate_Item
         on player equips SeerLeggings_Item:
         - if <player.has_permission[prefix.60.{color}Seer].not>:
           - narrate "<proc[servername]> <&c>You must be the <&color[#32cd32]>Seer <&c>rank to equip the <&gradient[from=#32cd32;to=#7868ee]>Seer Leggings<&c>!"
