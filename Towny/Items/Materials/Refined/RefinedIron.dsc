@@ -15,7 +15,7 @@ RefinedIron_Item:
     recipes:
         1:
            type: smithing
-           template: shaper_armor_trim_smithing_template
+           template: IronBlockBundle_Item
            base: MoltenIron_Item
            upgrade: potion[potion_effects=[type=water]]
 
