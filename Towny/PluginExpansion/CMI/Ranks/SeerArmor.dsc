@@ -144,7 +144,7 @@ SeerBoots_Item:
 
 SeerArmor_Handler:
     type: world
-    debug: true
+    debug: false
     events:
         on player equips SeerHelmet_Item:
         - if <player.has_permission[prefix.60.{color}Seer].not>:
@@ -153,13 +153,18 @@ SeerArmor_Handler:
           - give to:<player.inventory> SeerHelmet_Item
         - if <proc[HasFullArmorSet_Proc].context[<player>|Seer]>:
           - adjust <player> max_health:22
-        - if <proc[HasFullArmorSet_Proc].context[<player>|Seer]> && <player.has_attribute[generic_armor_toughness].attribute_modifiers.not>:
+        - if <proc[HasFullArmorSet_Proc].context[<player>|Seer]> && <player.has_flag[seer_generic_armor_toughness].not>:
+          - flag <player> seer_generic_armor_toughness
           - inventory adjust slot:chest add_attribute_modifiers:[generic_armor_toughness=<list[<map[operation=ADD_NUMBER;amount=2;slot=chest]>]>]
         on player unequips SeerHelmet_Item:
         - if <proc[HasFullArmorSet_Proc].context[<player>|Seer].not>:
           - adjust <player> max_health:20
+        - if <proc[HasFullArmorSet_Proc].context[<player>|Seer].not> && <player.inventory.slot[chest]>:
+          - take slot:chest
+          - wait 1t
+          - equip <player> chest:SeerChestplate_Item
         - if <proc[HasFullArmorSet_Proc].context[<player>|Seer].not> && <player.has_attribute[generic_armor_toughness]>:
-          - inventory adjust slot:chest remove_attribute_modifiers:[generic_armor_toughness=<list[<map[operation=ADD_NUMBER;amount=2;slot=chest]>]>]
+          - flag <player> seer_generic_armor_toughness:!
         on player equips SeerChestplate_Item:
         - if <player.has_permission[prefix.60.{color}Seer].not>:
           - narrate "<proc[servername]> <&c>You must be the <&color[#32cd32]>Seer <&c>rank to equip the <&gradient[from=#32cd32;to=#7868ee]>Seer Chestplate<&c>!"
@@ -167,13 +172,14 @@ SeerArmor_Handler:
           - give to:<player.inventory> SeerChestplate_Item
         - if <proc[HasFullArmorSet_Proc].context[<player>|Seer]>:
           - adjust <player> max_health:22
-        - if <proc[HasFullArmorSet_Proc].context[<player>|Seer]> && <player.attribute_modifiers.not>:
+        - if <proc[HasFullArmorSet_Proc].context[<player>|Seer]> && <player.has_flag[seer_generic_armor_toughness].not>:
+          - flag <player> seer_generic_armor_toughness
           - inventory adjust slot:chest add_attribute_modifiers:[generic_armor_toughness=<list[<map[operation=ADD_NUMBER;amount=2;slot=chest]>]>]
         on player unequips SeerChestplate_Item:
         - if <proc[HasFullArmorSet_Proc].context[<player>|Seer].not>:
           - adjust <player> max_health:20
-        - if <proc[HasFullArmorSet_Proc].context[<player>|Seer].not> && <player.has_attribute[generic_armor_toughness]>:
-          - inventory adjust slot:chest remove_attribute_modifiers:[generic_armor_toughness=<list[<map[operation=ADD_NUMBER;amount=2;slot=chest]>]>]
+        - if <proc[HasFullArmorSet_Proc].context[<player>|Seer].not> && <player.has_flag[seer_generic_armor_toughness]>:
+          - flag <player> seer_generic_armor_toughness:!
         on player equips SeerLeggings_Item:
         - if <player.has_permission[prefix.60.{color}Seer].not>:
           - narrate "<proc[servername]> <&c>You must be the <&color[#32cd32]>Seer <&c>rank to equip the <&gradient[from=#32cd32;to=#7868ee]>Seer Leggings<&c>!"
@@ -181,13 +187,18 @@ SeerArmor_Handler:
           - give to:<player.inventory> SeerLeggings_Item
         - if <proc[HasFullArmorSet_Proc].context[<player>|Seer]>:
           - adjust <player> max_health:22
-        - if <proc[HasFullArmorSet_Proc].context[<player>|Seer]> && <player.attribute_modifiers.not>:
+        - if <proc[HasFullArmorSet_Proc].context[<player>|Seer]> && <player.has_flag[seer_generic_armor_toughness].not>:
+          - flag <player> seer_generic_armor_toughness
           - inventory adjust slot:chest add_attribute_modifiers:[generic_armor_toughness=<list[<map[operation=ADD_NUMBER;amount=2;slot=chest]>]>]
         on player unequips SeerLeggings_Item:
         - if <proc[HasFullArmorSet_Proc].context[<player>|Seer].not>:
           - adjust <player> max_health:20
+        - if <proc[HasFullArmorSet_Proc].context[<player>|Seer].not> && <player.inventory.slot[chest]>:
+          - take slot:chest
+          - wait 1t
+          - equip <player> chest:SeerChestplate_Item
         - if <proc[HasFullArmorSet_Proc].context[<player>|Seer].not> && <player.has_attribute[generic_armor_toughness]>:
-          - inventory adjust slot:chest remove_attribute_modifiers:[generic_armor_toughness=<list[<map[operation=ADD_NUMBER;amount=2;slot=chest]>]>]
+          - flag <player> seer_generic_armor_toughness:!
         on player equips SeerBoots_Item:
         - if <player.has_permission[prefix.60.{color}Seer].not>:
           - narrate "<proc[servername]> <&c>You must be the <&color[#32cd32]>Seer <&c>rank to equip the <&gradient[from=#32cd32;to=#7868ee]>Seer Boots<&c>!"
@@ -195,10 +206,15 @@ SeerArmor_Handler:
           - give to:<player.inventory> SeerBoots_Item
         - if <proc[HasFullArmorSet_Proc].context[<player>|Seer]>:
           - adjust <player> max_health:22
-        - if <proc[HasFullArmorSet_Proc].context[<player>|Seer]> && <player.attribute_modifiers.not>:
+        - if <proc[HasFullArmorSet_Proc].context[<player>|Seer]> && <player.has_flag[seer_generic_armor_toughness].not>:
+          - flag <player> seer_generic_armor_toughness
           - inventory adjust slot:chest add_attribute_modifiers:[generic_armor_toughness=<list[<map[operation=ADD_NUMBER;amount=2;slot=chest]>]>]
         on player unequips SeerBoots_Item:
         - if <proc[HasFullArmorSet_Proc].context[<player>|Seer].not>:
           - adjust <player> max_health:20
+        - if <proc[HasFullArmorSet_Proc].context[<player>|Seer].not> && <player.inventory.slot[chest]>:
+          - take slot:chest
+          - wait 1t
+          - equip <player> chest:SeerChestplate_Item
         - if <proc[HasFullArmorSet_Proc].context[<player>|Seer].not> && <player.has_attribute[generic_armor_toughness]>:
-          - inventory adjust slot:chest remove_attribute_modifiers:[generic_armor_toughness=<list[<map[operation=ADD_NUMBER;amount=2;slot=chest]>]>]
+          - flag <player> seer_generic_armor_toughness:!
