@@ -15,7 +15,7 @@ RefinedRedstone_Item:
     recipes:
         1:
            type: smithing
-           template: wayfinder_armor_trim_smithing_template
+           template: RedstoneBlockBundle_Item
            base: MoltenRedstone_Item
            upgrade: potion[potion_effects=[type=water]]
 
