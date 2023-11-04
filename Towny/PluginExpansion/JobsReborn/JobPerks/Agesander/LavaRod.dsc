@@ -1,7 +1,7 @@
 Agesander_LavaRod_Item:
     type: item
     debug: false
-    material: stone_shovel
+    material: blaze_rod
     display name: <&gradient[from=#fc0313;to=#f5424e]>Lava Rod
     lore:
     - <empty>
@@ -26,12 +26,17 @@ Agesander_LavaRod_Handler:
     type: world
     debug: false
     events:
-        on player right clicks block with:LavaRod_Item using:hand:
+        on player right clicks block with:Agesander_LavaRod_Item:
         - ratelimit <player> 5t
-        - determine passively cancelled
-        - modifyblock <context.location> lava
-        - inventory flag slot:hand uses:++
+        - if <player.has_permission[poleis.jobperk.agesander.0].not>:
+          - narrate "<proc[servername]> <&c>You must be <&color[#f0551a]>level 25 Agesander <&c>to use the Lava Rod!"
+          - determine cancelled
+        - if <player.has_permission[poleis.jobperk.agesander.0]>:
+          - determine passively cancelled
+          - modifyblock <context.location> lava
+          - inventory flag slot:hand uses:++
         - if <player.item_in_hand.flag[uses]> == <player.item_in_hand.flag[maxuses]>:
+            - narrate "<proc[servername]> <&c>Your <&color[#f0551a]>Lava Rod <&c>ran out of uses and was taken!"
             - take iteminhand
-        on player breaks block with:LavaRod_Item:
+        on player breaks block with:Agesander_LavaRod_Item:
         - determine cancelled
