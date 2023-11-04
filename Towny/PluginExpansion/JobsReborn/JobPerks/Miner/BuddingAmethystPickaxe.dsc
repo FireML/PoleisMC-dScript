@@ -27,10 +27,11 @@ BuddingAmethystPickaxe_Handler:
     events:
         on player breaks block with:BuddingAmethystPickaxe_Item:
         - determine cancelled if:<context.material.equals[<material[budding_amethyst]>].not>
+        - determine cancelled if:<player.has_flag[NoAmethystProtect].not>
         - if <player.has_permission[poleis.jobperk.miner.0].not>:
           - narrate "<proc[servername]> <&c>You must be a level 25 <&color[#858177]>Miner <&c>to use this!"
           - determine cancelled
-        - drop budding_amethyst <context.location> quantity:1
+        - drop if:<player.has_flag[NoAmethystProtect]> budding_amethyst <context.location> quantity:1
         - inventory flag slot:hand uses:<player.item_in_hand.flag[uses].if_null[0].sub[1]>
         - if <player.item_in_hand.flag[uses].if_null[0]> <= 0:
             - take iteminhand quantity:1
