@@ -1,7 +1,7 @@
 RefinedCopper_Item:
     type: item
     debug: false
-    material: copper_ingot
+    material: Copper_Ingot
     display name: <&color[#B87333]>Refined Copper
     lore:
     - <empty>
