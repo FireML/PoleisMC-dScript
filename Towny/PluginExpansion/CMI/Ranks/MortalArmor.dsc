@@ -20,8 +20,8 @@ MortalHelmet_Item:
     - <&color[#c43824]>Mortal Set - Helmet
     - <empty>
     - <&color[#87ceeb]><&n>Wearing Full Set Bonus
-    - <&color[#87ceeb]>Food provides 25% more hunger
-    - <&color[#87ceeb]>and saturation when you eat.
+    - <&color[#87ceeb]>1. Positive saturation foods provide
+    - <&color[#87ceeb]>   ~25% more hunger and saturation.
     - <empty>
     - <&color[#FFA500]>Tier: None
     flags:
@@ -52,8 +52,8 @@ MortalChestplate_Item:
     - <&color[#c43824]>Mortal Set - Chestplate
     - <empty>
     - <&color[#87ceeb]><&n>Wearing Full Set Bonus
-    - <&color[#87ceeb]>Food provides 25% more hunger
-    - <&color[#87ceeb]>and saturation when you eat.
+    - <&color[#87ceeb]>1. Positive saturation foods provide
+    - <&color[#87ceeb]>   ~25% more hunger and saturation.
     - <empty>
     - <&color[#FFA500]>Tier: None
     flags:
@@ -84,8 +84,8 @@ MortalLeggings_Item:
     - <&color[#c43824]>Mortal Set - Leggings
     - <empty>
     - <&color[#87ceeb]><&n>Wearing Full Set Bonus
-    - <&color[#87ceeb]>Food provides 25% more hunger
-    - <&color[#87ceeb]>and saturation when you eat.
+    - <&color[#87ceeb]>1. Positive saturation foods provide
+    - <&color[#87ceeb]>   ~25% more hunger and saturation.
     - <empty>
     - <&color[#FFA500]>Tier: None
     flags:
@@ -116,8 +116,8 @@ MortalBoots_Item:
     - <&color[#c43824]>Mortal Set - Boots
     - <empty>
     - <&color[#87ceeb]><&n>Wearing Full Set Bonus
-    - <&color[#87ceeb]>Food provides 25% more hunger
-    - <&color[#87ceeb]>and saturation when you eat.
+    - <&color[#87ceeb]>1. Positive saturation foods provide
+    - <&color[#87ceeb]>   ~25% more hunger and saturation.
     - <empty>
     - <&color[#FFA500]>Tier: None
     flags:
@@ -132,5 +132,7 @@ MortalArmor_Handler:
     debug: false
     events:
         on player consumes item:
-        - determine <player.food.mul[1.25]> if:<proc[HasFullArmorSet_Proc].context[<player>|Mortal]>
-        - determine <player.saturation.mul[1.25]> if:<proc[HasFullArmorSet_Proc].context[<player>|Mortal]>
+        - if <proc[HasFullArmorSet_Proc].context[<player>|Mortal]>:
+          - if <context.item> != potion && <context.item.script.name> != Chef_HungerApple_Item && <context.item> != pufferfish && <context.item> != spider_eye && <context.item> != rotten_flesh && <context.item> != raw_chicken:
+            - adjust <player> saturation:<player.saturation.add[<player.saturation.mul[0.25].round_to_precision[0.5]>]> if:<proc[HasFullArmorSet_Proc].context[<player>|Mortal]>
+            - adjust <player> food_level:<player.food_level.add[<player.food_level.mul[0.25].round_to_precision[1]>]> if:<proc[HasFullArmorSet_Proc].context[<player>|Mortal]>
