@@ -20,8 +20,7 @@ MortalHelmet_Item:
     - <&color[#c43824]>Mortal Set - Helmet
     - <empty>
     - <&color[#87ceeb]><&n>Wearing Full Set Bonus
-    - <&color[#87ceeb]>1. Positive saturation foods provide
-    - <&color[#87ceeb]>   ~25% more hunger and saturation.
+    - <&color[#87ceeb]>1. + sat foods provide ~25% more hunger & saturation.
     - <empty>
     - <&color[#FFA500]>Tier: None
     flags:
@@ -52,8 +51,7 @@ MortalChestplate_Item:
     - <&color[#c43824]>Mortal Set - Chestplate
     - <empty>
     - <&color[#87ceeb]><&n>Wearing Full Set Bonus
-    - <&color[#87ceeb]>1. Positive saturation foods provide
-    - <&color[#87ceeb]>   ~25% more hunger and saturation.
+    - <&color[#87ceeb]>1. + sat foods provide ~25% more hunger & saturation.
     - <empty>
     - <&color[#FFA500]>Tier: None
     flags:
@@ -84,8 +82,7 @@ MortalLeggings_Item:
     - <&color[#c43824]>Mortal Set - Leggings
     - <empty>
     - <&color[#87ceeb]><&n>Wearing Full Set Bonus
-    - <&color[#87ceeb]>1. Positive saturation foods provide
-    - <&color[#87ceeb]>   ~25% more hunger and saturation.
+    - <&color[#87ceeb]>1. + sat foods provide ~25% more hunger & saturation.
     - <empty>
     - <&color[#FFA500]>Tier: None
     flags:
@@ -116,8 +113,7 @@ MortalBoots_Item:
     - <&color[#c43824]>Mortal Set - Boots
     - <empty>
     - <&color[#87ceeb]><&n>Wearing Full Set Bonus
-    - <&color[#87ceeb]>1. Positive saturation foods provide
-    - <&color[#87ceeb]>   ~25% more hunger and saturation.
+    - <&color[#87ceeb]>1. + sat foods provide ~25% more hunger & saturation.
     - <empty>
     - <&color[#FFA500]>Tier: None
     flags:
