@@ -72,7 +72,7 @@ EnderHelmet_Item:
       PreventEnchant: true
       set: Ender
       tier: None
-      armorpiece: Ender_Helmet
+      armorpiece: Helmet
     recipes:
       1:
         type: shaped
@@ -110,7 +110,7 @@ EnderChestplate_Item:
       PreventEnchant: true
       set: Ender
       tier: None
-      armorpiece: Ender_Chestplate
+      armorpiece: Chestplate
     recipes:
       1:
         type: shaped
@@ -148,7 +148,7 @@ EnderLeggings_Item:
       PreventEnchant: true
       set: Ender
       tier: None
-      armorpiece: Ender_Leggings
+      armorpiece: Leggings
     recipes:
       1:
         type: shaped
@@ -186,7 +186,7 @@ EnderBoots_Item:
       PreventEnchant: true
       set: Ender
       tier: None
-      armorpiece: Ender_Boots
+      armorpiece: Boots
     recipes:
       1:
         type: shaped
