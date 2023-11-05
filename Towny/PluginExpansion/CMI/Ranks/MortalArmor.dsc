@@ -28,7 +28,7 @@ MortalHelmet_Item:
       PreventEnchant: true
       set: Mortal
       tier: None
-      armorpiece: Mortal_Helmet
+      armorpiece: Helmet
 
 MortalChestplate_Item:
     type: item
@@ -59,7 +59,7 @@ MortalChestplate_Item:
       PreventEnchant: true
       set: Mortal
       tier: None
-      armorpiece: Mortal_Chestplate
+      armorpiece: Chestplate
 
 MortalLeggings_Item:
     type: item
@@ -90,7 +90,7 @@ MortalLeggings_Item:
       PreventEnchant: true
       set: Mortal
       tier: None
-      armorpiece: Mortal_Leggings
+      armorpiece: Leggings
 
 MortalBoots_Item:
     type: item
@@ -121,7 +121,7 @@ MortalBoots_Item:
       PreventEnchant: true
       set: Mortal
       tier: None
-      armorpiece: Mortal_Boots
+      armorpiece:Boots
 
 MortalArmor_Handler:
     type: world
