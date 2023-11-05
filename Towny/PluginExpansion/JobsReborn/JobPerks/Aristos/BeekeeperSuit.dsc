@@ -115,7 +115,7 @@ BeekeeperHelmet_Item:
       PreventEnchant: true
       set: beekeeper
       tier: None
-      armorpiece: Beekeeper_Helmet
+      armorpiece: Helmet
     recipes:
       1:
         type: shaped
@@ -153,7 +153,7 @@ BeekeeperChestplate_Item:
       PreventEnchant: true
       set: beekeeper
       tier: None
-      armorpiece: Beekeeper_Chestplate
+      armorpiece: Chestplate
     recipes:
       1:
         type: shaped
@@ -191,7 +191,7 @@ BeekeeperLeggings_Item:
       PreventEnchant: true
       set: beekeeper
       tier: None
-      armorpiece: Beekeeper_Leggings
+      armorpiece: Leggings
     recipes:
       1:
         type: shaped
@@ -229,7 +229,7 @@ BeekeeperBoots_Item:
       PreventEnchant: true
       set: beekeeper
       tier: None
-      armorpiece: Beekeeper_Boots
+      armorpiece: Boots
     recipes:
       1:
         type: shaped
