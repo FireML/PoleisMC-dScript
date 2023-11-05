@@ -121,7 +121,7 @@ MortalBoots_Item:
       PreventEnchant: true
       set: Mortal
       tier: None
-      armorpiece:Boots
+      armorpiece: Boots
 
 MortalArmor_Handler:
     type: world
