@@ -31,7 +31,7 @@ PhilosopherHelmet_Item:
       PreventEnchant: true
       set: Philosopher
       tier: None
-      armorpiece: Philosopher_Helmet
+      armorpiece: Helmet
 
 PhilosopherChestplate_Item:
     type: item
@@ -64,7 +64,7 @@ PhilosopherChestplate_Item:
       PreventEnchant: true
       set: Philosopher
       tier: None
-      armorpiece: Philosopher_Chestplate
+      armorpiece: Chestplate
 
 PhilosopherLeggings_Item:
     type: item
@@ -98,7 +98,7 @@ PhilosopherLeggings_Item:
       PreventEnchant: true
       set: Philosopher
       tier: None
-      armorpiece: Philosopher_Leggings
+      armorpiece: Leggings
 
 PhilosopherBoots_Item:
     type: item
@@ -132,7 +132,7 @@ PhilosopherBoots_Item:
       PreventEnchant: true
       set: Philosopher
       tier: None
-      armorpiece: Philosopher_Boots
+      armorpiece: Boots
 
 PhilosopherArmor_Handler:
     type: world
