@@ -12,7 +12,7 @@ VotingShield_Item:
       PreventEnchant: true
       set: Shield
       tier: None
-      votingpiece: Voting_Shield
+      toolweapon: Shield
     enchantments:
     - mending:1
     - unbreaking:4
