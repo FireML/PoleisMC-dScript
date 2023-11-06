@@ -12,7 +12,7 @@ VotingHoe_Item:
       PreventEnchant: true
       set: Hoe
       tier: None
-      votingpiece: Voting_Hoe
+      toolweapon: Hoe
     enchantments:
     - efficiency:5
     - fortune:3
