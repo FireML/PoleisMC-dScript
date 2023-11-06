@@ -12,7 +12,7 @@ VotingFishingRod_Item:
       PreventEnchant: true
       set: Fishing
       tier: None
-      votingpiece: Voting_Fishing
+      toolweapon: FishingRod
     enchantments:
     - luck_of_the_sea:3
     - lure:4
