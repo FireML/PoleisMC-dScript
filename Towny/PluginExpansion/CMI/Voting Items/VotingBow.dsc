@@ -12,7 +12,7 @@ VotingBow_Item:
       PreventEnchant: true
       set: Bow
       tier: None
-      type: Bow
+      toolweapon: Bow
     enchantments:
     - flame:1
     - infinity:1
