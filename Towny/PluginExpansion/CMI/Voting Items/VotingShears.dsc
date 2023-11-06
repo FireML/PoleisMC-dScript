@@ -12,6 +12,6 @@ VotingShears_Item:
       PreventEnchant: true
       set: Shears
       tier: None
-      votingpiece: Voting_Shears
+      toolweapon: Shears
     enchantments:
     - unbreaking:4
