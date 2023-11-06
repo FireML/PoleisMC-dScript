@@ -12,7 +12,7 @@ VotingTrident_Item:
       PreventEnchant: true
       set: Trident
       tier: None
-      votingpiece: Voting_Trident
+      toolweapon: Trident
     enchantments:
     - channeling:1
     - impaling:5
