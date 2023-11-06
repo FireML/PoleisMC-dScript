@@ -12,7 +12,7 @@ VotingAxe_Item:
       PreventEnchant: true
       set: Axe
       tier: None
-      type: Axe
+      toolweapon: Axe
     enchantments:
     - efficiency:5
     - sharpness:5
