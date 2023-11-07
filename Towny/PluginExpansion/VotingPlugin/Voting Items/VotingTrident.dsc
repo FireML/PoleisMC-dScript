@@ -10,7 +10,7 @@ VotingTrident_Item:
     flags:
       PreventAnvil: true
       PreventEnchant: true
-      set: Trident
+      set: Voting
       tier: None
       toolweapon: Trident
     enchantments:
