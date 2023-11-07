@@ -12,7 +12,7 @@ VotingSword_Item:
       PreventEnchant: true
       set: Sword
       tier: None
-      votingpiece: Voting_Shovel
+      toolweapon: Sword
     enchantments:
     - looting:3
     - sharpness:5

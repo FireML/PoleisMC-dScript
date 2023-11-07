@@ -21,7 +21,7 @@ VotingHelmet_Item:
       PreventEnchant: true
       set: Voting
       tier: None
-      armorpiece: Voting_Helmet
+      armorpiece: Helmet
 
 VotingChestplate_Item:
     type: item
@@ -45,7 +45,7 @@ VotingChestplate_Item:
       PreventEnchant: true
       set: Voting
       tier: None
-      armorpiece: Voting_Chestplate
+      armorpiece: Chestplate
 
 VotingElytra_Item:
     type: item
@@ -68,7 +68,7 @@ VotingElytra_Item:
       PreventEnchant: true
       set: Voting
       tier: None
-      armorpiece: Voting_Elytra
+      armorpiece: Elytra
 
 VotingLeggings_Item:
     type: item
@@ -92,7 +92,7 @@ VotingLeggings_Item:
       PreventEnchant: true
       set: Voting
       tier: None
-      armorpiece: Voting_Leggings
+      armorpiece: Leggings
 
 VotingBoots_Item:
     type: item
@@ -117,7 +117,7 @@ VotingBoots_Item:
       PreventEnchant: true
       set: Voting
       tier: None
-      armorpiece: Voting_Boots
+      armorpiece: Boots
 
 VotingArmor_Handler:
     type: world

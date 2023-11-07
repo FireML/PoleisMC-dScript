@@ -1,0 +1,259 @@
+CopperTier_Shard_Handler:
+    type: world
+    debug: false
+    events:
+        on player right clicks item in inventory with:CopperTier_Shard_Item:
+        - determine passively cancelled
+        - define TriggerItem <context.item>
+        - define InventorySlot <context.slot>
+        - if <context.item.flag[tier]> != None:
+          - narrate "<proc[servername]> <&c>This shard can only be used on items with <&color[#FFA500]>Tier: None<&c>!"
+          - determine cancelled
+    ## Helmet ##
+        - if <context.item.flag[armorpiece]> == Helmet:
+          - take cursoritem quantity:1
+          - if <context.item.flag[set]> == Voting:
+            - inventory flag slot:<[InventorySlot]> tier:Copper
+            - inventory adjust slot:<[InventorySlot]> lore:<player.item_in_hand.lore.replace[<&color[#FFA500]>Tier: None].with[<&color[#B87333]>Tier: Copper]>
+            - if <context.item.material.name> == leather_helmet:
+              - inventory adjust slot:<[InventorySlot]> material:chainmail_helmet
+            - narrate "<proc[servername]> <&color[#87CEEB]>Your Voting Helmet is now <&color[#B87333]>Copper"
+          - if <context.item.flag[set]> == Mortal:
+            - inventory flag slot:<[InventorySlot]> tier:Copper
+            - inventory adjust slot:<[InventorySlot]> lore:<player.item_in_hand.lore.replace[<&color[#FFA500]>Tier: None].with[<&color[#B87333]>Tier: Copper]>
+            - if <context.item.material.name> == leather_helmet:
+              - inventory adjust slot:<[InventorySlot]> material:chainmail_helmet
+            - narrate "<proc[servername]> <&color[#87CEEB]>Your Mortal Helmet is now <&color[#B87333]>Copper"
+          - if <context.item.flag[set]> == Philosopher:
+            - inventory flag slot:<[InventorySlot]> tier:Copper
+            - inventory adjust slot:<[InventorySlot]> lore:<player.item_in_hand.lore.replace[<&color[#FFA500]>Tier: None].with[<&color[#B87333]>Tier: Copper]>
+            - if <context.item.material.name> == leather_helmet:
+              - inventory adjust slot:<[InventorySlot]> material:chainmail_helmet
+            - narrate "<proc[servername]> <&color[#87CEEB]>Your Philosopher Helmet is now <&color[#B87333]>Copper"
+          - if <context.item.flag[set]> == Seer:
+            - inventory flag slot:<[InventorySlot]> tier:Copper
+            - inventory adjust slot:<[InventorySlot]> lore:<player.item_in_hand.lore.replace[<&color[#FFA500]>Tier: None].with[<&color[#B87333]>Tier: Copper]>
+            - if <context.item.material.name> == leather_helmet:
+              - inventory adjust slot:<[InventorySlot]> material:chainmail_helmet
+            - narrate "<proc[servername]> <&color[#87CEEB]>Your Seer Helmet is now <&color[#B87333]>Copper"
+          - if <context.item.flag[set]> == Deity:
+            - inventory flag slot:<[InventorySlot]> tier:Copper
+            - inventory adjust slot:<[InventorySlot]> lore:<player.item_in_hand.lore.replace[<&color[#FFA500]>Tier: None].with[<&color[#B87333]>Tier: Copper]>
+            - if <context.item.material.name> == leather_helmet:
+              - inventory adjust slot:<[InventorySlot]> material:chainmail_helmet
+            - narrate "<proc[servername]> <&color[#87CEEB]>Your Deity Helmet is now <&color[#B87333]>Copper"
+          - if <context.item.flag[set]> == Beekeeper:
+            - inventory flag slot:<[InventorySlot]> tier:Copper
+            - inventory adjust slot:<[InventorySlot]> lore:<player.item_in_hand.lore.replace[<&color[#FFA500]>Tier: None].with[<&color[#B87333]>Tier: Copper]>
+            - if <context.item.material.name> == leather_helmet:
+              - inventory adjust slot:<[InventorySlot]> material:chainmail_helmet
+            - narrate "<proc[servername]> <&color[#87CEEB]>Your Beekeeper Helmet is now <&color[#B87333]>Copper"
+          - if <context.item.flag[set]> == Ender:
+            - inventory flag slot:<[InventorySlot]> tier:Copper
+            - inventory adjust slot:<[InventorySlot]> lore:<player.item_in_hand.lore.replace[<&color[#FFA500]>Tier: None].with[<&color[#B87333]>Tier: Copper]>
+            - if <context.item.material.name> == leather_helmet:
+              - inventory adjust slot:<[InventorySlot]> material:chainmail_helmet
+            - narrate "<proc[servername]> <&color[#87CEEB]>Your Ender Helmet is now <&color[#B87333]>Copper"
+    ## Chestplate ##
+        - if <context.item.flag[armorpiece]> == Chestplate:
+          - take cursoritem quantity:1
+          - if <context.item.flag[set]> == Voting:
+            - inventory flag slot:<[InventorySlot]> tier:Copper
+            - inventory adjust slot:<[InventorySlot]> lore:<player.item_in_hand.lore.replace[<&color[#FFA500]>Tier: None].with[<&color[#B87333]>Tier: Copper]>
+            - if <context.item.material.name> == leather_Chestplate:
+              - inventory adjust slot:<[InventorySlot]> material:chainmail_Chestplate
+            - narrate "<proc[servername]> <&color[#87CEEB]>Your Voting Chestplate is now <&color[#B87333]>Copper"
+          - if <context.item.flag[set]> == Mortal:
+            - inventory flag slot:<[InventorySlot]> tier:Copper
+            - inventory adjust slot:<[InventorySlot]> lore:<player.item_in_hand.lore.replace[<&color[#FFA500]>Tier: None].with[<&color[#B87333]>Tier: Copper]>
+            - if <context.item.material.name> == leather_Chestplate:
+              - inventory adjust slot:<[InventorySlot]> material:chainmail_Chestplate
+            - narrate "<proc[servername]> <&color[#87CEEB]>Your Mortal Chestplate is now <&color[#B87333]>Copper"
+          - if <context.item.flag[set]> == Philosopher:
+            - inventory flag slot:<[InventorySlot]> tier:Copper
+            - inventory adjust slot:<[InventorySlot]> lore:<player.item_in_hand.lore.replace[<&color[#FFA500]>Tier: None].with[<&color[#B87333]>Tier: Copper]>
+            - if <context.item.material.name> == leather_Chestplate:
+              - inventory adjust slot:<[InventorySlot]> material:chainmail_Chestplate
+            - narrate "<proc[servername]> <&color[#87CEEB]>Your Philosopher Chestplate is now <&color[#B87333]>Copper"
+          - if <context.item.flag[set]> == Seer:
+            - inventory flag slot:<[InventorySlot]> tier:Copper
+            - inventory adjust slot:<[InventorySlot]> lore:<player.item_in_hand.lore.replace[<&color[#FFA500]>Tier: None].with[<&color[#B87333]>Tier: Copper]>
+            - if <context.item.material.name> == leather_Chestplate:
+              - inventory adjust slot:<[InventorySlot]> material:chainmail_Chestplate
+            - narrate "<proc[servername]> <&color[#87CEEB]>Your Seer Chestplate is now <&color[#B87333]>Copper"
+          - if <context.item.flag[set]> == Deity:
+            - inventory flag slot:<[InventorySlot]> tier:Copper
+            - inventory adjust slot:<[InventorySlot]> lore:<player.item_in_hand.lore.replace[<&color[#FFA500]>Tier: None].with[<&color[#B87333]>Tier: Copper]>
+            - if <context.item.material.name> == leather_Chestplate:
+              - inventory adjust slot:<[InventorySlot]> material:chainmail_Chestplate
+            - narrate "<proc[servername]> <&color[#87CEEB]>Your Deity Chestplate is now <&color[#B87333]>Copper"
+          - if <context.item.flag[set]> == Beekeeper:
+            - inventory flag slot:<[InventorySlot]> tier:Copper
+            - inventory adjust slot:<[InventorySlot]> lore:<player.item_in_hand.lore.replace[<&color[#FFA500]>Tier: None].with[<&color[#B87333]>Tier: Copper]>
+            - if <context.item.material.name> == leather_Chestplate:
+              - inventory adjust slot:<[InventorySlot]> material:chainmail_Chestplate
+            - narrate "<proc[servername]> <&color[#87CEEB]>Your Beekeeper Chestplate is now <&color[#B87333]>Copper"
+          - if <context.item.flag[set]> == Ender:
+            - inventory flag slot:<[InventorySlot]> tier:Copper
+            - inventory adjust slot:<[InventorySlot]> lore:<player.item_in_hand.lore.replace[<&color[#FFA500]>Tier: None].with[<&color[#B87333]>Tier: Copper]>
+            - if <context.item.material.name> == leather_Chestplate:
+              - inventory adjust slot:<[InventorySlot]> material:chainmail_Chestplate
+            - narrate "<proc[servername]> <&color[#87CEEB]>Your Ender Chestplate is now <&color[#B87333]>Copper"
+    ## Leggings ##
+        - if <context.item.flag[armorpiece]> == Leggings:
+          - take cursoritem quantity:1
+          - if <context.item.flag[set]> == Voting:
+            - inventory flag slot:<[InventorySlot]> tier:Copper
+            - inventory adjust slot:<[InventorySlot]> lore:<player.item_in_hand.lore.replace[<&color[#FFA500]>Tier: None].with[<&color[#B87333]>Tier: Copper]>
+            - if <context.item.material.name> == leather_Leggings:
+              - inventory adjust slot:<[InventorySlot]> material:chainmail_Leggings
+            - narrate "<proc[servername]> <&color[#87CEEB]>Your Voting Leggings is now <&color[#B87333]>Copper"
+          - if <context.item.flag[set]> == Mortal:
+            - inventory flag slot:<[InventorySlot]> tier:Copper
+            - inventory adjust slot:<[InventorySlot]> lore:<player.item_in_hand.lore.replace[<&color[#FFA500]>Tier: None].with[<&color[#B87333]>Tier: Copper]>
+            - if <context.item.material.name> == leather_Leggings:
+              - inventory adjust slot:<[InventorySlot]> material:chainmail_Leggings
+            - narrate "<proc[servername]> <&color[#87CEEB]>Your Mortal Leggings is now <&color[#B87333]>Copper"
+          - if <context.item.flag[set]> == Philosopher:
+            - inventory flag slot:<[InventorySlot]> tier:Copper
+            - inventory adjust slot:<[InventorySlot]> lore:<player.item_in_hand.lore.replace[<&color[#FFA500]>Tier: None].with[<&color[#B87333]>Tier: Copper]>
+            - if <context.item.material.name> == leather_Leggings:
+              - inventory adjust slot:<[InventorySlot]> material:chainmail_Leggings
+            - narrate "<proc[servername]> <&color[#87CEEB]>Your Philosopher Leggings is now <&color[#B87333]>Copper"
+          - if <context.item.flag[set]> == Seer:
+            - inventory flag slot:<[InventorySlot]> tier:Copper
+            - inventory adjust slot:<[InventorySlot]> lore:<player.item_in_hand.lore.replace[<&color[#FFA500]>Tier: None].with[<&color[#B87333]>Tier: Copper]>
+            - if <context.item.material.name> == leather_Leggings:
+              - inventory adjust slot:<[InventorySlot]> material:chainmail_Leggings
+            - narrate "<proc[servername]> <&color[#87CEEB]>Your Seer Leggings is now <&color[#B87333]>Copper"
+          - if <context.item.flag[set]> == Deity:
+            - inventory flag slot:<[InventorySlot]> tier:Copper
+            - inventory adjust slot:<[InventorySlot]> lore:<player.item_in_hand.lore.replace[<&color[#FFA500]>Tier: None].with[<&color[#B87333]>Tier: Copper]>
+            - if <context.item.material.name> == leather_Leggings:
+              - inventory adjust slot:<[InventorySlot]> material:chainmail_Leggings
+            - narrate "<proc[servername]> <&color[#87CEEB]>Your Deity Leggings is now <&color[#B87333]>Copper"
+          - if <context.item.flag[set]> == Beekeeper:
+            - inventory flag slot:<[InventorySlot]> tier:Copper
+            - inventory adjust slot:<[InventorySlot]> lore:<player.item_in_hand.lore.replace[<&color[#FFA500]>Tier: None].with[<&color[#B87333]>Tier: Copper]>
+            - if <context.item.material.name> == leather_Leggings:
+              - inventory adjust slot:<[InventorySlot]> material:chainmail_Leggings
+            - narrate "<proc[servername]> <&color[#87CEEB]>Your Beekeeper Leggings is now <&color[#B87333]>Copper"
+          - if <context.item.flag[set]> == Ender:
+            - inventory flag slot:<[InventorySlot]> tier:Copper
+            - inventory adjust slot:<[InventorySlot]> lore:<player.item_in_hand.lore.replace[<&color[#FFA500]>Tier: None].with[<&color[#B87333]>Tier: Copper]>
+            - if <context.item.material.name> == leather_Leggings:
+              - inventory adjust slot:<[InventorySlot]> material:chainmail_Leggings
+            - narrate "<proc[servername]> <&color[#87CEEB]>Your Ender Leggings is now <&color[#B87333]>Copper"
+    ## Boots ##
+        - if <context.item.flag[armorpiece]> == Boots:
+          - take cursoritem quantity:1
+          - if <context.item.flag[set]> == Voting:
+            - inventory flag slot:<[InventorySlot]> tier:Copper
+            - inventory adjust slot:<[InventorySlot]> lore:<player.item_in_hand.lore.replace[<&color[#FFA500]>Tier: None].with[<&color[#B87333]>Tier: Copper]>
+            - if <context.item.material.name> == leather_Boots:
+              - inventory adjust slot:<[InventorySlot]> material:chainmail_Boots
+            - narrate "<proc[servername]> <&color[#87CEEB]>Your Voting Boots is now <&color[#B87333]>Copper"
+          - if <context.item.flag[set]> == Mortal:
+            - inventory flag slot:<[InventorySlot]> tier:Copper
+            - inventory adjust slot:<[InventorySlot]> lore:<player.item_in_hand.lore.replace[<&color[#FFA500]>Tier: None].with[<&color[#B87333]>Tier: Copper]>
+            - if <context.item.material.name> == leather_Boots:
+              - inventory adjust slot:<[InventorySlot]> material:chainmail_Boots
+            - narrate "<proc[servername]> <&color[#87CEEB]>Your Mortal Boots is now <&color[#B87333]>Copper"
+          - if <context.item.flag[set]> == Philosopher:
+            - inventory flag slot:<[InventorySlot]> tier:Copper
+            - inventory adjust slot:<[InventorySlot]> lore:<player.item_in_hand.lore.replace[<&color[#FFA500]>Tier: None].with[<&color[#B87333]>Tier: Copper]>
+            - if <context.item.material.name> == leather_Boots:
+              - inventory adjust slot:<[InventorySlot]> material:chainmail_Boots
+            - narrate "<proc[servername]> <&color[#87CEEB]>Your Philosopher Boots is now <&color[#B87333]>Copper"
+          - if <context.item.flag[set]> == Seer:
+            - inventory flag slot:<[InventorySlot]> tier:Copper
+            - inventory adjust slot:<[InventorySlot]> lore:<player.item_in_hand.lore.replace[<&color[#FFA500]>Tier: None].with[<&color[#B87333]>Tier: Copper]>
+            - if <context.item.material.name> == leather_Boots:
+              - inventory adjust slot:<[InventorySlot]> material:chainmail_Boots
+            - narrate "<proc[servername]> <&color[#87CEEB]>Your Seer Boots is now <&color[#B87333]>Copper"
+          - if <context.item.flag[set]> == Deity:
+            - inventory flag slot:<[InventorySlot]> tier:Copper
+            - inventory adjust slot:<[InventorySlot]> lore:<player.item_in_hand.lore.replace[<&color[#FFA500]>Tier: None].with[<&color[#B87333]>Tier: Copper]>
+            - if <context.item.material.name> == leather_Boots:
+              - inventory adjust slot:<[InventorySlot]> material:chainmail_Boots
+            - narrate "<proc[servername]> <&color[#87CEEB]>Your Deity Boots is now <&color[#B87333]>Copper"
+          - if <context.item.flag[set]> == Beekeeper:
+            - inventory flag slot:<[InventorySlot]> tier:Copper
+            - inventory adjust slot:<[InventorySlot]> lore:<player.item_in_hand.lore.replace[<&color[#FFA500]>Tier: None].with[<&color[#B87333]>Tier: Copper]>
+            - if <context.item.material.name> == leather_Boots:
+              - inventory adjust slot:<[InventorySlot]> material:chainmail_Boots
+            - narrate "<proc[servername]> <&color[#87CEEB]>Your Beekeeper Boots is now <&color[#B87333]>Copper"
+          - if <context.item.flag[set]> == Ender:
+            - inventory flag slot:<[InventorySlot]> tier:Copper
+            - inventory adjust slot:<[InventorySlot]> lore:<player.item_in_hand.lore.replace[<&color[#FFA500]>Tier: None].with[<&color[#B87333]>Tier: Copper]>
+            - if <context.item.material.name> == leather_Boots:
+              - inventory adjust slot:<[InventorySlot]> material:chainmail_Boots
+            - narrate "<proc[servername]> <&color[#87CEEB]>Your Ender Boots is now <&color[#B87333]>Copper"
+
+    ## Tools and Weapons ##
+        - if <context.item.flag[toolweapon]> == Axe:
+          - take cursoritem quantity:1
+          - if <context.item.flag[set]> == Voting:
+            - inventory flag slot:<[InventorySlot]> tier:Copper
+            - inventory adjust slot:<[InventorySlot]> lore:<player.item_in_hand.lore.replace[<&color[#FFA500]>Tier: None].with[<&color[#B87333]>Tier: Copper]>
+            - narrate "<proc[servername]> <&color[#87CEEB]>Your Voting Axe is now <&color[#B87333]>Copper"
+        - if <context.item.flag[toolweapon]> == Bow:
+          - take cursoritem quantity:1
+          - if <context.item.flag[set]> == Voting:
+            - inventory flag slot:<[InventorySlot]> tier:Copper
+            - inventory adjust slot:<[InventorySlot]> lore:<player.item_in_hand.lore.replace[<&color[#FFA500]>Tier: None].with[<&color[#B87333]>Tier: Copper]>
+            - narrate "<proc[servername]> <&color[#87CEEB]>Your Voting Bow is now <&color[#B87333]>Copper"
+        - if <context.item.flag[toolweapon]> == Crossbow:
+          - take cursoritem quantity:1
+          - if <context.item.flag[set]> == Voting:
+            - inventory flag slot:<[InventorySlot]> tier:Copper
+            - inventory adjust slot:<[InventorySlot]> lore:<player.item_in_hand.lore.replace[<&color[#FFA500]>Tier: None].with[<&color[#B87333]>Tier: Copper]>
+            - narrate "<proc[servername]> <&color[#87CEEB]>Your Voting Crossbow is now <&color[#B87333]>Copper"
+        - if <context.item.flag[toolweapon]> == FishingRod:
+          - take cursoritem quantity:1
+          - if <context.item.flag[set]> == Voting:
+            - inventory flag slot:<[InventorySlot]> tier:Copper
+            - inventory adjust slot:<[InventorySlot]> lore:<player.item_in_hand.lore.replace[<&color[#FFA500]>Tier: None].with[<&color[#B87333]>Tier: Copper]>
+            - narrate "<proc[servername]> <&color[#87CEEB]>Your Voting Fishing Rod is now <&color[#B87333]>Copper"
+        - if <context.item.flag[toolweapon]> == Hoe:
+          - take cursoritem quantity:1
+          - if <context.item.flag[set]> == Voting:
+            - inventory flag slot:<[InventorySlot]> tier:Copper
+            - inventory adjust slot:<[InventorySlot]> lore:<player.item_in_hand.lore.replace[<&color[#FFA500]>Tier: None].with[<&color[#B87333]>Tier: Copper]>
+            - narrate "<proc[servername]> <&color[#87CEEB]>Your Voting Hoe is now <&color[#B87333]>Copper"
+        - if <context.item.flag[toolweapon]> == Pickaxe:
+          - take cursoritem quantity:1
+          - if <context.item.flag[set]> == Voting:
+            - inventory flag slot:<[InventorySlot]> tier:Copper
+            - inventory adjust slot:<[InventorySlot]> lore:<player.item_in_hand.lore.replace[<&color[#FFA500]>Tier: None].with[<&color[#B87333]>Tier: Copper]>
+            - narrate "<proc[servername]> <&color[#87CEEB]>Your Voting Pickaxe is now <&color[#B87333]>Copper"
+        - if <context.item.flag[toolweapon]> == Shears:
+          - take cursoritem quantity:1
+          - if <context.item.flag[set]> == Voting:
+            - inventory flag slot:<[InventorySlot]> tier:Copper
+            - inventory adjust slot:<[InventorySlot]> lore:<player.item_in_hand.lore.replace[<&color[#FFA500]>Tier: None].with[<&color[#B87333]>Tier: Copper]>
+            - narrate "<proc[servername]> <&color[#87CEEB]>Your Voting Shears is now <&color[#B87333]>Copper"
+        - if <context.item.flag[toolweapon]> == Shield:
+          - take cursoritem quantity:1
+          - if <context.item.flag[set]> == Voting:
+            - inventory flag slot:<[InventorySlot]> tier:Copper
+            - inventory adjust slot:<[InventorySlot]> lore:<player.item_in_hand.lore.replace[<&color[#FFA500]>Tier: None].with[<&color[#B87333]>Tier: Copper]>
+            - narrate "<proc[servername]> <&color[#87CEEB]>Your Voting Shield is now <&color[#B87333]>Copper"
+        - if <context.item.flag[toolweapon]> == Shovel:
+          - take cursoritem quantity:1
+          - if <context.item.flag[set]> == Voting:
+            - inventory flag slot:<[InventorySlot]> tier:Copper
+            - inventory adjust slot:<[InventorySlot]> lore:<player.item_in_hand.lore.replace[<&color[#FFA500]>Tier: None].with[<&color[#B87333]>Tier: Copper]>
+            - narrate "<proc[servername]> <&color[#87CEEB]>Your Voting Shovel is now <&color[#B87333]>Copper"
+        - if <context.item.flag[toolweapon]> == Sword:
+          - take cursoritem quantity:1
+          - if <context.item.flag[set]> == Voting:
+            - inventory flag slot:<[InventorySlot]> tier:Copper
+            - inventory adjust slot:<[InventorySlot]> lore:<player.item_in_hand.lore.replace[<&color[#FFA500]>Tier: None].with[<&color[#B87333]>Tier: Copper]>
+            - narrate "<proc[servername]> <&color[#87CEEB]>Your Voting Sword is now <&color[#B87333]>Copper"
+        - if <context.item.flag[toolweapon]> == Trident:
+          - take cursoritem quantity:1
+          - if <context.item.flag[set]> == Voting:
+            - inventory flag slot:<[InventorySlot]> tier:Copper
+            - inventory adjust slot:<[InventorySlot]> lore:<player.item_in_hand.lore.replace[<&color[#FFA500]>Tier: None].with[<&color[#B87333]>Tier: Copper]>
+            - narrate "<proc[servername]> <&color[#87CEEB]>Your Voting Trident is now <&color[#B87333]>Copper"

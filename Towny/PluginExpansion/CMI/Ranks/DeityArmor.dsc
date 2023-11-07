@@ -33,7 +33,7 @@ DeityHelmet_Item:
       PreventEnchant: true
       set: Deity
       tier: None
-      armorpiece: Deity_Helmet
+      armorpiece: Helmet
 
 DeityChestplate_Item:
     type: item
@@ -68,7 +68,7 @@ DeityChestplate_Item:
       PreventEnchant: true
       set: Deity
       tier: None
-      armorpiece: Deity_Chestplate
+      armorpiece: Chestplate
 
 DeityLeggings_Item:
     type: item
@@ -104,7 +104,7 @@ DeityLeggings_Item:
       PreventEnchant: true
       set: Deity
       tier: None
-      armorpiece: Deity_Leggings
+      armorpiece: Leggings
 
 DeityBoots_Item:
     type: item
@@ -140,7 +140,7 @@ DeityBoots_Item:
       PreventEnchant: true
       set: Deity
       tier: None
-      armorpiece: Deity_Boots
+      armorpiece: Boots
 
 DeityArmor_Handler:
     type: world

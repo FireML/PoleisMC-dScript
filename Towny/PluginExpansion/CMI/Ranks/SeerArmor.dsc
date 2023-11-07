@@ -32,7 +32,7 @@ SeerHelmet_Item:
       PreventEnchant: true
       set: Seer
       tier: None
-      armorpiece: Seer_Helmet
+      armorpiece: Helmet
 
 SeerChestplate_Item:
     type: item
@@ -66,7 +66,7 @@ SeerChestplate_Item:
       PreventEnchant: true
       set: Seer
       tier: None
-      armorpiece: Seer_Chestplate
+      armorpiece: Chestplate
 
 SeerLeggings_Item:
     type: item
@@ -101,7 +101,7 @@ SeerLeggings_Item:
       PreventEnchant: true
       set: Seer
       tier: None
-      armorpiece: Seer_Leggings
+      armorpiece: Leggings
 
 SeerBoots_Item:
     type: item
@@ -136,7 +136,7 @@ SeerBoots_Item:
       PreventEnchant: true
       set: Seer
       tier: None
-      armorpiece: Seer_Boots
+      armorpiece: Boots
 
 SeerArmor_Handler:
     type: world
