@@ -10,7 +10,7 @@ VotingPickaxe_Item:
     flags:
       PreventAnvil: true
       PreventEnchant: true
-      set: Pickaxe
+      set: Voting
       tier: None
       toolweapon: Voting_Pickaxe
     enchantments:
