@@ -1,0 +1,19 @@
+## Job Perk Sets
+
+Beekeeper Set -> PluginExpansion/JobsReborn/JobPerks/Aristos/BeekeeperSuit.dsc
+
+Ender Set -> PluginExpansion/JobsReborn/JobPerks/VoidKhaos/EnderArmor.dsc
+
+## Voting Set
+
+Voting Set -> PluginExpansion/VotingPlugin/Voting Items/VotingArmor.dsc
+
+## Rank Sets
+
+Deity Set -> PluginExpansion/CMI/Ranks/DeityArmor.dsc
+
+Seer Set -> PluginExpansion/CMI/Ranks/SeerArmor.dsc
+
+Philosopher Set -> PluginExpansion/CMI/Ranks/PhilosopherArmor.dsc
+
+Mortal Set -> PluginExpansion/CMI/Ranks/MortalArmor.dsc

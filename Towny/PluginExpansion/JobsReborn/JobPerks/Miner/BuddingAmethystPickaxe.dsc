@@ -31,7 +31,7 @@ BuddingAmethystPickaxe_Handler:
         - if <player.has_permission[poleis.jobperk.miner.0].not>:
           - narrate "<proc[servername]> <&c>You must be a level 25 <&color[#858177]>Miner <&c>to use this!"
           - determine cancelled
-        - drop if:<player.has_flag[NoAmethystProtect]> budding_amethyst <context.location> quantity:1
+        - drop budding_amethyst <context.location> quantity:1
         - inventory flag slot:hand uses:<player.item_in_hand.flag[uses].if_null[0].sub[1]>
         - if <player.item_in_hand.flag[uses].if_null[0]> <= 0:
             - take iteminhand quantity:1

@@ -452,6 +452,15 @@ PT_Spawners_ApplyCoreCooldown:
   - stop if:<player.exists.not>
   - stop if:<[entityType].exists.not>
   - stop if:<player.has_flag[coreCooldown.<[entityType]>]>
+  - run pt_spawners_applycorecooldown_flags def:<player>|<[entityType]>
+
+PT_Spawners_ApplyCoreCooldown_Flags:
+  type: task
+  definitions: __player|entityType
+  debug: false
+  script:
+  - stop if:<player.exists.not>
+  - stop if:<[entityType].exists.not>
   - flag <player> coreCooldown.<[entityType]>
   - wait 15m
   - flag <player> coreCooldown.<[entityType]>:!
