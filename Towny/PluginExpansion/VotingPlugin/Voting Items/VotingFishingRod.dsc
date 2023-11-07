@@ -7,6 +7,8 @@ VotingFishingRod_Item:
     - <empty>
     - <&color[#FFA500]>A Fishing Rod obtained
     - <&color[#FFA500]>only from the vote shop.
+    - <empty>
+    - <&color[#FFA500]>Tier: None
     flags:
       PreventAnvil: true
       PreventEnchant: true
