@@ -1,6 +1,6 @@
 CopperTier_Shard_Handler:
     type: world
-    debug: true
+    debug: false
     events:
         on player right clicks item in inventory with:CopperTier_Shard_Item:
         - determine passively cancelled
