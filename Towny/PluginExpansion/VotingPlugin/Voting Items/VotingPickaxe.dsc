@@ -12,7 +12,7 @@ VotingPickaxe_Item:
       PreventEnchant: true
       set: Voting
       tier: None
-      toolweapon: Voting_Pickaxe
+      toolweapon: Pickaxe
     enchantments:
     - efficiency:5
     - unbreaking:4
