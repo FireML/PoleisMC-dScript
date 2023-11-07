@@ -10,7 +10,7 @@ VotingHoe_Item:
     flags:
       PreventAnvil: true
       PreventEnchant: true
-      set: Hoe
+      set: Voting
       tier: None
       toolweapon: Hoe
     enchantments:

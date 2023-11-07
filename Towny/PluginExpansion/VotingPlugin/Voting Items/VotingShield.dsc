@@ -10,7 +10,7 @@ VotingShield_Item:
     flags:
       PreventAnvil: true
       PreventEnchant: true
-      set: Shield
+      set: Voting
       tier: None
       toolweapon: Shield
     enchantments:

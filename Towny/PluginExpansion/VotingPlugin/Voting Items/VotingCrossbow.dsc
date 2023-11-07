@@ -10,7 +10,7 @@ VotingCrossbow_Item:
     flags:
       PreventAnvil: true
       PreventEnchant: true
-      set: Crossbow
+      set: Voting
       tier: None
       toolweapon: Crossbow
     enchantments:

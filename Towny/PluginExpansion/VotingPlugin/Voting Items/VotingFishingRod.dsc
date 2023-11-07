@@ -10,7 +10,7 @@ VotingFishingRod_Item:
     flags:
       PreventAnvil: true
       PreventEnchant: true
-      set: Fishing
+      set: Voting
       tier: None
       toolweapon: FishingRod
     enchantments:
