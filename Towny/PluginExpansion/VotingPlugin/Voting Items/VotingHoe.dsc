@@ -7,6 +7,8 @@ VotingHoe_Item:
     - <empty>
     - <&color[#FFA500]>A Hoe obtained only
     - <&color[#FFA500]>from the vote shop.
+    - <empty>
+    - <&color[#FFA500]>Tier: None
     flags:
       PreventAnvil: true
       PreventEnchant: true
