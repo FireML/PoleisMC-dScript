@@ -10,7 +10,7 @@ VotingSword_Item:
     flags:
       PreventAnvil: true
       PreventEnchant: true
-      set: Sword
+      set: Voting
       tier: None
       toolweapon: Sword
     enchantments:
