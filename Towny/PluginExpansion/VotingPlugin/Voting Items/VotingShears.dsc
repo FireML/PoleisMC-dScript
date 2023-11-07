@@ -10,7 +10,7 @@ VotingShears_Item:
     flags:
       PreventAnvil: true
       PreventEnchant: true
-      set: Shears
+      set: Voting
       tier: None
       toolweapon: Shears
     enchantments:
