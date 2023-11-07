@@ -15,7 +15,7 @@ CompressedAcaciaLog_Item:
             - Acacia_Log|Acacia_Log|Acacia_Log
             - Acacia_Log|Acacia_Log|Acacia_Log
 
-CompressedAcaciaLogBlock_Uncraft:
+CompressedAcaciaLog_Uncraft:
     type: item
     debug: false
     material: Acacia_Log
@@ -23,5 +23,5 @@ CompressedAcaciaLogBlock_Uncraft:
     recipes:
         1:
             type: shapeless
-            input: CompressedAcacia_Log_Item
+            input: CompressedAcaciaLog_Item
             output_quantity: 9

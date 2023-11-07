@@ -15,7 +15,7 @@ CompressedBirchLog_Item:
             - Birch_Log|Birch_Log|Birch_Log
             - Birch_Log|Birch_Log|Birch_Log
 
-CompressedBirchLogBlock_Uncraft:
+CompressedBirchLog_Uncraft:
     type: item
     debug: false
     material: Birch_Log
@@ -23,5 +23,5 @@ CompressedBirchLogBlock_Uncraft:
     recipes:
         1:
             type: shapeless
-            input: CompressedBirch_Log_Item
+            input: CompressedBirchLog_Item
             output_quantity: 9

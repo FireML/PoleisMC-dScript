@@ -23,5 +23,5 @@ CompressedMangroveLog_Uncraft:
     recipes:
         1:
             type: shapeless
-            input: CompressedMangrove_Log_Item
+            input: CompressedMangroveLog_Item
             output_quantity: 9

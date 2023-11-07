@@ -15,7 +15,7 @@ CompressedDarkOakLog_Item:
             - Dark_Oak_Log|Dark_Oak_Log|Dark_Oak_Log
             - Dark_Oak_Log|Dark_Oak_Log|Dark_Oak_Log
 
-CompressedDarkOakLogBlock_Uncraft:
+CompressedDarkOakLog_Uncraft:
     type: item
     debug: false
     material: Dark_Oak_Log
@@ -23,5 +23,5 @@ CompressedDarkOakLogBlock_Uncraft:
     recipes:
         1:
             type: shapeless
-            input: CompressedDark_Oak_Log_Item
+            input: CompressedDarkOakLog_Item
             output_quantity: 9

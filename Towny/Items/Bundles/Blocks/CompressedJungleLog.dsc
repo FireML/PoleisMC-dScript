@@ -23,5 +23,5 @@ CompressedJungleLog_Uncraft:
     recipes:
         1:
             type: shapeless
-            input: CompressedJungle_Log_Item
+            input: CompressedJungleLog_Item
             output_quantity: 9

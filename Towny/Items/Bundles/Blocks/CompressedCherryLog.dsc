@@ -23,5 +23,5 @@ CompressedCherryLog_Uncraft:
     recipes:
         1:
             type: shapeless
-            input: CompressedCherry_Log_Item
+            input: CompressedCherryLog_Item
             output_quantity: 9

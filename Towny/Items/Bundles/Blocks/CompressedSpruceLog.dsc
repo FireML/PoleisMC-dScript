@@ -15,7 +15,7 @@ CompressedSpruceLog_Item:
             - Spruce_Log|Spruce_Log|Spruce_Log
             - Spruce_Log|Spruce_Log|Spruce_Log
 
-CompressedSpruceLogBlock_Uncraft:
+CompressedSpruceLog_Uncraft:
     type: item
     debug: false
     material: Spruce_Log
@@ -23,5 +23,5 @@ CompressedSpruceLogBlock_Uncraft:
     recipes:
         1:
             type: shapeless
-            input: CompressedSpruce_Log_Item
+            input: CompressedSpruceLog_Item
             output_quantity: 9
