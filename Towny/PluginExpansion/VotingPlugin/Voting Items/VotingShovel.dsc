@@ -10,7 +10,7 @@ VotingShovel_Item:
     flags:
       PreventAnvil: true
       PreventEnchant: true
-      set: Shovel
+      set: Voting
       tier: None
       toolweapon: Shovel
     enchantments:
