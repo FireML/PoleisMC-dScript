@@ -10,7 +10,7 @@ VotingAxe_Item:
     flags:
       PreventAnvil: true
       PreventEnchant: true
-      set: Axe
+      set: Voting
       tier: None
       toolweapon: Axe
     enchantments:
