@@ -61,9 +61,15 @@ ArmorTieringSystem_Handler:
             - cast FAST_DIGGING duration:infinite amplifier:1 no_ambient hide_particles no_clear
             - narrate "<proc[servername]> <&color[#87CEEB]>You now have Haste II & Fire Resistance I bonus!"
         on item takes damage:
+        - if <context.item.proc[hasarmortierbonus_proc].context[<player>|Redstone]>:
+            - if <util.random_chance[16]>:
+              - adjust <proc[HasFullArmorSet_Proc]> durability:0
         - if <context.item.proc[hasarmortierbonus_proc].context[<player>|iron]>:
-            - if <util.random_chance[17]>:
+            - if <util.random_chance[9]>:
+              - adjust <proc[HasFullArmorSet_Proc]> durability:0
+        - if <context.item.proc[hasarmortierbonus_proc].context[<player>|iron]>:
+            - if <util.random_chance[6]>:
               - adjust <proc[HasFullArmorSet_Proc]> durability:0
         - if <context.item.proc[hasarmortierbonus_proc].context[<player>|Emerald]>:
-            - if <util.random_chance[25]>:
+            - if <util.random_chance[4]>:
               - adjust <proc[HasFullArmorSet_Proc]> durability:0
