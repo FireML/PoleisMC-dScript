@@ -46,12 +46,12 @@ Explorer_GUI_Recipe:
     material: lectern
     display name: <&color[#1e8005]>Explorer Level 25
     lore:
-    -    <&f><&n>Level 25 Recipe: Fast Boots
-    - <&b>╾⊰ Boots that will increase
-    - <&b>╾⊰ movement speed 50%
+    -    <&f><&n>Level 25 Recipe: TBD
+    - <&b>╾⊰ This perk is under
+    - <&b>╾⊰ Construction!
     - <empty>
-    - <&b>╾⊰ Use a Crafting Table to craft
-    - <&b>╾⊰ /recipe goldenboots
+    - <&b>╾⊰ Please be patient!
+    - <&b>╾⊰
     - <empty>
     flags:
       permission: poleis.jobperk.Explorer.0

@@ -14,7 +14,6 @@ CopperTier_Shard_Item:
     - <&color[#87CEEB]>If applicable: Add level 1 useful enchants (all)
     - <&color[#87CEEB]>+4.25% Knockback Resistance
     - <&color[#87CEEB]>+4.25% Increase to attack speed
-    - <&color[#87CEEB]>+3% Faster Eating/Drinking
     - <&color[#87CEEB]>Faster health regeneration (requires full Copper Tier Set to be worn)
     - <empty>
     - <&color[#B87333]>Right click a None tier armor
@@ -48,10 +47,9 @@ GoldTier_Shard_Item:
     - <&color[#FDDC5C]>your armor to the next level.
     - <empty>
     - <&color[#87CEEB]><&n>Will update the following to the piece<&co>
-    - <&color[#87CEEB]>If applicable: Add level to max level 5 enchants
+    - <&color[#87CEEB]>If applicable: Add level to max level 5 useful enchants
     - <&color[#87CEEB]>+2% Attack Damage
     - <&color[#87CEEB]>+2% Attack Speed
-    - <&color[#87CEEB]>+2% Faster Eating/Drinking
     - <&color[#87CEEB]>Luck I (requires full Gold Tier Set to be worn)
     - <empty>
     - <&color[#FFD700]>Right click Copper tiered armor
@@ -85,7 +83,7 @@ LapisTier_Shard_Item:
     - <&color[#ADD8E6]>your armor to the next level.
     - <empty>
     - <&color[#87CEEB]><&n>Will update the following to the piece<&co>
-    - <&color[#87CEEB]>If applicable: Add level to max level 5, 3, and 4 enchants
+    - <&color[#87CEEB]>If applicable: Add level to max level 3, 4, & 5 useful enchants
     - <&color[#87CEEB]>+2% Knockback Resistance
     - <&color[#87CEEB]>+4.25% Attack Damage
     - <&color[#87CEEB]>+2 Armor Toughness
@@ -122,7 +120,7 @@ RedstoneTier_Shard_Item:
     - <&color[#FFCCCB]>your armor to the next level.
     - <empty>
     - <&color[#87CEEB]><&n>Will update the following to the piece<&co>
-    - <&color[#87CEEB]>If applicable: Add level to max level 5 and 4 enchants
+    - <&color[#87CEEB]>If applicable: Add level to max level 4 & 5 enchants
     - <&color[#87CEEB]>+1 Armor
     - <&color[#87CEEB]>+17% More overall durability
     - <&color[#87CEEB]>Faster health regeneration (requires full Redstone Tier Set to be worn)
@@ -159,7 +157,7 @@ IronTier_Shard_Item:
     - <&color[#D3D3D3]>your armor to the next level.
     - <empty>
     - <&color[#87CEEB]><&n>Will update the following to the piece<&co>
-    - <&color[#87CEEB]>All current enchants at max level
+    - <&color[#87CEEB]>All useful enchants at max vanilla level
     - <&color[#87CEEB]>+1 Armor Toughness
     - <&color[#87CEEB]>+17% Less Durability Use
     - <&color[#87CEEB]>+1 Max health

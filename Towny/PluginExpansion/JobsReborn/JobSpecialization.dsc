@@ -123,7 +123,7 @@ JobSpecializationHandler:
 
 Specialization_PermissionGiver:
     type: task
-    debug: true
+    debug: false
     script:
     - stop if:<player.exists.not>
     - stop if:<[job].exists.not>
