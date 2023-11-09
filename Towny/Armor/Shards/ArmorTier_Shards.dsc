@@ -122,7 +122,7 @@ RedstoneTier_Shard_Item:
     - <&color[#87CEEB]><&n>Will update the following to the piece<&co>
     - <&color[#87CEEB]>If applicable: Add level to max level 4 & 5 enchants
     - <&color[#87CEEB]>+1 Armor
-    - <&color[#87CEEB]>+17% More overall durability
+    - <&color[#87CEEB]>+16% Less Durability Use
     - <&color[#87CEEB]>Faster health regeneration (requires full Redstone Tier Set to be worn)
     - <&color[#87CEEB]>Luck II (requires full Redstone Tier Set to be worn)
     - <empty>
@@ -159,7 +159,7 @@ IronTier_Shard_Item:
     - <&color[#87CEEB]><&n>Will update the following to the piece<&co>
     - <&color[#87CEEB]>All useful enchants at max vanilla level
     - <&color[#87CEEB]>+1 Armor Toughness
-    - <&color[#87CEEB]>+17% Less Durability Use
+    - <&color[#87CEEB]>+9% Less Durability Use
     - <&color[#87CEEB]>+1 Max health
     - <&color[#87CEEB]>Wither I (requires full Iron Tier Set to be worn)
     - <empty>
@@ -195,7 +195,7 @@ DiamondTier_Shard_Item:
     - <&color[#87CEEB]><&n>Will update the following to the piece<&co>
     - <&color[#87CEEB]>+1 to all max vanilla enchant levels
     - <&color[#87CEEB]>+1 Armor
-    - <&color[#87CEEB]>+8% More Durability
+    - <&color[#87CEEB]>+6% Less Durability Use
     - <&color[#87CEEB]>Wither II (requires full Diamond Tier Set to be worn)
     - <&color[#87CEEB]>Haste I (requires full Diamond Tier Set to be worn)
     - <empty>
@@ -229,7 +229,7 @@ EmeraldTier_Shard_Item:
     - <&color[#CCE1CB]>your armor to the next level.
     - <empty>
     - <&color[#87CEEB]><&n>Will update the following to the piece<&co>
-    - <&color[#87CEEB]>+8% Less Durability Use
+    - <&color[#87CEEB]>+4% Less Durability Use
     - <&color[#87CEEB]>+1 Max health
     - <&color[#87CEEB]>Haste II (requires full set to be worn and Emerald Tier)
     - <&color[#87CEEB]>Fire Resistance I (requires full Emerald Tier Set to be worn)
