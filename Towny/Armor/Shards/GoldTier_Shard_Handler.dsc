@@ -25,21 +25,17 @@ GoldTier_Shard_Handler:
         - narrate "<proc[servername]> <&color[#87CEEB]>Your <[TriggerItem].flag[set].if_null[UnknownSet]> <[TriggerItem].flag[armorpiece].if_null[UnknownPiece]> has been upgraded to <&color[#FFA500]>Gold<&color[#87CEEB]>!"
     ## Head ##
         - if <[TriggerItem].flag[armorpiece].if_null[]> == Helmet:
-          - inventory adjust slot:<[InventorySlot]> add_attribute_modifiers:[generic_knockback_resistance=<list[<map[operation=ADD_NUMBER;amount=0.0425;slot=head]>]>]
           - inventory adjust slot:<[InventorySlot]> add_attribute_modifiers:[generic_attack_speed=<list[<map[operation=ADD_NUMBER;amount=0.25;slot=head]>]>]
           - inventory adjust slot:<[InventorySlot]> add_attribute_modifiers:[generic_attack_damage=<list[<map[operation=ADD_NUMBER;amount=0.08;slot=head]>]>]
     ## Chest ##
         - if <[TriggerItem].flag[armorpiece].if_null[]> == Chestplate || <[TriggerItem].flag[armorpiece].if_null[]> == Elytra:
-          - inventory adjust slot:<[InventorySlot]> add_attribute_modifiers:[generic_knockback_resistance=<list[<map[operation=ADD_NUMBER;amount=0.0425;slot=chest]>]>]
           - inventory adjust slot:<[InventorySlot]> add_attribute_modifiers:[generic_attack_speed=<list[<map[operation=ADD_NUMBER;amount=0.25;slot=chest]>]>]
           - inventory adjust slot:<[InventorySlot]> add_attribute_modifiers:[generic_attack_damage=<list[<map[operation=ADD_NUMBER;amount=0.08;slot=chest]>]>]
     ## Legs ##
         - if <[TriggerItem].flag[armorpiece].if_null[]> == Leggings:
-          - inventory adjust slot:<[InventorySlot]> add_attribute_modifiers:[generic_knockback_resistance=<list[<map[operation=ADD_NUMBER;amount=0.0425;slot=legs]>]>]
           - inventory adjust slot:<[InventorySlot]> add_attribute_modifiers:[generic_attack_speed=<list[<map[operation=ADD_NUMBER;amount=0.25;slot=legs]>]>]
           - inventory adjust slot:<[InventorySlot]> add_attribute_modifiers:[generic_attack_damage=<list[<map[operation=ADD_NUMBER;amount=0.08;slot=legs]>]>]
     ## Feet ##
         - if <[TriggerItem].flag[armorpiece].if_null[]> == Boots:
-          - inventory adjust slot:<[InventorySlot]> add_attribute_modifiers:[generic_knockback_resistance=<list[<map[operation=ADD_NUMBER;amount=0.0425;slot=feet]>]>]
           - inventory adjust slot:<[InventorySlot]> add_attribute_modifiers:[generic_attack_speed=<list[<map[operation=ADD_NUMBER;amount=0.25;slot=feet]>]>]
           - inventory adjust slot:<[InventorySlot]> add_attribute_modifiers:[generic_attack_damage=<list[<map[operation=ADD_NUMBER;amount=0.08;slot=feet]>]>]

@@ -17,14 +17,8 @@ ArmorTieringSystem_Handler:
               - cast LUCK remove amplifier:1
             - if <player.has_effect[regeneration]>:
               - cast REGENERATION remove amplifier:1
-        - if <proc[hasarmortierbonus_proc].context[<player>|Iron].not>:
-          - if <proc[HasFullArmorSet_Proc].context[<player>|Voting].not> || <proc[HasFullArmorSet_Proc].context[<player>|Mortal].not> || <proc[HasFullArmorSet_Proc].context[<player>|Philosopher].not> || <proc[HasFullArmorSet_Proc].context[<player>|Seer].not> || <proc[HasFullArmorSet_Proc].context[<player>|Deity].not> || <proc[HasFullArmorSet_Proc].context[<player>|Beekeeper].not> || <proc[HasFullArmorSet_Proc].context[<player>|Ender].not>:
-            - if <player.has_effect[wither]>:
-              - cast WITHER remove
         - if <proc[hasarmortierbonus_proc].context[<player>|Diamond].not>:
           - if <proc[HasFullArmorSet_Proc].context[<player>|Voting].not> || <proc[HasFullArmorSet_Proc].context[<player>|Mortal].not> || <proc[HasFullArmorSet_Proc].context[<player>|Philosopher].not> || <proc[HasFullArmorSet_Proc].context[<player>|Seer].not> || <proc[HasFullArmorSet_Proc].context[<player>|Deity].not> || <proc[HasFullArmorSet_Proc].context[<player>|Beekeeper].not> || <proc[HasFullArmorSet_Proc].context[<player>|Ender].not>:
-            - if <player.has_effect[wither]>:
-              - cast WITHER remove amplifier:1
             - if <player.has_effect[fast_digging]>:
               - cast FAST_DIGGING remove
         - if <proc[hasarmortierbonus_proc].context[<player>|Emerald].not>:
@@ -43,24 +37,19 @@ ArmorTieringSystem_Handler:
             - narrate "<proc[servername]> <&color[#87CEEB]>You now have Luck I bonus!"
         - if <proc[hasarmortierbonus_proc].context[<player>|Redstone]>:
           - if <proc[HasFullArmorSet_Proc].context[<player>|Voting]> || <proc[HasFullArmorSet_Proc].context[<player>|Mortal]> || <proc[HasFullArmorSet_Proc].context[<player>|Philosopher]> || <proc[HasFullArmorSet_Proc].context[<player>|Seer]> || <proc[HasFullArmorSet_Proc].context[<player>|Deity]> || <proc[HasFullArmorSet_Proc].context[<player>|Beekeeper]> || <proc[HasFullArmorSet_Proc].context[<player>|Ender]>:
-            - cast REGENERATION duration:infinite amplifier:0 no_ambient hide_particles no_clear
+            - cast REGENERATION duration:infinite amplifier:1 no_ambient hide_particles no_clear
             - cast LUCK duration:infinite amplifier:1 no_ambient hide_particles no_clear
             - narrate "<proc[servername]> <&color[#87CEEB]>You now have Health Regen II & Luck II bonus!"
-        - if <proc[hasarmortierbonus_proc].context[<player>|Iron]>:
-          - if <proc[HasFullArmorSet_Proc].context[<player>|Voting]> || <proc[HasFullArmorSet_Proc].context[<player>|Mortal]> || <proc[HasFullArmorSet_Proc].context[<player>|Philosopher]> || <proc[HasFullArmorSet_Proc].context[<player>|Seer]> || <proc[HasFullArmorSet_Proc].context[<player>|Deity]> || <proc[HasFullArmorSet_Proc].context[<player>|Beekeeper]> || <proc[HasFullArmorSet_Proc].context[<player>|Ender]>:
-            - cast WITHER duration:infinite amplifier:0 no_ambient hide_particles no_clear
-            - narrate "<proc[servername]> <&color[#87CEEB]>You now have Wither I bonus!"
         - if <proc[hasarmortierbonus_proc].context[<player>|Diamond]>:
           - if <proc[HasFullArmorSet_Proc].context[<player>|Voting]> || <proc[HasFullArmorSet_Proc].context[<player>|Mortal]> || <proc[HasFullArmorSet_Proc].context[<player>|Philosopher]> || <proc[HasFullArmorSet_Proc].context[<player>|Seer]> || <proc[HasFullArmorSet_Proc].context[<player>|Deity]> || <proc[HasFullArmorSet_Proc].context[<player>|Beekeeper]> || <proc[HasFullArmorSet_Proc].context[<player>|Ender]>:
-            - cast WITHER duration:infinite amplifier:1 no_ambient hide_particles no_clear
             - cast FAST_DIGGING duration:infinite amplifier:0 no_ambient hide_particles no_clear
-            - narrate "<proc[servername]> <&color[#87CEEB]>You now have Haste I & Wither II bonus!"
+            - narrate "<proc[servername]> <&color[#87CEEB]>You now have Haste I bonus!"
         - if <proc[hasarmortierbonus_proc].context[<player>|Emerald]>:
           - if <proc[HasFullArmorSet_Proc].context[<player>|Voting]> || <proc[HasFullArmorSet_Proc].context[<player>|Mortal]> || <proc[HasFullArmorSet_Proc].context[<player>|Philosopher]> || <proc[HasFullArmorSet_Proc].context[<player>|Seer]> || <proc[HasFullArmorSet_Proc].context[<player>|Deity]> || <proc[HasFullArmorSet_Proc].context[<player>|Beekeeper]> || <proc[HasFullArmorSet_Proc].context[<player>|Ender]>:
             - cast FIRE_RESISTANCE duration:infinite amplifier:0 no_ambient hide_particles no_clear
             - cast FAST_DIGGING duration:infinite amplifier:1 no_ambient hide_particles no_clear
             - narrate "<proc[servername]> <&color[#87CEEB]>You now have Haste II & Fire Resistance I bonus!"
-        on item takes damage:
+        on player item takes damage:
         - if <context.item.proc[hasarmortierbonus_proc].context[<player>|Redstone]>:
             - if <util.random_chance[16]>:
               - adjust <proc[HasFullArmorSet_Proc]> durability:0
@@ -73,3 +62,11 @@ ArmorTieringSystem_Handler:
         - if <context.item.proc[hasarmortierbonus_proc].context[<player>|Emerald]>:
             - if <util.random_chance[4]>:
               - adjust <proc[HasFullArmorSet_Proc]> durability:0
+        on player damages entity:
+        - if <context.final_damage.sub[context.entity.health_max]> <= 0:
+          - define Base <context.entity.health_max>
+        - define Base <context.final_damage>
+        - if <proc[hasarmortierbonus_proc].context[<player>|Iron]>:
+          - heal <player> <player.health.add[<[base].mul[0.1]>]>
+        - if <proc[hasarmortierbonus_proc].context[<player>|Diamond]>:
+          - heal <player> <player.health.add[<[base].mul[0.05]>]>
