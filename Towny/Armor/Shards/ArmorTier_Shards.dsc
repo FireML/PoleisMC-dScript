@@ -10,6 +10,13 @@ CopperTier_Shard_Item:
     - <&color[#DA8A67]>The first tier shard to upgrade
     - <&color[#DA8A67]>your armor to the next level.
     - <empty>
+    - <&color[#87CEEB]><&n>Will update the following to the piece<&co>
+    - <&color[#87CEEB]>If applicable: Add level 1 useful enchants (all)
+    - <&color[#87CEEB]>+4.25% Knockback Resistance
+    - <&color[#87CEEB]>+4.25% Increase to attack speed
+    - <&color[#87CEEB]>+3% Faster Eating/Drinking
+    - <&color[#87CEEB]>Faster health regeneration (requires full Copper Tier Set to be worn)
+    - <empty>
     - <&color[#B87333]>Right click a None tier armor
     - <&color[#B87333]>in your inventory with this shard
     - <&color[#B87333]>to upgrade the piece to Copper.
@@ -39,6 +46,13 @@ GoldTier_Shard_Item:
     - <empty>
     - <&color[#FDDC5C]>The second tier shard to upgrade
     - <&color[#FDDC5C]>your armor to the next level.
+    - <empty>
+    - <&color[#87CEEB]><&n>Will update the following to the piece<&co>
+    - <&color[#87CEEB]>If applicable: Add level to max level 5 enchants
+    - <&color[#87CEEB]>+2% Attack Damage
+    - <&color[#87CEEB]>+2% Attack Speed
+    - <&color[#87CEEB]>+2% Faster Eating/Drinking
+    - <&color[#87CEEB]>Luck I (requires full Gold Tier Set to be worn)
     - <empty>
     - <&color[#FFD700]>Right click Copper tiered armor
     - <&color[#FFD700]>in your inventory with this shard
@@ -70,6 +84,13 @@ LapisTier_Shard_Item:
     - <&color[#ADD8E6]>The third tier shard to upgrade
     - <&color[#ADD8E6]>your armor to the next level.
     - <empty>
+    - <&color[#87CEEB]><&n>Will update the following to the piece<&co>
+    - <&color[#87CEEB]>If applicable: Add level to max level 5, 3, and 4 enchants
+    - <&color[#87CEEB]>+2% Knockback Resistance
+    - <&color[#87CEEB]>+4.25% Attack Damage
+    - <&color[#87CEEB]>+2 Armor Toughness
+    - <&color[#87CEEB]>+1 Max health
+    - <empty>
     - <&9>Right click Gold tiered armor
     - <&9>in your inventory with this shard
     - <&9>to upgrade the piece to Lapis.
@@ -99,6 +120,13 @@ RedstoneTier_Shard_Item:
     - <empty>
     - <&color[#FFCCCB]>The fourth tier shard to upgrade
     - <&color[#FFCCCB]>your armor to the next level.
+    - <empty>
+    - <&color[#87CEEB]><&n>Will update the following to the piece<&co>
+    - <&color[#87CEEB]>If applicable: Add level to max level 5 and 4 enchants
+    - <&color[#87CEEB]>+1 Armor
+    - <&color[#87CEEB]>+17% More overall durability
+    - <&color[#87CEEB]>Faster health regeneration (requires full Redstone Tier Set to be worn)
+    - <&color[#87CEEB]>Luck II (requires full Redstone Tier Set to be worn)
     - <empty>
     - <&c>Right click Lapis tiered armor
     - <&c>in your inventory with this shard
@@ -130,10 +158,18 @@ IronTier_Shard_Item:
     - <&color[#D3D3D3]>The fifth tier shard to upgrade
     - <&color[#D3D3D3]>your armor to the next level.
     - <empty>
+    - <&color[#87CEEB]><&n>Will update the following to the piece<&co>
+    - <&color[#87CEEB]>All current enchants at max level
+    - <&color[#87CEEB]>+1 Armor Toughness
+    - <&color[#87CEEB]>+17% Less Durability Use
+    - <&color[#87CEEB]>+1 Max health
+    - <&color[#87CEEB]>Wither I (requires full Iron Tier Set to be worn)
+    - <empty>
     - <&color[#A19D94]>Right click Redstone tiered armor
     - <&color[#A19D94]>in your inventory with this shard
     - <&color[#A19D94]>to upgrade the piece to Iron.
     - <empty>
+    - <&color[#B9F2FF]>Next Tier: Diamond
     flags:
       PreventAnvil: true
       PreventEnchant: true
@@ -158,10 +194,18 @@ DiamondTier_Shard_Item:
     - <&color[#D5FFFF]>The sixth tier shard to upgrade
     - <&color[#D5FFFF]>your armor to the next level.
     - <empty>
+    - <&color[#87CEEB]><&n>Will update the following to the piece<&co>
+    - <&color[#87CEEB]>+1 to all max vanilla enchant levels
+    - <&color[#87CEEB]>+1 Armor
+    - <&color[#87CEEB]>+8% More Durability
+    - <&color[#87CEEB]>Wither II (requires full Diamond Tier Set to be worn)
+    - <&color[#87CEEB]>Haste I (requires full Diamond Tier Set to be worn)
+    - <empty>
     - <&color[#B9F2FF]>Right click Iron tiered armor
     - <&color[#B9F2FF]>in your inventory with this shard
     - <&color[#B9F2FF]>to upgrade the piece to Diamond.
     - <empty>
+    - <&color[#50C878]>Next Tier: Emerald
     flags:
       PreventAnvil: true
       PreventEnchant: true
@@ -185,6 +229,12 @@ EmeraldTier_Shard_Item:
     - <empty>
     - <&color[#CCE1CB]>The seventh tier shard to upgrade
     - <&color[#CCE1CB]>your armor to the next level.
+    - <empty>
+    - <&color[#87CEEB]><&n>Will update the following to the piece<&co>
+    - <&color[#87CEEB]>+8% Less Durability Use
+    - <&color[#87CEEB]>+1 Max health
+    - <&color[#87CEEB]>Haste II (requires full set to be worn and Emerald Tier)
+    - <&color[#87CEEB]>Fire Resistance I (requires full Emerald Tier Set to be worn)
     - <empty>
     - <&color[#50C878]>Right click Diamond tiered armor
     - <&color[#50C878]>in your inventory with this shard
