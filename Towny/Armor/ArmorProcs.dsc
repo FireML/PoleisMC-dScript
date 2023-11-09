@@ -44,7 +44,8 @@ ItemHasTier_Proc:
     - determine false if:<[tier].exists.not>
     - define tierList <script[tiervalues_data].data_key[tiers]>
     # If tier list up to the required tier contains the flag, return true
-    - if <[tierList].first[<[tierList].find[<[item].flag[tier].if_null[]>]>].contains[<[tier]>]>:
+    - define find <[tierList].find[<[item].flag[tier].if_null[]>]>
+    - if <[find]> != -1 && <[tierList].first[<[tierList].find[<[find]>]>].contains[<[tier]>]>:
         - determine true
     # If not, return false
     - else:
