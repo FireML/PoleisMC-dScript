@@ -46,19 +46,12 @@ RedstoneTier_Shard_Handler:
     ## Head ##
         - if <[TriggerItem].flag[armorpiece].if_null[]> == Helmet:
           - inventory adjust slot:<[InventorySlot]> add_attribute_modifiers:[generic_armor=<list[<map[operation=ADD_NUMBER;amount=1;slot=head]>]>].
-          - adjust <[TriggerItem]> max_uses:514
     ## Chest ##
         - if <[TriggerItem].flag[armorpiece].if_null[]> == Chestplate || <[TriggerItem].flag[armorpiece].if_null[]> == Elytra:
           - inventory adjust slot:<[InventorySlot]> add_attribute_modifiers:[generic_armor=<list[<map[operation=ADD_NUMBER;amount=1;slot=chest]>]>]
-        - if <[TriggerItem].flag[armorpiece].if_null[]> == Chestplate:
-          - adjust <[TriggerItem]> max_uses:748
-        - if <[TriggerItem].flag[armorpiece].if_null[]> == Elytra:
-          - adjust <[TriggerItem]> max_uses:504
     ## Legs ##
         - if <[TriggerItem].flag[armorpiece].if_null[]> == Leggings:
           - inventory adjust slot:<[InventorySlot]> add_attribute_modifiers:[generic_armor=<list[<map[operation=ADD_NUMBER;amount=1;slot=legs]>]>]
-          - adjust <[TriggerItem]> max_uses:701
     ## Feet ##
         - if <[TriggerItem].flag[armorpiece].if_null[]> == Boots:
           - inventory adjust slot:<[InventorySlot]> add_attribute_modifiers:[generic_armor=<list[<map[operation=ADD_NUMBER;amount=1;slot=feet]>]>]
-          - adjust <[TriggerItem]> max_uses:608
