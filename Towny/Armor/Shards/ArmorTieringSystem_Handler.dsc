@@ -1,0 +1,80 @@
+ArmorTieringSystem_Handler:
+    type: world
+    debug: false
+    events:
+        on player equips armor:
+        - define TriggerItem <context.new_item>
+        - define TierFlag <context.new_item.flag[tier].if_null[]>
+        - define Head <player.inventory.slot[head].flag[tier].if_null[]>
+        - define Chest <player.inventory.slot[chest].flag[tier].if_null[]>
+        - define Legs <player.inventory.slot[legs].flag[tier].if_null[]>
+        - define Feet <player.inventory.slot[feet].flag[tier].if_null[]>
+        - if <[TierFlag]> != Copper || <[TierFlag]> != Gold || <[TierFlag]> != Lapis || <[TierFlag]> != Redstone || <[TierFlag]> != Iron || <[TierFlag]> != Diamond || <[TierFlag]> != Emerald:
+          - if <proc[HasFullArmorSet_Proc].context[<player>|Voting].not> || <proc[HasFullArmorSet_Proc].context[<player>|Mortal].not> || <proc[HasFullArmorSet_Proc].context[<player>|Philosopher].not> || <proc[HasFullArmorSet_Proc].context[<player>|Seer].not> || <proc[HasFullArmorSet_Proc].context[<player>|Deity].not> || <proc[HasFullArmorSet_Proc].context[<player>|Beekeeper].not> || <proc[HasFullArmorSet_Proc].context[<player>|Ender].not>:
+            - if <player.has_effect[regeneration]>:
+              - cast REGENERATION remove
+        - if <[TierFlag]> != Copper || <[TierFlag]> != Gold || <[TierFlag]> != Lapis || <[TierFlag]> != Redstone || <[TierFlag]> != Iron || <[TierFlag]> != Diamond || <[TierFlag]> != Emerald:
+          - if <proc[HasFullArmorSet_Proc].context[<player>|Voting].not> || <proc[HasFullArmorSet_Proc].context[<player>|Mortal].not> || <proc[HasFullArmorSet_Proc].context[<player>|Philosopher].not> || <proc[HasFullArmorSet_Proc].context[<player>|Seer].not> || <proc[HasFullArmorSet_Proc].context[<player>|Deity].not> || <proc[HasFullArmorSet_Proc].context[<player>|Beekeeper].not> || <proc[HasFullArmorSet_Proc].context[<player>|Ender].not>:
+            - if <player.has_effect[luck]>:
+              - cast LUCK remove
+        - if <[TierFlag]> != Redstone || <[TierFlag]> != Iron || <[TierFlag]> != Diamond || <[TierFlag]> != Emerald:
+          - if <proc[HasFullArmorSet_Proc].context[<player>|Voting].not> || <proc[HasFullArmorSet_Proc].context[<player>|Mortal].not> || <proc[HasFullArmorSet_Proc].context[<player>|Philosopher].not> || <proc[HasFullArmorSet_Proc].context[<player>|Seer].not> || <proc[HasFullArmorSet_Proc].context[<player>|Deity].not> || <proc[HasFullArmorSet_Proc].context[<player>|Beekeeper].not> || <proc[HasFullArmorSet_Proc].context[<player>|Ender].not>:
+            - if <player.has_effect[luck]>:
+              - cast LUCK remove amplifier:1
+              - cast REGENERATION remove amplifier:1
+        - if <[TierFlag]> != Iron || <[TierFlag]> != Diamond || <[TierFlag]> != Emerald:
+          - if <proc[HasFullArmorSet_Proc].context[<player>|Voting].not> || <proc[HasFullArmorSet_Proc].context[<player>|Mortal].not> || <proc[HasFullArmorSet_Proc].context[<player>|Philosopher].not> || <proc[HasFullArmorSet_Proc].context[<player>|Seer].not> || <proc[HasFullArmorSet_Proc].context[<player>|Deity].not> || <proc[HasFullArmorSet_Proc].context[<player>|Beekeeper].not> || <proc[HasFullArmorSet_Proc].context[<player>|Ender].not>:
+            - if <player.has_effect[luck]>:
+              - cast WITHER remove
+        - if <[TierFlag]> != Diamond || <[TierFlag]> != Emerald:
+          - if <proc[HasFullArmorSet_Proc].context[<player>|Voting].not> || <proc[HasFullArmorSet_Proc].context[<player>|Mortal].not> || <proc[HasFullArmorSet_Proc].context[<player>|Philosopher].not> || <proc[HasFullArmorSet_Proc].context[<player>|Seer].not> || <proc[HasFullArmorSet_Proc].context[<player>|Deity].not> || <proc[HasFullArmorSet_Proc].context[<player>|Beekeeper].not> || <proc[HasFullArmorSet_Proc].context[<player>|Ender].not>:
+            - if <player.has_effect[luck]>:
+              - cast WITHER remove amplifier:1
+              - cast FAST_DIGGING remove
+        - if <[TierFlag]> == Copper || <[TierFlag]> == Gold || <[TierFlag]> == Lapis || <[TierFlag]> == Redstone || <[TierFlag]> == Iron || <[TierFlag]> == Diamond || <[TierFlag]> == Emerald:
+          - if <[Head]> == Copper || <[Head]> == Gold || <[Head]> == Lapis || <[Head]> == Redstone || <[Head]> == Iron || <[Head]> == Diamond || <[Head]> == Emerald:
+            - if <[Chest]> == Copper || <[Chest]> == Gold || <[Chest]> == Lapis || <[Chest]> == Redstone || <[Chest]> == Iron || <[Chest]> == Diamond || <[Chest]> == Emerald:
+              - if <[Legs]> == Copper || <[Legs]> == Gold || <[Legs]> == Lapis || <[Legs]> == Redstone || <[Legs]> == Iron || <[Legs]> == Diamond || <[Legs]> == Emerald:
+                - if <[feet]> == Copper || <[feet]> == Gold || <[feet]> == Lapis || <[feet]> == Redstone || <[feet]> == Iron || <[feet]> == Diamond || <[feet]> == Emerald:
+                  - if <proc[HasFullArmorSet_Proc].context[<player>|Voting]> || <proc[HasFullArmorSet_Proc].context[<player>|Mortal]> || <proc[HasFullArmorSet_Proc].context[<player>|Philosopher]> || <proc[HasFullArmorSet_Proc].context[<player>|Seer]> || <proc[HasFullArmorSet_Proc].context[<player>|Deity]> || <proc[HasFullArmorSet_Proc].context[<player>|Beekeeper]> || <proc[HasFullArmorSet_Proc].context[<player>|Ender]>:
+                    - cast REGENERATION duration:infinite amplifier:0 no_ambient hide_particles no_clear
+                    - narrate "<proc[servername]> <&color[#87CEEB]>You now have Health Regen I bonus!"
+        - if <[TierFlag]> == Gold || <[TierFlag]> == Lapis || <[TierFlag]> == Redstone || <[TierFlag]> == Iron || <[TierFlag]> == Diamond || <[TierFlag]> == Emerald:
+          - if <[Head]> == Gold || <[Head]> == Lapis || <[Head]> == Redstone || <[Head]> == Iron || <[Head]> == Diamond || <[Head]> == Emerald:
+            - if <[Chest]> == Gold || <[Chest]> == Lapis || <[Chest]> == Redstone || <[Chest]> == Iron || <[Chest]> == Diamond || <[Chest]> == Emerald:
+              - if <[Legs]> == Gold || <[Legs]> == Lapis || <[Legs]> == Redstone || <[Legs]> == Iron || <[Legs]> == Diamond || <[Legs]> == Emerald:
+                - if <[feet]> == Gold || <[feet]> == Lapis || <[feet]> == Redstone || <[feet]> == Iron || <[feet]> == Diamond || <[feet]> == Emerald:
+                  - if <proc[HasFullArmorSet_Proc].context[<player>|Voting]> || <proc[HasFullArmorSet_Proc].context[<player>|Mortal]> || <proc[HasFullArmorSet_Proc].context[<player>|Philosopher]> || <proc[HasFullArmorSet_Proc].context[<player>|Seer]> || <proc[HasFullArmorSet_Proc].context[<player>|Deity]> || <proc[HasFullArmorSet_Proc].context[<player>|Beekeeper]> || <proc[HasFullArmorSet_Proc].context[<player>|Ender]>:
+                    - cast LUCK duration:infinite amplifier:0 no_ambient hide_particles no_clear
+                    - narrate "<proc[servername]> <&color[#87CEEB]>You now have Luck I bonus!"
+        - if <[TierFlag]> == Redstone || <[TierFlag]> == Iron || <[TierFlag]> == Diamond || <[TierFlag]> == Emerald:
+          - if <[Head]> == Redstone || <[Head]> == Iron || <[Head]> == Diamond || <[Head]> == Emerald:
+            - if <[Chest]> == Redstone || <[Chest]> == Iron || <[Chest]> == Diamond || <[Chest]> == Emerald:
+              - if <[Legs]> == Redstone || <[Legs]> == Iron || <[Legs]> == Diamond || <[Legs]> == Emerald:
+                - if <[feet]> == Redstone || <[feet]> == Iron || <[feet]> == Diamond || <[feet]> == Emerald:
+                  - if <proc[HasFullArmorSet_Proc].context[<player>|Voting]> || <proc[HasFullArmorSet_Proc].context[<player>|Mortal]> || <proc[HasFullArmorSet_Proc].context[<player>|Philosopher]> || <proc[HasFullArmorSet_Proc].context[<player>|Seer]> || <proc[HasFullArmorSet_Proc].context[<player>|Deity]> || <proc[HasFullArmorSet_Proc].context[<player>|Beekeeper]> || <proc[HasFullArmorSet_Proc].context[<player>|Ender]>:
+                    - cast REGENERATION duration:infinite amplifier:0 no_ambient hide_particles no_clear
+                    - cast LUCK duration:infinite amplifier:1 no_ambient hide_particles no_clear
+                    - narrate "<proc[servername]> <&color[#87CEEB]>You now have Health Regen II & Luck II bonus!"
+        - if <[TierFlag]> == Iron || <[TierFlag]> == Diamond || <[TierFlag]> == Emerald:
+          - if <[Head]> == Iron || <[Head]> == Diamond || <[Head]> == Emerald:
+            - if <[Chest]> == Iron || <[Chest]> == Diamond || <[Chest]> == Emerald:
+              - if <[Legs]> == Iron || <[Legs]> == Diamond || <[Legs]> == Emerald:
+                - if <[feet]> == Iron || <[feet]> == Diamond || <[feet]> == Emerald:
+                  - if <proc[HasFullArmorSet_Proc].context[<player>|Voting]> || <proc[HasFullArmorSet_Proc].context[<player>|Mortal]> || <proc[HasFullArmorSet_Proc].context[<player>|Philosopher]> || <proc[HasFullArmorSet_Proc].context[<player>|Seer]> || <proc[HasFullArmorSet_Proc].context[<player>|Deity]> || <proc[HasFullArmorSet_Proc].context[<player>|Beekeeper]> || <proc[HasFullArmorSet_Proc].context[<player>|Ender]>:
+                    - cast WITHER duration:infinite amplifier:0 no_ambient hide_particles no_clear
+                    - narrate "<proc[servername]> <&color[#87CEEB]>You now have Wither I bonus!"
+        - if <[TierFlag]> == Diamond || <[TierFlag]> == Emerald:
+          - if <[Head]> == Diamond || <[Head]> == Emerald:
+            - if <[Chest]> == Diamond || <[Chest]> == Emerald:
+              - if <[Legs]> == Diamond || <[Legs]> == Emerald:
+                - if <[feet]> == Diamond || <[feet]> == Emerald:
+                  - if <proc[HasFullArmorSet_Proc].context[<player>|Voting]> || <proc[HasFullArmorSet_Proc].context[<player>|Mortal]> || <proc[HasFullArmorSet_Proc].context[<player>|Philosopher]> || <proc[HasFullArmorSet_Proc].context[<player>|Seer]> || <proc[HasFullArmorSet_Proc].context[<player>|Deity]> || <proc[HasFullArmorSet_Proc].context[<player>|Beekeeper]> || <proc[HasFullArmorSet_Proc].context[<player>|Ender]>:
+                    - cast WITHER duration:infinite amplifier:1 no_ambient hide_particles no_clear
+                    - cast FAST_DIGGING duration:infinite amplifier:0 no_ambient hide_particles no_clear
+                    - narrate "<proc[servername]> <&color[#87CEEB]>You now have Haste I & Wither II bonus!"
+        - if <[TierFlag]> == Emerald && <[Head]> == Emerald && <[Chest]> == Emerald && <[Legs]> == Emerald && <[feet]> == Emerald:
+                  - if <proc[HasFullArmorSet_Proc].context[<player>|Voting]> || <proc[HasFullArmorSet_Proc].context[<player>|Mortal]> || <proc[HasFullArmorSet_Proc].context[<player>|Philosopher]> || <proc[HasFullArmorSet_Proc].context[<player>|Seer]> || <proc[HasFullArmorSet_Proc].context[<player>|Deity]> || <proc[HasFullArmorSet_Proc].context[<player>|Beekeeper]> || <proc[HasFullArmorSet_Proc].context[<player>|Ender]>:
+                    - cast FIRE_RESISTANCE duration:infinite amplifier:0 no_ambient hide_particles no_clear
+                    - cast FAST_DIGGING duration:infinite amplifier:1 no_ambient hide_particles no_clear
+                    - narrate "<proc[servername]> <&color[#87CEEB]>You now have Haste II & Fire Resistance I bonus!"
