@@ -63,7 +63,7 @@ ArmorTieringSystem_Handler:
             - if <util.random_chance[4]>:
               - adjust <proc[HasFullArmorSet_Proc]> durability:0
         on player damages entity:
-        - if <context.final_damage.sub[context.entity.health_max]> <= 0:
+        - if <context.final_damage> > <context.entity.health_max>:
           - define Base <context.entity.health_max>
         - define Base <context.final_damage>
         - if <proc[hasarmortierbonus_proc].context[<player>|Iron]>:
