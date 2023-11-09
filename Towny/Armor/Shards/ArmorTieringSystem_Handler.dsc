@@ -31,14 +31,10 @@ ArmorTieringSystem_Handler:
             - if <player.has_effect[luck]>:
               - cast WITHER remove amplifier:1
               - cast FAST_DIGGING remove
-        - if <[TierFlag]> == Copper || <[TierFlag]> == Gold || <[TierFlag]> == Lapis || <[TierFlag]> == Redstone || <[TierFlag]> == Iron || <[TierFlag]> == Diamond || <[TierFlag]> == Emerald:
-          - if <[Head]> == Copper || <[Head]> == Gold || <[Head]> == Lapis || <[Head]> == Redstone || <[Head]> == Iron || <[Head]> == Diamond || <[Head]> == Emerald:
-            - if <[Chest]> == Copper || <[Chest]> == Gold || <[Chest]> == Lapis || <[Chest]> == Redstone || <[Chest]> == Iron || <[Chest]> == Diamond || <[Chest]> == Emerald:
-              - if <[Legs]> == Copper || <[Legs]> == Gold || <[Legs]> == Lapis || <[Legs]> == Redstone || <[Legs]> == Iron || <[Legs]> == Diamond || <[Legs]> == Emerald:
-                - if <[feet]> == Copper || <[feet]> == Gold || <[feet]> == Lapis || <[feet]> == Redstone || <[feet]> == Iron || <[feet]> == Diamond || <[feet]> == Emerald:
-                  - if <proc[HasFullArmorSet_Proc].context[<player>|Voting]> || <proc[HasFullArmorSet_Proc].context[<player>|Mortal]> || <proc[HasFullArmorSet_Proc].context[<player>|Philosopher]> || <proc[HasFullArmorSet_Proc].context[<player>|Seer]> || <proc[HasFullArmorSet_Proc].context[<player>|Deity]> || <proc[HasFullArmorSet_Proc].context[<player>|Beekeeper]> || <proc[HasFullArmorSet_Proc].context[<player>|Ender]>:
-                    - cast REGENERATION duration:infinite amplifier:0 no_ambient hide_particles no_clear
-                    - narrate "<proc[servername]> <&color[#87CEEB]>You now have Health Regen I bonus!"
+        - if <proc[hasarmortierbonus_proc].context[<player>|copper]>:
+          - if <proc[HasFullArmorSet_Proc].context[<player>|Voting]> || <proc[HasFullArmorSet_Proc].context[<player>|Mortal]> || <proc[HasFullArmorSet_Proc].context[<player>|Philosopher]> || <proc[HasFullArmorSet_Proc].context[<player>|Seer]> || <proc[HasFullArmorSet_Proc].context[<player>|Deity]> || <proc[HasFullArmorSet_Proc].context[<player>|Beekeeper]> || <proc[HasFullArmorSet_Proc].context[<player>|Ender]>:
+            - cast REGENERATION duration:infinite amplifier:0 no_ambient hide_particles no_clear
+            - narrate "<proc[servername]> <&color[#87CEEB]>You now have Health Regen I bonus!"
         - if <[TierFlag]> == Gold || <[TierFlag]> == Lapis || <[TierFlag]> == Redstone || <[TierFlag]> == Iron || <[TierFlag]> == Diamond || <[TierFlag]> == Emerald:
           - if <[Head]> == Gold || <[Head]> == Lapis || <[Head]> == Redstone || <[Head]> == Iron || <[Head]> == Diamond || <[Head]> == Emerald:
             - if <[Chest]> == Gold || <[Chest]> == Lapis || <[Chest]> == Redstone || <[Chest]> == Iron || <[Chest]> == Diamond || <[Chest]> == Emerald:
