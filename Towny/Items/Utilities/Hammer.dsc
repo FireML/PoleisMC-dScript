@@ -20,6 +20,7 @@ Hammer_Handler:
             - define blocks <[cuboid].blocks[<server.vanilla_tagged_materials[MINEABLE/PICKAXE].parse[name].separated_by[|]>].exclude[<[location]>]>
         - else:
             - define blocks <[cuboid].blocks[<server.vanilla_tagged_materials[MINEABLE/PICKAXE].parse[name].exclude[obsidian].separated_by[|]>].exclude[<[location]>]>
+        - flag <[blocks]> noJobsPayment:true expire:5t
         - modifyblock <[blocks]> air naturally:<player.item_in_hand> source:<player>
         on player left clicks !*air with:Hammer_Item:
         - flag <player> hammer.vector:<context.location.sub[<context.relative>].xyz>
