@@ -50,23 +50,27 @@ ArmorTieringSystem_Handler:
             - cast FAST_DIGGING duration:infinite amplifier:1 no_ambient hide_particles no_clear
             - narrate "<proc[servername]> <&color[#87CEEB]>You now have Haste II & Fire Resistance I bonus!"
         on player item takes damage:
-        - if <context.item.proc[hasarmortierbonus_proc].context[<player>|Redstone]>:
+        - if <proc[hasarmortierbonus_proc].context[<player>|Redstone]>:
             - if <util.random_chance[16]>:
               - adjust <proc[HasFullArmorSet_Proc]> durability:0
-        - if <context.item.proc[hasarmortierbonus_proc].context[<player>|iron]>:
+        - if <proc[hasarmortierbonus_proc].context[<player>|iron]>:
             - if <util.random_chance[9]>:
               - adjust <proc[HasFullArmorSet_Proc]> durability:0
-        - if <context.item.proc[hasarmortierbonus_proc].context[<player>|iron]>:
+        - if <proc[hasarmortierbonus_proc].context[<player>|iron]>:
             - if <util.random_chance[6]>:
               - adjust <proc[HasFullArmorSet_Proc]> durability:0
-        - if <context.item.proc[hasarmortierbonus_proc].context[<player>|Emerald]>:
+        - if <proc[hasarmortierbonus_proc].context[<player>|Emerald]>:
             - if <util.random_chance[4]>:
               - adjust <proc[HasFullArmorSet_Proc]> durability:0
         on player damages entity:
-        - if <context.final_damage> > <context.entity.health_max>:
-          - define Base <context.entity.health_max>
-        - define Base <context.final_damage>
-        - if <proc[hasarmortierbonus_proc].context[<player>|Iron]>:
-          - heal <player> <player.health.add[<[base].mul[0.1]>]>
-        - if <proc[hasarmortierbonus_proc].context[<player>|Diamond]>:
-          - heal <player> <player.health.add[<[base].mul[0.05]>]>
+        - if <context.final_damage> > <context.entity.health>:
+          - define Base <context.entity.health>
+        - else:
+          - define Base <context.final_damage>
+        - define percentage 0
+        - if <proc[hasarmortierbonus_proc].context[<context.damager>|Iron]>:
+          - define percentage:+:10
+        - if <proc[hasarmortierbonus_proc].context[<context.damager>|Diamond]>:
+          - define percentage:+:5
+        - if <[percentage]> > 0:
+          - heal <context.damager> <[base].mul[<[percentage].div[100]>]>
