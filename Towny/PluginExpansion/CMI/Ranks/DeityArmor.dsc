@@ -157,9 +157,11 @@ DeityArmor_Handler:
         - determine <player.attack_cooldown_percent.mul[0.90]> if:<proc[HasFullArmorSet_Proc].context[<player>|Deity]>
         - determine <context.final_damage.mul[1.05]> if:<proc[HasFullArmorSet_Proc].context[<player>|Deity]>
         on player equips DeityHelmet_Item:
-        - if <player.has_permission[prefix.60.{color}Deity].not>:
+        - if <player.in_group[deity].not>:
+          - define Armor <context.new_item>
           - narrate "<proc[servername]> <&c>You must be the <&color[#9932cc]>Deity <&c>rank to equip the <&gradient[from=#9932cc;to=#c30df7]>Deity Helmet<&c>!"
-          - determine passively cancelled
+          - take slot:head
+          - give to:<player.inventory> <[Armor]>
         - if <proc[HasFullArmorSet_Proc].context[<player>|Deity]>:
           - adjust <player> max_health:22
         - if <proc[HasFullArmorSet_Proc].context[<player>|Deity]> && <player.has_flag[Deity_generic_luck].not> && <player.has_flag[Deity_generic_armor_toughness].not>:
@@ -171,9 +173,11 @@ DeityArmor_Handler:
         - if <proc[HasFullArmorSet_Proc].context[<player>|Deity].not>:
           - adjust <player> max_health:20
         on player equips DeityChestplate_Item:
-        - if <player.has_permission[prefix.60.{color}Deity].not>:
+        - if <player.in_group[deity].not>:
+          - define Armor <context.new_item>
           - narrate "<proc[servername]> <&c>You must be the <&color[#9932cc]>Deity <&c>rank to equip the <&gradient[from=#9932cc;to=#c30df7]>Deity Chestplate<&c>!"
-          - determine passively cancelled
+          - take slot:chest
+          - give to:<player.inventory> <[Armor]>
         - if <proc[HasFullArmorSet_Proc].context[<player>|Deity]>:
           - adjust <player> max_health:22
         - if <proc[HasFullArmorSet_Proc].context[<player>|Deity]> && <player.has_flag[Deity_generic_luck].not> && <player.has_flag[Deity_generic_armor_toughness].not>:
@@ -185,9 +189,11 @@ DeityArmor_Handler:
         - if <proc[HasFullArmorSet_Proc].context[<player>|Deity].not>:
           - adjust <player> max_health:20
         on player equips DeityLeggings_Item:
-        - if <player.has_permission[prefix.60.{color}Deity].not>:
+        - if <player.in_group[deity].not>:
+          - define Armor <context.new_item>
           - narrate "<proc[servername]> <&c>You must be the <&color[#9932cc]>Deity <&c>rank to equip the <&gradient[from=#9932cc;to=#c30df7]>Deity Leggings<&c>!"
-          - determine passively cancelled
+          - take slot:legs
+          - give to:<player.inventory> <[Armor]>
         - if <proc[HasFullArmorSet_Proc].context[<player>|Deity]>:
           - adjust <player> max_health:22
         - if <proc[HasFullArmorSet_Proc].context[<player>|Deity]> && <player.has_flag[Deity_generic_luck].not> && <player.has_flag[Deity_generic_armor_toughness].not>:
@@ -199,9 +205,11 @@ DeityArmor_Handler:
         - if <proc[HasFullArmorSet_Proc].context[<player>|Deity].not>:
           - adjust <player> max_health:20
         on player equips DeityBoots_Item:
-        - if <player.has_permission[prefix.60.{color}Deity].not>:
+        - if <player.in_group[deity].not>:
+          - define Armor <context.new_item>
           - narrate "<proc[servername]> <&c>You must be the <&color[#9932cc]>Deity <&c>rank to equip the <&gradient[from=#9932cc;to=#c30df7]>Deity Boots<&c>!"
-          - determine passively cancelled
+          - take slot:chest
+          - give to:<player.inventory> <[Armor]>
         - if <proc[HasFullArmorSet_Proc].context[<player>|Deity]>:
           - adjust <player> max_health:22
         - if <proc[HasFullArmorSet_Proc].context[<player>|Deity]> && <player.has_flag[Deity_generic_luck].not> && <player.has_flag[Deity_generic_armor_toughness].not>:
@@ -212,3 +220,14 @@ DeityArmor_Handler:
         on player unequips DeityBoots_Item:
         - if <proc[HasFullArmorSet_Proc].context[<player>|Deity].not>:
           - adjust <player> max_health:20
+        on delta time secondly:
+        - foreach <server.online_players> as:__player:
+          - define warn false
+          - foreach <player.equipment_map.keys> as:slot:
+            - define armor <player.equipment_map.get[<[slot]>]>
+            - if <[armor].flag[set].if_null[].equals[deity]> && <player.in_group[deity].not>:
+              - take slot:<[slot]> quantity:1
+              - give to:<player.inventory> <[armor]>
+              - define warn true
+          - if <[warn]>:
+            - narrate "<proc[servername]> <&c>You must be the <&color[#9932cc]>Deity <&c>rank to equip the <&gradient[from=#9932cc;to=#c30df7]>Deity Set<&c>!"

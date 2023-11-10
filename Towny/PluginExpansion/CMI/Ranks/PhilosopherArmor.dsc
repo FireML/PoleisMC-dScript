@@ -144,25 +144,25 @@ PhilosopherArmor_Handler:
             - adjust <player> saturation:<player.saturation.add[<player.saturation.mul[0.25].round_to_precision[0.5]>]> if:<proc[HasFullArmorSet_Proc].context[<player>|Philosopher]>
             - adjust <player> food_level:<player.food_level.add[<player.food_level.mul[0.25].round_to_precision[1]>]> if:<proc[HasFullArmorSet_Proc].context[<player>|Philosopher]>
         on player equips PhilosopherHelmet_Item:
-        - if <player.has_permission[prefix.30.{color}Philosopher].not>:
+        - if <player.in_group[philosopher].not>:
           - define Armor <context.new_item>
-          - narrate "<proc[servername]> <&c>You must be the <&color[#ff8c00]>Philosopher <&c>rank to equip the <&gradient[from=#ff8c00;to=#ffd700]>Philosopher Boots<&c>!"
+          - narrate "<proc[servername]> <&c>You must be the <&color[#ff8c00]>Philosopher <&c>rank to equip the <&gradient[from=#ff8c00;to=#ffd700]>Philosopher Helmet<&c>!"
           - take slot:head
           - give to:<player.inventory> <[Armor]>
         on player equips PhilosopherChestplate_Item:
-        - if <player.has_permission[prefix.30.{color}Philosopher].not>:
+        - if <player.in_group[philosopher].not>:
           - define Armor <context.new_item>
-          - narrate "<proc[servername]> <&c>You must be the <&color[#ff8c00]>Philosopher <&c>rank to equip the <&gradient[from=#ff8c00;to=#ffd700]>Philosopher Boots<&c>!"
+          - narrate "<proc[servername]> <&c>You must be the <&color[#ff8c00]>Philosopher <&c>rank to equip the <&gradient[from=#ff8c00;to=#ffd700]>Philosopher Chestplate<&c>!"
           - take slot:chest
           - give to:<player.inventory> <[Armor]>
         on player equips PhilosopherLeggings_Item:
-        - if <player.has_permission[prefix.30.{color}Philosopher].not>:
+        - if <player.in_group[philosopher].not>:
           - define Armor <context.new_item>
-          - narrate "<proc[servername]> <&c>You must be the <&color[#ff8c00]>Philosopher <&c>rank to equip the <&gradient[from=#ff8c00;to=#ffd700]>Philosopher Boots<&c>!"
+          - narrate "<proc[servername]> <&c>You must be the <&color[#ff8c00]>Philosopher <&c>rank to equip the <&gradient[from=#ff8c00;to=#ffd700]>Philosopher Leggings<&c>!"
           - take slot:legs
           - give to:<player.inventory> <[Armor]>
         on player equips PhilosopherBoots_Item:
-        - if <player.has_permission[prefix.30.{color}Philosopher].not>:
+        - if <player.in_group[philosopher].not>:
           - define Armor <context.new_item>
           - narrate "<proc[servername]> <&c>You must be the <&color[#ff8c00]>Philosopher <&c>rank to equip the <&gradient[from=#ff8c00;to=#ffd700]>Philosopher Boots<&c>!"
           - take slot:feet
@@ -171,3 +171,14 @@ PhilosopherArmor_Handler:
         - determine <player.knockback.mul[0.90]> if:<proc[HasFullArmorSet_Proc].context[<player>|Philosopher]>
         on entity damaged by player:
         - determine <player.attack_cooldown_percent.mul[0.90]> if:<proc[HasFullArmorSet_Proc].context[<player>|Philosopher]>
+        on delta time secondly:
+        - foreach <server.online_players> as:__player:
+          - define warn false
+          - foreach <player.equipment_map.keys> as:slot:
+            - define armor <player.equipment_map.get[<[slot]>]>
+            - if <[armor].flag[set].if_null[].equals[philosopher]> && <player.in_group[philosopher].not>:
+              - take slot:<[slot]> quantity:1
+              - give to:<player.inventory> <[armor]>
+              - define warn true
+          - if <[warn]>:
+            - narrate "<proc[servername]> <&c>You must be the <&color[#ff8c00]>Philosopher <&c>rank to equip the <&gradient[from=#ff8c00;to=#ffd700]>Philosopher Set<&c>!"

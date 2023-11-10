@@ -202,29 +202,45 @@ EnderArmor_Handler:
     events:
         on player equips EnderHelmet_Item:
         - if <player.has_permission[poleis.jobperk.VoidKhaos.0].not>:
+          - define armor <context.new_item>
           - narrate "<proc[servername]> <&c>You must be a level 25 <&color[#c800fa]>VoidKhaos <&c>to equip the <&gradient[from=#de7afa;to=#c800fa]>Ender Helmet<&c>!"
           - equip head:air
-          - give to:<player.inventory> EnderHelmet_Item
+          - give to:<player.inventory> <[armor]>
         on player equips EnderChestplate_Item:
         - if <player.has_permission[poleis.jobperk.VoidKhaos.0].not>:
+          - define armor <context.new_item>
           - narrate "<proc[servername]> <&c>You must be a level 25 <&color[#c800fa]>VoidKhaos <&c>to equip the <&gradient[from=#de7afa;to=#c800fa]>Ender Chestplate<&c>!"
           - equip chest:air
-          - give to:<player.inventory> EnderChestplate_Item
+          - give to:<player.inventory> <[armor]>
         on player equips EnderLeggings_Item:
         - if <player.has_permission[poleis.jobperk.VoidKhaos.0].not>:
+          - define armor <context.new_item>
           - narrate "<proc[servername]> <&c>You must be a level 25 <&color[#c800fa]>VoidKhaos <&c>to equip the <&gradient[from=#de7afa;to=#c800fa]>Ender Leggings<&c>!"
           - equip legs:air
-          - give to:<player.inventory> EnderLeggings_Item
+          - give to:<player.inventory> <[armor]>
         on player equips EnderBoots_Item:
         - if <player.has_permission[poleis.jobperk.VoidKhaos.0].not>:
+          - define armor <context.new_item>
           - narrate "<proc[servername]> <&c>You must be a level 25 <&color[#c800fa]>VoidKhaos <&c>to equip the <&gradient[from=#de7afa;to=#c800fa]>Ender Boots<&c>!"
           - equip boots:air
-          - give to:<player.inventory> EnderBoots_Item
+          - give to:<player.inventory> <[armor]>
         on enderman targets player:
-        - determine passively cancelled if:<proc[HasFullArmorSet_Proc].context[<player>|Ender]>
-        - if <proc[HasFullArmorSet_Proc].context[<player>|Ender]>:
-            - adjust <player> enderman_angry:false
-            - adjust <context.entity> aggression:false
+        - determine cancelled if:<proc[HasFullArmorSet_Proc].context[<player>|Ender]>
         on player damaged by enderman:
-        - determine passively cancelled if:<proc[HasFullArmorSet_Proc].context[<player>|Ender]>
-        - adjust <context.damager> enderman_angry:false
+        - stop if:<proc[HasFullArmorSet_Proc].context[<player>|Ender].not>
+        - determine passively cancelled
+        - define loc <context.damager.location>
+        - remove <context.damager>
+        - spawn enderman <[loc]>
+        on delta time secondly:
+        - foreach <server.online_players> as:__player:
+          - define warn false
+          - foreach <player.equipment_map.keys> as:slot:
+            - define armor <player.equipment_map.get[<[slot]>]>
+            - if <[armor].flag[set].if_null[].equals[ender]> && <player.has_permission[poleis.jobperk.voidkhaos.0].not>:
+              - take slot:<[slot]> quantity:1
+              - give to:<player.inventory> <[armor]>
+              - define warn true
+          - if <[warn]>:
+            - narrate "<proc[servername]> <&c>You must be level 25 <&color[#c800fa]>VoidKhaos <&c>to equip the <&gradient[from=#de7afa;to=#c800fa]>Ender Set<&c>!"
+

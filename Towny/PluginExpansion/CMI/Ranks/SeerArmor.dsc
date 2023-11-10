@@ -152,9 +152,11 @@ SeerArmor_Handler:
         on entity damaged by player:
         - determine <player.attack_cooldown_percent.mul[0.90]> if:<proc[HasFullArmorSet_Proc].context[<player>|Seer]>
         on player equips SeerHelmet_Item:
-        - if <player.has_permission[prefix.60.{color}Seer].not>:
+        - if <player.in_group[seer].not>:
+          - define Armor <context.new_item>
           - narrate "<proc[servername]> <&c>You must be the <&color[#32cd32]>Seer <&c>rank to equip the <&gradient[from=#32cd32;to=#7868ee]>Seer Helmet<&c>!"
-          - determine passively cancelled
+          - take slot:head
+          - give to:<player.inventory> <[Armor]>
         - if <proc[HasFullArmorSet_Proc].context[<player>|Seer]>:
           - adjust <player> max_health:22
         - if <proc[HasFullArmorSet_Proc].context[<player>|Seer]> && <player.has_flag[seer_generic_armor_toughness].not>:
@@ -164,9 +166,11 @@ SeerArmor_Handler:
         - if <proc[HasFullArmorSet_Proc].context[<player>|Seer].not>:
           - adjust <player> max_health:20
         on player equips SeerChestplate_Item:
-        - if <player.has_permission[prefix.60.{color}Seer].not>:
+        - if <player.in_group[seer].not>:
+          - define Armor <context.new_item>
           - narrate "<proc[servername]> <&c>You must be the <&color[#32cd32]>Seer <&c>rank to equip the <&gradient[from=#32cd32;to=#7868ee]>Seer Chestplate<&c>!"
-          - determine passively cancelled
+          - take slot:chest
+          - give to:<player.inventory> <[Armor]>
         - if <proc[HasFullArmorSet_Proc].context[<player>|Seer]>:
           - adjust <player> max_health:22
         - if <proc[HasFullArmorSet_Proc].context[<player>|Seer]> && <player.has_flag[seer_generic_armor_toughness].not>:
@@ -176,9 +180,11 @@ SeerArmor_Handler:
         - if <proc[HasFullArmorSet_Proc].context[<player>|Seer].not>:
           - adjust <player> max_health:20
         on player equips SeerLeggings_Item:
-        - if <player.has_permission[prefix.60.{color}Seer].not>:
+        - if <player.in_group[seer].not>:
+          - define Armor <context.new_item>
           - narrate "<proc[servername]> <&c>You must be the <&color[#32cd32]>Seer <&c>rank to equip the <&gradient[from=#32cd32;to=#7868ee]>Seer Leggings<&c>!"
-          - determine passively cancelled
+          - take slot:legs
+          - give to:<player.inventory> <[Armor]>
         - if <proc[HasFullArmorSet_Proc].context[<player>|Seer]>:
           - adjust <player> max_health:22
         - if <proc[HasFullArmorSet_Proc].context[<player>|Seer]> && <player.has_flag[seer_generic_armor_toughness].not>:
@@ -188,9 +194,11 @@ SeerArmor_Handler:
         - if <proc[HasFullArmorSet_Proc].context[<player>|Seer].not>:
           - adjust <player> max_health:20
         on player equips SeerBoots_Item:
-        - if <player.has_permission[prefix.60.{color}Seer].not>:
+        - if <player.in_group[seer].not>:
+          - define Armor <context.new_item>
           - narrate "<proc[servername]> <&c>You must be the <&color[#32cd32]>Seer <&c>rank to equip the <&gradient[from=#32cd32;to=#7868ee]>Seer Boots<&c>!"
-          - determine passively cancelled
+          - take slot:feet
+          - give to:<player.inventory> <[Armor]>
         - if <proc[HasFullArmorSet_Proc].context[<player>|Seer]>:
           - adjust <player> max_health:22
         - if <proc[HasFullArmorSet_Proc].context[<player>|Seer]> && <player.has_flag[seer_generic_armor_toughness].not>:
@@ -199,3 +207,14 @@ SeerArmor_Handler:
         on player unequips SeerBoots_Item:
         - if <proc[HasFullArmorSet_Proc].context[<player>|Seer].not>:
           - adjust <player> max_health:20
+        on delta time secondly:
+        - foreach <server.online_players> as:__player:
+          - define warn false
+          - foreach <player.equipment_map.keys> as:slot:
+            - define armor <player.equipment_map.get[<[slot]>]>
+            - if <[armor].flag[set].if_null[].equals[seer]> && <player.in_group[seer].not>:
+              - take slot:<[slot]> quantity:1
+              - give to:<player.inventory> <[armor]>
+              - define warn true
+          - if <[warn]>:
+            - narrate "<proc[servername]> <&c>You must be the <&color[#32cd32]>Seer <&c>rank to equip the <&gradient[from=#32cd32;to=#7868ee]>Seer Set<&c>!"

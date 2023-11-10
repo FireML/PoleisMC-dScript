@@ -245,26 +245,41 @@ BeekeeperSuit_Handler:
     events:
         on player equips BeekeeperHelmet_Item:
         - if <player.has_permission[poleis.jobperk.aristos.0].not>:
+          - define armor <context.new_item>
           - narrate "<proc[servername]> <&c>You must be a level 25 <&color[#eba937]>Aristos <&c>to equip the <&gradient[from=#ead1a8;to=#eba937]>Beekeeper Helmet<&c>!"
           - equip head:air
-          - give to:<player.inventory> BeekeeperHelmet_Item
+          - give to:<player.inventory> <[armor]>
         on player equips BeekeeperChestplate_Item:
         - if <player.has_permission[poleis.jobperk.aristos.0].not>:
+          - define armor <context.new_item>
           - narrate "<proc[servername]> <&c>You must be a level 25 <&color[#eba937]>Aristos <&c>to equip the <&gradient[from=#ead1a8;to=#eba937]>Beekeeper Chestplate<&c>!"
           - equip chest:air
-          - give to:<player.inventory> BeekeeperChestplate_Item
+          - give to:<player.inventory> <[armor]>
         on player equips BeekeeperLeggings_Item:
         - if <player.has_permission[poleis.jobperk.aristos.0].not>:
+          - define armor <context.new_item>
           - narrate "<proc[servername]> <&c>You must be a level 25 <&color[#eba937]>Aristos <&c>to equip the <&gradient[from=#ead1a8;to=#eba937]>Beekeeper Leggings<&c>!"
           - equip legs:air
-          - give to:<player.inventory> BeekeeperLeggings_Item
+          - give to:<player.inventory> <[armor]>
         on player equips BeekeeperBoots_Item:
         - if <player.has_permission[poleis.jobperk.aristos.0].not>:
+          - define armor <context.new_item>
           - narrate "<proc[servername]> <&c>You must be a level 25 <&color[#eba937]>Aristos <&c>to equip the <&gradient[from=#ead1a8;to=#eba937]>Beekeeper Boots<&c>!"
           - equip boots:air
-          - give to:<player.inventory> BeekeeperBoots_Item
+          - give to:<player.inventory> <[armor]>
         on bee targets player:
         - determine cancelled if:<proc[HasFullArmorSet_Proc].context[<player>|beekeeper]>
         on player damaged by bee:
         - determine passively cancelled if:<proc[HasFullArmorSet_Proc].context[<player>|beekeeper]>
         - adjust <context.damager> anger:1t
+        on delta time secondly:
+        - foreach <server.online_players> as:__player:
+          - define warn false
+          - foreach <player.equipment_map.keys> as:slot:
+            - define armor <player.equipment_map.get[<[slot]>]>
+            - if <[armor].flag[set].if_null[].equals[beekeeper]> && <player.has_permission[poleis.jobperk.aristos.0].not>:
+              - take slot:<[slot]> quantity:1
+              - give to:<player.inventory> <[armor]>
+              - define warn true
+          - if <[warn]>:
+            - narrate "<proc[servername]> <&c>You must be level 25 <&color[#eba937]>Aristos <&c>to equip the <&gradient[from=#ead1a8;to=#eba937]>Beekeeper Set<&c>!"
