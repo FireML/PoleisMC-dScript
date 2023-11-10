@@ -146,23 +146,19 @@ PhilosopherArmor_Handler:
         on player equips PhilosopherHelmet_Item:
         - if <player.has_permission[prefix.30.{color}Philosopher].not>:
           - narrate "<proc[servername]> <&c>You must be the <&color[#ff8c00]>Philosopher <&c>rank to equip the <&gradient[from=#ff8c00;to=#ffd700]>Philosopher Helmet<&c>!"
-          - equip head:air
-          - give to:<player.inventory> PhilosopherHelmet_Item
+          - determine passively cancelled
         on player equips PhilosopherChestplate_Item:
         - if <player.has_permission[prefix.30.{color}Philosopher].not>:
           - narrate "<proc[servername]> <&c>You must be the <&color[#ff8c00]>Philosopher <&c>rank to equip the <&gradient[from=#ff8c00;to=#ffd700]>Philosopher Chestplate<&c>!"
-          - equip chest:air
-          - give to:<player.inventory> PhilosopherChestplate_Item
+          - determine passively cancelled
         on player equips PhilosopherLeggings_Item:
         - if <player.has_permission[prefix.30.{color}Philosopher].not>:
           - narrate "<proc[servername]> <&c>You must be the <&color[#ff8c00]>Philosopher <&c>rank to equip the <&gradient[from=#ff8c00;to=#ffd700]>Philosopher Leggings<&c>!"
-          - equip legs:air
-          - give to:<player.inventory> PhilosopherLeggings_Item
+          - determine passively cancelled
         on player equips PhilosopherBoots_Item:
         - if <player.has_permission[prefix.30.{color}Philosopher].not>:
           - narrate "<proc[servername]> <&c>You must be the <&color[#ff8c00]>Philosopher <&c>rank to equip the <&gradient[from=#ff8c00;to=#ffd700]>Philosopher Boots<&c>!"
-          - equip boots:air
-          - give to:<player.inventory> PhilosopherBoots_Item
+          - determine passively cancelled
         on entity knocks back player:
         - determine <player.knockback.mul[0.90]> if:<proc[HasFullArmorSet_Proc].context[<player>|Philosopher]>
         on entity damaged by player:

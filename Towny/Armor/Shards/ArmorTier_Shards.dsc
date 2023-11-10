@@ -161,7 +161,7 @@ IronTier_Shard_Item:
     - <&color[#87CEEB]>+1 Armor Toughness
     - <&color[#87CEEB]>+9% Less Durability Use
     - <&color[#87CEEB]>+1 Max health
-    - <&color[#87CEEB]>Wither I (requires full Iron Tier Set to be worn)
+    - <&color[#87CEEB]>10% health stealing
     - <empty>
     - <&color[#A19D94]>Right click Redstone tiered armor
     - <&color[#A19D94]>in your inventory with this shard
@@ -196,7 +196,7 @@ DiamondTier_Shard_Item:
     - <&color[#87CEEB]>+1 to all max vanilla enchant levels
     - <&color[#87CEEB]>+1 Armor
     - <&color[#87CEEB]>+6% Less Durability Use
-    - <&color[#87CEEB]>Wither II (requires full Diamond Tier Set to be worn)
+    - <&color[#87CEEB]>15% health stealing
     - <&color[#87CEEB]>Haste I (requires full Diamond Tier Set to be worn)
     - <empty>
     - <&color[#B9F2FF]>Right click Iron tiered armor

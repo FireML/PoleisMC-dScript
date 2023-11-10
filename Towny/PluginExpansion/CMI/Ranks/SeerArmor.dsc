@@ -154,76 +154,48 @@ SeerArmor_Handler:
         on player equips SeerHelmet_Item:
         - if <player.has_permission[prefix.60.{color}Seer].not>:
           - narrate "<proc[servername]> <&c>You must be the <&color[#32cd32]>Seer <&c>rank to equip the <&gradient[from=#32cd32;to=#7868ee]>Seer Helmet<&c>!"
-          - equip head:air
-          - give to:<player.inventory> SeerHelmet_Item
+          - determine passively cancelled
         - if <proc[HasFullArmorSet_Proc].context[<player>|Seer]>:
           - adjust <player> max_health:22
         - if <proc[HasFullArmorSet_Proc].context[<player>|Seer]> && <player.has_flag[seer_generic_armor_toughness].not>:
           - flag <player> seer_generic_armor_toughness
-          - inventory adjust slot:chest add_attribute_modifiers:[generic_armor_toughness=<list[<map[operation=ADD_NUMBER;amount=2;slot=chest]>]>]
+          - inventory adjust slot:chest add_attribute_modifiers:[generic_armor_toughness=<list[<map[operation=ADD_NUMBER;amount=0.5;slot=head]>]>]
         on player unequips SeerHelmet_Item:
         - if <proc[HasFullArmorSet_Proc].context[<player>|Seer].not>:
           - adjust <player> max_health:20
-        - if <proc[HasFullArmorSet_Proc].context[<player>|Seer].not> && <player.inventory.slot[chest]>:
-          - take slot:chest
-          - wait 1t
-          - equip <player> chest:SeerChestplate_Item
-        - if <proc[HasFullArmorSet_Proc].context[<player>|Seer].not> && <player.has_attribute[generic_armor_toughness]>:
-          - flag <player> seer_generic_armor_toughness:!
         on player equips SeerChestplate_Item:
         - if <player.has_permission[prefix.60.{color}Seer].not>:
           - narrate "<proc[servername]> <&c>You must be the <&color[#32cd32]>Seer <&c>rank to equip the <&gradient[from=#32cd32;to=#7868ee]>Seer Chestplate<&c>!"
-          - equip chest:air
-          - give to:<player.inventory> SeerChestplate_Item
+          - determine passively cancelled
         - if <proc[HasFullArmorSet_Proc].context[<player>|Seer]>:
           - adjust <player> max_health:22
         - if <proc[HasFullArmorSet_Proc].context[<player>|Seer]> && <player.has_flag[seer_generic_armor_toughness].not>:
           - flag <player> seer_generic_armor_toughness
-          - inventory adjust slot:chest add_attribute_modifiers:[generic_armor_toughness=<list[<map[operation=ADD_NUMBER;amount=2;slot=chest]>]>]
+          - inventory adjust slot:chest add_attribute_modifiers:[generic_armor_toughness=<list[<map[operation=ADD_NUMBER;amount=0.5;slot=chest]>]>]
         on player unequips SeerChestplate_Item:
         - if <proc[HasFullArmorSet_Proc].context[<player>|Seer].not>:
           - adjust <player> max_health:20
-        - if <proc[HasFullArmorSet_Proc].context[<player>|Seer].not> && <player.has_flag[seer_generic_armor_toughness]>:
-          - flag <player> seer_generic_armor_toughness:!
-          - wait 3t
-          - waituntil <player.inventory.contains_item[SeerChestplate_Item]> && <player.has_equipped[SeerChestplate_Item].not>
-          - take item:SeerChestplate_Item
-          - give to:<player.inventory> SeerChestplate_Item
         on player equips SeerLeggings_Item:
         - if <player.has_permission[prefix.60.{color}Seer].not>:
           - narrate "<proc[servername]> <&c>You must be the <&color[#32cd32]>Seer <&c>rank to equip the <&gradient[from=#32cd32;to=#7868ee]>Seer Leggings<&c>!"
-          - equip legs:air
-          - give to:<player.inventory> SeerLeggings_Item
+          - determine passively cancelled
         - if <proc[HasFullArmorSet_Proc].context[<player>|Seer]>:
           - adjust <player> max_health:22
         - if <proc[HasFullArmorSet_Proc].context[<player>|Seer]> && <player.has_flag[seer_generic_armor_toughness].not>:
           - flag <player> seer_generic_armor_toughness
-          - inventory adjust slot:chest add_attribute_modifiers:[generic_armor_toughness=<list[<map[operation=ADD_NUMBER;amount=2;slot=chest]>]>]
+          - inventory adjust slot:chest add_attribute_modifiers:[generic_armor_toughness=<list[<map[operation=ADD_NUMBER;amount=0.5;slot=legs]>]>]
         on player unequips SeerLeggings_Item:
         - if <proc[HasFullArmorSet_Proc].context[<player>|Seer].not>:
           - adjust <player> max_health:20
-        - if <proc[HasFullArmorSet_Proc].context[<player>|Seer].not> && <player.inventory.slot[chest]>:
-          - take slot:chest
-          - wait 1t
-          - equip <player> chest:SeerChestplate_Item
-        - if <proc[HasFullArmorSet_Proc].context[<player>|Seer].not> && <player.has_attribute[generic_armor_toughness]>:
-          - flag <player> seer_generic_armor_toughness:!
         on player equips SeerBoots_Item:
         - if <player.has_permission[prefix.60.{color}Seer].not>:
           - narrate "<proc[servername]> <&c>You must be the <&color[#32cd32]>Seer <&c>rank to equip the <&gradient[from=#32cd32;to=#7868ee]>Seer Boots<&c>!"
-          - equip boots:air
-          - give to:<player.inventory> SeerBoots_Item
+          - determine passively cancelled
         - if <proc[HasFullArmorSet_Proc].context[<player>|Seer]>:
           - adjust <player> max_health:22
         - if <proc[HasFullArmorSet_Proc].context[<player>|Seer]> && <player.has_flag[seer_generic_armor_toughness].not>:
           - flag <player> seer_generic_armor_toughness
-          - inventory adjust slot:chest add_attribute_modifiers:[generic_armor_toughness=<list[<map[operation=ADD_NUMBER;amount=2;slot=chest]>]>]
+          - inventory adjust slot:chest add_attribute_modifiers:[generic_armor_toughness=<list[<map[operation=ADD_NUMBER;amount=0.5;slot=feet]>]>]
         on player unequips SeerBoots_Item:
         - if <proc[HasFullArmorSet_Proc].context[<player>|Seer].not>:
           - adjust <player> max_health:20
-        - if <proc[HasFullArmorSet_Proc].context[<player>|Seer].not> && <player.inventory.slot[chest]>:
-          - take slot:chest
-          - wait 1t
-          - equip <player> chest:SeerChestplate_Item
-        - if <proc[HasFullArmorSet_Proc].context[<player>|Seer].not> && <player.has_attribute[generic_armor_toughness]>:
-          - flag <player> seer_generic_armor_toughness:!

@@ -6,7 +6,7 @@ CopperTier_Shard_Handler:
         - determine passively cancelled
         - define TriggerItem <context.item>
         - define InventorySlot <context.slot>
-        - if <[TriggerItem].flag[tier].if_null[]> != None:
+        - if <[TriggerItem].flag[tier].if_null[]> != None || <[TriggerItem].flag[toolweapon].if_null[]>:
           - narrate "<proc[servername]> <&c>The <&color[#B87333]>Copper Shard <&c>can only be used on <&color[#FFA500]>Tier: None<&c> armor!"
           - stop
         - take cursoritem quantity:1

@@ -159,88 +159,56 @@ DeityArmor_Handler:
         on player equips DeityHelmet_Item:
         - if <player.has_permission[prefix.60.{color}Deity].not>:
           - narrate "<proc[servername]> <&c>You must be the <&color[#9932cc]>Deity <&c>rank to equip the <&gradient[from=#9932cc;to=#c30df7]>Deity Helmet<&c>!"
-          - equip head:air
-          - give to:<player.inventory> DeityHelmet_Item
+          - determine passively cancelled
         - if <proc[HasFullArmorSet_Proc].context[<player>|Deity]>:
           - adjust <player> max_health:22
         - if <proc[HasFullArmorSet_Proc].context[<player>|Deity]> && <player.has_flag[Deity_generic_luck].not> && <player.has_flag[Deity_generic_armor_toughness].not>:
           - flag <player> Deity_generic_armor_toughness
           - flag <player> Deity_generic_luck
-          - inventory adjust slot:chest add_attribute_modifiers:[generic_luck=<list[<map[operation=ADD_NUMBER;amount=2;slot=chest]>]>]
-          - inventory adjust slot:chest add_attribute_modifiers:[generic_armor_toughness=<list[<map[operation=ADD_NUMBER;amount=2;slot=chest]>]>]
+          - inventory adjust slot:chest add_attribute_modifiers:[generic_luck=<list[<map[operation=ADD_NUMBER;amount=0.5;slot=head]>]>]
+          - inventory adjust slot:chest add_attribute_modifiers:[generic_armor_toughness=<list[<map[operation=ADD_NUMBER;amount=0.5;slot=head]>]>]
         on player unequips DeityHelmet_Item:
         - if <proc[HasFullArmorSet_Proc].context[<player>|Deity].not>:
           - adjust <player> max_health:20
-        - if <proc[HasFullArmorSet_Proc].context[<player>|Deity].not> && <player.inventory.slot[chest]>:
-          - take slot:chest
-          - wait 1t
-          - equip <player> chest:DeityChestplate_Item
-        - if <proc[HasFullArmorSet_Proc].context[<player>|Deity].not> && <player.has_attribute[generic_luck]> && <player.has_attribute[generic_armor_toughness]>:
-          - flag <player> Deity_generic_luck:!
-          - flag <player> Deity_generic_armor_toughness:!
         on player equips DeityChestplate_Item:
         - if <player.has_permission[prefix.60.{color}Deity].not>:
           - narrate "<proc[servername]> <&c>You must be the <&color[#9932cc]>Deity <&c>rank to equip the <&gradient[from=#9932cc;to=#c30df7]>Deity Chestplate<&c>!"
-          - equip chest:air
-          - give to:<player.inventory> DeityChestplate_Item
+          - determine passively cancelled
         - if <proc[HasFullArmorSet_Proc].context[<player>|Deity]>:
           - adjust <player> max_health:22
         - if <proc[HasFullArmorSet_Proc].context[<player>|Deity]> && <player.has_flag[Deity_generic_luck].not> && <player.has_flag[Deity_generic_armor_toughness].not>:
           - flag <player> Deity_generic_armor_toughness
           - flag <player> Deity_generic_luck
-          - inventory adjust slot:chest add_attribute_modifiers:[generic_luck=<list[<map[operation=ADD_NUMBER;amount=2;slot=chest]>]>]
-          - inventory adjust slot:chest add_attribute_modifiers:[generic_armor_toughness=<list[<map[operation=ADD_NUMBER;amount=2;slot=chest]>]>]
+          - inventory adjust slot:chest add_attribute_modifiers:[generic_luck=<list[<map[operation=ADD_NUMBER;amount=0.5;slot=chest]>]>]
+          - inventory adjust slot:chest add_attribute_modifiers:[generic_armor_toughness=<list[<map[operation=ADD_NUMBER;amount=0.5;slot=chest]>]>]
         on player unequips DeityChestplate_Item:
         - if <proc[HasFullArmorSet_Proc].context[<player>|Deity].not>:
           - adjust <player> max_health:20
-        - if <proc[HasFullArmorSet_Proc].context[<player>|Deity].not> && <player.has_flag[Deity_generic_luck]> && <player.has_flag[Deity_generic_armor_toughness]>:
-          - flag <player> Deity_generic_luck:!
-          - flag <player> Deity_generic_armor_toughness:!
-          - wait 3t
-          - waituntil <player.inventory.contains_item[DeityChestplate_Item]> && <player.has_equipped[DeityChestplate_Item].not>
-          - take item:DeityChestplate_Item
-          - give to:<player.inventory> DeityChestplate_Item
         on player equips DeityLeggings_Item:
         - if <player.has_permission[prefix.60.{color}Deity].not>:
           - narrate "<proc[servername]> <&c>You must be the <&color[#9932cc]>Deity <&c>rank to equip the <&gradient[from=#9932cc;to=#c30df7]>Deity Leggings<&c>!"
-          - equip legs:air
-          - give to:<player.inventory> DeityLeggings_Item
+          - determine passively cancelled
         - if <proc[HasFullArmorSet_Proc].context[<player>|Deity]>:
           - adjust <player> max_health:22
         - if <proc[HasFullArmorSet_Proc].context[<player>|Deity]> && <player.has_flag[Deity_generic_luck].not> && <player.has_flag[Deity_generic_armor_toughness].not>:
           - flag <player> Deity_generic_armor_toughness
           - flag <player> Deity_generic_luck
-          - inventory adjust slot:chest add_attribute_modifiers:[generic_luck=<list[<map[operation=ADD_NUMBER;amount=2;slot=chest]>]>]
-          - inventory adjust slot:chest add_attribute_modifiers:[generic_armor_toughness=<list[<map[operation=ADD_NUMBER;amount=2;slot=chest]>]>]
+          - inventory adjust slot:chest add_attribute_modifiers:[generic_luck=<list[<map[operation=ADD_NUMBER;amount=0.5;slot=legs]>]>]
+          - inventory adjust slot:chest add_attribute_modifiers:[generic_armor_toughness=<list[<map[operation=ADD_NUMBER;amount=0.5;slot=legs]>]>]
         on player unequips DeityLeggings_Item:
         - if <proc[HasFullArmorSet_Proc].context[<player>|Deity].not>:
           - adjust <player> max_health:20
-        - if <proc[HasFullArmorSet_Proc].context[<player>|Deity].not> && <player.inventory.slot[chest]>:
-          - take slot:chest
-          - wait 1t
-          - equip <player> chest:DeityChestplate_Item
-        - if <proc[HasFullArmorSet_Proc].context[<player>|Deity].not> && <player.has_attribute[generic_luck]> && <player.has_attribute[generic_armor_toughness]>:
-          - flag <player> Deity_generic_luck:!
-          - flag <player> Deity_generic_armor_toughness:!
         on player equips DeityBoots_Item:
         - if <player.has_permission[prefix.60.{color}Deity].not>:
           - narrate "<proc[servername]> <&c>You must be the <&color[#9932cc]>Deity <&c>rank to equip the <&gradient[from=#9932cc;to=#c30df7]>Deity Boots<&c>!"
-          - equip boots:air
-          - give to:<player.inventory> DeityBoots_Item
+          - determine passively cancelled
         - if <proc[HasFullArmorSet_Proc].context[<player>|Deity]>:
           - adjust <player> max_health:22
         - if <proc[HasFullArmorSet_Proc].context[<player>|Deity]> && <player.has_flag[Deity_generic_luck].not> && <player.has_flag[Deity_generic_armor_toughness].not>:
           - flag <player> Deity_generic_armor_toughness
           - flag <player> Deity_generic_luck
-          - inventory adjust slot:chest add_attribute_modifiers:[generic_luck=<list[<map[operation=ADD_NUMBER;amount=2;slot=chest]>]>]
-          - inventory adjust slot:chest add_attribute_modifiers:[generic_armor_toughness=<list[<map[operation=ADD_NUMBER;amount=2;slot=chest]>]>]
+          - inventory adjust slot:feet add_attribute_modifiers:[generic_luck=<list[<map[operation=ADD_NUMBER;amount=0.5;slot=feet]>]>]
+          - inventory adjust slot:feet add_attribute_modifiers:[generic_armor_toughness=<list[<map[operation=ADD_NUMBER;amount=0.5;slot=feet]>]>]
         on player unequips DeityBoots_Item:
         - if <proc[HasFullArmorSet_Proc].context[<player>|Deity].not>:
           - adjust <player> max_health:20
-        - if <proc[HasFullArmorSet_Proc].context[<player>|Deity].not> && <player.inventory.slot[chest]>:
-          - take slot:chest
-          - wait 1t
-          - equip <player> chest:DeityChestplate_Item
-        - if <proc[HasFullArmorSet_Proc].context[<player>|Deity].not> && <player.has_attribute[generic_luck]> && <player.has_attribute[generic_armor_toughness]>:
-          - flag <player> Deity_generic_luck:!
-          - flag <player> Deity_generic_armor_toughness:!
