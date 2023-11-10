@@ -6,8 +6,9 @@ Chemist_Sleep_Command:
     debug: false
     name: sleep
     description: Stops phantoms from spawning
-    usage: /sleep [auto]
-    aliases: asleep
+    usage: /sleep auto
+    aliases:
+    - asleep
     tab completions:
       1: auto
     permission: poleis.jobperk.chemist.3
@@ -42,14 +43,14 @@ Chemist_Wake_Command:
     permission: poleis.jobperk.chemist.3
     permission message: <&c>Sorry, you can't use this command until you are <&e>Chemist Level 100.
     script:
-    # Check if the player has phantoms spawning
-    - if <player.statistic[time_since_rest]> > 72000:
-        - narrate "<&color[#de5273]>Chemist <&7>» <&color[#87CEEB]>You already feel tired...."
+    # Check if the player doesn't have phantoms spawning
+    - if <player.statistic[time_since_rest]> < 72000:
+        - narrate "<&color[#de5273]>Chemist <&7>» <&color[#87CEEB]>You don't feel tired"
         - stop
-    # If they don't, make them
+    # If they do, stop it
     - else:
-        - statistic time_since_rest set 72000
-        - narrate "<&color[#de5273]>Chemist <&7>» <&color[#87CEEB]>You suddenly feel tired"
+        - statistic time_since_rest set 0
+        - narrate "<&color[#de5273]>Chemist <&7>» <&color[#87CEEB]>You suddenly feel refreshed"
         - stop
 
 Chemist_AutoSleep_Handler:
