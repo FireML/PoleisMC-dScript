@@ -17,6 +17,7 @@ SuperShovel_Handler:
         - else if <[vector]> == 0,0,1 || <[vector]> == 0,0,-1:
             - define cuboid <[location].add[-1,-1,0].to_cuboid[<[location].add[1,1,0]>]>
         - define blocks <[cuboid].blocks[<server.vanilla_tagged_materials[MINEABLE/SHOVEL].parse[name].separated_by[|]>].exclude[<[location]>]>
+        - flag <[blocks]> noJobsPayment:true expire:5t
         - modifyblock <[blocks]> air naturally:<player.item_in_hand> source:<player>
         on player left clicks !*air with:SuperShovel_Item:
         - flag <player> supershovel.vector:<context.location.sub[<context.relative>].xyz>
