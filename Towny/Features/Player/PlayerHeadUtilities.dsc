@@ -1,4 +1,4 @@
-PlayerHeadCommand:
+PlayerHead_Command:
     type: command
     debug: false
     name: playerhead
