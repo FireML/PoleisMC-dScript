@@ -47,7 +47,6 @@ GoldTier_Shard_Item:
     - <&color[#FDDC5C]>your armor to the next level.
     - <empty>
     - <&color[#87CEEB]><&n>Will update the following to the piece<&co>
-    - <&color[#87CEEB]>If applicable: Add level to max level 5 useful enchants
     - <&color[#87CEEB]>+2% Attack Damage
     - <&color[#87CEEB]>+2% Attack Speed
     - <&color[#87CEEB]>Luck I (requires full Gold Tier Set to be worn)
@@ -83,7 +82,7 @@ LapisTier_Shard_Item:
     - <&color[#ADD8E6]>your armor to the next level.
     - <empty>
     - <&color[#87CEEB]><&n>Will update the following to the piece<&co>
-    - <&color[#87CEEB]>If applicable: Add level to max level 3, 4, & 5 useful enchants
+    - <&color[#87CEEB]>If applicable: Add level to max level 3 & 4 useful enchants
     - <&color[#87CEEB]>+2% Knockback Resistance
     - <&color[#87CEEB]>+4.25% Attack Damage
     - <&color[#87CEEB]>+2 Armor Toughness
@@ -120,7 +119,7 @@ RedstoneTier_Shard_Item:
     - <&color[#FFCCCB]>your armor to the next level.
     - <empty>
     - <&color[#87CEEB]><&n>Will update the following to the piece<&co>
-    - <&color[#87CEEB]>If applicable: Add level to max level 4 & 5 enchants
+    - <&color[#87CEEB]>If applicable: Add level to max level 4 enchants
     - <&color[#87CEEB]>+1 Armor
     - <&color[#87CEEB]>+16% Less Durability Use
     - <&color[#87CEEB]>Faster health regeneration (requires full Redstone Tier Set to be worn)
