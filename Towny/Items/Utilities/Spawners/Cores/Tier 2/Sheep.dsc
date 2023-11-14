@@ -5,7 +5,7 @@ PT_SpawnerCore_Sheep:
   material: white_wool
   display name: <&e>Sheep Core
   mechanisms:
-    custom_model_data: 1
+    custom_model_data: 601
     hides:
     - ENCHANTS
   enchantments:

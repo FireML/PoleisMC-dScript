@@ -6,7 +6,7 @@ PT_SpawnerCore_MushroomCow:
   material: mooshroom_spawn_egg
   display name: <&e>Mooshroom Core
   mechanisms:
-    custom_model_data: 1
+    custom_model_data: 601
     hides:
     - ENCHANTS
   flags:

@@ -4,7 +4,7 @@ BatWing_Item:
     material: phantom_membrane
     display name: <&8>Bat Wing
     mechanisms:
-      custom_model_data: 1
+      custom_model_data: 101
 
 BatWing_Handler:
     type: world

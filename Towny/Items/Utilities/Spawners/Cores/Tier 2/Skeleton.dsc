@@ -4,7 +4,7 @@ PT_SpawnerCore_Skeleton:
   material: bone
   display name: <&e>Skeleton Core
   mechanisms:
-    custom_model_data: 1
+    custom_model_data: 601
     hides:
     - ENCHANTS
   enchantments:

@@ -4,7 +4,7 @@ PT_SpawnerCore_Ravager:
   material: ravager_spawn_egg
   display name: <&e>Ravager Core
   mechanisms:
-    custom_model_data: 1
+    custom_model_data: 601
     hides:
     - ENCHANTS
   flags:

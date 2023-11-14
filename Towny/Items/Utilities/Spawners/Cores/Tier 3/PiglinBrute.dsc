@@ -4,7 +4,7 @@ PT_SpawnerCore_PiglinBrute:
   material: gold_ingot
   display name: <&e>Piglin Brute Core
   mechanisms:
-    custom_model_data: 2
+    custom_model_data: 602
     hides:
     - ENCHANTS
   enchantments:

@@ -37,7 +37,7 @@ SuperShovel_Item:
         - <&2> 8 <&translate[attribute.name.generic.attack_damage]>
         - <&2> 0.75 <&translate[attribute.name.generic.attack_speed]>
     mechanisms:
-        custom_model_data: 1
+        custom_model_data: 201
         hides: ATTRIBUTES
         attribute_modifiers:
             generic_attack_damage:

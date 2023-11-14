@@ -5,7 +5,7 @@ PT_SpawnerCore_Pig:
   material: porkchop
   display name: <&e>Pig Core
   mechanisms:
-    custom_model_data: 1
+    custom_model_data: 601
     hides:
     - ENCHANTS
   flags:

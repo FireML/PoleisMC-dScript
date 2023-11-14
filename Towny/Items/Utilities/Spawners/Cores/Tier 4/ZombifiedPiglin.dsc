@@ -4,7 +4,7 @@ PT_SpawnerCore_ZombifiedPiglin:
   material: gold_nugget
   display name: <&e>Zombified Piglin Core
   mechanisms:
-    custom_model_data: 3
+    custom_model_data: 603
     hides:
     - ENCHANTS
   enchantments:

@@ -4,7 +4,7 @@ PT_SpawnerCore_Squid:
   material: ink_sac
   display name: <&e>Squid Core
   mechanisms:
-    custom_model_data: 1
+    custom_model_data: 601
     hides:
     - ENCHANTS
   enchantments:

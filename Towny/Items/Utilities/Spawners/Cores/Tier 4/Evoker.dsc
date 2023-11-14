@@ -4,7 +4,7 @@ PT_SpawnerCore_Evoker:
   material: evoker_spawn_egg
   display name: <&e>Evoker Core
   mechanisms:
-    custom_model_data: 1
+    custom_model_data: 601
     hides:
     - ENCHANTS
   flags:

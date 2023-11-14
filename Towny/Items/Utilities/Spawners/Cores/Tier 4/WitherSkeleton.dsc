@@ -4,7 +4,7 @@ PT_SpawnerCore_WitherSkeleton:
   material: coal
   display name: <&e>Wither Skeleton Core
   mechanisms:
-    custom_model_data: 1
+    custom_model_data: 601
     hides:
     - ENCHANTS
   enchantments:

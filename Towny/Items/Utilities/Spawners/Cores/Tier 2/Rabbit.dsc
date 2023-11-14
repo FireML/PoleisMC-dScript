@@ -4,7 +4,7 @@ PT_SpawnerCore_Rabbit:
   material: rabbit_foot
   display name: <&e>Rabbit Core
   mechanisms:
-    custom_model_data: 1
+    custom_model_data: 601
     hides:
     - ENCHANTS
   enchantments:

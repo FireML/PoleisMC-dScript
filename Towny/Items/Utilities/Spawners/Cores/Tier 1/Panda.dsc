@@ -5,7 +5,7 @@ PT_SpawnerCore_Panda:
   material: bamboo
   display name: <&e>Panda Core
   mechanisms:
-    custom_model_data: 1
+    custom_model_data: 601
     hides:
     - ENCHANTS
   flags:

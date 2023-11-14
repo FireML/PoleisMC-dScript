@@ -5,7 +5,7 @@ PT_SpawnerCore_Guardian:
   material: prismarine_crystals
   display name: <&e>Guardian Core
   mechanisms:
-    custom_model_data: 1
+    custom_model_data: 601
     hides:
     - ENCHANTS
   enchantments:

@@ -50,7 +50,7 @@ XPBottle_Item:
     flags:
       XP: <player.flag[XPBottle].if_null[0]>
     mechanisms:
-      custom_model_data: 1
+      custom_model_data: 101
 
 XPBottle_Handler:
     type: world

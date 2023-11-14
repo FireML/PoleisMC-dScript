@@ -6,7 +6,7 @@ PT_SpawnerCore_Zombie:
   material: rotten_flesh
   display name: <&e>Zombie Core
   mechanisms:
-    custom_model_data: 1
+    custom_model_data: 601
     hides:
     - ENCHANTS
   enchantments:

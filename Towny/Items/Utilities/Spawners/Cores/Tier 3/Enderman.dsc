@@ -5,7 +5,7 @@ PT_SpawnerCore_Enderman:
   material: ender_eye
   display name: <&e>Enderman Core
   mechanisms:
-    custom_model_data: 1
+    custom_model_data: 601
     hides:
     - ENCHANTS
   enchantments:

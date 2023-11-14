@@ -4,7 +4,7 @@ PT_SpawnerCore_Bat:
   material: chorus_fruit
   display name: <&e>Bat Core
   mechanisms:
-    custom_model_data: 1
+    custom_model_data: 601
     hides:
     - ENCHANTS
   flags:
