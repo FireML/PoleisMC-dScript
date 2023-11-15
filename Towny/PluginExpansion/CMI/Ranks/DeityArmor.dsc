@@ -148,7 +148,7 @@ DeityArmor_Handler:
     events:
         on player consumes item:
         - if <proc[HasFullArmorSet_Proc].context[<player>|Deity]>:
-          - if <context.item> != potion && <context.item.script.name> != Chef_HungerApple_Item && <context.item> != pufferfish && <context.item> != spider_eye && <context.item> != rotten_flesh && <context.item> != raw_chicken:
+          - if <context.item.material.name> != potion && <context.item.script.name.if_null[]> != Chef_HungerApple_Item && <context.item.material.name> != pufferfish && <context.item.material.name> != spider_eye && <context.item.material.name> != rotten_flesh && <context.item.material.name> != raw_chicken:
             - adjust <player> saturation:<player.saturation.add[<player.saturation.mul[0.25].round_to_precision[0.5]>]> if:<proc[HasFullArmorSet_Proc].context[<player>|Deity]>
             - adjust <player> food_level:<player.food_level.add[<player.food_level.mul[0.25].round_to_precision[1]>]> if:<proc[HasFullArmorSet_Proc].context[<player>|Deity]>
         on entity knocks back player:
