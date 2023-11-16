@@ -1,8 +1,8 @@
-CommonMapart_Kit:
+UncommonMapart_Kit:
     type: item
     debug: false
-    material: light_gray_shulker_box
-    display name: <&c><&l>Common Mapart Kit
+    material: lime_shulker_box
+    display name: <&a><&l>Uncommon Mapart Kit
 
     contents:
     - Packed_Ice[Quantity=16]
@@ -14,10 +14,11 @@ CommonMapart_Kit:
     - Prismarine_Bricks[Quantity=16]
     - Oak_Leaves[Quantity=16]
     - Dirt[Quantity=16]
-    - Water_Bucket[Quantity=16]
     - Cobweb[Quantity=16]
     - Diorite[Quantity=16]
     - Cobbled_Deepslate[Quantity=16]
+    - Sand[Quantity=16]
+    - Gravel[Quantity=16]
     lore:
     - <&e>Left Click to Preview
     - <&e>Right Click to Claim

@@ -140,15 +140,15 @@ JobsQuestCompletion_Cache_Items:
       - egg
       - egg
       - egg
-      - command:"cc give p RareCrate 1 {player}"
-      - command:"cc give p RareCrate 1 {player}"
-      - command:"cc give p RareCrate 1 {player}"
-      - command:"cc give p RareCrate 1 {player}"
-      - command:"cc give p RareCrate 1 {player}"
-      - command:"cc give p RareCrate 1 {player}"
-      - command:"cc give p RareCrate 1 {player}"
-      - command:"cc give p RareCrate 1 {player}"
-      - command:"cc give p RareCrate 1 {player}"
+      - command:"cc give p Rare_Crate 1 {player}"
+      - command:"cc give p Rare_Crate 1 {player}"
+      - command:"cc give p Rare_Crate 1 {player}"
+      - command:"cc give p Rare_Crate 1 {player}"
+      - command:"cc give p Rare_Crate 1 {player}"
+      - command:"cc give p Rare_Crate 1 {player}"
+      - command:"cc give p Rare_Crate 1 {player}"
+      - command:"cc give p Rare_Crate 1 {player}"
+      - command:"cc give p Rare_Crate 1 {player}"
       - PT_SpawnerShard_2
       - PT_SpawnerShard_2
       - PT_SpawnerShard_2
@@ -220,23 +220,23 @@ JobsQuestCompletion_Cache_Items:
       - PT_SpawnerShard_1
       - PT_SpawnerShard_1
       - PT_SpawnerShard_1
-      - command:"cc give p CommonCrate 1 {player}"
-      - command:"cc give p CommonCrate 1 {player}"
-      - command:"cc give p CommonCrate 1 {player}"
-      - command:"cc give p CommonCrate 1 {player}"
-      - command:"cc give p CommonCrate 1 {player}"
-      - command:"cc give p CommonCrate 1 {player}"
-      - command:"cc give p CommonCrate 1 {player}"
-      - command:"cc give p CommonCrate 1 {player}"
-      - command:"cc give p CommonCrate 1 {player}"
-      - command:"cc give p CommonCrate 1 {player}"
-      - command:"cc give p CommonCrate 1 {player}"
-      - command:"cc give p CommonCrate 1 {player}"
-      - command:"cc give p CommonCrate 1 {player}"
-      - command:"cc give p CommonCrate 1 {player}"
-      - command:"cc give p CommonCrate 1 {player}"
-      - command:"cc give p CommonCrate 1 {player}"
-      - command:"cc give p CommonCrate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
       - gold_ingot[quantity=8]
       - gold_ingot[quantity=8]
       - gold_ingot[quantity=8]

@@ -1,16 +1,18 @@
 Ores_Kit:
    type: item
    debug: false
-   material: Purple_shulker_box
-   display name: <&c><&l>Ores Mapart Kit
+   material: blue_shulker_box
+   display name: <&9><&l>Ores Mapart Kit
 
    contents:
-   - Iron_Block[Quantity=36]
-   - Lapis_Block[Quantity=36]
-   - Redstone_Block[Quantity=36]
-   - Raw_Iron_Block[Quantity=36]
-   - Emerald_Block[Quantity=36]
-   - Gold_Block[Quantity=36]
+   - Iron_Block[Quantity=32]
+   - Lapis_Block[Quantity=32]
+   - Redstone_Block[Quantity=32]
+   - Raw_Iron_Block[Quantity=32]
+   - Emerald_Block[Quantity=32]
+   - Gold_Block[Quantity=32]
+   - Copper_Block[Quantity=32]
+   - Raw_Copper_Block[Quantity=32]
    lore:
    - <&e>Left Click to Preview
    - <&e>Right Click to Claim

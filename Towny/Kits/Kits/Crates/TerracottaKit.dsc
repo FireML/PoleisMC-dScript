@@ -2,7 +2,7 @@ Terracotta_Kit:
     type: item
     debug: false
     material: lime_shulker_box
-    display name: <&c><&l>Terracotta Kit
+    display name: <&a><&l>Terracotta Kit
 
     contents:
     - Red_Terracotta[Quantity=16]
@@ -21,6 +21,7 @@ Terracotta_Kit:
     - Gray_Terracotta[Quantity=16]
     - Black_Terracotta[Quantity=16]
     - Brown_Terracotta[Quantity=16]
+    - Terracotta[Quantity=16]
     lore:
     - <&e>Left Click to Preview
     - <&e>Right Click to Claim

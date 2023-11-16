@@ -101,15 +101,15 @@ RandomFishLoot_Data:
       - PT_SpawnerShard_2
       - PT_SpawnerShard_2
       - PT_SpawnerShard_2
-      - command:"cc give p RareCrate 1 {player}"
-      - command:"cc give p RareCrate 1 {player}"
-      - command:"cc give p RareCrate 1 {player}"
-      - command:"cc give p RareCrate 1 {player}"
-      - command:"cc give p RareCrate 1 {player}"
-      - command:"cc give p RareCrate 1 {player}"
-      - command:"cc give p RareCrate 1 {player}"
-      - command:"cc give p RareCrate 1 {player}"
-      - command:"cc give p RareCrate 1 {player}"
+      - command:"cc give p Rare_Crate 1 {player}"
+      - command:"cc give p Rare_Crate 1 {player}"
+      - command:"cc give p Rare_Crate 1 {player}"
+      - command:"cc give p Rare_Crate 1 {player}"
+      - command:"cc give p Rare_Crate 1 {player}"
+      - command:"cc give p Rare_Crate 1 {player}"
+      - command:"cc give p Rare_Crate 1 {player}"
+      - command:"cc give p Rare_Crate 1 {player}"
+      - command:"cc give p Rare_Crate 1 {player}"
       - sea_lantern
       - sea_lantern
       - sea_lantern
@@ -128,23 +128,23 @@ RandomFishLoot_Data:
       - turtle_egg
       - turtle_egg
       - turtle_egg
-      - command:"cc give p CommonCrate 1 {player}"
-      - command:"cc give p CommonCrate 1 {player}"
-      - command:"cc give p CommonCrate 1 {player}"
-      - command:"cc give p CommonCrate 1 {player}"
-      - command:"cc give p CommonCrate 1 {player}"
-      - command:"cc give p CommonCrate 1 {player}"
-      - command:"cc give p CommonCrate 1 {player}"
-      - command:"cc give p CommonCrate 1 {player}"
-      - command:"cc give p CommonCrate 1 {player}"
-      - command:"cc give p CommonCrate 1 {player}"
-      - command:"cc give p CommonCrate 1 {player}"
-      - command:"cc give p CommonCrate 1 {player}"
-      - command:"cc give p CommonCrate 1 {player}"
-      - command:"cc give p CommonCrate 1 {player}"
-      - command:"cc give p CommonCrate 1 {player}"
-      - command:"cc give p CommonCrate 1 {player}"
-      - command:"cc give p CommonCrate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
       - seagrass
       - seagrass
       - seagrass

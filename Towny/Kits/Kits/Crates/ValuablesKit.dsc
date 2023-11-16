@@ -1,18 +1,18 @@
 Valuables_Kit:
    type: item
    debug: false
-   material: Purple_shulker_box
-   display name: <&c><&l>Valuables Mapart Kit
+   material: yellow_shulker_box
+   display name: <&6><&l>Valuables Mapart Kit
 
    contents:
-   - Verdant_Froglight[Quantity=32]
-   - Quartz_Block[Quantity=32]
-   - Mud[Quantity=32]
-   - Amethyst_Block[Quantity=32]
-   - Raw_Gold_Block[Quantity=32]
-   - Pearlescent_Froglight[Quantity=32]
-   - Tinted_Glass[Quantity=32]
-   - Diamond_Block[Quantity=32]
+   - Verdant_Froglight[Quantity=64]
+   - Quartz_Block[Quantity=64]
+   - Mud[Quantity=64]
+   - Amethyst_Block[Quantity=64]
+   - Raw_Gold_Block[Quantity=64]
+   - Pearlescent_Froglight[Quantity=64]
+   - Tinted_Glass[Quantity=64]
+   - Diamond_Block[Quantity=64]
    lore:
    - <&e>Left Click to Preview
    - <&e>Right Click to Claim

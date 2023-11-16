@@ -1,20 +1,22 @@
-LegendaryAlternate_Kit:
+LegendaryAlt_Kit:
    type: item
    debug: false
    material: yellow_shulker_box
-   display name: <&c><&l>Legendary Alternate Block Mapart Kit
+   display name: <&6><&l>Legendary Alternate Mapart Kit
 
    contents:
-   - Melon[Quantity=24]
-   - Acacia_Planks[Quantity=24]
-   - Mushroom_Stem[Quantity=24]
-   - Birch_Planks[Quantity=24]
-   - Jungle_Planks[Quantity=24]
-   - Dark_Oak_Planks[Quantity=24]
-   - Basalt[Quantity=24]
-   - Dried_Kelp_Block[Quantity=24]
-   - Deepslate[Quantity=24]
-   - Stone[Quantity=24]
+   - Prismarine[Quantity=64]
+   - Purpur_Block[Quantity=64]
+   - Snow_Block[Quantity=64]
+   - Coal_Block[Quantity=64]
+   - Blackstone[Quantity=64]
+   - Nether_Bricks[Quantity=64]
+   - Warped_Planks[Quantity=64]
+   - Nether_Wart_Block[Quantity=64]
+   - Mangrove_Roots[Quantity=64]
+   - Tuff[Quantity=64]
+   - Calcite[Quantity=64]
+   - Dripstone_Block[Quantity=64]
    lore:
    - <&e>Left Click to Preview
    - <&e>Right Click to Claim

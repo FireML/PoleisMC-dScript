@@ -2,7 +2,7 @@ Potion_Kit:
     type: item
     debug: false
     material: player_head
-    display name: <&c><&l>Potion Kit
+    display name: <&9><&l>Potion Kit
     mechanisms:
       skull_skin: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjJjNmI1N2IyZDBlNzc4YjEzOWViY2Q1MTg4MTZlNGJkMGFlYWVjZGFhMDk0NGJiM2ZlZjZmZjdlMWYzZDJmMSJ9fX0=
 

@@ -111,15 +111,15 @@ Geode_Data:
       - CommonPet_Cache
       - CommonPet_Cache
       - CommonPet_Cache
-      - command:"cc give p RareCrate 1 {player}"
-      - command:"cc give p RareCrate 1 {player}"
-      - command:"cc give p RareCrate 1 {player}"
-      - command:"cc give p RareCrate 1 {player}"
-      - command:"cc give p RareCrate 1 {player}"
-      - command:"cc give p RareCrate 1 {player}"
-      - command:"cc give p RareCrate 1 {player}"
-      - command:"cc give p RareCrate 1 {player}"
-      - command:"cc give p RareCrate 1 {player}"
+      - command:"cc give p Rare_Crate 1 {player}"
+      - command:"cc give p Rare_Crate 1 {player}"
+      - command:"cc give p Rare_Crate 1 {player}"
+      - command:"cc give p Rare_Crate 1 {player}"
+      - command:"cc give p Rare_Crate 1 {player}"
+      - command:"cc give p Rare_Crate 1 {player}"
+      - command:"cc give p Rare_Crate 1 {player}"
+      - command:"cc give p Rare_Crate 1 {player}"
+      - command:"cc give p Rare_Crate 1 {player}"
       - gold_ingot[quantity=8]
       - gold_ingot[quantity=8]
       - gold_ingot[quantity=8]
@@ -256,23 +256,23 @@ Geode_Data:
       - prismarine_shard
       - prismarine_shard
       - prismarine_shard
-      - command:"cc give p CommonCrate 1 {player}"
-      - command:"cc give p CommonCrate 1 {player}"
-      - command:"cc give p CommonCrate 1 {player}"
-      - command:"cc give p CommonCrate 1 {player}"
-      - command:"cc give p CommonCrate 1 {player}"
-      - command:"cc give p CommonCrate 1 {player}"
-      - command:"cc give p CommonCrate 1 {player}"
-      - command:"cc give p CommonCrate 1 {player}"
-      - command:"cc give p CommonCrate 1 {player}"
-      - command:"cc give p CommonCrate 1 {player}"
-      - command:"cc give p CommonCrate 1 {player}"
-      - command:"cc give p CommonCrate 1 {player}"
-      - command:"cc give p CommonCrate 1 {player}"
-      - command:"cc give p CommonCrate 1 {player}"
-      - command:"cc give p CommonCrate 1 {player}"
-      - command:"cc give p CommonCrate 1 {player}"
-      - command:"cc give p CommonCrate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
       - glow_ink_sac
       - glow_ink_sac
       - glow_ink_sac

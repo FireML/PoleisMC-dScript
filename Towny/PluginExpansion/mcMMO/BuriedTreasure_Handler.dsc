@@ -101,15 +101,15 @@ BuriedTreasure_Data:
       - ghast_tear
       - ghast_tear
       - ghast_tear
-      - command:"cc give p RareCrate 1 {player}"
-      - command:"cc give p RareCrate 1 {player}"
-      - command:"cc give p RareCrate 1 {player}"
-      - command:"cc give p RareCrate 1 {player}"
-      - command:"cc give p RareCrate 1 {player}"
-      - command:"cc give p RareCrate 1 {player}"
-      - command:"cc give p RareCrate 1 {player}"
-      - command:"cc give p RareCrate 1 {player}"
-      - command:"cc give p RareCrate 1 {player}"
+      - command:"cc give p Rare_Crate 1 {player}"
+      - command:"cc give p Rare_Crate 1 {player}"
+      - command:"cc give p Rare_Crate 1 {player}"
+      - command:"cc give p Rare_Crate 1 {player}"
+      - command:"cc give p Rare_Crate 1 {player}"
+      - command:"cc give p Rare_Crate 1 {player}"
+      - command:"cc give p Rare_Crate 1 {player}"
+      - command:"cc give p Rare_Crate 1 {player}"
+      - command:"cc give p Rare_Crate 1 {player}"
       - PT_SpawnerShard_2
       - PT_SpawnerShard_2
       - PT_SpawnerShard_2
@@ -119,23 +119,23 @@ BuriedTreasure_Data:
       - PT_SpawnerShard_2
       - PT_SpawnerShard_2
       - PT_SpawnerShard_2
-      - command:"cc give p CommonCrate 1 {player}"
-      - command:"cc give p CommonCrate 1 {player}"
-      - command:"cc give p CommonCrate 1 {player}"
-      - command:"cc give p CommonCrate 1 {player}"
-      - command:"cc give p CommonCrate 1 {player}"
-      - command:"cc give p CommonCrate 1 {player}"
-      - command:"cc give p CommonCrate 1 {player}"
-      - command:"cc give p CommonCrate 1 {player}"
-      - command:"cc give p CommonCrate 1 {player}"
-      - command:"cc give p CommonCrate 1 {player}"
-      - command:"cc give p CommonCrate 1 {player}"
-      - command:"cc give p CommonCrate 1 {player}"
-      - command:"cc give p CommonCrate 1 {player}"
-      - command:"cc give p CommonCrate 1 {player}"
-      - command:"cc give p CommonCrate 1 {player}"
-      - command:"cc give p CommonCrate 1 {player}"
-      - command:"cc give p CommonCrate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
+      - command:"cc give p Uncommon_Crate 1 {player}"
       - HorseArmor_Cache
       - HorseArmor_Cache
       - HorseArmor_Cache
