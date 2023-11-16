@@ -5,7 +5,7 @@ PT_SpawnerCore_Ghast:
   material: ghast_tear
   display name: <&e>Ghast Core
   mechanisms:
-    custom_model_data: 1
+    custom_model_data: 601
     hides:
     - ENCHANTS
   enchantments:

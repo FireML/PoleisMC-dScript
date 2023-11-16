@@ -4,7 +4,7 @@ PT_SpawnerCore_Pufferfish:
   material: pufferfish
   display name: <&e>Pufferfish Core
   mechanisms:
-    custom_model_data: 1
+    custom_model_data: 601
     hides:
     - ENCHANTS
   enchantments:

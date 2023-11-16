@@ -16,7 +16,7 @@ PT_SpawnerShard_4:
   mechanisms:
     hides:
     - ENCHANTS
-    custom_model_data: 4
+    custom_model_data: 604
   recipes:
     1:
       type: shapeless

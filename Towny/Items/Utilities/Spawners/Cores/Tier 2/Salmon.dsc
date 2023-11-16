@@ -4,7 +4,7 @@ PT_SpawnerCore_Salmon:
   material: salmon
   display name: <&e>Salmon Core
   mechanisms:
-    custom_model_data: 1
+    custom_model_data: 601
     hides:
     - ENCHANTS
   enchantments:

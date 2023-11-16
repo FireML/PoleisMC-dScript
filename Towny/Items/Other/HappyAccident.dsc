@@ -4,7 +4,6 @@ HappyAccident_Item:
     material: filled_map
     display name: <&a>Happy Accident
     mechanisms:
-      custom_model_data: 1
       map: <server.flag[HappyAccident_Map]>
     flags:
       PreventClone: true

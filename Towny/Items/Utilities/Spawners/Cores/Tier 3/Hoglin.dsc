@@ -5,7 +5,7 @@ PT_SpawnerCore_Hoglin:
   material: leather
   display name: <&e>Hoglin Core
   mechanisms:
-    custom_model_data: 1
+    custom_model_data: 601
     hides:
     - ENCHANTS
   enchantments:

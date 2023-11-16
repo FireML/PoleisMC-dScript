@@ -5,7 +5,7 @@ PT_SpawnerCore_PolarBear:
   material: snowball
   display name: <&e>Polar Bear Core
   mechanisms:
-    custom_model_data: 1
+    custom_model_data: 601
     hides:
     - ENCHANTS
   flags:

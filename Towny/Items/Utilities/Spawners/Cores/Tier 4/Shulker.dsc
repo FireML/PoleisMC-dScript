@@ -4,7 +4,7 @@ PT_SpawnerCore_Shulker:
   material: shulker_shell
   display name: <&e>Shulker Core
   mechanisms:
-    custom_model_data: 1
+    custom_model_data: 601
     hides:
     - ENCHANTS
   enchantments:

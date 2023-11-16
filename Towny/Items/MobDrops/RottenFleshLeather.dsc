@@ -11,5 +11,5 @@ RottenFleshLeather_Item:
             - rotten_flesh|rotten_flesh|rotten_flesh
             - rotten_flesh|rotten_flesh|rotten_flesh
     mechanisms:
-      custom_model_data: 1
+      custom_model_data: 101
     allow in material recipes: true

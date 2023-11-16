@@ -14,7 +14,7 @@ Chef_HungerApple_Item:
             - rotten_flesh|apple|rotten_flesh
             - rotten_flesh|rotten_flesh|rotten_flesh
     mechanisms:
-      custom_model_data: 1
+      custom_model_data: 101
     flags:
       permission: poleis.jobperk.chef.0
 

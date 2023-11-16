@@ -5,7 +5,7 @@ PT_SpawnerCore_Llama:
   material: llama_spawn_egg
   display name: <&e>Llama Core
   mechanisms:
-    custom_model_data: 1
+    custom_model_data: 601
     hides:
     - ENCHANTS
   flags:

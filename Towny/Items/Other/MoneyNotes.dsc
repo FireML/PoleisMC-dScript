@@ -39,7 +39,7 @@ MoneyNoteItem:
     mechanisms:
       hides:
       - ENCHANTS
-      custom_model_data: 5
+      custom_model_data: 105
     enchantments:
     - unbreaking:10
     lore:

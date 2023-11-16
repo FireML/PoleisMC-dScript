@@ -5,7 +5,7 @@ PT_SpawnerCore_MagmaCube:
   material: magma_cream
   display name: <&e>Magma Cube Core
   mechanisms:
-    custom_model_data: 1
+    custom_model_data: 601
     hides:
     - ENCHANTS
   enchantments:

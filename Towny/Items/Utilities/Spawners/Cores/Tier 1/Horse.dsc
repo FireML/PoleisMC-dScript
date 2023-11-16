@@ -5,7 +5,7 @@ PT_SpawnerCore_Horse:
   material: hay_block
   display name: <&e>Horse Core
   mechanisms:
-    custom_model_data: 1
+    custom_model_data: 601
     hides:
     - ENCHANTS
   flags:

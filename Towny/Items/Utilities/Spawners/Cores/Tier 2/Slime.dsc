@@ -5,7 +5,7 @@ PT_SpawnerCore_Slime:
   material: slime_ball
   display name: <&e>Slime Core
   mechanisms:
-    custom_model_data: 1
+    custom_model_data: 601
     hides:
     - ENCHANTS
   enchantments:

@@ -4,7 +4,7 @@ PT_SpawnerCore_TropicalFish:
   material: tropical_fish
   display name: <&e>Tropical Fish Core
   mechanisms:
-    custom_model_data: 1
+    custom_model_data: 601
     hides:
     - ENCHANTS
   enchantments:
