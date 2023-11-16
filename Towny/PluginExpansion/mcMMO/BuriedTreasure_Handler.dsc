@@ -48,7 +48,6 @@ BuriedTreasure_Data:
     data:
       drops:
       - netherite_ingot
-      - RarePet_Cache
       - BannerPattern_Cache
       - dragon_egg
       - host_armor_trim_smithing_template
@@ -65,15 +64,6 @@ BuriedTreasure_Data:
       - sniffer_egg
       - sniffer_egg
       - sniffer_egg
-      - CommonPet_Cache
-      - CommonPet_Cache
-      - CommonPet_Cache
-      - CommonPet_Cache
-      - CommonPet_Cache
-      - CommonPet_Cache
-      - CommonPet_Cache
-      - CommonPet_Cache
-      - CommonPet_Cache
       - totem_of_undying
       - totem_of_undying
       - totem_of_undying

@@ -7,7 +7,7 @@ world_in_your_hands_kit:
     contents:
     - command:"customboost personalexp 15 10 {player} -s"
     - command:"customboost personalincome 15 10 {player} -s"
-    - command:"cc give physical CommonCrate 1 {player}"
+    - command:"cc give physical Uncommon_Crate 1 {player}"
     - dirt[quantity=64]
     - dirt[quantity=64]
     - dirt[quantity=64]

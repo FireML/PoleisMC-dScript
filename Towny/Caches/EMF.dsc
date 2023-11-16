@@ -33,4 +33,4 @@ EMF_Cache_Items:
     - nautilus_shell[quantity=4]
     - tropical_fish[quantity=8]
     - pufferfish[quantity=8]
-    - command:"cc give physical CommonCrate 1 [player]"
+    - command:"cc give physical Uncommon_Crate 1 [player]"

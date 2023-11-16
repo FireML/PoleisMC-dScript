@@ -11,6 +11,7 @@ Ores_Kit:
    - Raw_Iron_Block[Quantity=32]
    - Emerald_Block[Quantity=32]
    - Gold_Block[Quantity=32]
+   - Raw_Gold_Block[Quantity=32]
    - Copper_Block[Quantity=32]
    - Raw_Copper_Block[Quantity=32]
    lore:
