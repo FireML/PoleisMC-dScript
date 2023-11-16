@@ -708,31 +708,31 @@ Geode_Data:
       - medium_amethyst_bud
       - medium_amethyst_bud
       - medium_amethyst_bud
-      - smooth_blackstone
-      - smooth_blackstone
-      - smooth_blackstone
-      - smooth_blackstone
-      - smooth_blackstone
-      - smooth_blackstone
-      - smooth_blackstone
-      - smooth_blackstone
-      - smooth_blackstone
-      - smooth_blackstone
-      - smooth_blackstone
-      - smooth_blackstone
-      - smooth_blackstone
-      - smooth_blackstone
-      - smooth_blackstone
-      - smooth_blackstone
-      - smooth_blackstone
-      - smooth_blackstone
-      - smooth_blackstone
-      - smooth_blackstone
-      - smooth_blackstone
-      - smooth_blackstone
-      - smooth_blackstone
-      - smooth_blackstone
-      - smooth_blackstone
+      - polished_blackstone
+      - polished_blackstone
+      - polished_blackstone
+      - polished_blackstone
+      - polished_blackstone
+      - polished_blackstone
+      - polished_blackstone
+      - polished_blackstone
+      - polished_blackstone
+      - polished_blackstone
+      - polished_blackstone
+      - polished_blackstone
+      - polished_blackstone
+      - polished_blackstone
+      - polished_blackstone
+      - polished_blackstone
+      - polished_blackstone
+      - polished_blackstone
+      - polished_blackstone
+      - polished_blackstone
+      - polished_blackstone
+      - polished_blackstone
+      - polished_blackstone
+      - polished_blackstone
+      - polished_blackstone
       - raw_copper
       - raw_copper
       - raw_copper
