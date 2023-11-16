@@ -64,10 +64,12 @@ CrossChat_Handler:
                 - narrate "<&7><&lb><&b>H<&7><&rb> <[prefix]><[suffix]> <&f><[playername]> <&b>➦ <&f><[message]>" targets:<server.online_players_flagged[!chatDisabled]>
             - announce "<&lb>H<&rb> <[cleanprefix]><[cleansuffix]> <[cleanplayername]> ➦ <[cleanmessage]>" to_console
         - ~discordmessage id:Assistant channel:<proc[CrossChat_Channel]> "<&lb>H<&rb> <[cleanprefix]><[cleansuffix]> <[cleanplayername]> ➦ <[cleanmessage]>"
+        - if <[cleanmessage].contains[@Penguin]>:
+            - ~discordmessage id:Assistant channel:<proc[CrossChat_Channel]> <discord[Assistant].group[Poleis Server Staff].member[1_penguin].mention>
         - if <[cleanmessage].contains[@Archon]> && <player.has_permission[poleis.staff]>:
-            - ~discordmessage id:Assistant channel:<proc[CrossChat_Channel]> <discord[Assistant].group[Poleis Staff Team].role[Archon].mention>
+            - ~discordmessage id:Assistant channel:<proc[CrossChat_Channel]> <discord[Assistant].group[Poleis Server Staff].role[Archon].mention>
         - if <[cleanmessage].contains[@Staff]> && <player.has_permission[poleis.staff]>:
-            - ~discordmessage id:Assistant channel:<proc[CrossChat_Channel]> <discord[Assistant].group[Poleis Staff Team].role[Staff].mention>
+            - ~discordmessage id:Assistant channel:<proc[CrossChat_Channel]> <discord[Assistant].group[Poleis Server Staff].role[Staff].mention>
         on player joins:
         - determine none
         on player quits:
