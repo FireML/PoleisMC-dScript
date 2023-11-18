@@ -1,7 +1,7 @@
 PT_SpawnerCore_Ravager:
   debug: false
   type: item
-  material: ravager_spawn_egg
+  material: lead
   display name: <&e>Ravager Core
   mechanisms:
     custom_model_data: 601

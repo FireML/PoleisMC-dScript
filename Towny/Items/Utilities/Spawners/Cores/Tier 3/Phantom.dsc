@@ -1,7 +1,7 @@
 PT_SpawnerCore_Phantom:
   debug: false
   type: item
-  material: Phantom_membrane
+  material: phantom_membrane
   display name: <&e>Phantom Core
   mechanisms:
     custom_model_data: 601

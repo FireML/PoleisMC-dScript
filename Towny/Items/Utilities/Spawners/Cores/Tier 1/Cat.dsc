@@ -3,7 +3,7 @@
 PT_SpawnerCore_Cat:
   debug: false
   type: item
-  material: cat_spawn_egg
+  material: string
   display name: <&e>Cat Core
   mechanisms:
     custom_model_data: 601

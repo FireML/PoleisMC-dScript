@@ -1,7 +1,7 @@
 PT_SpawnerCore_Piglin:
   debug: false
   type: item
-  material: piglin_spawn_egg
+  material: gold_nugget
   display name: <&e>Piglin Core
   mechanisms:
     custom_model_data: 601

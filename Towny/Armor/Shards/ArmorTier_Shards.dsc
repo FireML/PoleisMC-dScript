@@ -74,7 +74,7 @@ LapisTier_Shard_Item:
     debug: false
     material: quartz
     mechanisms:
-      custom_model_data: 303
+      custom_model_data: 304
     display name: <&9>Lapis Tier Shard
     lore:
     - <empty>
@@ -111,7 +111,7 @@ RedstoneTier_Shard_Item:
     debug: false
     material: quartz
     mechanisms:
-      custom_model_data: 304
+      custom_model_data: 305
     display name: <&c>Redstone Tier Shard
     lore:
     - <empty>
@@ -148,7 +148,7 @@ IronTier_Shard_Item:
     debug: false
     material: quartz
     mechanisms:
-      custom_model_data: 305
+      custom_model_data: 303
     display name: <&color[#A19D94]>Iron Tier Shard
     lore:
     - <empty>

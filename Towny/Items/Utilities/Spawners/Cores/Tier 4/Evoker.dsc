@@ -1,7 +1,7 @@
 PT_SpawnerCore_Evoker:
   debug: false
   type: item
-  material: evoker_spawn_egg
+  material: emerald
   display name: <&e>Evoker Core
   mechanisms:
     custom_model_data: 601

@@ -2,7 +2,7 @@
 PT_SpawnerCore_Llama:
   debug: false
   type: item
-  material: llama_spawn_egg
+  material: leather
   display name: <&e>Llama Core
   mechanisms:
     custom_model_data: 601

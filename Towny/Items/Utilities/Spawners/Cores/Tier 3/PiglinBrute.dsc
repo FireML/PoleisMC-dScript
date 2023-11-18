@@ -1,7 +1,7 @@
 PT_SpawnerCore_PiglinBrute:
   debug: false
   type: item
-  material: gold_ingot
+  material: gold_nugget
   display name: <&e>Piglin Brute Core
   mechanisms:
     custom_model_data: 602

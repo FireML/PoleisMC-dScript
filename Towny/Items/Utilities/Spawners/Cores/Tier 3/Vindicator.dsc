@@ -4,7 +4,7 @@ PT_SpawnerCore_Vindicator:
   material: emerald
   display name: <&e>Vindicator Core
   mechanisms:
-    custom_model_data: 601
+    custom_model_data: 602
     hides:
     - ENCHANTS
   enchantments:

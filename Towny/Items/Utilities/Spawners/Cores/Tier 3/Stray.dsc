@@ -4,7 +4,7 @@ PT_SpawnerCore_Stray:
   material: bone
   display name: <&e>Stray Core
   mechanisms:
-    custom_model_data: 601
+    custom_model_data: 602
     hides:
     - ENCHANTS
   flags:

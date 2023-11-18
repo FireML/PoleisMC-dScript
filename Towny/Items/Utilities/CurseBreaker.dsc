@@ -19,9 +19,9 @@ CurseBreaker_Item:
         1:
             type: shaped
             input:
-            - air|air|air
+            - ender_pearl|chest|ender_pearl
             - book|ender_eye|book
-            - air|air|air
+            - ender_pearl|chest|ender_pearl
 
 CurseBreaker_Handler:
     type: world
