@@ -9,12 +9,14 @@ ItemUpdater_Handler:
             - foreach <server.recipe_items[<[recipe]>]> as:item:
                 - if <[item].script.exists>:
                     - flag server recipeItems:->:<[item].script.name> if:<server.flag[recipeItems].if_null[<list>].contains[<[item].script.name>].not>
+        - customevent id:add-recipe-items
         on script reload:
         - flag server recipeItems:!
         - foreach <server.recipe_ids> as:recipe:
             - foreach <server.recipe_items[<[recipe]>]> as:item:
                 - if <[item].script.exists>:
                     - flag server recipeItems:->:<[item].script.name> if:<server.flag[recipeItems].if_null[<list>].contains[<[item].script.name>].not>
+        - customevent id:add-recipe-items
 
         ## Updater
         on player joins:
