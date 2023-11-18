@@ -63,6 +63,8 @@ ArmorTieringSystem_Handler:
             - if <util.random_chance[4]>:
               - adjust <proc[HasFullArmorSet_Proc]> durability:0
         on player damages entity:
+        - if <context.entity.is_mob.not> || <context.entity.is_player.not>:
+            - stop
         - if <context.final_damage> > <context.entity.health>:
           - define Base <context.entity.health>
         - else:
