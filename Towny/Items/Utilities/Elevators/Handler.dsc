@@ -1,6 +1,6 @@
 Elevators_Handler:
     type: world
-    debug: true
+    debug: false
     events:
         ## Show Bossbar when the player steps on an elevator
         on player steps on *_carpet:
@@ -88,7 +88,7 @@ Elevators_Handler:
             # Store the previous location so we can check that it's clear
             - define targetLocation <player.location.center.with_y[<[stack].get[<[currentIndex].add[1]>]>].above[0.5]>
             - if <[targetLocation].is_spawnable> || <[targetLocation].material.advanced_matches[vanilla_tagged:wool_carpets|moss_carpet]>:
-                - flag <player> Elevators.lastloc:<player.cmi_last_location>
+                - flag <player> Elevators.lastloc:<player.cmi_last_location.if_null[<player.location>]>
                 - teleport <player> <[targetLocation].with_pose[<player>]>
             - else:
                 - narrate "<&c>The next elevator destination is unsafe!"
@@ -119,7 +119,7 @@ Elevators_Handler:
             # Store the previous location so we can check that it's clear
             - define targetLocation <player.location.center.with_y[<[stack].get[<[currentIndex].sub[1]>]>].above[0.5]>
             - if <[targetLocation].is_spawnable> || <[targetLocation].material.advanced_matches[vanilla_tagged:wool_carpets|moss_carpet]>:
-                - flag <player> Elevators.lastloc:<player.cmi_last_location>
+                - flag <player> Elevators.lastloc:<player.cmi_last_location.if_null[<player.location>]>
                 - teleport <player> <[targetLocation].with_pose[<player>]>
             - else:
                 - narrate "<&c>The previous elevator destination is unsafe!"
