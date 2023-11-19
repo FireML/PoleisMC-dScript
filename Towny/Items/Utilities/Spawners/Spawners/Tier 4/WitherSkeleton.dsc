@@ -160,15 +160,11 @@ PT_Spawner_WitherSkeleton:
       # Multiply loot drops from entities spawned from this spawner - each level
       #  adds 1 to the multiplier
       LootMultiplier:
-        MaxLevel: 4
+        MaxLevel: 2
         Cost:
           1:
-          - bone[quantity=64]
-          2:
-          - bone[quantity=198]
-          3:
           - bone[quantity=406]
-          4:
+          2:
           - bone[quantity=729]
   display name: <&6>Wither Skeleton <&2>Spawner
   lore:
