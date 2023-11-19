@@ -3,7 +3,7 @@
 PT_SpawnerCore_MushroomCow:
   debug: false
   type: item
-  material: red_mushroom_block
+  material: red_mushroom
   display name: <&e>Mooshroom Core
   mechanisms:
     custom_model_data: 601
