@@ -66,6 +66,7 @@ Voting_Handler:
 
 ApplyVote_Task:
     type: task
+    debug: false
     script:
     - stop if:<player.exists.not>
     # Total Tracker
