@@ -9,6 +9,9 @@ ItemUpdater_Handler:
             - foreach <server.recipe_items[<[recipe]>]> as:item:
                 - if <[item].script.exists>:
                     - flag server recipeItems:->:<[item].script.name> if:<server.flag[recipeItems].if_null[<list>].contains[<[item].script.name>].not>
+        - flag server recipeItems:->:repairtoken_item
+        - flag server recipeItems:->:resettoken_item
+        - flag server recipeItems:->:cursebreaker_item
         - customevent id:add-recipe-items
         on script reload:
         - flag server recipeItems:!
@@ -16,6 +19,9 @@ ItemUpdater_Handler:
             - foreach <server.recipe_items[<[recipe]>]> as:item:
                 - if <[item].script.exists>:
                     - flag server recipeItems:->:<[item].script.name> if:<server.flag[recipeItems].if_null[<list>].contains[<[item].script.name>].not>
+        - flag server recipeItems:->:repairtoken_item
+        - flag server recipeItems:->:resettoken_item
+        - flag server recipeItems:->:cursebreaker_item
         - customevent id:add-recipe-items
 
         ## Updater

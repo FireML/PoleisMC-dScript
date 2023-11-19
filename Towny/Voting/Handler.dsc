@@ -1,0 +1,92 @@
+Voting_Handler:
+    type: world
+    debug: false
+    data:
+        voteparty: 450
+        topVoterAnnouncement:
+        - <&lc>ping<&rc>
+        - <empty>
+        - <&co>point_right<&co> Top voter rewards <&co>point_left<&co>
+        - Top voter amounts are in<server.flag[previousmonth].exists.if_true[ for <server.flag[previousmonth].to_lowercase>].if_false[]>!
+        - <empty>
+        - <&lc>voter-list<&rc>
+        - <empty>
+        - Your reward is in your inventory!
+        - <&gt> Thank you for voting!
+        - *A minimum of 250 Votes is required to gain the reward*
+    events:
+        on votifier vote:
+        - define service <context.service>
+        - customevent id:vote context:[service=<context.service>]
+        on custom event id:vote:
+        - stop if:<player.exists.not>
+        # Handle Vote
+        - narrate "<proc[servername]> <&a>Thank you for voting on <context.service.if_null[TestVote]>!"
+        - inject applyvote_task
+        # Handle VoteParty
+        - if <server.flag[voting.voteparty].if_null[0]> >= <script.data_key[data.voteparty]>:
+            - foreach <server.flag[voting.votepartyusers].if_null[<list>]> as:target:
+                - give to:<[target].inventory> voting_cache quantity:1
+                - narrate "<proc[servername]> <&color[#87ceeb]>You have been awarded a <item[voting_cache].display.hover_item[<item[voting_cache]>]><&color[#87ceeb]>. Thank you for voting!" targets:<[target]>
+            - narrate "<proc[servername]> <&color[#87ceeb]>Vote Party amount reached! Rewards have been given to all players who voted."
+            - flag server voting.voteparty:0
+            - flag server voting.votepartyusers:<list>
+        # Run the post-vote event for other scripts to listen to
+        - customevent id:post-vote
+
+        on custom event id:monthChange:
+        - define map <server.flag[voting.monthlyVotes].if_null[<map>]>
+        - flag server voting.monthlyVotes:!
+        - define topVoterList <map>
+        - foreach <[map].keys> as:__player:
+            - define value <[map].get[<player>]>
+            - if <[value]> >= 250:
+                - flag <player> votepoints:+:30
+                - money give quantity:25000 players:<player>
+                - execute as_server "crate give p RareCrate 2 <player.name>"
+                - give to:<player.inventory> pt_spawnershard_3 quantity:2
+                - narrate "<proc[servername]> <&color[#87ceeb]>Congrats on being a top voter for this month! You have been given your rewards."
+                - define topVoterList <[topVoterList].include[<player>=<[value]>]>
+        - if <[topVoterList].is_empty.not>:
+            - define voterlist <proc[createvoterlist_proc].context[<[topVoterList]>]>
+            - define message <script.data_key[data.topVoterAnnouncement].separated_by[<n>].parsed>
+            - define message <[message].replace[{ping}].with[<discord_role[assistant,995362137339858944,995832362858459237].mention>]>
+            - define message <[message].replace[{voter-list}].with[<[voterList]>]>
+            - ~discordmessage id:Assistant channel:1175681475883053106 <[message]>
+
+        on custom event id:post-vote:
+        # Vote Party Announcement
+        - if <server.flag[voting.voteparty].if_null[0].mod[10]> == 0:
+          - announce "<proc[servername]> <&f>Vote Party in <&6><script.data_key[data.voteparty].sub[<server.flag[voting.voteparty].if_null[0]>]> <&f>votes!"
+        # Voter Title
+        - if <util.random_chance[0.01]> && <player.exists> && <player.has_permission[poleis.title.voter].not>:
+            - permission add poleis.title.voter
+            - narrate "<proc[ServerName]> <&color[#87CEEB]>You have been awarded the <&gradient[from=#0ea4da;to=#6ec8e8]>Voter <&color[#87CEEB]>Title!" if:<player.is_online>
+            - narrate "<&color[#87CEEB]>Equip it with <&f>/prefix -<&gt> Titles<&color[#87CEEB]>!" if:<player.is_online>
+
+ApplyVote_Task:
+    type: task
+    debug: false
+    script:
+    - stop if:<player.exists.not>
+    # Total Tracker
+    - flag server voting.allVotes.global:++
+    - flag server voting.allVotes.<player>:++
+    # Monthly Tracker
+    - flag server voting.monthlyVotes.<player>:++
+    # Apply Points
+    - flag <player> votePoints:++
+    # Handle Vote Party
+    - flag server voting.voteparty:++
+    - flag server voting.votepartyusers:->:<player> if:<server.flag[voting.votepartyusers].if_null[<list>].contains[<player>].not>
+
+CreateVoterList_Proc:
+    type: procedure
+    debug: false
+    definitions: map
+    script:
+    - determine <empty> if:<[map].exists.not>
+    - foreach <[map].keys> as:__player:
+        - define value <[map].get[<player>]>
+        - define returnString "<[returnString].if_null[]><&gt> <player.name><&co> <[value]> Votes<n>"
+    - determine <[returnString].before_last[<n>]>
