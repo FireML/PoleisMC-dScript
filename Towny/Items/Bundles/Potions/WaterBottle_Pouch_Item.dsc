@@ -35,6 +35,7 @@ WaterBottle_Pouch_Uncraft:
 
 WaterBottle_Pouch_Handler:
   type: world
+  debug: false
   events:
     on player crafts potion:
     - determine cancelled if:<context.click_type.equals[LEFT].not>

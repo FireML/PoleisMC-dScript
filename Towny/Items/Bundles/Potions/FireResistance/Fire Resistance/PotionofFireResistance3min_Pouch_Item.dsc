@@ -40,6 +40,7 @@ PotionofFireResistance3min_Pouch_Uncraft:
 
 PotionofFireResistance3min_Pouch_Handler:
   type: world
+  debug: false
   events:
     on player crafts potion:
     - determine cancelled if:<context.click_type.equals[LEFT].not>

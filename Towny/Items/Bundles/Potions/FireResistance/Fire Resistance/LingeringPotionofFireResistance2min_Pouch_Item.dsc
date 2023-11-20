@@ -39,6 +39,7 @@ LingeringPotionofFireResistance2min_Pouch_Uncraft:
 
 LingeringPotionofFireResistance2min_Pouch_Handler:
   type: world
+  debug: false
   events:
     on player crafts potion:
     - determine cancelled if:<context.click_type.equals[LEFT].not>
