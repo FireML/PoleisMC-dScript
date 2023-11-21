@@ -71,7 +71,7 @@ vote_counter:
     lore:
     ## How many votes the player has currently
     - <empty>
-    - <&f>Total Votes<&co> # here
+    - <&f>Total Votes<&co> <server.flag[voting.allVotes.<player>].if_null[0]>
 vote_top:
     ## Current top monthly voters
     type: item
@@ -107,6 +107,5 @@ vote_party:
     display name: <&color[#32CD32]>Vote Party Counter
     lore:
     - <empty>
-    ## The tag is broken here, but not sure how to fix
-    - <&color[#87CEEB]>Vote Party in<&co> <&6><script.data_key[data.voteparty].sub[<server.flag[voting.voteparty].if_null[0]>]> votes<&color[#87CEEB]>!
+    - <&color[#87CEEB]>Vote Party in<&co> <&6><script[Voting_Handler].data_key[data.voteparty].sub[<server.flag[voting.voteparty].if_null[0]>]> votes<&color[#87CEEB]>!
 
