@@ -51,6 +51,7 @@ ItemHasTier_Proc:
     - else:
         - determine false
 
+## List of all Armor Tiers
 ## Write these in order!!!
 ## Lowest Tier first
 TierValues_Data:
@@ -64,3 +65,16 @@ TierValues_Data:
     - Iron
     - Diamond
     - Emerald
+
+## List of all Armor Sets
+## Any order is fine
+ArmorSets_Data:
+    type: data
+    sets:
+    - Voting
+    - Mortal
+    - Philosopher
+    - Seer
+    - Deity
+    - Ender
+    - Beekeeper
