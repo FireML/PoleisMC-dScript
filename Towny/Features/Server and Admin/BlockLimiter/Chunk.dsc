@@ -60,10 +60,5 @@ Chunk_GUI_Exit:
     lore:
     - <empty>
     - Exit to the menu
-
-Chunk_GUI_Handler:
-    type: world
-    debug: false
-    events:
-        on player clicks Chunk_GUI_Exit in Chunk_GUI:
-        - execute as_player menu
+    flags:
+      playercommand: cp menu
