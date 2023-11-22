@@ -16,6 +16,8 @@ voting_links:
     type: item
     debug: false
     material: player_head
+    flags:
+        gui: votelink_GUI
     mechanisms:
         skull_skin: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTNiYzdiMzM4OWQxZGM4NDdjNjZiYzM5NTczNzM5ZDViY2E1MmNlODliNDhkYWNhNTg0NGRmMTUyYzAwZGYyOSJ9fX0=
     display name: <&color[#32CD32]>Voting Links
@@ -69,10 +71,12 @@ vote_counter:
     material: player_head
     mechanisms:
         skull_skin: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODg5ZWUwYjdmZWY5NTdlZDliNDY0NzU2ZTllNTYxNTQ2OGE5YzQwYzZjMGIxM2Y0NTFmMzNiNDEwMzg5MWVhYiJ9fX0=
-    display name: <&color[#32CD32]>Voting Counter
+    display name: <&color[#32CD32]>Vote Counter
     lore:
     - <empty>
-    - <&f>Total Votes<&co> <server.flag[voting.allVotes.<player>].if_null[0]>
+    - <&f>Your total Votes<&co> <&b><server.flag[voting.allVotes.<player.if_null[]>].if_null[0]>
+    - <&f>Server total Votes<&co> <&b><server.flag[voting.allVotes.global].if_null[0]>
+    - <empty>
 
 ## Current top monthly voters
 vote_top:
@@ -100,6 +104,8 @@ vote_shop:
     lore:
     - <empty>
     - <&f>Click to open the shop
+    - <&f>You have: <&color[#008B8B]><&l><player.flag[votePoints].if_null[Vote to get]> points!
+    - <empty>
     flags:
       gui: VoteShop_GUI
 
@@ -113,4 +119,11 @@ vote_party:
     lore:
     - <empty>
     - <&color[#87CEEB]>Vote Party in<&co> <&6><script[Voting_Handler].data_key[data.voteparty].sub[<server.flag[voting.voteparty].if_null[0]>]> votes<&color[#87CEEB]>!
-
+    - <empty>
+    - <&f>Vote at least once to get a
+    - <&e>Voting Cache
+    - <&f>when a vote party is reached!
+    - <empty>
+    - <&c>Ensure you have a free spot in your
+    - <&c>inventory to receive this offline!
+    - <empty>
