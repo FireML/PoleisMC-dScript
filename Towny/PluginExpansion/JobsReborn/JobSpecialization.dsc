@@ -2,7 +2,7 @@
 # Written by FireML (13/10/2022)
 # Penguin helped with the GUI! (11/01/2023)
 
-SpecializationCommand:
+Specialization_Command:
     type: command
     debug: false
     name: specialization
@@ -14,11 +14,11 @@ SpecializationCommand:
     script:
     # Check if nothing was specified
     - if <context.args.size> == 0:
-        - inventory open d:SpecializationGUI
+        - inventory open d:Specialization_GUI
         - stop
     # Check if arg 1 is empty
     - if <context.args.get[1].if_null[null]> == null:
-        - inventory open d:SpecializationGUI
+        - inventory open d:Specialization_GUI
         - stop
     # Define the job so we don't need to repeat the tag
     - define job <context.args.get[2].if_null[null]>
@@ -39,18 +39,18 @@ SpecializationCommand:
         - case remove:
             - inject specializationremove_task
 
-SpecializationGUI:
+Specialization_GUI:
     type: inventory
     debug: false
     inventory: chest
     title: <&1>Job Specializations
     gui: true
     slots:
-    - [SpecializationGUI_Info] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty]
-    - [SpecializationGUI_Empty] [SpecializationGUI_Agesander] [SpecializationGUI_Archaeologist] [SpecializationGUI_Architect] [SpecializationGUI_Aristos] [SpecializationGUI_Blacksmith] [SpecializationGUI_Chef] [SpecializationGUI_Chemist] [SpecializationGUI_Empty]
-    - [SpecializationGUI_Empty] [SpecializationGUI_Explorer] [SpecializationGUI_Farmer] [SpecializationGUI_Miner] [SpecializationGUI_Seafarer] [SpecializationGUI_Tekton] [SpecializationGUI_VoidKhaos] [SpecializationGUI_Empty] [SpecializationGUI_Empty]
-    - [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty]
-    - [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Exit] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty] [SpecializationGUI_Empty]
+    - [Specialization_GUI_Info] [Specialization_GUI_Empty] [Specialization_GUI_Empty] [Specialization_GUI_Empty] [Specialization_GUI_Empty] [Specialization_GUI_Empty] [Specialization_GUI_Empty] [Specialization_GUI_Empty] [Specialization_GUI_Empty]
+    - [Specialization_GUI_Empty] [Specialization_GUI_Agesander] [Specialization_GUI_Archaeologist] [Specialization_GUI_Architect] [Specialization_GUI_Aristos] [Specialization_GUI_Blacksmith] [Specialization_GUI_Chef] [Specialization_GUI_Chemist] [Specialization_GUI_Empty]
+    - [Specialization_GUI_Empty] [Specialization_GUI_Explorer] [Specialization_GUI_Farmer] [Specialization_GUI_Miner] [Specialization_GUI_Seafarer] [Specialization_GUI_Tekton] [Specialization_GUI_VoidKhaos] [Specialization_GUI_Empty] [Specialization_GUI_Empty]
+    - [Specialization_GUI_Empty] [Specialization_GUI_Empty] [Specialization_GUI_Empty] [Specialization_GUI_Empty] [Specialization_GUI_Empty] [Specialization_GUI_Empty] [Specialization_GUI_Empty] [Specialization_GUI_Empty] [Specialization_GUI_Empty]
+    - [Specialization_GUI_Empty] [Specialization_GUI_Empty] [Specialization_GUI_Empty] [Specialization_GUI_Empty] [Specialization_GUI_Exit] [Specialization_GUI_Empty] [Specialization_GUI_Empty] [Specialization_GUI_Empty] [Specialization_GUI_Empty]
 
 SpecializationAdd_Task:
     type: task
@@ -84,7 +84,7 @@ SpecializationRemove_Task:
     - flag <player> Specializations:<-:<[job]>
     - narrate "<proc[servername]> <&color[#87CEEB]>You are no longer specialized in <&6><[job]>"
 
-JobSpecializationHandler:
+JobSpecialization_Handler:
     type: world
     debug: false
     events:
@@ -95,7 +95,7 @@ JobSpecializationHandler:
             - flag <player> Specializations:<-:<context.job.name>
             - narrate "<proc[servername]> <&color[#87CEEB]>You are no longer specialized in <&6><context.job.name>"
         ## Add Specialization for Job
-        on player left clicks item in SpecializationGUI:
+        on player left clicks item in Specialization_GUI:
         - ratelimit <player> 5t
         - stop if:<context.item.has_flag[Job].not>
         - if <player.current_jobs.parse[name].contains[<context.item.flag[Job]>].not>:
@@ -103,9 +103,9 @@ JobSpecializationHandler:
             - stop
         - define job <context.item.flag[Job]>
         - inject SpecializationAdd_Task
-        - inventory set slot:<context.slot> destination:<player.open_inventory> origin:SpecializationGUI_<[Job]>
+        - inventory set slot:<context.slot> destination:<player.open_inventory> origin:Specialization_GUI_<[Job]>
         ## Remove Specialization for Job
-        on player right clicks item in SpecializationGUI:
+        on player right clicks item in Specialization_GUI:
         - ratelimit <player> 5t
         - stop if:<context.item.has_flag[Job].not>
         - if <player.current_jobs.parse[name].contains[<context.item.flag[Job]>].not>:
@@ -113,10 +113,7 @@ JobSpecializationHandler:
             - stop
         - define job <context.item.flag[Job]>
         - inject SpecializationRemove_Task
-        - inventory set slot:<context.slot> destination:<player.open_inventory> origin:SpecializationGUI_<[Job]>
-        ## Exit
-        on player clicks SpecializationGUI_Exit in SpecializationGUI:
-        - execute as_player "cp jobs"
+        - inventory set slot:<context.slot> destination:<player.open_inventory> origin:Specialization_GUI_<[Job]>
         on jobs player levels up job:
         - define job <context.job.name>
         - inject specialization_permissiongiver
@@ -153,7 +150,7 @@ Specialization_PermissionRemover:
     - permission remove jobs.boost.<[job]>.all.0.04
     - permission remove jobs.boost.<[job]>.all.0.05
 
-SpecializationChecker:
+SpecializationChecker_Proc:
     type: procedure
     debug: false
     definitions: input
@@ -187,154 +184,154 @@ SpecializationChecker:
             - determine <player.flag[Specializations].if_null[<list>].contains[<[input]>].if_true[<&a>Specialized].if_false[<&c>Not Specialized]>
 
 # GUI detail
-SpecializationGUI_Agesander:
+Specialization_GUI_Agesander:
     type: item
     debug: false
     material: Glowstone
     display name: <&color[#f0551a]>Agesander
     lore:
     - <empty>
-    - <proc[SpecializationChecker].context[Agesander]>
+    - <proc[SpecializationChecker_Proc].context[Agesander]>
     - <empty>
     - <&e>Left Click to Specialize
     - <&e>Right Click to Unspecialize
     flags:
       Job: Agesander
 
-SpecializationGUI_Archaeologist:
+Specialization_GUI_Archaeologist:
     type: item
     debug: false
     material: diamond_shovel
     display name: <&color[#b56e28]>Archaeologist
     lore:
     - <empty>
-    - <proc[SpecializationChecker].context[Archaeologist]>
+    - <proc[SpecializationChecker_Proc].context[Archaeologist]>
     - <empty>
     - <&e>Left Click to Specialize
     - <&e>Right Click to Unspecialize
     flags:
       Job: Archaeologist
 
-SpecializationGUI_Aristos:
+Specialization_GUI_Aristos:
     type: item
     debug: false
     material: Beehive
     display name: <&color[#eba937]>Aristos
     lore:
     - <empty>
-    - <proc[SpecializationChecker].context[Aristos]>
+    - <proc[SpecializationChecker_Proc].context[Aristos]>
     - <empty>
     - <&e>Left Click to Specialize
     - <&e>Right Click to Unspecialize
     flags:
       Job: Aristos
 
-SpecializationGUI_Blacksmith:
+Specialization_GUI_Blacksmith:
     type: item
     debug: false
     material: Furnace
     display name: <&color[#c4a602]>Blacksmith
     lore:
     - <empty>
-    - <proc[SpecializationChecker].context[Blacksmith]>
+    - <proc[SpecializationChecker_Proc].context[Blacksmith]>
     - <empty>
     - <&e>Left Click to Specialize
     - <&e>Right Click to Unspecialize
     flags:
       Job: Blacksmith
 
-SpecializationGUI_Architect:
+Specialization_GUI_Architect:
     type: item
     debug: false
     material: brick_stairs
     display name: <&color[#9c17a6]>Architect
     lore:
     - <empty>
-    - <proc[SpecializationChecker].context[Architect]>
+    - <proc[SpecializationChecker_Proc].context[Architect]>
     - <empty>
     - <&e>Left Click to Specialize
     - <&e>Right Click to Unspecialize
     flags:
       Job: Architect
 
-SpecializationGUI_Chef:
+Specialization_GUI_Chef:
     type: item
     debug: false
     material: cooked_beef
     display name: <&color[#b09f71]>Chef
     lore:
     - <empty>
-    - <proc[SpecializationChecker].context[Chef]>
+    - <proc[SpecializationChecker_Proc].context[Chef]>
     - <empty>
     - <&e>Left Click to Specialize
     - <&e>Right Click to Unspecialize
     flags:
       Job: Chef
 
-SpecializationGUI_Chemist:
+Specialization_GUI_Chemist:
     type: item
     debug: false
     material: Brewing_Stand
     display name: <&color[#de5273]>Chemist
     lore:
     - <empty>
-    - <proc[SpecializationChecker].context[Chemist]>
+    - <proc[SpecializationChecker_Proc].context[Chemist]>
     - <empty>
     - <&e>Left Click to Specialize
     - <&e>Right Click to Unspecialize
     flags:
       Job: Chemist
 
-SpecializationGUI_Explorer:
+Specialization_GUI_Explorer:
     type: item
     debug: false
     material: leather_boots
     display name: <&color[#1e8005]>Explorer
     lore:
     - <empty>
-    - <proc[SpecializationChecker].context[Explorer]>
+    - <proc[SpecializationChecker_Proc].context[Explorer]>
     - <empty>
     - <&e>Left Click to Specialize
     - <&e>Right Click to Unspecialize
     flags:
       Job: Explorer
 
-SpecializationGUI_Farmer:
+Specialization_GUI_Farmer:
     type: item
     debug: false
     material: Composter
     display name: <&color[#07ab80]>Farmer
     lore:
     - <empty>
-    - <proc[SpecializationChecker].context[Farmer]>
+    - <proc[SpecializationChecker_Proc].context[Farmer]>
     - <empty>
     - <&e>Left Click to Specialize
     - <&e>Right Click to Unspecialize
     flags:
       Job: Farmer
 
-SpecializationGUI_Miner:
+Specialization_GUI_Miner:
     type: item
     debug: false
     material: diamond_pickaxe
     display name: <&color[#858177]>Miner
     lore:
     - <empty>
-    - <proc[SpecializationChecker].context[Miner]>
+    - <proc[SpecializationChecker_Proc].context[Miner]>
     - <empty>
     - <&e>Left Click to Specialize
     - <&e>Right Click to Unspecialize
     flags:
       Job: Miner
 
-SpecializationGUI_Seafarer:
+Specialization_GUI_Seafarer:
     type: item
     debug: false
     material: fishing_rod
     display name: <&color[#0cfafa]>Seafarer
     lore:
     - <empty>
-    - <proc[SpecializationChecker].context[Seafarer]>
+    - <proc[SpecializationChecker_Proc].context[Seafarer]>
     - <empty>
     - <&e>Left Click to Specialize
     - <&e>Right Click to Unspecialize
@@ -345,28 +342,28 @@ SpecializationGUI_Seafarer:
     flags:
       Job: Seafarer
 
-SpecializationGUI_Tekton:
+Specialization_GUI_Tekton:
     type: item
     debug: false
     material: birch_log
     display name: <&color[#69522c]>Tekton
     lore:
     - <empty>
-    - <proc[SpecializationChecker].context[Tekton]>
+    - <proc[SpecializationChecker_Proc].context[Tekton]>
     - <empty>
     - <&e>Left Click to Specialize
     - <&e>Right Click to Unspecialize
     flags:
       Job: Tekton
 
-SpecializationGUI_VoidKhaos:
+Specialization_GUI_VoidKhaos:
     type: item
     debug: false
     material: Dragon_Breath
     display name: <&color[#72017a]>VoidKhaos
     lore:
     - <empty>
-    - <proc[SpecializationChecker].context[VoidKhaos]>
+    - <proc[SpecializationChecker_Proc].context[VoidKhaos]>
     - <empty>
     - <&e>Left Click to Specialize
     - <&e>Right Click to Unspecialize
@@ -377,13 +374,15 @@ SpecializationGUI_VoidKhaos:
     flags:
       Job: VoidKhaos
 
-SpecializationGUI_Exit:
+Specialization_GUI_Exit:
     type: item
     debug: false
     material: structure_void
     display name: <&color[#77dd77]>Exit
+    flags:
+      playercommand: cp jobs
 
-SpecializationGUI_Info:
+Specialization_GUI_Info:
     type: item
     debug: false
     material: book
@@ -398,7 +397,7 @@ SpecializationGUI_Info:
     - <&color[#87CEEB]>╾⊰ Job Levels 50-75<&co> <&e>4<&pc>
     - <&color[#87CEEB]>╾⊰ Job Levels 75+<&co> <&e>5<&pc>
 
-SpecializationGUI_Empty:
+Specialization_GUI_Empty:
     type: item
     debug: false
     material: blue_stained_glass_pane

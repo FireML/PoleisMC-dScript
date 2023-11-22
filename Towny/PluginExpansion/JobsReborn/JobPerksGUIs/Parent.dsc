@@ -39,14 +39,6 @@ JobPerks_GUI_Handler:
             - define 4 <[slot].flag[permission4]>
             - if <player.has_permission[<[1]>]> && <player.has_permission[<[2]>]> && <player.has_permission[<[3]>]> && <player.has_permission[<[4]>]>:
                 - inventory adjust slot:<[value]> enchantments:mending=1 destination:<context.inventory>
-        on player clicks item in JobPerks_GUI:
-        - stop if:<context.item.has_flag[open].not>
-        - if <context.item.flag[open]> == exit:
-            - execute as_player jobsmenu
-        - else:
-            - inventory open destination:<context.item.flag[open]>_GUI
-        on player clicks JobPerks_GUI_ExitTo in inventory:
-        - inventory open destination:JobPerks_GUI
 
 JobPerks_GUI_Information:
     type: item
@@ -71,7 +63,7 @@ JobPerks_GUI_Exit:
     material: structure_void
     display name: <&color[#77DD77]>Exit
     flags:
-      open: exit
+      gui: close
 
 ## To be used in Child GUIs
 JobPerks_GUI_ExitTo:
@@ -79,6 +71,8 @@ JobPerks_GUI_ExitTo:
     debug: false
     material: structure_void
     display name: <&color[#77DD77]>Return to Job Perks
+    flags:
+      gui: JobPerks_GUI
 
 JobPerks_GUI_Agesander:
     type: item
@@ -94,7 +88,7 @@ JobPerks_GUI_Agesander:
     - <&f>╾⊰ Click to open Agesander Perks
     - <empty>
     flags:
-      open: Agesander
+      gui: Agesander_GUI
       permission1: poleis.jobperk.Agesander.0
       permission2: poleis.jobperk.Agesander.1
       permission3: poleis.jobperk.Agesander.2
@@ -117,7 +111,7 @@ JobPerks_GUI_Archaeologist:
     - <&f>╾⊰ Click to open Archaeologist perks
     - <empty>
     flags:
-      open: archaeologist
+      gui: Archaeologist_GUI
       permission1: poleis.jobperk.Archaeologist.0
       permission2: poleis.jobperk.Archaeologist.1
       permission3: poleis.jobperk.Archaeologist.2
@@ -140,7 +134,7 @@ JobPerks_GUI_Aristos:
     - <&f>╾⊰ Click to open Aristos perks
     - <empty>
     flags:
-      open: aristos
+      gui: Aristos_GUI
       permission1: poleis.jobperk.Aristos.0
       permission2: poleis.jobperk.Aristos.1
       permission3: poleis.jobperk.Aristos.2
@@ -163,7 +157,7 @@ JobPerks_GUI_Blacksmith:
     - <&f>╾⊰ Click to open Blacksmith perks
     - <empty>
     flags:
-      open: blacksmith
+      gui: Blacksmith_GUI
       permission1: poleis.jobperk.blacksmith.0
       permission2: poleis.jobperk.blacksmith.1
       permission3: poleis.jobperk.blacksmith.2
@@ -186,7 +180,7 @@ JobPerks_GUI_Architect:
     - <&f>╾⊰ Click to open Architect perks
     - <empty>
     flags:
-      open: architect
+      gui: Architect_GUI
       permission1: poleis.jobperk.Architect.0
       permission2: poleis.jobperk.Architect.1
       permission3: poleis.jobperk.Architect.2
@@ -209,7 +203,7 @@ JobPerks_GUI_Chef:
     - <&f>╾⊰ Click to open Chef perks
     - <empty>
     flags:
-      open: chef
+      gui: Chef_GUI
       permission1: poleis.jobperk.chef.0
       permission2: poleis.jobperk.chef.1
       permission3: poleis.jobperk.chef.2
@@ -232,7 +226,7 @@ JobPerks_GUI_Chemist:
     - <&f>╾⊰ Click to open Chemist perks
     - <empty>
     flags:
-      open: chemist
+      gui: Chemist_GUI
       permission1: poleis.jobperk.Chemist.0
       permission2: poleis.jobperk.Chemist.1
       permission3: poleis.jobperk.Chemist.2
@@ -255,7 +249,7 @@ JobPerks_GUI_Explorer:
     - <&f>╾⊰ Click to open Explorer perks
     - <empty>
     flags:
-      open: explorer
+      gui: Explorer_GUI
       permission1: poleis.jobperk.Explorer.0
       permission2: poleis.jobperk.Explorer.1
       permission3: poleis.jobperk.Explorer.2
@@ -278,7 +272,7 @@ JobPerks_GUI_Farmer:
     - <&f>╾⊰ Click to open Farmer perks
     - <empty>
     flags:
-      open: farmer
+      gui: Farmer_GUI
       permission1: poleis.jobperk.farmer.0
       permission2: poleis.jobperk.farmer.1
       permission3: poleis.jobperk.farmer.2
@@ -301,7 +295,7 @@ JobPerks_GUI_Miner:
     - <&f>╾⊰ Click to open Miner perks
     - <empty>
     flags:
-      open: miner
+      gui: Miner_GUI
       permission1: poleis.jobperk.miner.0
       permission2: poleis.jobperk.miner.1
       permission3: poleis.jobperk.miner.2
@@ -324,7 +318,7 @@ JobPerks_GUI_Seafarer:
     - <&f>╾⊰ Click to open Seafarer perks
     - <empty>
     flags:
-      open: seafarer
+      gui: Seafarer_GUI
       permission1: poleis.jobperk.Seafarer.0
       permission2: poleis.jobperk.Seafarer.1
       permission3: cmi.command.weather.rain
@@ -347,7 +341,7 @@ JobPerks_GUI_Tekton:
     - <&f>╾⊰ Click to open Tekton perks
     - <empty>
     flags:
-      open: tekton
+      gui: Tekton_GUI
       permission1: poleis.jobperk.Tekton.0
       permission2: poleis.jobperk.Tekton.1
       permission3: cmi.command.jump
@@ -370,7 +364,7 @@ JobPerks_GUI_VoidKhaos:
     - <&f>╾⊰ Click to open VoidKhaos perks
     - <empty>
     flags:
-      open: voidkhaos
+      gui: VoidKhaos_GUI
       permission1: poleis.jobperk.VoidKhaos.0
       permission2: poleis.jobperk.VoidKhaos.0
       permission3: poleis.jobperk.VoidKhaos.0
