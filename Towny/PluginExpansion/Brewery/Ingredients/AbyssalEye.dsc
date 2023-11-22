@@ -10,7 +10,6 @@ AbyssalEye_Item:
     - <&7>sailors to grant luck when
     - <&7>upon the waves
     flags:
-        PreventUse: true
         PreventPlace: true
         PreventEntityUse: true
     enchantments:
