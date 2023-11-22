@@ -74,7 +74,7 @@ Your_Player_Head:
     flags:
         command: cmi head {player} {player} 1
     mechanisms:
-        skull_skin: <player.skull_skin.if_null[]>
+        skull_skin: <player.skull_skin.if_null[N/A]>
     display name: <&b>Your Player Head
     lore:
     - <empty>
