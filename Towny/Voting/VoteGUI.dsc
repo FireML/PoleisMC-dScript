@@ -13,7 +13,6 @@ Vote_GUI:
 voting_links:
     ## Include whether the player voted already
     ## When player clicks on this, it'll open another GUI with the same information, but the links all separated out
-        ## 
     type: item
     debug: false
     material: player_head
@@ -37,8 +36,9 @@ voting_links:
     - <empty>
     - <&f>Click me to go vote!
     - <empty>
+
+## Next time player can vote on sites
 vote_next:
-    ## Next time player can vote on sites
     type: item
     debug: false
     material: player_head
@@ -61,6 +61,8 @@ vote_next:
     - <&f>[TimeHere] for <&color[#87CEEB]>Minecraft.buzz
     - <&f>[TimeHere] for <&color[#87CEEB]>Minecraft-mp.com
     - <empty>
+
+## How many votes the player has currently
 vote_counter:
     type: item
     debug: false
@@ -69,11 +71,11 @@ vote_counter:
         skull_skin: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODg5ZWUwYjdmZWY5NTdlZDliNDY0NzU2ZTllNTYxNTQ2OGE5YzQwYzZjMGIxM2Y0NTFmMzNiNDEwMzg5MWVhYiJ9fX0=
     display name: <&color[#32CD32]>Voting Counter
     lore:
-    ## How many votes the player has currently
     - <empty>
     - <&f>Total Votes<&co> <server.flag[voting.allVotes.<player>].if_null[0]>
+
+## Current top monthly voters
 vote_top:
-    ## Current top monthly voters
     type: item
     debug: false
     material: player_head
@@ -87,6 +89,7 @@ vote_top:
     - <&f>3rd for month<&co> total votes
     - <&f>4th for month<&co> total votes
     - <&f>5th for month<&co> total votes
+
 vote_shop:
     type: item
     debug: false
@@ -96,8 +99,10 @@ vote_shop:
     display name: <&color[#32CD32]>Voting Shop
     lore:
     - <empty>
-    ## Needs to open the shop when clicked on
     - <&f>Click to open the shop
+    flags:
+      gui: VoteShop_GUI
+
 vote_party:
     type: item
     debug: false
