@@ -64,11 +64,7 @@ vote_top:
     display name: <&color[#32CD32]>Top Voters
     lore:
     - <empty>
-    - <&f>1st for month<&co> total votes
-    - <&f>2nd for month<&co> total votes
-    - <&f>3rd for month<&co> total votes
-    - <&f>4th for month<&co> total votes
-    - <&f>5th for month<&co> total votes
+    - <proc[GetTop5Voter_Proc]>
 
 vote_shop:
     type: item

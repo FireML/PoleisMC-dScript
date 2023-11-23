@@ -58,15 +58,26 @@ Vote_Command:
     debug: false
     name: vote
     description: Interact with our voting system!
-    usage: /vote shop/gui/party/points/total/servertotal
+    usage: /vote shop/gui/party/points/total/servertotal/all
     tab completions:
-      1: shop|gui|party|points|total|servertotal
+      1: shop|gui|party|points|total|servertotal|all
       2: <server.online_players.parse[name]>
     permission: poleis.user.vote
     script:
     - if <context.args.get[2].exists>:
         - define target <server.match_offline_player[<context.args.get[2]>]>
     - choose <context.args.first.if_null[]>:
+        - case all:
+            - narrate "<proc[servername]> <element[<&7><&lb><&color[#87CEEB]>minecraftservers.org<&7><&rb>].on_hover[<&color[#87CEEB]>https://minecraftservers.org/vote/654888].click_url[https://minecraftservers.org/vote/654888]>"
+            - narrate "<proc[servername]> <element[<&7><&lb><&color[#87CEEB]>topminecraftservers.org<&7><&rb>].on_hover[<&color[#87CEEB]>https://topminecraftservers.org/vote/34996].click_url[https://topminecraftservers.org/vote/34996]>"
+            - narrate "<proc[servername]> <element[<&7><&lb><&color[#87CEEB]>topg.org<&7><&rb>].on_hover[<&color[#87CEEB]>https://topg.org/minecraft-servers/server-657005].click_url[https://topg.org/minecraft-servers/server-657005]>"
+            - narrate "<proc[servername]> <element[<&7><&lb><&color[#87CEEB]>minecraft-list.org<&7><&rb>].on_hover[<&color[#87CEEB]>https://minecraftlist.org/vote/30189].click_url[https://minecraftlist.org/vote/30189]>"
+            - narrate "<proc[servername]> <element[<&7><&lb><&color[#87CEEB]>servers-minecraft.net<&7><&rb>].on_hover[<&color[#87CEEB]>https://servers-minecraft.net/server-poleis.25634].click_url[https://servers-minecraft.net/server-poleis.25634]>"
+            - narrate "<proc[servername]> <element[<&7><&lb><&color[#87CEEB]>planetminecraft.com<&7><&rb>].on_hover[<&color[#87CEEB]>https://www.planetminecraft.com/server/poleismc/vote/].click_url[https://www.planetminecraft.com/server/poleismc/vote/]>"
+            - narrate "<proc[servername]> <element[<&7><&lb><&color[#87CEEB]>best-minecraft-servers.co<&7><&rb>].on_hover[<&color[#87CEEB]>https://best-minecraft-servers.co/server-poleismc.19087/vote].click_url[https://best-minecraft-servers.co/server-poleismc.19087/vote]>"
+            - narrate "<proc[servername]> <element[<&7><&lb><&color[#87CEEB]>minecraft-server-list.com<&7><&rb>].on_hover[<&color[#87CEEB]>https://minecraft-server-list.com/server/499290/vote/].click_url[https://minecraft-server-list.com/server/499290/vote/]>"
+            - narrate "<proc[servername]> <element[<&7><&lb><&color[#87CEEB]>minecraft.buzz<&7><&rb>].on_hover[<&color[#87CEEB]>https://minecraft.buzz/vote/8611].click_url[https://minecraft.buzz/vote/8611]>"
+            - narrate "<proc[servername]> <element[<&7><&lb><&color[#87CEEB]>minecraft-mp.com<&7><&rb>].on_hover[<&color[#87CEEB]>https://minecraft-mp.com/server/323897/vote/].click_url[https://minecraft-mp.com/server/323897/vote/]>"
         - case shop:
             - inventory open destination:VoteShop_GUI
         - case party:
