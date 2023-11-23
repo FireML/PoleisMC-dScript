@@ -90,3 +90,21 @@ CreateVoterList_Proc:
         - define value <[map].get[<player>]>
         - define returnString "<[returnString].if_null[]><&gt> <player.name><&co> <[value]> Votes<n>"
     - determine <[returnString].before_last[<n>]>
+
+GetTop5Voter_Proc:
+    type: procedure
+    debug: true
+    script:
+    - define map <server.flag[voting.monthlyVotes].if_null[<map>]>
+    - if <[map].exists.not> || <[map].is_empty>:
+        - determine N/A
+    - define return <empty>
+    - repeat 5:
+        - define player <[map].sort_by_value.reverse.keys.get[<[value]>].if_null[]>
+        - if <[player].exists.not> || <[player]> == <empty>:
+            - define return "<[return]><&f>#<[value]> N/A<n>"
+            - repeat next
+        - define __player <[player]>
+        - define amount <[map].get[<[player]>]>
+        - define return "<[return]><&f>#<[value]> <&f><player.name><&co> <[amount]><n>"
+    - determine <[return].before_last[<n>]>
