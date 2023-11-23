@@ -1,4 +1,4 @@
-HideArmorCommand:
+HideArmor_Command:
     type: command
     debug: false
     name: hidearmor
@@ -13,11 +13,21 @@ HideArmorCommand:
     - else:
         - narrate "<proc[ServerName]> <&color[#87CEEB]>Hidden the armor of all players"
         - flag <player> HideArmor
-        - fakeequip <server.online_players> for:<player> head:air chest:air legs:air boots:air
+        - inject hidearmor_task
 
-HideArmorHandler:
+HideArmor_Handler:
     type: world
     debug: false
     events:
-        on delta time secondly every:5:
-        - fakeequip <server.online_players> for:<server.online_players_flagged[HideArmor]> head:air chest:air legs:air boots:air
+        on delta time secondly every:10:
+        - inject hidearmor_task
+
+HideArmor_Task:
+    type: task
+    debug: false
+    script:
+    - foreach <server.online_players> as:__player:
+        - if <player.equipment_map.get[chestplate].material.name> == elytra:
+            - fakeequip <player> for:<server.online_players_flagged[HideArmor]> head:air legs:air boots:air
+        - else:
+            - fakeequip <player> for:<server.online_players_flagged[HideArmor]> head:air chest:air legs:air boots:air
