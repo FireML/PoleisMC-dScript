@@ -72,9 +72,9 @@ Your_Player_Head:
     debug: false
     material: player_head
     flags:
-        command: cmi head {player} {player} 1
+        command: awardhead {player}
     mechanisms:
-        skull_skin: <player.skull_skin.if_null[N/A]>
+        skull_skin: <player.skull_skin.if_null[8c97e9bc-ec74-4e02-bf9e-37d1852e7ea6]>
     display name: <&b>Your Player Head
     lore:
     - <empty>
