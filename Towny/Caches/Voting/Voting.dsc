@@ -27,23 +27,56 @@ Voting_Cache_Items:
     type: data
     debug: false
     items:
-    - end_crystal
-    - music_disc_5
+    - netherite_ingot
+    - RepairToken_Item
+    - PlayerHead_Item
+    - beacon
+    - beacon
+    - command:"cc give p Epic_Crate 1 {player}"
+    - command:"cc give p Epic_Crate 1 {player}"
+    - conduit
+    - conduit
     - creeper_banner_pattern
-    - enchanted_golden_apple
+    - creeper_banner_pattern
+    - end_crystal
+    - end_crystal
     - dragon_egg
+    - dragon_egg
+    - enchanted_golden_apple
+    - enchanted_golden_apple
+    - music_disc_5
+    - music_disc_5
     - elytra
     - elytra
-    - commoncore_cache
-    - beacon
-    - beacon
-    - emerald_ore
-    - emerald_ore
-    - echo_shard
-    - echo_shard
-    - nether_star
+    - elytra
+    - uncommoncore_cache
+    - uncommoncore_cache
+    - uncommoncore_cache
     - totem_of_undying
     - totem_of_undying
+    - totem_of_undying
+    - copper_block[quantity=2]
+    - copper_block[quantity=2]
+    - copper_block[quantity=2]
+    - gold_ore[quantity=8]
+    - gold_ore[quantity=8]
+    - gold_ore[quantity=8]
+    - diamond_ore[quantity=5]
+    - diamond_ore[quantity=5]
+    - diamond_ore[quantity=5]
+    - deepslate_iron_ore[quantity=3]
+    - deepslate_iron_ore[quantity=3]
+    - deepslate_iron_ore[quantity=3]
+    - deepslate_iron_ore[quantity=3]
+    - command:"flighttime add {player} 900"
+    - command:"flighttime add {player} 900"
+    - command:"flighttime add {player} 900"
     - command:"flighttime add {player} 900"
     - command:"money give {player} 20000"
     - command:"money give {player} 20000"
+    - command:"money give {player} 20000"
+    - command:"money give {player} 20000"
+    - command:"sa mission add s:<player.resident.settlement.name> 1"
+    - command:"sa mission add s:<player.resident.settlement.name> 1"
+    - command:"sa mission add s:<player.resident.settlement.name> 1"
+    - command:"sa mission add s:<player.resident.settlement.name> 1"
