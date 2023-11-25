@@ -93,7 +93,7 @@ CreateVoterList_Proc:
 
 GetTop5Voter_Proc:
     type: procedure
-    debug: true
+    debug: false
     script:
     - define map <server.flag[voting.monthlyVotes].if_null[<map>]>
     - if <[map].exists.not> || <[map].is_empty>:

@@ -1,5 +1,6 @@
 Votelink_GUI:
     type: inventory
+    debug: false
     inventory: chest
     gui: true
     title: <&2><&l>Voting links!

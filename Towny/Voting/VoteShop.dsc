@@ -1,5 +1,6 @@
 VoteShop_GUI:
     type: inventory
+    debug: false
     inventory: chest
     gui: true
     title: <&2><&l>Vote Shop<&co> <&color[#016064]><&l><player.flag[votePoints].if_null[Vote to get]> points!
@@ -527,6 +528,7 @@ VoteShop_60m_Fly:
 
 PurchaseItem_Handler:
     type: world
+    debug: false
     events:
       on player clicks item in VoteShop_GUI priority:-1:
       - define item <context.item>
@@ -555,6 +557,7 @@ PurchaseItem_Task:
 
 GetPurchased_Proc:
     type: procedure
+    debug: false
     definitions: __player|item_id
     script:
     - determine <player.flag[voteshop.purchased.<[item_id]>].if_null[0]>
