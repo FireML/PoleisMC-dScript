@@ -90,7 +90,7 @@ VoteCooldown_Task:
     - stop if:<player.exists.not>
     - stop if:<[service].exists.not>
     - define time <util.time_now>
-    - define hour <[time].hour>
+    - define hour <[time].add[1h].hour>
     - define nextDay <[time].add[24h].start_of_day>
     # Cooldown Handler
     - choose <[service]>:
