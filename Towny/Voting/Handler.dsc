@@ -117,6 +117,9 @@ VoteCooldown_Task:
         ## Best Minecraft Servers, MinecraftList, and Minecraft.Buzz all unknown, so we defaulted to midnight
         - case Minecraft.Buzz MinecraftServers.org <element[Best Minecraft Servers]> MinecraftList:
             - flag <player> voteCooldown_<[service].escaped> expire:<[nextDay]>
+        ## Warn console if a site is incorrect
+        - default:
+            - announce to_console "<&c>Invalid vote site received: <[service]>. Potential misconfig?"
 
 CreateVoterList_Proc:
     type: procedure
