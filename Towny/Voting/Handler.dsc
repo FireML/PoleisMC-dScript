@@ -23,6 +23,8 @@ Voting_Handler:
         # Handle Vote
         - narrate "<proc[servername]> <&a>Thank you for voting on <context.service.if_null[TestVote]>!"
         - inject applyvote_task
+        # Apply Cooldown - This is visual only and doesn't actually prevent votes
+        - ~run votecooldown_task defmap:[__player=<player>;service=<context.service>]
         # Handle VoteParty
         - if <server.flag[voting.voteparty].if_null[0]> >= <script.data_key[data.voteparty]>:
             - foreach <server.flag[voting.votepartyusers].if_null[<list>]> as:target:
@@ -79,6 +81,42 @@ ApplyVote_Task:
     # Handle Vote Party
     - flag server voting.voteparty:++
     - flag server voting.votepartyusers:->:<player> if:<server.flag[voting.votepartyusers].if_null[<list>].contains[<player>].not>
+
+VoteCooldown_Task:
+    type: task
+    debug: false
+    definitions: __player|service
+    script:
+    - stop if:<player.exists.not>
+    - stop if:<[service].exists.not>
+    - define time <util.time_now>
+    - define hour <[time].hour>
+    - define nextDay <[time].add[24h].start_of_day>
+    # Cooldown Handler
+    - choose <[service]>:
+        - case TopG.org:
+            # 12:00 UTC and 00:00 UTC
+            - if <[hour]> > 12:
+                - flag <player> voteCooldown_<[service].escaped> expire:<[nextDay]>
+            - else:
+                - flag <player> voteCooldown_<[service].escaped> expire:<[nextDay].sub[12h]>
+        ## These four all reset at the same time
+        - case PlanetMinecraft.com Minecraft-MP.com TopMinecraftServers Servers-Minecraft:
+            # 05:00 UTC
+            - if <[hour]> > 5:
+                - flag <player> voteCooldown_<[service].escaped> expire:<[nextDay].add[5h]>
+            - else:
+                - flag <player> voteCooldown_<[service].escaped> expire:<[nextDay].sub[17h]>
+        - case MCSL:
+            # 23:00 UTC
+            - if <[hour]> > 23:
+                - flag <player> voteCooldown_<[service].escaped> expire:<[nextDay].add[23h]>
+            - else:
+                - flag <player> voteCooldown_<[service].escaped> expire:<[nextDay].sub[1h]>
+        ## These three all reset at the same time
+        ## Best Minecraft Servers, MinecraftList, and Minecraft.Buzz all unknown, so we defaulted to midnight
+        - case Minecraft.Buzz MinecraftServers.org <element[Best Minecraft Servers]> MinecraftList:
+            - flag <player> voteCooldown_<[service].escaped> expire:<[nextDay]>
 
 CreateVoterList_Proc:
     type: procedure
