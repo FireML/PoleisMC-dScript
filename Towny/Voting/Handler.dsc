@@ -2,7 +2,7 @@ Voting_Handler:
     type: world
     debug: false
     data:
-        voteparty: 450
+        voteparty: 300
         topVoterAnnouncement:
         - <&lc>ping<&rc>
         - <empty>
