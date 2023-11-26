@@ -1,9 +1,0 @@
-Chef75_Advancement:
-    type: world
-    debug: false
-    events:
-        on custom event id:ChefLoad75:
-        - advancement id:Chef75 icon:GOLD_BLOCK parent:ChefTree hidden:false frame:challenge title:Chef "description:<&color[#b09f71]>Reach Level 75" x:4 y:6
-        on jobs player levels up Chef:
-        - if <player.has_advancement[denizen:Chef75].not> && <context.job.level> >= 75:
-            - advancement id:Chef75 grant:<player>
