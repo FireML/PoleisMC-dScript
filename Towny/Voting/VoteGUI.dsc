@@ -1,6 +1,7 @@
 ## This is opened on /vote or /vote gui
 Vote_GUI:
     type: inventory
+    debug: false
     inventory: chest
     gui: true
     title: <&2><&l>Vote for the server!
@@ -26,16 +27,16 @@ voting_links:
     ## If the player can vote, show can, else show cannot
     ## Clicking this will open another gui with all the links that will prompt the player to go there.
     ## If the player cannot vote, time until they can vote next on the site
-    - <&2>Can <&f>/ <&c>Cannot <&f>vote on - <&color[#87CEEB]>Minecraftservers.org
-    - <&2>Can <&f>/ <&c>Cannot <&f>vote on - <&color[#87CEEB]>Topminecraftservers.org
-    - <&2>Can <&f>/ <&c>Cannot <&f>vote on - <&color[#87CEEB]>Topg.org
-    - <&2>Can <&f>/ <&c>Cannot <&f>vote on - <&color[#87CEEB]>MinecraftSservers.org
-    - <&2>Can <&f>/ <&c>Cannot <&f>vote on - <&color[#87CEEB]>Servers-minecraft.net
-    - <&2>Can <&f>/ <&c>Cannot <&f>vote on - <&color[#87CEEB]>Planetminecraft.com
-    - <&2>Can <&f>/ <&c>Cannot <&f>vote on - <&color[#87CEEB]>Best-minecraft-servers.co
-    - <&2>Can <&f>/ <&c>Cannot <&f>vote on - <&color[#87CEEB]>Minecraft-server-list.com
-    - <&2>Can <&f>/ <&c>Cannot <&f>vote on - <&color[#87CEEB]>Minecraft.buzz
-    - <&2>Can <&f>/ <&c>Cannot <&f>vote on - <&color[#87CEEB]>Minecraft-mp.com
+    - <player.has_flag[voteCooldown_<element[MinecraftServers.org].escaped>].if_true[<&c>Cannot].if_false[<&2>Can].if_null[<&c>Cannot]> <&f>vote on - <&color[#87CEEB]>Minecraftservers.org
+    - <player.has_flag[voteCooldown_<element[TopMinecraftServers].escaped>].if_true[<&c>Cannot].if_false[<&2>Can].if_null[<&c>Cannot]> <&f>vote on - <&color[#87CEEB]>Topminecraftservers.org
+    - <player.has_flag[voteCooldown_<element[TopG.org].escaped>].if_true[<&c>Cannot].if_false[<&2>Can].if_null[<&c>Cannot]> <&f>vote on - <&color[#87CEEB]>Topg.org
+    - <player.has_flag[voteCooldown_<element[MinecraftList].escaped>].if_true[<&c>Cannot].if_false[<&2>Can].if_null[<&c>Cannot]> <&f>vote on - <&color[#87CEEB]>MinecraftList.org
+    - <player.has_flag[voteCooldown_<element[Servers-Minecraft].escaped>].if_true[<&c>Cannot].if_false[<&2>Can].if_null[<&c>Cannot]> <&f>vote on - <&color[#87CEEB]>Servers-minecraft.net
+    - <player.has_flag[voteCooldown_<element[PlanetMinecraft.com].escaped>].if_true[<&c>Cannot].if_false[<&2>Can].if_null[<&c>Cannot]> <&f>vote on - <&color[#87CEEB]>Planetminecraft.com
+    - <player.has_flag[voteCooldown_<element[Best Minecraft Servers].escaped>].if_true[<&c>Cannot].if_false[<&2>Can].if_null[<&c>Cannot]> <&f>vote on - <&color[#87CEEB]>Best-minecraft-servers.co
+    - <player.has_flag[voteCooldown_<element[MCSL].escaped>].if_true[<&c>Cannot].if_false[<&2>Can].if_null[<&c>Cannot]> <&f>vote on - <&color[#87CEEB]>Minecraft-server-list.com
+    - <player.has_flag[voteCooldown_<element[Minecraft.Buzz].escaped>].if_true[<&c>Cannot].if_false[<&2>Can].if_null[<&c>Cannot]> <&f>vote on - <&color[#87CEEB]>Minecraft.buzz
+    - <player.has_flag[voteCooldown_<element[Minecraft-MP.com].escaped>].if_true[<&c>Cannot].if_false[<&2>Can].if_null[<&c>Cannot]> <&f>vote on - <&color[#87CEEB]>Minecraft-mp.com
     - <empty>
     - <&f>Click me to go vote!
     - <empty>
