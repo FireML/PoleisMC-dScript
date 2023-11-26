@@ -124,4 +124,7 @@ Shutdown_Handler:
         - ~discordmessage id:Assistant channel:<proc[CrossChat_Channel]> "<&gt> Towny Server Offline"
     - customevent id:serverShutdown
     - wait 5t
+    - if <server.has_flag[bungeeRestart]>:
+        - bungeeexecute "end The proxy server is restarting. You should be able to rejoin after a few seconds!"
+        - flag server bungeeRestart:!
     - adjust server shutdown
