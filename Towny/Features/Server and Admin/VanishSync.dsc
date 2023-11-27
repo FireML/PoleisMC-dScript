@@ -28,5 +28,6 @@ VanishSync:
             - determine NO_MESSAGE
 
         after player login:
+        - wait 5t
         - if <player.is_cmi_vanished>:
             - execute as_player "pets deactivate"
